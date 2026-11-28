@@ -404,8 +404,13 @@ const INGREDIENTS: Ingredient[] = [
   },
 ];
 
-function formatBakingFraction(cups: number): string {
-  if (cups <= 0) return '0 cups';
+function formatBakingFraction(
+  cups: number,
+  cupSingular: string = 'cup',
+  cupPlural: string = 'cups',
+  tbspUnit: string = 'tbsp'
+): string {
+  if (cups <= 0) return `0 ${cupPlural}`;
   const whole = Math.floor(cups);
   const frac = cups - whole;
 
@@ -423,17 +428,17 @@ function formatBakingFraction(cups: number): string {
 
   for (const [val, label] of fractionMap) {
     if (Math.abs(frac - val) <= 0.035) {
-      if (whole === 0) return `${label} cup`;
-      return `${whole} ${label} cups`;
+      if (whole === 0) return `${label} ${cupSingular}`;
+      return `${whole} ${label} ${cupPlural}`;
     }
   }
 
   if (Math.abs(frac - 1) <= 0.035) {
-    return `${whole + 1} cups`;
+    return `${whole + 1} ${cupPlural}`;
   }
 
   if (frac < 0.035) {
-    return whole === 1 ? '1 cup' : `${whole} cups`;
+    return whole === 1 ? `1 ${cupSingular}` : `${whole} ${cupPlural}`;
   }
 
   // Fallback: nearest common fraction + tablespoons remainder
@@ -446,16 +451,16 @@ function formatBakingFraction(cups: number): string {
       approxCups === 0
         ? ''
         : approxCups === 0.25
-          ? '1/4 cup'
+          ? `1/4 ${cupSingular}`
           : approxCups === 0.5
-            ? '1/2 cup'
+            ? `1/2 ${cupSingular}`
             : approxCups === 0.75
-              ? '3/4 cup'
-              : `${approxCups} cups`;
-    return fracStr ? `${fracStr} + ${remTbsp} tbsp` : `${remTbsp} tbsp`;
+              ? `3/4 ${cupSingular}`
+              : `${approxCups} ${cupPlural}`;
+    return fracStr ? `${fracStr} + ${remTbsp} ${tbspUnit}` : `${remTbsp} ${tbspUnit}`;
   }
 
-  return `${cups.toFixed(2)} cups`;
+  return `${cups.toFixed(2)} ${cupPlural}`;
 }
 
 export default function GramsToCupsConverterPage() {
@@ -489,6 +494,23 @@ export default function GramsToCupsConverterPage() {
 
   // Scaler state
   const [scaleMultiplier, setScaleMultiplier] = useState<number>(2);
+
+  const getStandardLabel = (id: string, fallback: string) => {
+    switch (id) {
+      case 'usCustomary':
+        return tUI('stdUsCustomary');
+      case 'metric':
+        return tUI('stdMetric');
+      case 'usLegal':
+        return tUI('stdUsLegal');
+      case 'imperial':
+        return tUI('stdImperial');
+      case 'japanese':
+        return tUI('stdJapanese');
+      default:
+        return fallback;
+    }
+  };
 
   const selectedIngredient = useMemo(() => {
     return INGREDIENTS.find((i) => i.id === selectedIngredientId) || INGREDIENTS[0];
@@ -531,7 +553,12 @@ export default function GramsToCupsConverterPage() {
     const tbsp = cups * 16;
     const tsp = cups * 48;
     const ml = cups * selectedCupStandard.ml;
-    const fractionText = formatBakingFraction(cups);
+    const fractionText = formatBakingFraction(
+      cups,
+      tUI('abbrCupSingular'),
+      tUI('abbrCupPlural'),
+      tUI('abbrTbsp')
+    );
 
     return {
       grams: g,
@@ -552,6 +579,7 @@ export default function GramsToCupsConverterPage() {
     lastEditedField,
     effectiveGramsPerCup,
     selectedCupStandard,
+    tUI,
   ]);
 
   // Update input fields when switching ingredient or standard
@@ -652,12 +680,19 @@ export default function GramsToCupsConverterPage() {
         if (matchedIng) {
           const ratio = selectedCupStandard.ml / 236.588;
           const c = gramsVal / (matchedIng.densityGramsPerUsCup * ratio);
-          const frac = formatBakingFraction(c);
+          const frac = formatBakingFraction(
+            c,
+            tUI('abbrCupSingular'),
+            tUI('abbrCupPlural'),
+            tUI('abbrTbsp')
+          );
           resultLines.push(`• ${frac} (${gramsVal}g) ${match[2].trim()}`);
         } else {
           // Fallback to baseline liquid density
           const c = gramsVal / (237 * (selectedCupStandard.ml / 236.588));
-          resultLines.push(`• ${formatBakingFraction(c)} (${gramsVal}g) ${match[2].trim()}`);
+          resultLines.push(
+            `• ${formatBakingFraction(c, tUI('abbrCupSingular'), tUI('abbrCupPlural'), tUI('abbrTbsp'))} (${gramsVal}g) ${match[2].trim()}`
+          );
         }
       } else {
         resultLines.push(trimmed);
@@ -728,7 +763,7 @@ export default function GramsToCupsConverterPage() {
                   color: cupStandardKey === std.id ? '#ffffff' : 'var(--text-main)',
                 }}
               >
-                {std.name}
+                {getStandardLabel(std.id, std.name)}
               </button>
             ))}
           </div>
@@ -748,16 +783,16 @@ export default function GramsToCupsConverterPage() {
             {tUI('popularPresets')}:
           </span>
           {[
-            { label: '100g Flour', id: 'all-purpose-flour', g: 100 },
-            { label: '50g Flour', id: 'all-purpose-flour', g: 50 },
-            { label: '80g Flour', id: 'all-purpose-flour', g: 80 },
-            { label: '100g Sugar', id: 'granulated-sugar', g: 100 },
-            { label: '150g Sugar', id: 'granulated-sugar', g: 150 },
-            { label: '200g Sugar', id: 'granulated-sugar', g: 200 },
-            { label: '100g Butter', id: 'butter', g: 100 },
-            { label: '100g Pasta', id: 'pasta-short-raw', g: 100 },
-            { label: '200g Rice', id: 'white-rice-uncooked', g: 200 },
-            { label: '100g Cheese', id: 'cheddar-shredded', g: 100 },
+            { label: `100g ${tUI('presetFlour')}`, id: 'all-purpose-flour', g: 100 },
+            { label: `50g ${tUI('presetFlour')}`, id: 'all-purpose-flour', g: 50 },
+            { label: `80g ${tUI('presetFlour')}`, id: 'all-purpose-flour', g: 80 },
+            { label: `100g ${tUI('presetSugar')}`, id: 'granulated-sugar', g: 100 },
+            { label: `150g ${tUI('presetSugar')}`, id: 'granulated-sugar', g: 150 },
+            { label: `200g ${tUI('presetSugar')}`, id: 'granulated-sugar', g: 200 },
+            { label: `100g ${tUI('presetButter')}`, id: 'butter', g: 100 },
+            { label: `100g ${tUI('presetPasta')}`, id: 'pasta-short-raw', g: 100 },
+            { label: `200g ${tUI('presetRice')}`, id: 'white-rice-uncooked', g: 200 },
+            { label: `100g ${tUI('presetCheese')}`, id: 'cheddar-shredded', g: 100 },
           ].map((item, idx) => (
             <button
               key={idx}
@@ -860,7 +895,7 @@ export default function GramsToCupsConverterPage() {
                   {tUI('selectIngredientLabel')}
                 </label>
                 <span style={{ fontSize: '0.75rem', color: '#10b981', fontWeight: 600 }}>
-                  ✓ USDA & King Arthur Density: {effectiveGramsPerCup.toFixed(1)}g / cup
+                  {tUI('densityBadge', { density: effectiveGramsPerCup.toFixed(1) })}
                 </span>
               </div>
 
@@ -911,7 +946,7 @@ export default function GramsToCupsConverterPage() {
                 />
                 <input
                   type="text"
-                  placeholder="Search 40+ ingredients (flour, sugar, butter, rice...)"
+                  placeholder={tUI('searchPlaceholder')}
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   style={{
@@ -957,8 +992,8 @@ export default function GramsToCupsConverterPage() {
             <div
               style={{
                 display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
-                gap: '14px',
+                gridTemplateColumns: 'repeat(auto-fill, minmax(135px, 1fr))',
+                gap: '12px',
                 marginBottom: '20px',
               }}
             >
@@ -972,6 +1007,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -979,11 +1016,14 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#3b82f6',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitGrams')} (g)
+                  <span>{tUI('unitGrams')}</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>(g)</span>
                 </label>
                 <input
                   type="number"
@@ -1016,6 +1056,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -1023,11 +1065,25 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#10b981',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitCups')} ({selectedCupStandard.name})
+                  <span>{tUI('unitCups')}</span>
+                  <span
+                    style={{
+                      fontSize: '0.7rem',
+                      opacity: 0.85,
+                      maxWidth: '65%',
+                      overflow: 'hidden',
+                      textOverflow: 'ellipsis',
+                      whiteSpace: 'nowrap',
+                    }}
+                  >
+                    ({getStandardLabel(selectedCupStandard.id, selectedCupStandard.name)})
+                  </span>
                 </label>
                 <input
                   type="number"
@@ -1060,6 +1116,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -1067,11 +1125,14 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#a855f7',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitOunces')} (oz)
+                  <span>{tUI('unitOunces')}</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>(oz)</span>
                 </label>
                 <input
                   type="number"
@@ -1104,6 +1165,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -1111,11 +1174,14 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#f59e0b',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitTbsp')} (tbsp)
+                  <span>{tUI('unitTbsp')}</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>({tUI('abbrTbsp')})</span>
                 </label>
                 <input
                   type="number"
@@ -1148,6 +1214,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -1155,11 +1223,14 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#ec4899',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitTsp')} (tsp)
+                  <span>{tUI('unitTsp')}</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>(tsp)</span>
                 </label>
                 <input
                   type="number"
@@ -1192,6 +1263,8 @@ export default function GramsToCupsConverterPage() {
                       : '1px solid var(--border-color)',
                   borderRadius: '10px',
                   padding: '12px',
+                  minWidth: 0,
+                  overflow: 'hidden',
                 }}
               >
                 <label
@@ -1199,11 +1272,14 @@ export default function GramsToCupsConverterPage() {
                     fontSize: '0.78rem',
                     fontWeight: 700,
                     color: '#06b6d4',
-                    display: 'block',
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
                     marginBottom: '6px',
                   }}
                 >
-                  {tUI('unitMl')} (ml)
+                  <span>{tUI('unitMl')}</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>(ml)</span>
                 </label>
                 <input
                   type="number"
@@ -1253,14 +1329,14 @@ export default function GramsToCupsConverterPage() {
                     marginTop: '2px',
                   }}
                 >
-                  {displayGrams}g of {selectedIngredient.name} ={' '}
+                  {displayGrams}g • {selectedIngredient.name} ={' '}
                   <span style={{ color: '#10b981' }}>{values.fractionText}</span>
                 </div>
                 <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: '4px' }}>
-                  Equivalent to {values.tbsp.toFixed(1)} tbsp | {values.oz.toFixed(2)} oz |{' '}
-                  {values.ml.toFixed(0)} ml
+                  {tUI('equivalentTo')} {values.tbsp.toFixed(1)} {tUI('abbrTbsp')} |{' '}
+                  {values.oz.toFixed(2)} oz | {values.ml.toFixed(0)} ml
                   {selectedIngredient.id === 'butter' &&
-                    ' (~' + (values.grams / 113.4).toFixed(1) + ' US butter sticks)'}
+                    ' (~' + (values.grams / 113.4).toFixed(1) + ' ' + tUI('butterSticks') + ')'}
                 </div>
               </div>
 
@@ -1268,7 +1344,7 @@ export default function GramsToCupsConverterPage() {
                 type="button"
                 onClick={() =>
                   handleCopy(
-                    `${displayGrams}g of ${selectedIngredient.name} = ${values.fractionText} (${values.tbsp.toFixed(1)} tbsp, ${values.oz.toFixed(2)} oz)`,
+                    `${displayGrams}g • ${selectedIngredient.name} = ${values.fractionText} (${values.tbsp.toFixed(1)} ${tUI('abbrTbsp')}, ${values.oz.toFixed(2)} oz)`,
                     'result'
                   )
                 }
@@ -1340,7 +1416,7 @@ export default function GramsToCupsConverterPage() {
                   rows={8}
                   value={recipeInput}
                   onChange={(e) => setRecipeInput(e.target.value)}
-                  placeholder="Paste recipe lines here (e.g., 250g flour, 100g butter)..."
+                  placeholder={tUI('recipeParserPlaceholder')}
                   style={{
                     width: '100%',
                     backgroundColor: 'var(--bg-page)',
@@ -1487,18 +1563,23 @@ export default function GramsToCupsConverterPage() {
               }}
             >
               <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--text-muted)' }}>
-                {scaleMultiplier}x Scaled Value for {selectedIngredient.name}:
+                {scaleMultiplier}x - {tUI('scaledValueLabel')} {selectedIngredient.name}:
               </span>
               <div
                 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#3b82f6', marginTop: '4px' }}
               >
                 {(values.grams * scaleMultiplier).toFixed(1)}g ={' '}
                 <span style={{ color: '#10b981' }}>
-                  {formatBakingFraction(values.cups * scaleMultiplier)}
+                  {formatBakingFraction(
+                    values.cups * scaleMultiplier,
+                    tUI('abbrCupSingular'),
+                    tUI('abbrCupPlural'),
+                    tUI('abbrTbsp')
+                  )}
                 </span>
               </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '4px' }}>
-                {(values.tbsp * scaleMultiplier).toFixed(1)} tablespoons |{' '}
+                {(values.tbsp * scaleMultiplier).toFixed(1)} {tUI('abbrTbsp')} |{' '}
                 {(values.oz * scaleMultiplier).toFixed(2)} oz
               </div>
             </div>
@@ -1577,19 +1658,31 @@ export default function GramsToCupsConverterPage() {
                     fontWeight: 700,
                   }}
                 >
-                  🌾 All-Purpose Flour (120g/cup)
+                  {tUI('tableFlourTitle')}
                 </h4>
                 <div style={{ fontSize: '0.8rem', lineHeight: 1.8, color: 'var(--text-main)' }}>
-                  <div>50g = 0.42 cup (approx. 1/3 cup + 1 tbsp)</div>
-                  <div>80g = 0.67 cup (2/3 cup)</div>
                   <div>
-                    <strong>100g = 0.83 cup (approx. 3/4 cup + 1.5 tbsp)</strong>
+                    50g = 0.42 {tUI('abbrCupSingular')} ({tUI('approxLabel')} 1/3{' '}
+                    {tUI('abbrCupSingular')} + 1 {tUI('abbrTbsp')})
                   </div>
-                  <div>120g = 1.00 cup</div>
-                  <div>150g = 1.25 cups (1 1/4 cups)</div>
-                  <div>200g = 1.67 cups (1 2/3 cups)</div>
-                  <div>250g = 2.08 cups</div>
-                  <div>500g = 4.17 cups</div>
+                  <div>
+                    80g = 0.67 {tUI('abbrCupSingular')} (2/3 {tUI('abbrCupSingular')})
+                  </div>
+                  <div>
+                    <strong>
+                      100g = 0.83 {tUI('abbrCupSingular')} ({tUI('approxLabel')} 3/4{' '}
+                      {tUI('abbrCupSingular')} + 1.5 {tUI('abbrTbsp')})
+                    </strong>
+                  </div>
+                  <div>120g = 1.00 {tUI('abbrCupSingular')}</div>
+                  <div>
+                    150g = 1.25 {tUI('abbrCupPlural')} (1 1/4 {tUI('abbrCupPlural')})
+                  </div>
+                  <div>
+                    200g = 1.67 {tUI('abbrCupPlural')} (1 2/3 {tUI('abbrCupPlural')})
+                  </div>
+                  <div>250g = 2.08 {tUI('abbrCupPlural')}</div>
+                  <div>500g = 4.17 {tUI('abbrCupPlural')}</div>
                 </div>
               </div>
 
@@ -1610,18 +1703,28 @@ export default function GramsToCupsConverterPage() {
                     fontWeight: 700,
                   }}
                 >
-                  🍬 Granulated Sugar (200g/cup)
+                  {tUI('tableSugarTitle')}
                 </h4>
                 <div style={{ fontSize: '0.8rem', lineHeight: 1.8, color: 'var(--text-main)' }}>
-                  <div>50g = 0.25 cup (1/4 cup)</div>
                   <div>
-                    <strong>100g = 0.50 cup (1/2 cup)</strong>
+                    50g = 0.25 {tUI('abbrCupSingular')} (1/4 {tUI('abbrCupSingular')})
                   </div>
-                  <div>150g = 0.75 cup (3/4 cup)</div>
-                  <div>200g = 1.00 cup</div>
-                  <div>250g = 1.25 cups (1 1/4 cups)</div>
-                  <div>300g = 1.50 cups (1 1/2 cups)</div>
-                  <div>500g = 2.50 cups</div>
+                  <div>
+                    <strong>
+                      100g = 0.50 {tUI('abbrCupSingular')} (1/2 {tUI('abbrCupSingular')})
+                    </strong>
+                  </div>
+                  <div>
+                    150g = 0.75 {tUI('abbrCupSingular')} (3/4 {tUI('abbrCupSingular')})
+                  </div>
+                  <div>200g = 1.00 {tUI('abbrCupSingular')}</div>
+                  <div>
+                    250g = 1.25 {tUI('abbrCupPlural')} (1 1/4 {tUI('abbrCupPlural')})
+                  </div>
+                  <div>
+                    300g = 1.50 {tUI('abbrCupPlural')} (1 1/2 {tUI('abbrCupPlural')})
+                  </div>
+                  <div>500g = 2.50 {tUI('abbrCupPlural')}</div>
                 </div>
               </div>
 
@@ -1642,20 +1745,34 @@ export default function GramsToCupsConverterPage() {
                     fontWeight: 700,
                   }}
                 >
-                  🧈 Butter (227g/cup = 2 sticks)
+                  {tUI('tableButterTitle')}
                 </h4>
                 <div style={{ fontSize: '0.8rem', lineHeight: 1.8, color: 'var(--text-main)' }}>
-                  <div>50g = 0.22 cup (approx. 3.5 tbsp)</div>
                   <div>
-                    <strong>100g = 0.44 cup (7 tbsp)</strong>
+                    50g = 0.22 {tUI('abbrCupSingular')} ({tUI('approxLabel')} 3.5 {tUI('abbrTbsp')})
                   </div>
                   <div>
-                    <strong>113.4g = 0.50 cup (1 US stick)</strong>
+                    <strong>
+                      100g = 0.44 {tUI('abbrCupSingular')} (7 {tUI('abbrTbsp')})
+                    </strong>
                   </div>
-                  <div>150g = 0.66 cup (approx. 2/3 cup)</div>
-                  <div>200g = 0.88 cup (14 tbsp)</div>
                   <div>
-                    <strong>227g = 1.00 cup (2 sticks / 16 tbsp)</strong>
+                    <strong>
+                      113.4g = 0.50 {tUI('abbrCupSingular')} (1 {tUI('butterSticks')})
+                    </strong>
+                  </div>
+                  <div>
+                    150g = 0.66 {tUI('abbrCupSingular')} ({tUI('approxLabel')} 2/3{' '}
+                    {tUI('abbrCupSingular')})
+                  </div>
+                  <div>
+                    200g = 0.88 {tUI('abbrCupSingular')} (14 {tUI('abbrTbsp')})
+                  </div>
+                  <div>
+                    <strong>
+                      227g = 1.00 {tUI('abbrCupSingular')} (2 {tUI('butterSticks')} / 16{' '}
+                      {tUI('abbrTbsp')})
+                    </strong>
                   </div>
                 </div>
               </div>
@@ -1677,26 +1794,27 @@ export default function GramsToCupsConverterPage() {
                     fontWeight: 700,
                   }}
                 >
-                  🧀 Rice, Pasta & Cheese
+                  {tUI('tablePastaRiceTitle')}
                 </h4>
                 <div style={{ fontSize: '0.8rem', lineHeight: 1.8, color: 'var(--text-main)' }}>
                   <div>
-                    <strong>100g Dry Pasta</strong> = 1.00 cup (approx.)
+                    <strong>100g {tUI('presetPasta')}</strong> = 1.00 {tUI('abbrCupSingular')} (
+                    {tUI('approxLabel')})
                   </div>
                   <div>
-                    <strong>200g White Rice</strong> = 1.08 cups
+                    <strong>200g {tUI('presetRice')}</strong> = 1.08 {tUI('abbrCupPlural')}
                   </div>
                   <div>
-                    <strong>100g Shredded Cheese</strong> = 0.88 cup
+                    <strong>100g {tUI('presetCheese')}</strong> = 0.88 {tUI('abbrCupSingular')}
                   </div>
                   <div>
-                    <strong>100g Rolled Oats</strong> = 1.12 cups
+                    <strong>100g Rolled Oats</strong> = 1.12 {tUI('abbrCupPlural')}
                   </div>
                   <div>
-                    <strong>100g Honey</strong> = 0.29 cup
+                    <strong>100g Honey</strong> = 0.29 {tUI('abbrCupSingular')}
                   </div>
                   <div>
-                    <strong>100g Cocoa Powder</strong> = 1.19 cups
+                    <strong>100g Cocoa Powder</strong> = 1.19 {tUI('abbrCupPlural')}
                   </div>
                 </div>
               </div>

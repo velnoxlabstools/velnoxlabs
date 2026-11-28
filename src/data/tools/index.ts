@@ -2050,7 +2050,7 @@ export const tools: Tool[] = [
     slug: 'grams-to-cups-converter',
     name: 'AI Grams to Cups Converter & Kitchen Calculator – Flour, Sugar, Butter',
     description:
-      'The Best Free AI Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 150+ baking ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing.',
+      'The Best Free AI Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 40+ verified culinary ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing.',
     categoryId: 'cat-converters',
     tags: [
       'ai grams to cups calculator',
