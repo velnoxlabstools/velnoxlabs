@@ -152,6 +152,248 @@ function formatKey(key: string): string {
   return isValidIdentifier(key) ? key : JSON.stringify(key);
 }
 
+// Standard JSON Schema (Draft-07) generator
+function generateJsonSchema(val: unknown, title: string, options: GeneratorOptions): string {
+  if (val === null || val === undefined) {
+    return JSON.stringify(
+      {
+        $schema: 'http://json-schema.org/draft-07/schema#',
+        title: title || 'Schema',
+        type: 'null',
+      },
+      null,
+      2
+    );
+  }
+
+  function buildNode(node: unknown): Record<string, unknown> {
+    if (node === null) return { type: 'null' };
+    if (typeof node === 'string') {
+      const res: Record<string, unknown> = { type: 'string' };
+      if (options.smartStrings) {
+        if (EMAIL_REGEX.test(node)) res.format = 'email';
+        else if (URL_REGEX.test(node)) res.format = 'uri';
+        else if (UUID_REGEX.test(node)) res.format = 'uuid';
+        else if (ISO_DATE_REGEX.test(node)) res.format = 'date-time';
+        else if (IPV4_REGEX.test(node)) res.format = 'ipv4';
+      }
+      return res;
+    }
+    if (typeof node === 'number') {
+      return { type: Number.isInteger(node) ? 'integer' : 'number' };
+    }
+    if (typeof node === 'boolean') {
+      return { type: 'boolean' };
+    }
+    if (Array.isArray(node)) {
+      if (node.length === 0) return { type: 'array', items: {} };
+      const allObjects = node.every((it) => it && typeof it === 'object' && !Array.isArray(it));
+      if (allObjects) {
+        const allKeys = new Set<string>();
+        node.forEach((it) =>
+          Object.keys(it as Record<string, unknown>).forEach((k) => allKeys.add(k))
+        );
+        const properties: Record<string, unknown> = {};
+        const required: string[] = [];
+
+        allKeys.forEach((k) => {
+          const presentItems = node.filter((it) => k in (it as Record<string, unknown>)) as Record<
+            string,
+            unknown
+          >[];
+          if (presentItems.length === node.length) required.push(k);
+          const sampleVal = presentItems.find((it) => it[k] !== null)?.[k] ?? null;
+          properties[k] = buildNode(sampleVal);
+        });
+
+        const objNode: Record<string, unknown> = {
+          type: 'object',
+          properties,
+        };
+        if (required.length > 0) objNode.required = required;
+        if (options.objectMode === 'strict') objNode.additionalProperties = false;
+        return { type: 'array', items: objNode };
+      }
+      return { type: 'array', items: buildNode(node[0]) };
+    }
+    if (typeof node === 'object') {
+      const record = node as Record<string, unknown>;
+      const keys = Object.keys(record);
+      const properties: Record<string, unknown> = {};
+      const required: string[] = [];
+
+      keys.forEach((k) => {
+        required.push(k);
+        properties[k] = buildNode(record[k]);
+      });
+
+      const res: Record<string, unknown> = {
+        type: 'object',
+        properties,
+      };
+      if (required.length > 0) res.required = required;
+      if (options.objectMode === 'strict') res.additionalProperties = false;
+      return res;
+    }
+    return {};
+  }
+
+  const rootSchema = {
+    $schema: 'http://json-schema.org/draft-07/schema#',
+    title: title || 'Schema',
+    ...buildNode(val),
+  };
+
+  return JSON.stringify(rootSchema, null, 2);
+}
+
+// Python Pydantic v2 generator
+function generatePythonPydantic(
+  val: unknown,
+  className: string,
+  options: GeneratorOptions
+): string {
+  const models: string[] = [];
+  const modelName = capitalize(className || 'Model');
+
+  function inferPyType(node: unknown, fieldName: string): string {
+    if (node === null) return 'Optional[Any]';
+    if (typeof node === 'string') {
+      if (options.smartStrings) {
+        if (EMAIL_REGEX.test(node)) return 'EmailStr';
+        if (URL_REGEX.test(node)) return 'HttpUrl';
+        if (UUID_REGEX.test(node)) return 'UUID4';
+        if (ISO_DATE_REGEX.test(node)) return 'datetime';
+        if (IPV4_REGEX.test(node)) return 'IPvAnyAddress';
+      }
+      return 'str';
+    }
+    if (typeof node === 'number') {
+      return Number.isInteger(node) ? 'int' : 'float';
+    }
+    if (typeof node === 'boolean') {
+      return 'bool';
+    }
+    if (Array.isArray(node)) {
+      if (node.length === 0) return 'List[Any]';
+      const first = node[0];
+      if (first && typeof first === 'object' && !Array.isArray(first)) {
+        const subName = capitalize(fieldName.replace(/s$/, '')) + 'Item';
+        buildModel(first as Record<string, unknown>, subName);
+        return `List[${subName}]`;
+      }
+      return `List[${inferPyType(first, fieldName + 'Item')}]`;
+    }
+    if (typeof node === 'object') {
+      const subName = capitalize(fieldName) + 'Model';
+      buildModel(node as Record<string, unknown>, subName);
+      return subName;
+    }
+    return 'Any';
+  }
+
+  function toSnakeCase(str: string): string {
+    return str
+      .replace(/([A-Z])/g, '_$1')
+      .toLowerCase()
+      .replace(/^_/, '');
+  }
+
+  function buildModel(record: Record<string, unknown>, name: string) {
+    if (models.some((m) => m.startsWith(`class ${name}(`))) return;
+    const lines = [`class ${name}(BaseModel):`];
+    const keys = Object.keys(record);
+    if (keys.length === 0) {
+      lines.push('    pass');
+    } else {
+      keys.forEach((k) => {
+        const childVal = record[k];
+        const pyType = inferPyType(childVal, k);
+        const snakeKey = toSnakeCase(k);
+        if (snakeKey !== k) {
+          lines.push(`    ${snakeKey}: ${pyType} = Field(alias='${k}')`);
+        } else {
+          lines.push(`    ${k}: ${pyType}`);
+        }
+      });
+    }
+    models.unshift(lines.join('\n'));
+  }
+
+  if (val && typeof val === 'object' && !Array.isArray(val)) {
+    buildModel(val as Record<string, unknown>, modelName);
+  } else if (Array.isArray(val) && val.length > 0 && typeof val[0] === 'object') {
+    buildModel(val[0] as Record<string, unknown>, modelName + 'Item');
+  } else {
+    models.push(`class ${modelName}(BaseModel):
+    data: Any`);
+  }
+
+  return `from typing import Optional, List, Union, Any\nfrom datetime import datetime\nfrom pydantic import BaseModel, Field, EmailStr, HttpUrl, UUID4, IPvAnyAddress\n\n\n${models.join(
+    '\n\n\n'
+  )}`;
+}
+
+// Java 17+ Record (Jackson DTO) generator
+function generateJavaRecord(val: unknown, className: string): string {
+  const records: string[] = [];
+  const mainClass = capitalize(className || 'Payload');
+
+  function inferJavaType(node: unknown, fieldName: string): string {
+    if (node === null) return 'Object';
+    if (typeof node === 'string') {
+      if (UUID_REGEX.test(node)) return 'UUID';
+      if (ISO_DATE_REGEX.test(node)) return 'Instant';
+      return 'String';
+    }
+    if (typeof node === 'number') {
+      return Number.isInteger(node) ? 'Long' : 'Double';
+    }
+    if (typeof node === 'boolean') {
+      return 'Boolean';
+    }
+    if (Array.isArray(node)) {
+      if (node.length === 0) return 'List<Object>';
+      const first = node[0];
+      if (first && typeof first === 'object' && !Array.isArray(first)) {
+        const subName = capitalize(fieldName.replace(/s$/, '')) + 'Item';
+        buildRecord(first as Record<string, unknown>, subName);
+        return `List<${subName}>`;
+      }
+      return `List<${inferJavaType(first, fieldName + 'Item')}>`;
+    }
+    if (typeof node === 'object') {
+      const subName = capitalize(fieldName) + 'Dto';
+      buildRecord(node as Record<string, unknown>, subName);
+      return subName;
+    }
+    return 'Object';
+  }
+
+  function buildRecord(record: Record<string, unknown>, name: string) {
+    if (records.some((r) => r.startsWith(`public record ${name}(`))) return;
+    const keys = Object.keys(record);
+    if (keys.length === 0) {
+      records.unshift(`public record ${name}() {}`);
+      return;
+    }
+    const fields = keys.map((k) => `    ${inferJavaType(record[k], k)} ${k}`).join(',\n');
+    records.unshift(`public record ${name}(\n${fields}\n) {}`);
+  }
+
+  if (val && typeof val === 'object' && !Array.isArray(val)) {
+    buildRecord(val as Record<string, unknown>, mainClass);
+  } else if (Array.isArray(val) && val.length > 0 && typeof val[0] === 'object') {
+    buildRecord(val[0] as Record<string, unknown>, mainClass + 'Item');
+  } else {
+    records.push(`public record ${mainClass}(Object data) {}`);
+  }
+
+  return `package com.example.dto;\n\nimport java.time.Instant;\nimport java.util.List;\nimport java.util.UUID;\nimport com.fasterxml.jackson.annotation.JsonProperty;\n\n${records.join(
+    '\n\n'
+  )}`;
+}
+
 export default function Page() {
   const tUI = useTranslations('ToolUI.jsonToZod');
 
@@ -169,7 +411,8 @@ export default function Page() {
     nullOption: 'nullable',
   });
 
-  const [activeTab, setActiveTab] = useState<'schema' | 'validator' | 'settings'>('schema');
+  type TabType = 'schema' | 'jsonSchema' | 'multilang' | 'validator' | 'settings';
+  const [activeTab, setActiveTab] = useState<TabType>('schema');
   const [copiedField, setCopiedField] = useState<string>('');
   const [validationInput, setValidationInput] = useState<string>(
     JSON.stringify(SAMPLE_PRESETS.user.data, null, 2)
@@ -183,6 +426,9 @@ export default function Page() {
         fullCode: '',
         schemaOnly: '',
         typeOnly: '',
+        jsonSchemaCode: '',
+        pythonPydanticCode: '',
+        javaRecordCode: '',
         subSchemas: [] as SubSchema[],
         stats: { keys: 0, depth: 0, types: 0 },
         error: null,
@@ -198,6 +444,9 @@ export default function Page() {
         fullCode: '',
         schemaOnly: '',
         typeOnly: '',
+        jsonSchemaCode: '',
+        pythonPydanticCode: '',
+        javaRecordCode: '',
         subSchemas: [] as SubSchema[],
         stats: { keys: 0, depth: 0, types: 0 },
         error: msg,
@@ -425,10 +674,17 @@ export default function Page() {
       typeOnly ? '\n\n' + typeOnly : ''
     }`;
 
+    const jsonSchemaCode = generateJsonSchema(parsed, options.typeName, options);
+    const pythonPydanticCode = generatePythonPydantic(parsed, options.typeName, options);
+    const javaRecordCode = generateJavaRecord(parsed, options.typeName);
+
     return {
       fullCode,
       schemaOnly,
       typeOnly,
+      jsonSchemaCode,
+      pythonPydanticCode,
+      javaRecordCode,
       subSchemas,
       stats: {
         keys: totalKeys,
@@ -899,7 +1155,7 @@ export default function Page() {
                   gap: '8px',
                 }}
               >
-                <div style={{ display: 'flex', gap: '6px' }}>
+                <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
                   <button
                     type="button"
                     onClick={() => setActiveTab('schema')}
@@ -923,6 +1179,56 @@ export default function Page() {
                   >
                     <FileCode size={14} />
                     {tUI('tabSchema')}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('jsonSchema')}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '6px',
+                      padding: '5px 12px',
+                      borderRadius: '6px',
+                      fontSize: '0.78rem',
+                      fontWeight: 600,
+                      backgroundColor:
+                        activeTab === 'jsonSchema' ? 'rgba(234, 179, 8, 0.15)' : 'transparent',
+                      color: activeTab === 'jsonSchema' ? '#eab308' : 'var(--text-muted)',
+                      border:
+                        activeTab === 'jsonSchema'
+                          ? '1px solid rgba(234, 179, 8, 0.3)'
+                          : '1px solid transparent',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    <Layers size={14} />
+                    {tUI('tabJsonSchema')}
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('multilang')}
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '6px',
+                      padding: '5px 12px',
+                      borderRadius: '6px',
+                      fontSize: '0.78rem',
+                      fontWeight: 600,
+                      backgroundColor:
+                        activeTab === 'multilang' ? 'rgba(99, 102, 241, 0.15)' : 'transparent',
+                      color: activeTab === 'multilang' ? '#818cf8' : 'var(--text-muted)',
+                      border:
+                        activeTab === 'multilang'
+                          ? '1px solid rgba(99, 102, 241, 0.3)'
+                          : '1px solid transparent',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    <Code size={14} />
+                    {tUI('tabMultiLang')}
                   </button>
 
                   <button
@@ -998,6 +1304,31 @@ export default function Page() {
                     >
                       {copiedField === 'full' ? <Check size={12} /> : <Copy size={12} />}
                       {copiedField === 'full' ? tUI('copied') : tUI('copyFull')}
+                    </button>
+                  </div>
+                )}
+
+                {activeTab === 'jsonSchema' && (
+                  <div style={{ display: 'flex', gap: '6px' }}>
+                    <button
+                      type="button"
+                      onClick={() => handleCopy(generationResult.jsonSchemaCode, 'jsonSchema')}
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px',
+                        padding: '4px 10px',
+                        borderRadius: '6px',
+                        fontSize: '0.75rem',
+                        fontWeight: 600,
+                        backgroundColor: 'rgba(234, 179, 8, 0.15)',
+                        border: '1px solid rgba(234, 179, 8, 0.3)',
+                        color: '#eab308',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {copiedField === 'jsonSchema' ? <Check size={12} /> : <Copy size={12} />}
+                      {copiedField === 'jsonSchema' ? tUI('copied') : tUI('copyJsonSchema')}
                     </button>
                   </div>
                 )}
@@ -1082,6 +1413,164 @@ export default function Page() {
                         {copiedField === 'typeOnly' ? tUI('copied') : tUI('copyTypeOnly')}
                       </button>
                     )}
+                  </div>
+                </div>
+              )}
+
+              {/* Tab 2: Standard JSON Schema (Draft-07) Display */}
+              {activeTab === 'jsonSchema' && (
+                <div style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
+                  <pre
+                    style={{
+                      flex: 1,
+                      backgroundColor: 'var(--bg-page)',
+                      border: '1px solid var(--border-color)',
+                      borderRadius: '8px',
+                      padding: '12px',
+                      fontFamily: 'monospace',
+                      fontSize: '0.82rem',
+                      color: '#fbbf24',
+                      overflow: 'auto',
+                      margin: 0,
+                      minHeight: '260px',
+                      whiteSpace: 'pre-wrap',
+                      wordBreak: 'break-word',
+                    }}
+                  >
+                    {generationResult.jsonSchemaCode || (
+                      <span style={{ color: 'var(--text-muted)', fontStyle: 'italic' }}>
+                        {tUI('zodPlaceholder')}
+                      </span>
+                    )}
+                  </pre>
+                  <div style={{ marginTop: '12px' }}>
+                    <button
+                      type="button"
+                      onClick={() => handleCopy(generationResult.jsonSchemaCode, 'jsonSchema')}
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px',
+                        padding: '4px 10px',
+                        borderRadius: '6px',
+                        fontSize: '0.75rem',
+                        fontWeight: 600,
+                        backgroundColor: 'var(--bg-page)',
+                        border: '1px solid var(--border-color)',
+                        color: 'var(--text-main)',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {copiedField === 'jsonSchema' ? <Check size={12} /> : <Copy size={12} />}
+                      {copiedField === 'jsonSchema' ? tUI('copied') : tUI('copyJsonSchema')}
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              {/* Tab 3: Python (Pydantic) & Java (Record) Display */}
+              {activeTab === 'multilang' && (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', flex: 1 }}>
+                  <div>
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        marginBottom: '6px',
+                      }}
+                    >
+                      <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#60a5fa' }}>
+                        Python (Pydantic v2 Model)
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => handleCopy(generationResult.pythonPydanticCode, 'python')}
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '4px',
+                          padding: '3px 8px',
+                          borderRadius: '4px',
+                          fontSize: '0.72rem',
+                          backgroundColor: 'var(--bg-page)',
+                          border: '1px solid var(--border-color)',
+                          color: 'var(--text-main)',
+                          cursor: 'pointer',
+                        }}
+                      >
+                        {copiedField === 'python' ? <Check size={11} /> : <Copy size={11} />}
+                        {copiedField === 'python' ? tUI('copied') : tUI('copyPython')}
+                      </button>
+                    </div>
+                    <pre
+                      style={{
+                        backgroundColor: 'var(--bg-page)',
+                        border: '1px solid var(--border-color)',
+                        borderRadius: '8px',
+                        padding: '10px',
+                        fontFamily: 'monospace',
+                        fontSize: '0.78rem',
+                        color: '#60a5fa',
+                        overflow: 'auto',
+                        maxHeight: '160px',
+                        margin: 0,
+                        whiteSpace: 'pre-wrap',
+                      }}
+                    >
+                      {generationResult.pythonPydanticCode}
+                    </pre>
+                  </div>
+
+                  <div>
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        marginBottom: '6px',
+                      }}
+                    >
+                      <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#c084fc' }}>
+                        Java 17+ Record (Jackson DTO)
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => handleCopy(generationResult.javaRecordCode, 'java')}
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '4px',
+                          padding: '3px 8px',
+                          borderRadius: '4px',
+                          fontSize: '0.72rem',
+                          backgroundColor: 'var(--bg-page)',
+                          border: '1px solid var(--border-color)',
+                          color: 'var(--text-main)',
+                          cursor: 'pointer',
+                        }}
+                      >
+                        {copiedField === 'java' ? <Check size={11} /> : <Copy size={11} />}
+                        {copiedField === 'java' ? tUI('copied') : tUI('copyJava')}
+                      </button>
+                    </div>
+                    <pre
+                      style={{
+                        backgroundColor: 'var(--bg-page)',
+                        border: '1px solid var(--border-color)',
+                        borderRadius: '8px',
+                        padding: '10px',
+                        fontFamily: 'monospace',
+                        fontSize: '0.78rem',
+                        color: '#c084fc',
+                        overflow: 'auto',
+                        maxHeight: '160px',
+                        margin: 0,
+                        whiteSpace: 'pre-wrap',
+                      }}
+                    >
+                      {generationResult.javaRecordCode}
+                    </pre>
                   </div>
                 </div>
               )}

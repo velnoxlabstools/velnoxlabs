@@ -1618,15 +1618,6 @@
       "faq4A": "For developers adopting TypeScript from dynamic JS, our Json to typescript interface javascript generator automatically introduces strong typing to untyped API payloads and React props. For Java backend engineers, our tool operates as a practical Json to typescript interface java companion, allowing you to convert Java DTO JSON responses into matched frontend TypeScript interfaces effortlessly."
     },
     "jsonToZod": {
-      "title": "JSON to Zod Schema Generator Online – Zod Schema Builder",
-      "subtitle": "The ultimate browser-based Zod schema builder to transform JSON objects into strict, composable TypeScript validation schemas.",
-      "jsonInput": "JSON Input:",
-      "jsonPlaceholder": "Paste JSON here...",
-      "zodOutput": "Zod Schema Output:",
-      "copy": "Copy",
-      "copied": "Copied!",
-      "zodPlaceholder": "Zod schema will appear here...",
-      "invalidJson": "Invalid JSON: {message}",
       "aboutText": "Our Json to zod schema generator online functions as an automated, interactive Zod schema builder for full-stack developers. While many engineers browse for a Json to zod schema generator github open-source package or try command-line scripts, our web application provides instant in-browser schema synthesis with zero dependencies. Beyond standard TypeScript setups, it serves as an indispensable Json to zod schema generator javascript tool for Node.js, React, and Next.js applications. You can also explore bidirectional contracts like Zod to JSON schema online via zod-to-json-schema for cross-platform interoperability. Although Zod is fundamentally designed for TypeScript and JavaScript ecosystems, developers searching for a Json to zod schema generator python, Json to zod schema generator java, or Json to zod schema generator c++ can use this generator to prototype unified data schemas that adapt cleanly across multi-language API microservices with 100% client-side privacy.",
       "feature1": "Interactive Zod Schema Builder: Instantly generates composable z.object(), z.array(), and scalar type definitions",
       "feature2": "TypeScript Type Inference: Automatically exports export type Schema = z.infer<typeof schema> alongside the validator",
@@ -1645,7 +1636,42 @@
       "faq3Q": "How does this tool compare to a Json to zod schema generator github repo or CLI package?",
       "faq3A": "While there are several Json to zod schema generator github repositories and npm packages (such as json-to-zod), our browser tool requires zero node_modules installation, works completely offline in memory, and provides an instant visual Zod schema builder interface without terminal setup.",
       "faq4Q": "Can I use this as a Json to zod schema generator java, python, or c++ tool?",
-      "faq4A": "Because Zod is a TypeScript-first validation library, there is no native Zod runtime in Python, Java, or C++. However, developers searching for a Json to zod schema generator python, Json to zod schema generator java, or Json to zod schema generator c++ use our generated schemas alongside JSON Schema to bridge data validation across Python (Pydantic), Java (Jackson), and C++ (nlohmann/json)."
+      "faq4A": "Because Zod is a TypeScript-first validation library, there is no native Zod runtime in Python, Java, or C++. However, developers searching for a Json to zod schema generator python, Json to zod schema generator java, or Json to zod schema generator c++ use our generated schemas alongside JSON Schema to bridge data validation across Python (Pydantic), Java (Jackson), and C++ (nlohmann/json).",
+      "title": "AI JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
+      "subtitle": "The Best Free AI JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side.",
+      "clientSideNotice": "100% Client-Side Generator (Zero Server Transmission)",
+      "aiInferenceBadge": "Smart Heuristic Type Inference Engine",
+      "presets": "Presets",
+      "presetUser": "User Profile",
+      "presetOrder": "E-Commerce Order",
+      "presetApiResponse": "API Response",
+      "presetForm": "Form Input",
+      "clear": "Clear",
+      "jsonInput": "JSON Input:",
+      "jsonPlaceholder": "Paste JSON here...",
+      "invalidJson": "Invalid JSON: {message}",
+      "tabSchema": "Generated Schema",
+      "tabValidator": "Live Validator",
+      "tabSettings": "Settings",
+      "zodPlaceholder": "Zod schema will appear here...",
+      "copied": "Copied!",
+      "copyFull": "Copy Full File",
+      "copySchemaOnly": "Copy Schema Only",
+      "copyTypeOnly": "Copy TS Type",
+      "validatorHelp": "Test sample payloads against inferred Zod constraints in real time:",
+      "validatorValid": "All structural and scalar constraints passed successfully!",
+      "configSchemaName": "Root Schema Name",
+      "configTypeName": "TypeScript Type Name",
+      "configSmartStrings": "Smart String Recognition (Email, URL, UUID, ISO Datetime, IP)",
+      "configModular": "Modular Sub-Schemas (Decompose nested objects into separate schemas)",
+      "configCoerce": "Coerce Mode (z.coerce.number(), z.coerce.date() for form/query inputs)",
+      "configExportType": "Export Inferred TypeScript Type (export type T = z.infer<typeof S>)",
+      "configObjectMode": "Object Key Handling Mode",
+      "tabJsonSchema": "JSON Schema",
+      "tabMultiLang": "Python & Java",
+      "copyJsonSchema": "Copy JSON Schema",
+      "copyPython": "Copy Python (Pydantic)",
+      "copyJava": "Copy Java (Record)"
     },
     "jsonYamlConverter": {
       "title": "JSON to YAML Converter Online – JSON to YAML Formatter for Swagger",
@@ -4271,5 +4297,11 @@
     "faq3A": "Our visualizer scales SVG body geometry dynamically based on your calculated Quetelet Index (BMI), sex-specific hip/shoulder ratios, and age adjustments. As you move the weight slider, the avatar adapts its proportions to give a visual approximation of physical body mass distribution.",
     "faq4Q": "Does BMI differentiate between muscle mass and body fat?",
     "faq4A": "Standard BMI only measures weight relative to height, meaning heavily muscled athletes may be categorized as overweight. To provide a more complete assessment, our tool integrates the Deurenberg body fat estimation model and Mifflin-St Jeor energy expenditure formulas alongside your BMI score."
+  },
+  "Tools": {
+    "json-to-zod-schema-generator": {
+      "name": "AI JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
+      "description": "The Best Free AI JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side."
+    }
   }
 }

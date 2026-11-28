@@ -1618,15 +1618,6 @@
       "faq4A": "JavaScript からの移行時には API ペイロードに迅速に型付けでき、Java 開発者にとってはバックエンドの DTO レスポンスをフロントエンドの TypeScript インターフェースに同期させる作業を効率化できます。"
     },
     "jsonToZod": {
-      "title": "JSON から Zod スキーマ オンライン生成ツール – Zod スキーマビルダー",
-      "subtitle": "JSON オブジェクトを厳密な TypeScript 実行時バリデーション用の Zod スキーマへと即座に作成するオンラインビルダー。",
-      "jsonInput": "JSON 入力:",
-      "jsonPlaceholder": "ここに JSON を貼り付け...",
-      "zodOutput": "Zod スキーマ出力:",
-      "copy": "コピー",
-      "copied": "コピー完了!",
-      "zodPlaceholder": "生成された Zod スキーマがここに表示されます...",
-      "invalidJson": "無効な JSON: {message}",
       "aboutText": "本ツールは、フルスタックエンジニアのための高機能なオンライン Zod スキーマビルダーです。GitHub 上のスクリプトや CLI ツールをローカル環境で探してセットアップすることなく、ブラウザ上だけで即座に Zod スキーマを自動生成します。Next.js Server Actions、tRPC、React Hook Form などの TypeScript・JavaScript プロジェクトにおいて欠かせないバリデーションコードを短時間で作成でき、zod-to-json-schema を用いた JSON Schema との相互変換にも役立ちます。Zod 自体は TypeScript 専用のライブラリですが、Python（Pydantic）、Java、C++ を併用するマイクロサービス開発においても、統一されたデータスキーマの定義策定に大いに貢献します。すべての処理がブラウザ内で安全に完結します。",
       "feature1": "直感的なスキーマ構築：z.object()、z.array()、およびプリミティブ型のバリデーションコードを自動出力",
       "feature2": "TypeScript 型推論連携：export type Schema = z.infer<typeof schema> を同時に出力し、型定義と検証を同期",
@@ -1645,7 +1636,42 @@
       "faq3Q": "GitHub 上のリポジトリや CLI パッケージとの違いは何ですか？",
       "faq3A": "追加のライブラリ導入やターミナル操作が不要で、ブラウザ上で直感的にスキーマを確認・コピーできる利便性があります。",
       "faq4Q": "Python、Java、C++ の開発にも利用できますか？",
-      "faq4A": "Zod 自体は TypeScript 専用ですが、生成されたスキーマ構造をもとに Python の Pydantic や Java、C++ のデータクラス設計にスムーズに反映できます。"
+      "faq4A": "Zod 自体は TypeScript 専用ですが、生成されたスキーマ構造をもとに Python の Pydantic や Java、C++ のデータクラス設計にスムーズに反映できます。",
+      "title": "無料AI JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
+      "subtitle": "最高峰の無料オンラインAI JSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。",
+      "clientSideNotice": "100% ブラウザ内完結の安全処理（サーバー送信なし）",
+      "aiInferenceBadge": "スマート型推論＆パターン認識エンジン",
+      "presets": "サンプル設定",
+      "presetUser": "ユーザー情報",
+      "presetOrder": "注文データ",
+      "presetApiResponse": "APIレスポンス",
+      "presetForm": "フォーム入力値",
+      "clear": "消去",
+      "jsonInput": "JSON 入力:",
+      "jsonPlaceholder": "ここに JSON を貼り付け...",
+      "invalidJson": "無効な JSON: {message}",
+      "tabSchema": "生成されたスキーマ",
+      "tabValidator": "リアルタイム検証",
+      "tabSettings": "各種設定",
+      "zodPlaceholder": "生成された Zod スキーマがここに表示されます...",
+      "copied": "コピー完了!",
+      "copyFull": "全体をコピー",
+      "copySchemaOnly": "スキーマのみコピー",
+      "copyTypeOnly": "TypeScript型のみコピー",
+      "validatorHelp": "推論されたZodスキーマに対してテストデータをリアルタイム検証:",
+      "validatorValid": "すべての構造および型制約の検証に合格しました！",
+      "configSchemaName": "ルートスキーマ名",
+      "configTypeName": "TypeScript型名",
+      "configSmartStrings": "高度な文字列認識（メール、URL、UUID、ISO日時、IPアドレス）",
+      "configModular": "モジュール分割（ネストしたオブジェクトを別々のスキーマに分離）",
+      "configCoerce": "型強制モード（フォームやクエリ引数用に z.coerce を使用）",
+      "configExportType": "TypeScript型のエクスポート（export type T = z.infer<typeof S>）",
+      "configObjectMode": "オブジェクトのキー許容設定",
+      "tabJsonSchema": "JSONスキーマ",
+      "tabMultiLang": "Python ＆ Java",
+      "copyJsonSchema": "JSONスキーマをコピー",
+      "copyPython": "Python (Pydantic) をコピー",
+      "copyJava": "Java (Record) をコピー"
     },
     "jsonYamlConverter": {
       "title": "JSON と YAML オンライン変換ツール – Swagger 向け YAML 整形",
@@ -4271,5 +4297,11 @@
     "faq3A": "算出されたBMI値と選択した性別の体格特徴に基づき、胸部や腰回りのグラフィック比率が自動調整されます。",
     "faq4Q": "BMIは筋肉量と脂肪量の違いを区別できますか？",
     "faq4A": "通常のBMI計算は総重量のみを見るため、筋肉質なスポーツ選手は肥満と判定されることがあります。そのため本機能では体脂肪率の推定式を併せて表示しています。"
+  },
+  "Tools": {
+    "json-to-zod-schema-generator": {
+      "name": "無料AI JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
+      "description": "最高峰の無料オンラインAI JSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。"
+    }
   }
 }

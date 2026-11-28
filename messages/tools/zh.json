@@ -1619,15 +1619,6 @@
       "faq4A": "对于正在从 JavaScript 转向 TypeScript 的前端工程师，本工具可自动为无类型的接口数据生成类型契约；对于习惯后端 Java DTO 模式的全栈工程师，也能便捷地将接口响应映射为前端类型。"
     },
     "jsonToZod": {
-      "title": "JSON 转 Zod Schema 在线生成器 – Zod Schema 构建工具",
-      "subtitle": "高效实用的网页端 Zod Schema 构建工具，即时将 JSON 对象转换为类型严谨的 TypeScript 校验规则。",
-      "jsonInput": "JSON 输入：",
-      "jsonPlaceholder": "在此处粘贴 JSON...",
-      "zodOutput": "Zod Schema 输出：",
-      "copy": "复制",
-      "copied": "已复制！",
-      "zodPlaceholder": "生成的 Zod 模式将显示在这里...",
-      "invalidJson": "无效的 JSON：{message}",
       "aboutText": "我们的 JSON 转 Zod Schema 在线生成器为全栈工程师提供了一款自动化且高度交互的 Zod Schema 构建工具。在日常开发中，许多开发者常常在开源社区寻找相关的 GitHub 脚本或本地命令行工具；而本在线平台无需配置任何运行环境或依赖库，即可在浏览器中实时推导完整的模式定义。它是构建 tRPC 路由、Next.js Server Actions 以及前后端校验不可或缺的 JavaScript 与 TypeScript 利器，同时便于配合 zod-to-json-schema 实现双向契约联动。尽管 Zod 原生专注于 TypeScript 与 JavaScript 生态，但对于习惯使用 Python（如 Pydantic）、Java（如 Jackson）或 C++ 的开发者而言，亦可将生成的严谨模式作为跨语言微服务数据校验的理想原型，全程在浏览器本地内存中运行，保障 100% 数据私密性。",
       "feature1": "可视化 Schema 构建：自动解析原始数据并构建 z.object()、z.array() 以及标量类型校验器",
       "feature2": "TypeScript 类型推导：自动输出 export type Schema = z.infer<typeof schema>，实现类型与校验合一",
@@ -1646,7 +1637,42 @@
       "faq3Q": "与开源社区中的 GitHub 仓库或 CLI 脚本相比有何优势？",
       "faq3A": "命令行工具往往需要安装 node_modules 依赖，而本在线工具无需安装任何软件包，打开网页即可获得可视化的构建体验，且计算完全在本地内存中完成。",
       "faq4Q": "它对 Python、Java 或 C++ 开发者有什么参考价值？",
-      "faq4A": "虽然 Zod 属于 TypeScript 专用库，但在混合技术栈团队中，开发者可将生成的模式结构与 JSON Schema 结合，快速在 Python（Pydantic）、Java 或 C++ 微服务之间同步数据契约。"
+      "faq4A": "虽然 Zod 属于 TypeScript 专用库，但在混合技术栈团队中，开发者可将生成的模式结构与 JSON Schema 结合，快速在 Python（Pydantic）、Java 或 C++ 微服务之间同步数据契约。",
+      "title": "AI JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
+      "subtitle": "优质免费在线 AI JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。",
+      "clientSideNotice": "100% 浏览器本地运算（绝无服务器传输）",
+      "aiInferenceBadge": "智能启发式语义推断引擎",
+      "presets": "预设样例",
+      "presetUser": "用户配置",
+      "presetOrder": "电商订单",
+      "presetApiResponse": "API 响应",
+      "presetForm": "表单数据",
+      "clear": "清空",
+      "jsonInput": "JSON 输入：",
+      "jsonPlaceholder": "在此处粘贴 JSON...",
+      "invalidJson": "无效的 JSON：{message}",
+      "tabSchema": "生成的架构",
+      "tabValidator": "实时验证器",
+      "tabSettings": "参数配置",
+      "zodPlaceholder": "生成的 Zod 模式将显示在这里...",
+      "copied": "已复制！",
+      "copyFull": "复制完整文件",
+      "copySchemaOnly": "仅复制校验架构",
+      "copyTypeOnly": "仅复制 TS 类型定义",
+      "validatorHelp": "在下方测试样本数据是否能通过推断出的 Zod 校验规则：",
+      "validatorValid": "恭喜！样本数据完全符合推断出的所有结构与标量约束条件！",
+      "configSchemaName": "根架构变量名",
+      "configTypeName": "TypeScript 类型名称",
+      "configSmartStrings": "智能语义识别（邮箱、网址、UUID、ISO 日期、IP）",
+      "configModular": "模块化子架构（将深层嵌套对象拆分为独立命名的校验模式）",
+      "configCoerce": "类型强转模式（生成 z.coerce 适用于表单与 URL 查询参数）",
+      "configExportType": "导出 TypeScript 静态类型（export type T = z.infer<typeof S>）",
+      "configObjectMode": "对象键容差模式",
+      "tabJsonSchema": "JSON 模式",
+      "tabMultiLang": "Python 与 Java",
+      "copyJsonSchema": "复制 JSON 模式",
+      "copyPython": "复制 Python (Pydantic)",
+      "copyJava": "复制 Java (Record)"
     },
     "jsonYamlConverter": {
       "title": "JSON 转 YAML 在线工具 – 针对 Swagger 的 JSON 转 YAML 排版工具",
@@ -4272,5 +4298,11 @@
     "faq3A": "系统根据计算所得的体质指数，结合男性与女性在肩部及骨盆的天然生理曲线，通过几何比例放大或缩小轮廓宽度。",
     "faq4Q": "BMI指数能够区分肌肉量和体脂肪吗？",
     "faq4A": "单一BMI仅考量总体重与身高的比率，肌肉发达的健美人士可能会被误判为超重。因此工具特别辅以体脂率估算公式作为参考。"
+  },
+  "Tools": {
+    "json-to-zod-schema-generator": {
+      "name": "AI JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
+      "description": "优质免费在线 AI JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。"
+    }
   }
 }
