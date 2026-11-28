@@ -1,10 +1,11 @@
 'use client';
 
 import React, { useState, useMemo } from 'react';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { INGREDIENT_LOCALES } from './ingredientsData';
 import {
   Scale,
   Sparkles,
@@ -463,8 +464,18 @@ function formatBakingFraction(
   return `${cups.toFixed(2)} ${cupPlural}`;
 }
 
+function getIngredientLocalized(ing: Ingredient, locale: string) {
+  const locMap = INGREDIENT_LOCALES[ing.id];
+  const locEntry = locMap ? locMap[locale] || locMap['en'] : null;
+  return {
+    name: locEntry ? locEntry.name : ing.name,
+    description: locEntry ? locEntry.description : ing.description,
+  };
+}
+
 export default function GramsToCupsConverterPage() {
   const tUI = useTranslations('ToolUI.gramsToCups');
+  const locale = useLocale();
 
   const [selectedIngredientId, setSelectedIngredientId] = useState<string>('all-purpose-flour');
   const [cupStandardKey, setCupStandardKey] = useState<string>('usCustomary');
@@ -515,6 +526,10 @@ export default function GramsToCupsConverterPage() {
   const selectedIngredient = useMemo(() => {
     return INGREDIENTS.find((i) => i.id === selectedIngredientId) || INGREDIENTS[0];
   }, [selectedIngredientId]);
+
+  const selectedLocalized = useMemo(() => {
+    return getIngredientLocalized(selectedIngredient, locale);
+  }, [selectedIngredient, locale]);
 
   const selectedCupStandard = useMemo(() => {
     return CUP_STANDARDS[cupStandardKey] || CUP_STANDARDS.usCustomary;
@@ -607,16 +622,20 @@ export default function GramsToCupsConverterPage() {
     lastEditedField === 'tsp' ? tspInput : values.tsp > 0 ? values.tsp.toFixed(1) : '0';
   const displayMl = lastEditedField === 'ml' ? mlInput : values.ml > 0 ? values.ml.toFixed(1) : '0';
 
-  // Filtered ingredients
+  // Filtered ingredients with multilingual search support
   const filteredIngredients = useMemo(() => {
     return INGREDIENTS.filter((item) => {
       const matchCat = activeCategory === 'all' || item.category === activeCategory;
+      const loc = getIngredientLocalized(item, locale);
+      const s = searchTerm.toLowerCase();
       const matchSearch =
-        item.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        item.description.toLowerCase().includes(searchTerm.toLowerCase());
+        item.name.toLowerCase().includes(s) ||
+        item.description.toLowerCase().includes(s) ||
+        loc.name.toLowerCase().includes(s) ||
+        loc.description.toLowerCase().includes(s);
       return matchCat && matchSearch;
     });
-  }, [activeCategory, searchTerm]);
+  }, [activeCategory, searchTerm, locale]);
 
   // Quick Preset Helper
   const applyPreset = (ingId: string, grams: number) => {
@@ -979,11 +998,14 @@ export default function GramsToCupsConverterPage() {
                     cursor: 'pointer',
                   }}
                 >
-                  {filteredIngredients.map((item) => (
-                    <option key={item.id} value={item.id}>
-                      {item.name} — {item.densityGramsPerUsCup}g / US cup ({item.description})
-                    </option>
-                  ))}
+                  {filteredIngredients.map((item) => {
+                    const loc = getIngredientLocalized(item, locale);
+                    return (
+                      <option key={item.id} value={item.id}>
+                        {loc.name} — {item.densityGramsPerUsCup}g / US cup ({loc.description})
+                      </option>
+                    );
+                  })}
                 </select>
               </div>
             </div>
@@ -1329,7 +1351,7 @@ export default function GramsToCupsConverterPage() {
                     marginTop: '2px',
                   }}
                 >
-                  {displayGrams}g • {selectedIngredient.name} ={' '}
+                  {displayGrams}g • {selectedLocalized.name} ={' '}
                   <span style={{ color: '#10b981' }}>{values.fractionText}</span>
                 </div>
                 <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: '4px' }}>
@@ -1344,7 +1366,7 @@ export default function GramsToCupsConverterPage() {
                 type="button"
                 onClick={() =>
                   handleCopy(
-                    `${displayGrams}g • ${selectedIngredient.name} = ${values.fractionText} (${values.tbsp.toFixed(1)} ${tUI('abbrTbsp')}, ${values.oz.toFixed(2)} oz)`,
+                    `${displayGrams}g • ${selectedLocalized.name} = ${values.fractionText} (${values.tbsp.toFixed(1)} ${tUI('abbrTbsp')}, ${values.oz.toFixed(2)} oz)`,
                     'result'
                   )
                 }
@@ -1563,7 +1585,7 @@ export default function GramsToCupsConverterPage() {
               }}
             >
               <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--text-muted)' }}>
-                {scaleMultiplier}x - {tUI('scaledValueLabel')} {selectedIngredient.name}:
+                {scaleMultiplier}x - {tUI('scaledValueLabel')} {selectedLocalized.name}:
               </span>
               <div
                 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#3b82f6', marginTop: '4px' }}
