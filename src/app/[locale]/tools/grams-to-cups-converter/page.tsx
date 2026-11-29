@@ -473,6 +473,97 @@ function getIngredientLocalized(ing: Ingredient, locale: string) {
   };
 }
 
+function getStandardRegion(stdId: string, loc: string, fallback: string): string {
+  const regions: Record<string, Record<string, string>> = {
+    usCustomary: {
+      en: 'US Home Recipes',
+      pt: 'Receitas Caseiras dos EUA',
+      es: 'Recetas Caseras de EE. UU.',
+      ja: '米国家庭レシピ',
+      ko: '미국 가정식 레시피',
+      de: 'US-Hausrezepte',
+      fr: 'Recettes Maison Américaines',
+      it: 'Ricette Casalinghe USA',
+      ru: 'Домашние рецепты США',
+      zh: '美国家庭食谱',
+    },
+    metric: {
+      en: 'AU, NZ, CA, UK, India',
+      pt: 'Austrália, Nova Zelândia, Canadá, Reino Unido',
+      es: 'Australia, Nueva Zelanda, Canadá, Reino Unido',
+      ja: '豪州・カナダ・英国・NZ',
+      ko: '호주, 뉴질랜드, 캐나다, 영국',
+      de: 'AU, NZ, CA, UK, International',
+      fr: 'Australie, Nouvelle-Zélande, Canada, Royaume-Uni',
+      it: 'Australia, Nuova Zelanda, Canada, Regno Unito',
+      ru: 'Австралия, Канада, Великобритания, Новая Зеландия',
+      zh: '澳洲、新西兰、加拿大、英国、国际',
+    },
+    usLegal: {
+      en: 'FDA Nutrition Labels',
+      pt: 'Rótulos Nutricionais FDA',
+      es: 'Etiquetas Nutricionales de la FDA',
+      ja: '米国FDA栄養成分表示',
+      ko: '미국 FDA 영양성분표',
+      de: 'FDA-Nährwertangaben',
+      fr: 'Étiquettes Nutritionnelles FDA',
+      it: 'Etichette Nutrizionali FDA',
+      ru: 'Пищевая маркировка FDA США',
+      zh: '美国FDA营养成分标签',
+    },
+    imperial: {
+      en: 'Traditional British',
+      pt: 'Britânico Tradicional',
+      es: 'Británico Tradicional',
+      ja: '英国伝統規格',
+      ko: '전통 영국 규격',
+      de: 'Traditionell Britisch',
+      fr: 'Britannique Traditionnel',
+      it: 'Tradizionale Britannico',
+      ru: 'Традиционный британский',
+      zh: '传统英制',
+    },
+    japanese: {
+      en: 'Japan',
+      pt: 'Japão',
+      es: 'Japón',
+      ja: '日本国内規格（200ml）',
+      ko: '일본 규격 (200ml)',
+      de: 'Japan',
+      fr: 'Japon',
+      it: 'Giappone',
+      ru: 'Япония',
+      zh: '日本标准 (200ml)',
+    },
+  };
+  return regions[stdId]?.[loc] || regions[stdId]?.['en'] || fallback;
+}
+
+function getDefaultRecipeSample(loc: string): string {
+  switch (loc) {
+    case 'pt':
+      return '250g farinha de trigo\n150g açúcar refinado\n100g manteiga\n5g fermento em pó\n120g leite';
+    case 'es':
+      return '250g harina de trigo\n150g azúcar blanco\n100g mantequilla\n5g polvo de hornear\n120g leche';
+    case 'ja':
+      return '250g 薄力粉\n150g 砂糖\n100g バター\n5g ベーキングパウダー\n120g 牛乳';
+    case 'ko':
+      return '250g 중력분 밀가루\n150g 설탕\n100g 버터\n5g 베이킹파우더\n120g 우유';
+    case 'de':
+      return '250g Weizenmehl\n150g Zucker\n100g Butter\n5g Backpulver\n120g Milch';
+    case 'fr':
+      return '250g farine de blé\n150g sucre blanc\n100g beurre\n5g levure chimique\n120g lait';
+    case 'it':
+      return '250g farina 00\n150g zucchero\n100g burro\n5g lievito per dolci\n120g latte';
+    case 'ru':
+      return '250г мука пшеничная\n150г сахар\n100г сливочное масло\n5г разрыхлитель\n120г молоко';
+    case 'zh':
+      return '250克 中筋面粉\n150克 白砂糖\n100克 黄油\n5克 泡打粉\n120克 牛奶';
+    default:
+      return '250g all-purpose flour\n150g granulated sugar\n100g butter\n5g baking powder\n120g milk';
+  }
+}
+
 export default function GramsToCupsConverterPage() {
   const tUI = useTranslations('ToolUI.gramsToCups');
   const locale = useLocale();
@@ -498,9 +589,7 @@ export default function GramsToCupsConverterPage() {
   >('grams');
 
   // Recipe Parser state
-  const [recipeInput, setRecipeInput] = useState<string>(
-    '250g all-purpose flour\n150g granulated sugar\n100g butter\n5g baking powder\n120g milk'
-  );
+  const [recipeInput, setRecipeInput] = useState<string>(() => getDefaultRecipeSample(locale));
   const [parsedRecipe, setParsedRecipe] = useState<string>('');
 
   // Scaler state
@@ -656,44 +745,134 @@ export default function GramsToCupsConverterPage() {
         return;
       }
 
-      // Regex matches: "150g flour", "150 grams sugar", "100 g butter"
-      const match = trimmed.match(/^(\d+(?:\.\d+)?)\s*(?:g|grams?|gs)\s+(.*)$/i);
+      // Multilingual Regex matches: "150g flour", "250g farinha de trigo", "150g de azúcar", "250г мука", "250克 面粉", "150그램 설탕", "100g butter"
+      const match = trimmed.match(
+        /^(\d+(?:\.\d+)?)\s*(?:g|grams?|gramas?|gramos?|grammes?|gramm|г|гр|克|그램|gs)?\s*(?:de\s+|di\s+|d['\s]|du\s+|of\s+|del\s+|della\s+|von\s+|из\s+)?(.+)$/i
+      );
       if (match) {
         const gramsVal = parseFloat(match[1]);
         const ingNameRaw = match[2].trim().toLowerCase();
 
-        // Safe disambiguation: find ingredient
+        // Multilingual safe disambiguation
         let matchedIng: Ingredient | undefined;
-        if (ingNameRaw.includes('brown sugar')) {
+        if (
+          /(?:brown\s*sugar|mascavado|mascabado|brauner\s*zucker|sucre\s*roux|zucchero\s*di\s*canna|коричневый\s*сахар|黒糖|三温糖|红糖|황설탕|흑설탕)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'brown-sugar-packed');
-        } else if (ingNameRaw.includes('powdered sugar') || ingNameRaw.includes('icing sugar')) {
+        } else if (
+          /(?:powdered\s*sugar|icing\s*sugar|confectioners|açúcar\s*(?:de\s*confeiteiro|impalpável)|azúcar\s*glas|puderzucker|sucre\s*glace|zucchero\s*a\s*velo|сахарная\s*пудра|粉糖|糖粉|슈가파우더|분당)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'powdered-sugar');
-        } else if (ingNameRaw.includes('sugar')) {
+        } else if (
+          /(?:sugar|açúcar|azúcar|zucker|sucre|zucchero|сахар|砂糖|白糖|白砂糖|설탕)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'granulated-sugar');
-        } else if (ingNameRaw.includes('almond flour')) {
+        } else if (
+          /(?:almond\s*flour|farinha\s*de\s*amêndoa|harina\s*de\s*almendra|mandelmehl|farine\s*d['\s]amande|farina\s*di\s*mandorle|миндальная\s*мука|アーモンドプードル|アーモンドパウダー|杏仁粉|아몬드가루)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'almond-flour');
-        } else if (ingNameRaw.includes('bread flour')) {
+        } else if (
+          /(?:bread\s*flour|farinha\s*(?:de\s*força|para\s*pão)|harina\s*de\s*fuerza|brotmehl|farine\s*de\s*force|farina\s*manitoba|хлебопекарная\s*мука|強力粉|高筋面粉|강력분)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'bread-flour');
-        } else if (ingNameRaw.includes('cake flour')) {
+        } else if (
+          /(?:cake\s*flour|farinha\s*para\s*bolo|harina\s*de\s*repostería|kuchenmehl|farine\s*(?:à\s*gâteau|t45)|farina\s*per\s*dolci|кондитерская\s*мука|製菓用薄力粉|低筋面粉|박력분)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'cake-flour');
-        } else if (ingNameRaw.includes('flour')) {
+        } else if (
+          /(?:whole\s*wheat|integral|vollkorn|complète|integrale|цельнозерновая|全粒粉|全麦粉|통밀가루)/i.test(
+            ingNameRaw
+          )
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'whole-wheat-flour');
+        } else if (
+          /(?:flour|farinha|harina|mehl|farine|farina|мука|小麦粉|薄力粉|面粉|밀가루)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'all-purpose-flour');
-        } else if (ingNameRaw.includes('butter')) {
+        } else if (
+          /(?:butter|manteiga|mantequilla|beurre|burro|сливочное\s*масло|масло|バター|黄油|버터)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'butter');
-        } else if (ingNameRaw.includes('cocoa')) {
+        } else if (/(?:cocoa|cacau|cacao|kakao|какао|ココア|可可粉|코코아)/i.test(ingNameRaw)) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'cocoa-powder');
-        } else if (ingNameRaw.includes('salt')) {
+        } else if (
+          /(?:chocolate\s*chips?|gotas\s*de\s*chocolate|pepitas\s*de\s*chocolate|schokodrops|pépites\s*de\s*chocolat|gocce\s*di\s*cioccolato|шоколадные\s*капли|チョコチップ|巧克力豆|초코칩)/i.test(
+            ingNameRaw
+          )
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'chocolate-chips');
+        } else if (/(?:salt|sal|salz|sel|sale|соль|塩|盐|소금)/i.test(ingNameRaw)) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'table-salt');
-        } else if (ingNameRaw.includes('baking powder')) {
+        } else if (
+          /(?:baking\s*powder|fermento\s*(?:em\s*pó|químico)|polvo\s*de\s*hornear|levadura\s*química|backpulver|levure\s*chimique|lievito\s*per\s*dolci|разрыхлитель|ベーキングパウダー|泡打粉|베이킹파우더)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'baking-powder');
-        } else if (ingNameRaw.includes('milk') || ingNameRaw.includes('water')) {
+        } else if (
+          /(?:baking\s*soda|bicarbonat|bicarbonate|сода|重曹|小苏打|베이킹소다)/i.test(ingNameRaw)
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'baking-soda');
+        } else if (
+          /(?:milk|water|leite|água|leche|agua|milch|wasser|lait|eau|latte|acqua|молоко|вода|牛乳|ミルク|水|牛奶|우유|물)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'water-milk');
-        } else if (ingNameRaw.includes('rice')) {
+        } else if (
+          /(?:oats|rolled\s*oats|aveia|avena|haferflocken|flocons?\s*d['\s]avoine|овсян|オートミール|燕麦|오트밀)/i.test(
+            ingNameRaw
+          )
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'rolled-oats');
+        } else if (/(?:honey|mel|miel|honig|miele|м[её]д|はちみつ|蜂蜜|꿀)/i.test(ingNameRaw)) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'honey');
+        } else if (/(?:rice|arroz|reis|riz|riso|рис|お米|米|大米|쌀)/i.test(ingNameRaw)) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'white-rice-uncooked');
-        } else if (ingNameRaw.includes('pasta')) {
+        } else if (
+          /(?:pasta|massa|macarrão|fideos|nudeln|pâtes|макарон|パスタ|面条|意面|파스타)/i.test(
+            ingNameRaw
+          )
+        ) {
           matchedIng = INGREDIENTS.find((i) => i.id === 'pasta-short-raw');
+        } else if (
+          /(?:cheese|queijo|queso|käse|fromage|formaggio|сыр|チーズ|芝士|치즈)/i.test(ingNameRaw)
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'cheddar-shredded');
+        } else if (
+          /(?:oil|óleo|aceite|öl|huile|olio|масло\s*растительное|油|식용유|오일)/i.test(ingNameRaw)
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'vegetable-oil');
+        } else if (
+          /(?:cornstarch|maizena|amido\s*de\s*milho|almidón\s*de\s*maíz|maisstärke|fécule\s*de\s*maïs|amido\s*di\s*mais|кукурузный\s*крахмал|コーンスターチ|玉米淀粉|옥수수전분)/i.test(
+            ingNameRaw
+          )
+        ) {
+          matchedIng = INGREDIENTS.find((i) => i.id === 'cornstarch');
         } else {
-          matchedIng = INGREDIENTS.find((i) => i.name.toLowerCase().includes(ingNameRaw));
+          matchedIng = INGREDIENTS.find((i) => {
+            const loc = getIngredientLocalized(i, locale);
+            return (
+              i.name.toLowerCase().includes(ingNameRaw) ||
+              loc.name.toLowerCase().includes(ingNameRaw)
+            );
+          });
         }
 
         if (matchedIng) {
@@ -760,7 +939,7 @@ export default function GramsToCupsConverterPage() {
                 {tUI('cupStandardLabel')}
               </span>
               <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginLeft: '8px' }}>
-                ({selectedCupStandard.region})
+                ({getStandardRegion(selectedCupStandard.id, locale, selectedCupStandard.region)})
               </span>
             </div>
           </div>
@@ -1002,7 +1181,8 @@ export default function GramsToCupsConverterPage() {
                     const loc = getIngredientLocalized(item, locale);
                     return (
                       <option key={item.id} value={item.id}>
-                        {loc.name} — {item.densityGramsPerUsCup}g / US cup ({loc.description})
+                        {loc.name} — {item.densityGramsPerUsCup}g / {tUI('abbrCupSingular')} (
+                        {loc.description})
                       </option>
                     );
                   })}
@@ -1203,7 +1383,7 @@ export default function GramsToCupsConverterPage() {
                   }}
                 >
                   <span>{tUI('unitTbsp')}</span>
-                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>({tUI('abbrTbsp')})</span>
+                  <span style={{ fontSize: '0.72rem', opacity: 0.8 }}>(tbsp)</span>
                 </label>
                 <input
                   type="number"
@@ -1830,13 +2010,40 @@ export default function GramsToCupsConverterPage() {
                     <strong>100g {tUI('presetCheese')}</strong> = 0.88 {tUI('abbrCupSingular')}
                   </div>
                   <div>
-                    <strong>100g Rolled Oats</strong> = 1.12 {tUI('abbrCupPlural')}
+                    <strong>
+                      100g{' '}
+                      {
+                        getIngredientLocalized(
+                          INGREDIENTS.find((i) => i.id === 'rolled-oats') || INGREDIENTS[0],
+                          locale
+                        ).name
+                      }
+                    </strong>{' '}
+                    = 1.12 {tUI('abbrCupPlural')}
                   </div>
                   <div>
-                    <strong>100g Honey</strong> = 0.29 {tUI('abbrCupSingular')}
+                    <strong>
+                      100g{' '}
+                      {
+                        getIngredientLocalized(
+                          INGREDIENTS.find((i) => i.id === 'honey') || INGREDIENTS[0],
+                          locale
+                        ).name
+                      }
+                    </strong>{' '}
+                    = 0.29 {tUI('abbrCupSingular')}
                   </div>
                   <div>
-                    <strong>100g Cocoa Powder</strong> = 1.19 {tUI('abbrCupPlural')}
+                    <strong>
+                      100g{' '}
+                      {
+                        getIngredientLocalized(
+                          INGREDIENTS.find((i) => i.id === 'cocoa-powder') || INGREDIENTS[0],
+                          locale
+                        ).name
+                      }
+                    </strong>{' '}
+                    = 1.19 {tUI('abbrCupPlural')}
                   </div>
                 </div>
               </div>
