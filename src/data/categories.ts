@@ -123,6 +123,16 @@ export const categoryDefinitions: CategoryDefinition[] = [
     featured: false,
     popular: false,
   },
+  {
+    id: 'cat-games',
+    slug: 'games',
+    name: 'Games',
+    description: 'Interactive estimation, trivia, and brain games.',
+    icon: 'Gamepad2',
+    order: 12,
+    featured: true,
+    popular: true,
+  },
 ];
 
 /**
