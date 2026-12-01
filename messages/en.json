@@ -581,6 +581,10 @@
     "history-timeline-guessr": {
       "name": "History Timeline Guessr – Guess the Year Game",
       "description": "Play History Timeline Guessr free online! Guess the exact year of famous inventions, space milestones, and historical events."
+    },
+    "wordle-unlimited-game": {
+      "name": "AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
+      "description": "Play AI Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter words with Today Daily mode, Unlimited mode, Smart AI Hints, Hard Mode, and Custom Word links."
     }
   },
   "DocsPage": {
@@ -3697,6 +3701,58 @@
       "faq4A": "Yes! Switch to Unlimited Mode anytime for endless rounds.",
       "faq5Q": "Is my streak saved?",
       "faq5A": "Yes, locally in your browser."
+    },
+    "wordleUnlimitedGame": {
+      "title": "AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
+      "subtitle": "Play endless Wordle puzzles online for free! Choose 3, 4, 5, or 6-letter words, use Smart AI Hints, or challenge friends with a Custom Word.",
+      "notEnoughLetters": "Not enough letters!",
+      "hardModeError": "Hard Mode: {letter} must be at position {pos}",
+      "hardModeMissing": "Hard Mode: Guess must contain {letter}",
+      "hintRevealedMsg": "AI Hint: Letter {letter} is at position {pos}!",
+      "modeUnlimited": "Unlimited Mode",
+      "modeDaily": "Daily Today",
+      "customWordBtn": "Custom Word",
+      "streakLabel": "Streak",
+      "hardModeLabel": "Hard Mode",
+      "howToPlayBtn": "How to Play",
+      "lettersOption": "{count} Letters",
+      "aiHintBtn": "AI Hint",
+      "newWordBtn": "New Word",
+      "quickGuideTitle": "How to Play",
+      "quickGuideBody": "Guess the hidden word in 6 tries. Green = right spot, Yellow = wrong spot, Gray = not in word.",
+      "aiHintActiveLabel": "AI Hints",
+      "winTitle": "Splendid! You Got It!",
+      "loseTitle": "Out of Tries!",
+      "secretWordLabel": "The word was",
+      "copied": "Copied!",
+      "shareResultBtn": "Share Emoji Grid",
+      "playNextWordBtn": "Play Next Word",
+      "customModalTitle": "Create Custom Word Challenge",
+      "customModalDesc": "Type any 3 to 6-letter English word and copy the secret link to challenge your friends!",
+      "customInputPlaceholder": "ENTER WORD...",
+      "copyCustomLinkBtn": "Copy Challenge Link",
+      "aboutText": "VelnoxLabs AI Wordle Unlimited is a free, zero-wait word puzzle supporting 3, 4, 5, and 6-letter words, Today's Daily challenge, Smart AI Hints, and Custom Word links.",
+      "feature1": "True Unlimited Mode + Daily Today puzzle with streak tracking.",
+      "feature2": "Supports 3-letter, 4-letter, 5-letter, and 6-letter English words.",
+      "feature3": "Smart AI Hint reveals exact letter positions + optional Hard Mode.",
+      "feature4": "Create Custom Word links for friends and share Wordle emoji grids.",
+      "step1Title": "Pick Word Length",
+      "step1Body": "Choose 3, 4, 5, or 6 letters and Unlimited or Daily Today mode.",
+      "step2Title": "Type Your Guess",
+      "step2Body": "Use your physical keyboard or tap the on-screen QWERTY keys, then press Enter.",
+      "step3Title": "Use Color Clues & AI Hints",
+      "step3Body": "Green means right letter & spot, Yellow means wrong spot; tap AI Hint if stuck!",
+      "faq1Q": "How is AI Wordle Unlimited different from regular Wordle?",
+      "faq1A": "Regular Wordle locks you out after 1 word per day. Here you can play Unlimited words back-to-back, pick 3–6 letter lengths, and use AI Hints.",
+      "faq2Q": "Can I play 3-letter, 4-letter, and 6-letter Wordle?",
+      "faq2A": "Yes! Use the 3, 4, 5, and 6 Letters pills above the board anytime.",
+      "faq3Q": "How does the Smart AI Hint work?",
+      "faq3A": "Clicking AI Hint reveals one unguessed letter in its exact position (up to 2 hints per round).",
+      "faq4Q": "What is Hard Mode?",
+      "faq4A": "In Hard Mode, any Green or Yellow letters revealed in previous guesses must be reused in subsequent guesses.",
+      "faq5Q": "Can I challenge a friend with my own word?",
+      "faq5A": "Yes! Click Custom Word in the top bar, type any 3–6 letter word, and copy the generated link.",
+      "wordLangBadge": "English Words"
     }
   }
 }

@@ -2301,6 +2301,34 @@ export const tools: Tool[] = [
     createdAt: '2026-12-01T00:00:00.000Z',
     updatedAt: '2026-12-01T00:00:00.000Z',
   },
+  {
+    id: 'tool-wordle-unlimited-game',
+    slug: 'wordle-unlimited-game',
+    name: 'AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game',
+    description:
+      'Play AI Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter English words with no daily limit. Features Today Daily Word, Unlimited Mode, Smart AI Hints, Hard Mode, and Custom Word Challenge links.',
+    categoryId: 'cat-games',
+    tags: [
+      'ai wordle unlimited free',
+      'ai wordle unlimited today',
+      'ai wordle unlimited online',
+      'wordle unlimited today',
+      'play free wordle unlimited',
+      'wordle unlimited 3 letters',
+      'wordle unlimited 4 letters',
+      'wordle unlimited 6',
+      'wordle unlimited english',
+      'wordle unlimited global',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 28500,
+    createdAt: '2026-12-01T00:00:00.000Z',
+    updatedAt: '2026-12-01T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

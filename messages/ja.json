@@ -581,6 +581,10 @@
     "history-timeline-guessr": {
       "name": "History Timeline Guessr – 歴史の年号当てゲーム",
       "description": "歴史的出来事・大発明・宇宙開発の年号を当てる無料タイムラインクイズ！毎日5問・アーカイブ・無制限対応。"
+    },
+    "wordle-unlimited-game": {
+      "name": "AI Wordle Unlimited 無料 – 3・4・5・6文字の無制限英単語ゲーム",
+      "description": "回数無制限で遊べる無料AI Wordle！3・4・5・6文字モード、デイリー問題、AIヒント、カスタム単語リンク対応。"
     }
   },
   "DocsPage": {
@@ -3707,6 +3711,58 @@
       "faq4A": "はい、上部から切り替えられます。",
       "faq5Q": "記録は保存されますか？",
       "faq5A": "はい、ブラウザに保存されます。"
+    },
+    "wordleUnlimitedGame": {
+      "title": "AI Wordle Unlimited 無料 – 3・4・5・6文字英単語ゲーム",
+      "subtitle": "回数無制限の無料Wordle！3・4・5・6文字から選択可能、AIヒント・ハードモード・カスタム問題リンク付き。",
+      "notEnoughLetters": "文字数が足りません！",
+      "hardModeError": "ハードモード：{pos}文字目は {letter} にする必要があります",
+      "hardModeMissing": "ハードモード：{letter} を含める必要があります",
+      "hintRevealedMsg": "AIヒント：{pos}文字目は「{letter}」です！",
+      "modeUnlimited": "無制限モード",
+      "modeDaily": "今日の問題",
+      "customWordBtn": "カスタム問題",
+      "streakLabel": "連続記録",
+      "hardModeLabel": "ハード",
+      "howToPlayBtn": "遊び方",
+      "lettersOption": "{count}文字",
+      "aiHintBtn": "AIヒント",
+      "newWordBtn": "新しい単語",
+      "quickGuideTitle": "遊び方",
+      "quickGuideBody": "6回以内に英単語を当てましょう。緑＝位置も正解、黄＝別の位置にある、灰＝含まれない。",
+      "aiHintActiveLabel": "AIヒント",
+      "winTitle": "お見事！正解です！",
+      "loseTitle": "残念！回数切れ！",
+      "secretWordLabel": "正解の単語",
+      "copied": "コピーしました！",
+      "shareResultBtn": "絵文字をシェア",
+      "playNextWordBtn": "次の単語へ",
+      "customModalTitle": "カスタム単語チャレンジを作成",
+      "customModalDesc": "3〜6文字の英単語を入力して、友達に問題リンクを送りましょう！",
+      "customInputPlaceholder": "英単語を入力...",
+      "copyCustomLinkBtn": "チャレンジリンクをコピー",
+      "aboutText": "3〜6文字の英単語を無制限に遊べる無料Wordle。デイリー問題やAIヒントも搭載。",
+      "feature1": "無制限モード＋毎日更新デイリー問題。",
+      "feature2": "3文字・4文字・5文字・6文字に対応。",
+      "feature3": "AIヒント機能＋ハードモード。",
+      "feature4": "友達へのカスタム問題リンク＆絵文字シェア。",
+      "step1Title": "文字数を選ぶ",
+      "step1Body": "3・4・5・6文字から選択します。",
+      "step2Title": "単語を入力",
+      "step2Body": "キーボードで入力してEnterを押します。",
+      "step3Title": "色とAIヒントを活用",
+      "step3Body": "緑と黄色のヒントから正解を導きます。",
+      "faq1Q": "通常のWordleとの違いは？",
+      "faq1A": "1日1回の制限がなく、3〜6文字とAIヒントが使えます。",
+      "faq2Q": "4文字や6文字でも遊べますか？",
+      "faq2A": "はい、盤面上のボタンからいつでも変更できます。",
+      "faq3Q": "AIヒントとは？",
+      "faq3A": "まだ当てていない文字の正確な位置を1つ教えてくれます。",
+      "faq4Q": "ハードモードとは？",
+      "faq4A": "判明した緑や黄色の文字を次の予想で必ず使うルールです。",
+      "faq5Q": "友達に問題を作れますか？",
+      "faq5A": "はい、「カスタム問題」からリンクを作成できます。",
+      "wordLangBadge": "英単語モード (EN)"
     }
   }
 }
