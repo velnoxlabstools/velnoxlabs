@@ -2329,6 +2329,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-01T00:00:00.000Z',
     updatedAt: '2026-12-01T00:00:00.000Z',
   },
+  {
+    id: 'tool-brain-games-online',
+    slug: 'brain-games-online',
+    name: 'Brain Games Online Free – Daily Brain Quiz & Memory Training',
+    description:
+      'Play the best brain games online free for adults and kids! Test Focus, Memory, Logic, and Speed in the Daily 4-Round Brain Quiz or Unlimited Practice mode.',
+    categoryId: 'cat-games',
+    tags: [
+      'brain games online',
+      'brain games online free',
+      'best brain games for adults',
+      'brain games for adults',
+      'brain games quiz',
+      'brain games for kids',
+      'memory training',
+      'stroop test',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 31200,
+    createdAt: '2026-12-02T00:00:00.000Z',
+    updatedAt: '2026-12-02T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
