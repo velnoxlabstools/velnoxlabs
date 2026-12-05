@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: 'Velnox',
   description:
     'Free browser-based developer tools — format JSON, encode Base64, generate UUIDs, passwords, and more. Fast, private, no signup.',
-  url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
+  url: process.env.NEXT_PUBLIC_APP_URL || 'https://www.velnoxlabs.com',
   locale: 'en_US',
   twitterHandle: process.env.NEXT_PUBLIC_TWITTER_HANDLE || '',
   keywords: [
