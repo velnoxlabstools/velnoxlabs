@@ -2484,6 +2484,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-05T00:00:00.000Z',
     updatedAt: '2026-12-05T00:00:00.000Z',
   },
+  {
+    id: 'tool-cps-test-online',
+    slug: 'cps-test-online',
+    name: 'CPS Test Online Free – Left Click, Right Click, Mobile & Animal Rank',
+    description:
+      'Test your Clicks Per Second (CPS) online free! Supports Left Click, Right Click, Mobile Tap, Spacebar Counter, Double-Click Glitch Test, Live CPS Graph, and Animal Ranks.',
+    categoryId: 'cat-games',
+    tags: [
+      'cps test online',
+      'left click cps test',
+      'cps test right click',
+      'cps test mobile',
+      'cps test animal',
+      'click speed test',
+      'spacebar cps test',
+      'double click test',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 33400,
+    createdAt: '2026-12-07T00:00:00.000Z',
+    updatedAt: '2026-12-07T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
