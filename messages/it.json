@@ -628,6 +628,10 @@
     "compress-pdf-online": {
       "name": "Comprimi PDF a Dimensione Esatta Gratis – 100KB, 200KB, 500KB e 1MB",
       "description": "Comprimi PDF esattamente sotto 100KB, 200KB, 500KB o 1MB gratis online! 100% nel browser senza caricamenti."
+    },
+    "pdf-scan-cleaner": {
+      "name": "Pulitore PDF Scansionati Gratis – Rimuovi Sfondo Grigio e Dark Mode",
+      "description": "Pulisci i PDF scansionati gratis! Rimuovi ombre grigie per stampe nitide su sfondo bianco o inverti in Dark Mode nel browser."
     }
   },
   "DocsPage": {
@@ -4380,6 +4384,42 @@
       "faq2A": "No, tutto avviene al 100% nel tuo browser.",
       "faq3Q": "Ci sono limiti giornalieri?",
       "faq3A": "No, è gratuito e illimitato."
+    },
+    "pdfScanCleaner": {
+      "title": "Pulitore PDF Scansionati Gratis – Rimuovi Sfondo Grigio e Dark Mode",
+      "subtitle": "Trasforma PDF scansionati scuri o grigi in pagine bianche nitide, inverti in Dark Mode o Bianco e Nero ad alto contrasto nel browser.",
+      "mode_clean": "Sfondo Bianco Pulito",
+      "mode_dark": "Inverti Dark Mode",
+      "mode_bw": "Bianco e Nero",
+      "privacyBadge": "100% Browser • Zero Upload",
+      "selectPdfBtn": "Seleziona PDF scansionato",
+      "pagesUnit": "pagine",
+      "strengthLabel": "Intensità pulizia",
+      "cleanDownloadBtn": "Pulisci e Scarica PDF",
+      "cleaningBtn": "Pulizia",
+      "doneMsg": "Fatto! Il tuo PDF pulito è stato scaricato.",
+      "errorMsg": "Impossibile elaborare questo PDF.",
+      "previewTitle": "Anteprima Pagina 1",
+      "previewIdleHint": "Carica un PDF scansionato per vedere l'anteprima dal vivo.",
+      "crossPromoText": "Vuoi comprimere questo PDF sotto 100KB o 200KB?",
+      "crossPromoCta": "Apri Comprimi PDF",
+      "aboutText": "Strumento locale per rimuovere ombre grigie da scansioni PDF o convertirle in Dark Mode.",
+      "feature1": "Rimuove sfondi grigi da appunti fotografati col telefono.",
+      "feature2": "Dark Mode in 1 clic per studiare di notte.",
+      "feature3": "Bianco e Nero ad alto contrasto per risparmiare inchiostro.",
+      "feature4": "Anteprima live senza caricamenti su server.",
+      "step1Title": "Scegli la modalità",
+      "step1Body": "Seleziona Sfondo Bianco, Dark Mode o Bianco e Nero.",
+      "step2Title": "Carica e regola",
+      "step2Body": "Regola il cursore guardando l'anteprima della pagina 1.",
+      "step3Title": "Scarica il PDF pulito",
+      "step3Body": "Clicca Pulisci e Scarica PDF.",
+      "faq1Q": "Come rimuovere lo sfondo grigio da un PDF?",
+      "faq1A": "Usa 'Sfondo Bianco Pulito', regola l'intensità e scarica.",
+      "faq2Q": "Posso convertire un PDF in Dark Mode?",
+      "faq2A": "Sì, scegli 'Inverti Dark Mode'.",
+      "faq3Q": "I miei file vengono caricati?",
+      "faq3A": "No, tutto avviene localmente sul tuo dispositivo."
     }
   }
 }

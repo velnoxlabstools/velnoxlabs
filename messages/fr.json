@@ -628,6 +628,10 @@
     "compress-pdf-online": {
       "name": "Compresser PDF à Taille Exacte Gratuit – 100Ko, 200Ko, 500Ko & 1Mo",
       "description": "Compressez un PDF sous 100Ko, 200Ko, 500Ko ou 1Mo gratuitement ! Traitement 100% local dans votre navigateur sans envoi."
+    },
+    "pdf-scan-cleaner": {
+      "name": "Nettoyeur de PDF Scannés Gratuit – Supprimer Fond Gris & Mode Sombre",
+      "description": "Nettoyez vos PDF scannés gratuitement ! Supprimez les ombres grises pour un fond blanc net ou passez en Mode Sombre localement."
     }
   },
   "DocsPage": {
@@ -4382,6 +4386,42 @@
       "faq2A": "Non, tout est traité 100% localement dans votre navigateur.",
       "faq3Q": "Y a-t-il une limite quotidienne ?",
       "faq3A": "Non, aucune limite !"
+    },
+    "pdfScanCleaner": {
+      "title": "Nettoyeur de PDF Scannés Gratuit – Supprimer Fond Gris & Mode Sombre",
+      "subtitle": "Transformez vos scans gris en pages blanches nettes, passez en Mode Sombre ou en Noir & Blanc contrasté 100% dans votre navigateur.",
+      "mode_clean": "Fond Blanc Net",
+      "mode_dark": "Mode Sombre",
+      "mode_bw": "Noir & Blanc Net",
+      "privacyBadge": "100% Navigateur • Zéro Envoi",
+      "selectPdfBtn": "Choisir un PDF scanné",
+      "pagesUnit": "pages",
+      "strengthLabel": "Intensité du nettoyage",
+      "cleanDownloadBtn": "Nettoyer & Télécharger",
+      "cleaningBtn": "Nettoyage",
+      "doneMsg": "Terminé ! Votre PDF nettoyé a été téléchargé.",
+      "errorMsg": "Impossible de traiter ce PDF.",
+      "previewTitle": "Aperçu Page 1 en direct",
+      "previewIdleHint": "Importez un PDF scanné pour voir l'aperçu en direct.",
+      "crossPromoText": "Besoin de réduire ce PDF sous 100Ko ou 200Ko ?",
+      "crossPromoCta": "Ouvrir Compresser PDF",
+      "aboutText": "Outil local pour supprimer les ombres grises des PDF scannés ou les inverser en Mode Sombre.",
+      "feature1": "Supprime les ombres grises des photos de documents.",
+      "feature2": "Inversion Mode Sombre pour lire la nuit.",
+      "feature3": "Mode Noir & Blanc haute netteté.",
+      "feature4": "Aperçu instantané et zéro envoi serveur.",
+      "step1Title": "Choisir le mode",
+      "step1Body": "Sélectionnez Fond Blanc, Mode Sombre ou Noir & Blanc.",
+      "step2Title": "Importer et ajuster",
+      "step2Body": "Réglez le curseur grâce à l'aperçu en direct.",
+      "step3Title": "Télécharger le PDF",
+      "step3Body": "Cliquez sur Nettoyer & Télécharger.",
+      "faq1Q": "Comment enlever le fond gris d'un PDF scanné ?",
+      "faq1A": "Utilisez 'Fond Blanc Net', réglez l'intensité et téléchargez.",
+      "faq2Q": "Puis-je passer un PDF en Mode Sombre ?",
+      "faq2A": "Oui, choisissez 'Mode Sombre'.",
+      "faq3Q": "Mes scans sont-ils envoyés en ligne ?",
+      "faq3A": "Non, tout reste 100% local."
     }
   }
 }

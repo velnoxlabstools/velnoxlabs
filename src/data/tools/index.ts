@@ -252,6 +252,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-10T00:00:00.000Z',
     updatedAt: '2026-12-10T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-scan-cleaner',
+    slug: 'pdf-scan-cleaner',
+    name: 'PDF Scan Cleaner Online Free – Remove Gray Background & Dark Mode PDF',
+    description:
+      'Clean up scanned PDFs online for free! Remove dark or gray shadows from phone-scanned notes into crisp white print-ready pages, convert PDF to Dark Mode, or high-contrast B&W with zero uploads.',
+    categoryId: 'cat-media',
+    tags: [
+      'clean up scanned pdf online free',
+      'pdf scan cleaner online',
+      'clean pdf background online',
+      'remove gray background from pdf',
+      'pdf dark mode converter',
+      'pdf cleaner free',
+      'invert pdf colors online',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 31900,
+    createdAt: '2026-12-10T00:00:00.000Z',
+    updatedAt: '2026-12-10T00:00:00.000Z',
+  },
   // ============ SEPTEMBER 2026 (Latest 4) ============
   {
     id: 'tool-user-agent-parser',

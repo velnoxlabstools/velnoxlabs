@@ -62,7 +62,11 @@ export default function CompressPdfOnlinePage() {
       numPages: number;
       getPage: (n: number) => Promise<{
         getViewport: (opts: { scale: number }) => { width: number; height: number };
-        render: (opts: { canvasContext: CanvasRenderingContext2D; viewport: unknown }) => {
+        render: (opts: {
+          canvas: HTMLCanvasElement;
+          canvasContext: CanvasRenderingContext2D;
+          viewport: unknown;
+        }) => {
           promise: Promise<void>;
         };
       }>;
@@ -85,7 +89,7 @@ export default function CompressPdfOnlinePage() {
       ctx.fillStyle = '#ffffff';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-      await page.render({ canvasContext: ctx, viewport }).promise;
+      await page.render({ canvas, canvasContext: ctx, viewport }).promise;
       const dataUrl = canvas.toDataURL('image/jpeg', jpegQuality);
       const imgBytes = await fetch(dataUrl).then((r) => r.arrayBuffer());
       const jpg = await outDoc.embedJpg(imgBytes);
