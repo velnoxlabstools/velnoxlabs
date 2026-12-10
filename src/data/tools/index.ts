@@ -201,6 +201,32 @@ export const tools: Tool[] = [
     createdAt: '2026-10-31T00:00:00.000Z',
     updatedAt: '2026-11-23T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-merge-split-organizer',
+    slug: 'pdf-merge-split-organizer',
+    name: 'PDF Merge, Split & Page Organizer Free – Zero-Upload Browser Tool',
+    description:
+      'Merge PDFs & JPG/PNG images, split PDF pages, split 2-page spreads in half, merge 2 pages into 1, rotate, and delete pages online free! 100% private client-side processing with zero uploads.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf merge ai free',
+      'jpg to pdf merge',
+      'image to pdf merge',
+      'split pdf',
+      'split pdf pages free',
+      'split pdf pages in half',
+      'merge 2 pages into 1 page pdf online free',
+      'ilovepdf alternative without limit',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 34600,
+    createdAt: '2026-12-10T00:00:00.000Z',
+    updatedAt: '2026-12-10T00:00:00.000Z',
+  },
   // ============ SEPTEMBER 2026 (Latest 4) ============
   {
     id: 'tool-user-agent-parser',

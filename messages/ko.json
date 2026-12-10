@@ -613,6 +613,10 @@
     "cps-test-online": {
       "name": "무료 온라인 CPS 테스트 – 좌클릭, 우클릭, 모바일 연타 & 동물 등급",
       "description": "초당 클릭 수(CPS)를 무료로 측정하세요! 좌클릭, 우클릭, 모바일 터치, 스페이스바, 더블클릭 감지, 실시간 그래프 및 동물 등급 지원."
+    },
+    "pdf-merge-split-organizer": {
+      "name": "무료 PDF 병합, 분할 및 페이지 정리 – 서버 업로드 없음",
+      "description": "PDF 및 JPG/PNG 병합, 페이지 반으로 나누기, 2페이지를 1페이지로 합치기, 회전 및 삭제를 브라우저에서 안전하게 처리하세요."
     }
   },
   "DocsPage": {
@@ -4270,6 +4274,51 @@
       "faq2A": "네, 터치 지연과 화면 확대 없이 매끄럽게 측정됩니다.",
       "faq3Q": "우클릭 CPS는 어떻게 테스트하나요?",
       "faq3A": "상단의 '우클릭' 탭을 누르고 박스 안에서 우클릭을 연타하세요."
+    },
+    "pdfMergeSplitOrganizer": {
+      "title": "무료 PDF 병합, 분할 및 페이지 정리 – 서버 업로드 없음",
+      "subtitle": "PDF 및 JPG/PNG 병합, 페이지 추출, 양면 스캔 페이지 반으로 나누기, 2페이지를 1페이지로 합치기, 회전 및 삭제를 제한 없이 무료로!",
+      "tab_merge": "PDF 및 이미지 병합",
+      "tab_split": "분할 및 반으로 나누기",
+      "tab_organize": "페이지 회전 및 삭제",
+      "privacyBadge": "100% 브라우저 처리 • 업로드 없음",
+      "addFilesBtn": "PDF / JPG / PNG 추가",
+      "mergeDownloadBtn": "병합 및 PDF 다운로드",
+      "processingBtn": "처리 중...",
+      "mergeEmptyHint": "병합할 PDF, JPG 또는 PNG 파일을 2개 이상 선택하세요.",
+      "pagesUnit": "페이지",
+      "selectPdfBtn": "PDF 파일 선택",
+      "singleEmptyHint": "분할, 반으로 나누기, 2-in-1 병합 또는 회전/삭제할 PDF를 선택하세요.",
+      "splitOpt_range": "페이지 범위 추출",
+      "splitOpt_half": "페이지 반으로 나누기",
+      "splitOpt_twoInOne": "2페이지를 1페이지로 합치기",
+      "rangeInputLabel": "추출할 페이지 (예: 1-3, 5, 8-10)",
+      "splitDownloadBtn": "분할 및 PDF 다운로드",
+      "pageLabel": "페이지",
+      "rotateBtn": "90° 회전",
+      "deleteBtn": "삭제 / 복구",
+      "saveOrganizedBtn": "정리된 PDF 저장",
+      "doneMsg": "완료! PDF가 다운로드되었습니다.",
+      "errorMsg": "PDF를 처리할 수 없습니다. 암호가 걸려 있는지 확인하세요.",
+      "crossPromoText": "이미지를 100KB 또는 200KB PDF로 변환해야 하나요?",
+      "crossPromoCta": "이미지 PDF 변환기 열기",
+      "aboutText": "서버 업로드 없이 브라우저에서 바로 실행되는 무제한 무료 PDF 병합·분할·편집 도구입니다.",
+      "feature1": "여러 PDF와 JPG/PNG 이미지를 원하는 순서대로 무제한 병합.",
+      "feature2": "페이지 범위 추출, 책 양면 반으로 나누기, 2페이지 모아찍기 지원.",
+      "feature3": "개별 페이지 90° 회전 및 불필요한 페이지 삭제.",
+      "feature4": "100% 로컬 처리로 계약서 및 개인정보 문서도 안전.",
+      "step1Title": "원하는 작업 선택",
+      "step1Body": "병합, 분할 또는 회전/삭제 탭을 선택하세요.",
+      "step2Title": "로컬에서 파일 열기",
+      "step2Body": "파일이 기기 밖으로 전송되지 않습니다.",
+      "step3Title": "즉시 PDF 다운로드",
+      "step3Body": "저장 버튼을 눌러 완성된 PDF를 받으세요.",
+      "faq1Q": "PDF 파일이 서버에 업로드되나요?",
+      "faq1A": "아니요, 모든 작업은 사용자 브라우저 메모리 내에서만 처리됩니다.",
+      "faq2Q": "JPG/PNG 이미지를 PDF와 함께 합칠 수 있나요?",
+      "faq2A": "네, 병합 탭에서 PDF와 이미지를 자유롭게 섞어 합칠 수 있습니다.",
+      "faq3Q": "양면 스캔된 PDF를 반으로 자르려면 어떻게 하나요?",
+      "faq3A": "분할 탭에서 '페이지 반으로 나누기'를 선택하고 다운로드하세요."
     }
   }
 }

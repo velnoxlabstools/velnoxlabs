@@ -620,6 +620,10 @@
     "cps-test-online": {
       "name": "Teste de CPS Online Grátis – Clique Esquerdo, Direito, Celular e Rank Animal",
       "description": "Teste seus cliques por segundo (CPS) grátis! Clique esquerdo, direito, toque no celular, barra de espaço, gráfico ao vivo e rank animal."
+    },
+    "pdf-merge-split-organizer": {
+      "name": "Juntar, Dividir e Organizar PDF Grátis – Sem Enviar Arquivos",
+      "description": "Junte PDFs e imagens JPG/PNG, divida páginas ao meio, junte 2 páginas em 1, gire e exclua páginas 100% no navegador."
     }
   },
   "DocsPage": {
@@ -4288,6 +4292,51 @@
       "faq2A": "Sim, otimizado para toques rápidos sem zoom.",
       "faq3Q": "Como testar o clique direito?",
       "faq3A": "Selecione 'Clique Direito' e clique com o botão direito no quadro."
+    },
+    "pdfMergeSplitOrganizer": {
+      "title": "Juntar, Dividir e Organizar PDF Grátis – Sem Enviar Arquivos",
+      "subtitle": "Junte PDFs e imagens JPG/PNG, extraia páginas, divida páginas ao meio, junte 2 em 1, gire e exclua páginas sem limites.",
+      "tab_merge": "Juntar PDF e Imagens",
+      "tab_split": "Dividir e Metade",
+      "tab_organize": "Girar e Excluir",
+      "privacyBadge": "100% no Navegador • Zero Upload",
+      "addFilesBtn": "Adicionar PDF / JPG / PNG",
+      "mergeDownloadBtn": "Juntar e Baixar PDF",
+      "processingBtn": "Processando...",
+      "mergeEmptyHint": "Selecione 2 ou mais arquivos PDF, JPG ou PNG para juntar.",
+      "pagesUnit": "páginas",
+      "selectPdfBtn": "Selecionar PDF",
+      "singleEmptyHint": "Escolha um PDF para dividir, cortar ao meio, juntar 2 em 1 ou girar.",
+      "splitOpt_range": "Extrair páginas",
+      "splitOpt_half": "Dividir páginas ao meio",
+      "splitOpt_twoInOne": "Juntar 2 páginas em 1",
+      "rangeInputLabel": "Páginas (ex. 1-3, 5)",
+      "splitDownloadBtn": "Dividir e Baixar PDF",
+      "pageLabel": "Página",
+      "rotateBtn": "Girar 90°",
+      "deleteBtn": "Excluir / Restaurar",
+      "saveOrganizedBtn": "Salvar PDF Organizado",
+      "doneMsg": "Pronto! Seu PDF foi baixado.",
+      "errorMsg": "Não foi possível processar este PDF.",
+      "crossPromoText": "Precisa converter imagens para PDF de 100KB ou 200KB?",
+      "crossPromoCta": "Abrir Imagem para PDF",
+      "aboutText": "Organizador PDF ilimitado no navegador sem enviar arquivos para servidores.",
+      "feature1": "Junte vários PDFs e imagens JPG/PNG na ordem desejada.",
+      "feature2": "Extraia páginas, divida ao meio ou junte 2 páginas em 1.",
+      "feature3": "Gire páginas em 90° ou remova páginas indesejadas.",
+      "feature4": "100% privado e local no seu dispositivo.",
+      "step1Title": "Escolha a ação",
+      "step1Body": "Selecione Juntar, Dividir ou Girar e Excluir.",
+      "step2Title": "Abra os arquivos localmente",
+      "step2Body": "Nada é enviado para a nuvem.",
+      "step3Title": "Baixe o PDF na hora",
+      "step3Body": "Clique para salvar seu arquivo finalizado.",
+      "faq1Q": "Meus arquivos são enviados para algum servidor?",
+      "faq1A": "Não, tudo é processado 100% no seu navegador.",
+      "faq2Q": "Posso misturar JPG/PNG com PDF?",
+      "faq2A": "Sim, na aba Juntar você pode combinar PDFs e fotos.",
+      "faq3Q": "Como dividir uma página dupla ao meio?",
+      "faq3A": "Escolha 'Dividir páginas ao meio' na aba Dividir."
     }
   }
 }

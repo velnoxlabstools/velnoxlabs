@@ -620,6 +620,10 @@
     "cps-test-online": {
       "name": "CPS Test Online Kostenlos – Linksklick, Rechtsklick, Mobil & Tier-Rang",
       "description": "Teste deine Klicks pro Sekunde (CPS) kostenlos! Linksklick, Rechtsklick, Mobile Tap, Leertaste, Live-Grafik & Tier-Ränge."
+    },
+    "pdf-merge-split-organizer": {
+      "name": "PDF Zusammenführen, Teilen & Organisieren Kostenlos – Ohne Upload",
+      "description": "PDFs & JPG/PNG zusammenführen, Seiten halbieren, 2 Seiten auf 1 vereinen, drehen und löschen – 100% lokal im Browser."
     }
   },
   "DocsPage": {
@@ -4286,6 +4290,51 @@
       "faq2A": "Ja, dank Pointer-Events ohne Tap-Verzögerung.",
       "faq3Q": "Wie teste ich Rechtsklick CPS?",
       "faq3A": "Wähle oben 'Rechtsklick' und klicke rechts in das Feld."
+    },
+    "pdfMergeSplitOrganizer": {
+      "title": "PDF Zusammenführen, Teilen & Organisieren Kostenlos – Ohne Upload",
+      "subtitle": "PDFs & JPG/PNG verbinden, Seitenbereiche extrahieren, Doppelseiten halbieren, 2 Seiten auf 1 vereinen, drehen & löschen.",
+      "tab_merge": "PDF & Bilder verbinden",
+      "tab_split": "Teilen & Halbieren",
+      "tab_organize": "Drehen & Löschen",
+      "privacyBadge": "100% Lokal im Browser • Kein Upload",
+      "addFilesBtn": "PDF / JPG / PNG wählen",
+      "mergeDownloadBtn": "Zusammenführen & Laden",
+      "processingBtn": "Verarbeite...",
+      "mergeEmptyHint": "Wähle 2 oder mehr PDF-, JPG- oder PNG-Dateien zum Verbinden.",
+      "pagesUnit": "Seiten",
+      "selectPdfBtn": "PDF-Datei wählen",
+      "singleEmptyHint": "Wähle eine PDF-Datei zum Teilen, Halbieren, 2-in-1 oder Drehen/Löschen.",
+      "splitOpt_range": "Seitenbereich extrahieren",
+      "splitOpt_half": "Seiten halbieren",
+      "splitOpt_twoInOne": "2 Seiten auf 1 vereinen",
+      "rangeInputLabel": "Seiten (z.B. 1-3, 5, 8-10)",
+      "splitDownloadBtn": "Teilen & PDF laden",
+      "pageLabel": "Seite",
+      "rotateBtn": "90° drehen",
+      "deleteBtn": "Löschen / Wiederherstellen",
+      "saveOrganizedBtn": "PDF speichern",
+      "doneMsg": "Fertig! Dein PDF wurde heruntergeladen.",
+      "errorMsg": "PDF konnte nicht verarbeitet werden (evtl. passwortgeschützt).",
+      "crossPromoText": "Bilder in ein 100KB oder 200KB PDF umwandeln?",
+      "crossPromoCta": "Bild zu PDF öffnen",
+      "aboutText": "Unbegrenztes Browser-PDF-Tool ohne Upload: PDFs und Bilder verbinden, Buchseiten halbieren und Seiten lokal organisieren.",
+      "feature1": "Mehrere PDFs und JPG/PNG-Bilder beliebig sortiert verbinden.",
+      "feature2": "Seitenbereiche extrahieren, Seiten halbieren oder 2-auf-1 zusammenlegen.",
+      "feature3": "Einzelne Seiten um 90° drehen oder löschen.",
+      "feature4": "100% lokal im Browser ohne Server-Upload.",
+      "step1Title": "Aktion wählen",
+      "step1Body": "Wähle Verbinden, Teilen oder Drehen & Löschen.",
+      "step2Title": "Dateien lokal laden",
+      "step2Body": "Deine Dateien verlassen niemals dein Gerät.",
+      "step3Title": "PDF sofort laden",
+      "step3Body": "Klicke auf Speichern für den sofortigen Download.",
+      "faq1Q": "Werden meine PDFs hochgeladen?",
+      "faq1A": "Nein, alles läuft zu 100% lokal in deinem Browser.",
+      "faq2Q": "Kann ich JPG/PNG mit PDFs verbinden?",
+      "faq2A": "Ja, im Tab Verbinden lassen sich PDFs und Bilder mischen.",
+      "faq3Q": "Wie halbiere ich eine Doppelseite?",
+      "faq3A": "Wähle im Teilen-Tab 'Seiten halbieren' und lade das Ergebnis herunter."
     }
   }
 }

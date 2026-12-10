@@ -620,6 +620,10 @@
     "cps-test-online": {
       "name": "Test CPS en Ligne Gratuit – Clic Gauche, Droit, Mobile & Rang Animal",
       "description": "Testez vos clics par seconde (CPS) gratuitement ! Clic gauche, clic droit, tactile mobile, barre espace, graphique en direct et rang animal."
+    },
+    "pdf-merge-split-organizer": {
+      "name": "Fusionner, Diviser et Organiser PDF Gratuit – Zéro Envoi",
+      "description": "Fusionnez PDF et images JPG/PNG, divisez les pages en deux, combinez 2 pages en 1, pivotez et supprimez 100% localement."
     }
   },
   "DocsPage": {
@@ -4288,6 +4292,51 @@
       "faq2A": "Oui, optimisé pour le tactile sans délai.",
       "faq3Q": "Comment tester le clic droit ?",
       "faq3A": "Choisissez l'onglet 'Clic Droit' et cliquez droit dans la zone."
+    },
+    "pdfMergeSplitOrganizer": {
+      "title": "Fusionner, Diviser et Organiser PDF Gratuit – Zéro Envoi",
+      "subtitle": "Fusionnez PDF et images JPG/PNG, extrayez des pages, divisez en deux, combinez 2 pages en 1, pivotez et supprimez sans limite.",
+      "tab_merge": "Fusionner PDF & Images",
+      "tab_split": "Diviser & Moitié",
+      "tab_organize": "Pivoter & Supprimer",
+      "privacyBadge": "100% Navigateur • Zéro Envoi",
+      "addFilesBtn": "Ajouter PDF / JPG / PNG",
+      "mergeDownloadBtn": "Fusionner & Télécharger",
+      "processingBtn": "Traitement...",
+      "mergeEmptyHint": "Sélectionnez 2 fichiers PDF, JPG ou PNG ou plus pour les fusionner.",
+      "pagesUnit": "pages",
+      "selectPdfBtn": "Choisir un PDF",
+      "singleEmptyHint": "Choisissez un PDF pour diviser, couper en deux, combiner 2-en-1 ou organiser.",
+      "splitOpt_range": "Extraire des pages",
+      "splitOpt_half": "Diviser en deux (moitié)",
+      "splitOpt_twoInOne": "Fusionner 2 pages en 1",
+      "rangeInputLabel": "Pages à extraire (ex. 1-3, 5)",
+      "splitDownloadBtn": "Diviser & Télécharger",
+      "pageLabel": "Page",
+      "rotateBtn": "Pivoter 90°",
+      "deleteBtn": "Supprimer / Restaurer",
+      "saveOrganizedBtn": "Enregistrer le PDF",
+      "doneMsg": "Terminé ! Votre PDF a été téléchargé.",
+      "errorMsg": "Impossible de traiter ce PDF (vérifiez qu'il n'est pas protégé).",
+      "crossPromoText": "Besoin de convertir des images en PDF de 100Ko ou 200Ko ?",
+      "crossPromoCta": "Ouvrir Image vers PDF",
+      "aboutText": "Outil PDF illimité sans envoi serveur. Fusionnez PDF et images, divisez les doubles pages en deux et organisez localement.",
+      "feature1": "Fusionnez plusieurs PDF et images JPG/PNG sans limite.",
+      "feature2": "Extraction de pages, coupe en deux et mode 2 pages en 1.",
+      "feature3": "Rotation à 90° et suppression de pages.",
+      "feature4": "Confidentialité 100% locale dans votre navigateur.",
+      "step1Title": "Choisir l'action PDF",
+      "step1Body": "Sélectionnez Fusionner, Diviser ou Pivoter & Supprimer.",
+      "step2Title": "Charger localement",
+      "step2Body": "Aucun fichier n'est envoyé sur Internet.",
+      "step3Title": "Télécharger le PDF",
+      "step3Body": "Cliquez pour obtenir votre PDF immédiatement.",
+      "faq1Q": "Mes fichiers PDF sont-ils envoyés sur un serveur ?",
+      "faq1A": "Non, tout est traité localement dans votre navigateur.",
+      "faq2Q": "Puis-je fusionner des images JPG avec un PDF ?",
+      "faq2A": "Oui, mélangez PDF, JPG et PNG dans l'onglet Fusionner.",
+      "faq3Q": "Comment couper une double page en deux ?",
+      "faq3A": "Dans l'onglet Diviser, choisissez 'Diviser en deux'."
     }
   }
 }
