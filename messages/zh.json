@@ -617,6 +617,10 @@
     "pdf-merge-split-organizer": {
       "name": "免费 PDF 合并、拆分与页面整理工具 – 零上传本地处理",
       "description": "免费合并 PDF 与 JPG/PNG 图片、提取或对半拆分页面、两页合并为一页、旋转及删除页面，文件绝不上传服务器。"
+    },
+    "compress-pdf-online": {
+      "name": "免费在线 PDF 精准压缩 – 100KB、200KB、500KB 与 1MB",
+      "description": "免费将 PDF 压缩到指定大小（100KB、200KB、500KB 或 1MB）！100% 浏览器本地处理，零上传无次数限制。"
     }
   },
   "DocsPage": {
@@ -4319,6 +4323,47 @@
       "faq2A": "可以，在“合并”标签页中可混合添加 PDF 和图片。",
       "faq3Q": "如何将双页扫描 PDF 从中间对半拆开？",
       "faq3A": "在“拆分”标签页选择“页面对半拆分”并点击下载即可。"
+    },
+    "compressPdfOnline": {
+      "title": "免费在线 PDF 精准压缩 – 100KB、200KB、500KB 与 1MB",
+      "subtitle": "直接在浏览器中将 PDF 压缩至 100KB、200KB、500KB 或 1MB 以下，零上传、无水印、无限免费使用。",
+      "modeExact": "指定目标大小 (KB)",
+      "modePreset": "画质预设",
+      "privacyBadge": "100% 浏览器本地 • 零上传",
+      "selectPdfBtn": "选择 PDF 文件",
+      "targetKbLabel": "目标最大体积",
+      "preset_low": "高画质（轻度压缩）",
+      "preset_balanced": "均衡模式（推荐）",
+      "preset_strong": "极限压缩（体积最小）",
+      "compressBtn": "立即压缩 PDF",
+      "compressingBtn": "正在压缩",
+      "doneTitle": "压缩完成！",
+      "savedLabel": "已减小",
+      "originalSizeLabel": "原始大小",
+      "compressedSizeLabel": "压缩后大小",
+      "pagesLabel": "页数",
+      "downloadBtn": "下载压缩后的 PDF",
+      "resultIdleHint": "请选择 PDF 文件并设定目标 KB 或画质预设进行本地压缩。",
+      "errorMsg": "无法压缩此 PDF，请确认文件未加密。",
+      "crossPromoText": "还需要合并、拆分或旋转 PDF 页面吗？",
+      "crossPromoCta": "打开 PDF 合并与拆分工具",
+      "aboutText": "免费本地浏览器 PDF 精准压缩工具，专为网申、签证及邮件附件打造，无需上传文件。",
+      "feature1": "支持精准目标：100KB、200KB、500KB、1MB 或自定义 KB。",
+      "feature2": "自动迭代调节清晰度与体积，兼顾可读性。",
+      "feature3": "零服务器上传，敏感文件不离开设备。",
+      "feature4": "无每日次数限制，永久免费。",
+      "step1Title": "选择 PDF 文件",
+      "step1Body": "从电脑或手机中选取需要压缩的 PDF。",
+      "step2Title": "选择目标 KB 或预设",
+      "step2Body": "点击 100KB、200KB、500KB、1MB 或画质档位。",
+      "step3Title": "下载压缩后的 PDF",
+      "step3Body": "点击“立即压缩 PDF”并保存结果文件。",
+      "faq1Q": "如何将 PDF 精准压缩到 200KB 以内？",
+      "faq1A": "选择“指定目标大小 (KB)”，点击 200 KB 后点击“立即压缩 PDF”即可。",
+      "faq2Q": "文件会上传到服务器吗？",
+      "faq2A": "不会，所有渲染与压缩均在本地浏览器中完成。",
+      "faq3Q": "每天有使用次数限制吗？",
+      "faq3A": "没有，可无限次免费使用。"
     }
   }
 }

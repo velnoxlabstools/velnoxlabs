@@ -624,6 +624,10 @@
     "pdf-merge-split-organizer": {
       "name": "Unisci, Dividi e Organizza PDF Gratis – Zero Caricamenti",
       "description": "Unisci PDF e immagini JPG/PNG, dividi pagine a metà, unisci 2 pagine in 1, ruota ed elimina pagine 100% nel browser."
+    },
+    "compress-pdf-online": {
+      "name": "Comprimi PDF a Dimensione Esatta Gratis – 100KB, 200KB, 500KB e 1MB",
+      "description": "Comprimi PDF esattamente sotto 100KB, 200KB, 500KB o 1MB gratis online! 100% nel browser senza caricamenti."
     }
   },
   "DocsPage": {
@@ -4335,6 +4339,47 @@
       "faq2A": "Sì, nella scheda Unisci puoi combinare PDF e immagini.",
       "faq3Q": "Come dividere una doppia pagina a metà?",
       "faq3A": "Usa l'opzione 'Dividi pagine a metà' nella scheda Dividi."
+    },
+    "compressPdfOnline": {
+      "title": "Comprimi PDF a Dimensione Esatta Gratis – 100KB, 200KB, 500KB e 1MB",
+      "subtitle": "Riduci qualsiasi PDF sotto 100KB, 200KB, 500KB o 1MB nel browser, senza upload e senza limiti.",
+      "modeExact": "Dimensione Esatta (KB)",
+      "modePreset": "Preset Qualità",
+      "privacyBadge": "100% Browser • Zero Upload",
+      "selectPdfBtn": "Seleziona PDF",
+      "targetKbLabel": "Dimensione massima target",
+      "preset_low": "Alta Qualità (Leggera)",
+      "preset_balanced": "Bilanciata (Consigliata)",
+      "preset_strong": "Compressione Massima",
+      "compressBtn": "Comprimi PDF Ora",
+      "compressingBtn": "Compressione",
+      "doneTitle": "Compressione completata!",
+      "savedLabel": "ridotto",
+      "originalSizeLabel": "Dimensione originale",
+      "compressedSizeLabel": "Dimensione compressa",
+      "pagesLabel": "Pagine",
+      "downloadBtn": "Scarica PDF Compresso",
+      "resultIdleHint": "Seleziona un PDF e scegli i KB target per comprimere localmente.",
+      "errorMsg": "Impossibile comprimere questo PDF.",
+      "crossPromoText": "Devi anche unire, dividere o ruotare pagine PDF?",
+      "crossPromoCta": "Apri Unisci e Dividi PDF",
+      "aboutText": "Compressore PDF gratuito nel browser per raggiungere dimensioni esatte in KB/MB senza upload.",
+      "feature1": "Target esatti: 100KB, 200KB, 500KB, 1MB o personalizzato.",
+      "feature2": "Ottimizzazione iterativa per la massima nitidezza.",
+      "feature3": "Zero caricamenti su server.",
+      "feature4": "Completamente gratuito e illimitato.",
+      "step1Title": "Seleziona il PDF",
+      "step1Body": "Scegli un file PDF dal tuo dispositivo.",
+      "step2Title": "Imposta i KB target",
+      "step2Body": "Seleziona 100KB, 200KB, 500KB, 1MB o un preset.",
+      "step3Title": "Scarica il PDF",
+      "step3Body": "Clicca Comprimi PDF Ora e salva il file.",
+      "faq1Q": "Come comprimere un PDF a 200KB?",
+      "faq1A": "Seleziona 'Dimensione Esatta (KB)', scegli 200 KB e avvia.",
+      "faq2Q": "I miei PDF vengono caricati online?",
+      "faq2A": "No, tutto avviene al 100% nel tuo browser.",
+      "faq3Q": "Ci sono limiti giornalieri?",
+      "faq3A": "No, è gratuito e illimitato."
     }
   }
 }

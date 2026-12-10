@@ -227,6 +227,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-10T00:00:00.000Z',
     updatedAt: '2026-12-10T00:00:00.000Z',
   },
+  {
+    id: 'tool-compress-pdf-online',
+    slug: 'compress-pdf-online',
+    name: 'Compress PDF to Exact Size Online Free – 100KB, 200KB, 500KB & 1MB',
+    description:
+      'Compress PDF to exact KB or MB size online for free! Shrink PDF under 100KB, 200KB, 500KB, or 1MB 100% locally in your browser with zero uploads and no daily limits.',
+    categoryId: 'cat-media',
+    tags: [
+      'compress pdf to exact size online',
+      'compress pdf to exact size online free',
+      'compress pdf to 100kb',
+      'compress pdf to 200kb',
+      'compress pdf to 1mb free',
+      'compress pdf free',
+      'reduce pdf size unlimited',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 36200,
+    createdAt: '2026-12-10T00:00:00.000Z',
+    updatedAt: '2026-12-10T00:00:00.000Z',
+  },
   // ============ SEPTEMBER 2026 (Latest 4) ============
   {
     id: 'tool-user-agent-parser',

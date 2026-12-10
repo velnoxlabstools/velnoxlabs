@@ -624,6 +624,10 @@
     "pdf-merge-split-organizer": {
       "name": "Fusionner, Diviser et Organiser PDF Gratuit – Zéro Envoi",
       "description": "Fusionnez PDF et images JPG/PNG, divisez les pages en deux, combinez 2 pages en 1, pivotez et supprimez 100% localement."
+    },
+    "compress-pdf-online": {
+      "name": "Compresser PDF à Taille Exacte Gratuit – 100Ko, 200Ko, 500Ko & 1Mo",
+      "description": "Compressez un PDF sous 100Ko, 200Ko, 500Ko ou 1Mo gratuitement ! Traitement 100% local dans votre navigateur sans envoi."
     }
   },
   "DocsPage": {
@@ -4337,6 +4341,47 @@
       "faq2A": "Oui, mélangez PDF, JPG et PNG dans l'onglet Fusionner.",
       "faq3Q": "Comment couper une double page en deux ?",
       "faq3A": "Dans l'onglet Diviser, choisissez 'Diviser en deux'."
+    },
+    "compressPdfOnline": {
+      "title": "Compresser PDF à Taille Exacte Gratuit – 100Ko, 200Ko, 500Ko & 1Mo",
+      "subtitle": "Réduisez n'importe quel PDF sous 100Ko, 200Ko, 500Ko ou 1Mo dans votre navigateur, sans envoi et sans limite.",
+      "modeExact": "Taille Exacte (Ko)",
+      "modePreset": "Préréglages Qualité",
+      "privacyBadge": "100% Navigateur • Zéro Envoi",
+      "selectPdfBtn": "Choisir un PDF",
+      "targetKbLabel": "Taille maximale cible",
+      "preset_low": "Haute Qualité (Légère)",
+      "preset_balanced": "Équilibré (Recommandé)",
+      "preset_strong": "Compression Maximale",
+      "compressBtn": "Compresser le PDF",
+      "compressingBtn": "Compression",
+      "doneTitle": "Compression terminée !",
+      "savedLabel": "réduit",
+      "originalSizeLabel": "Taille originale",
+      "compressedSizeLabel": "Taille compressée",
+      "pagesLabel": "Pages",
+      "downloadBtn": "Télécharger le PDF",
+      "resultIdleHint": "Choisissez un PDF et votre taille cible en Ko pour compresser localement.",
+      "errorMsg": "Impossible de compresser ce PDF (vérifiez qu'il n'est pas verrouillé).",
+      "crossPromoText": "Besoin aussi de fusionner, diviser ou pivoter des pages ?",
+      "crossPromoCta": "Ouvrir Fusion & Division PDF",
+      "aboutText": "Compresseur PDF gratuit dans le navigateur ciblant une taille exacte en Ko/Mo sans envoi serveur.",
+      "feature1": "Cibles exactes : 100Ko, 200Ko, 500Ko, 1Mo ou personnalisé.",
+      "feature2": "Ajustement itératif pour garder la meilleure netteté.",
+      "feature3": "Zéro envoi serveur – confidentialité totale.",
+      "feature4": "Utilisation gratuite et illimitée.",
+      "step1Title": "Choisir votre PDF",
+      "step1Body": "Sélectionnez un fichier PDF sur votre appareil.",
+      "step2Title": "Définir la taille cible",
+      "step2Body": "Choisissez 100Ko, 200Ko, 500Ko, 1Mo ou un préréglage.",
+      "step3Title": "Télécharger le PDF",
+      "step3Body": "Cliquez sur Compresser et enregistrez le fichier.",
+      "faq1Q": "Comment compresser un PDF à 200Ko ?",
+      "faq1A": "Sélectionnez 'Taille Exacte (Ko)', cliquez sur 200 KB et compressez.",
+      "faq2Q": "Mes fichiers sont-ils envoyés en ligne ?",
+      "faq2A": "Non, tout est traité 100% localement dans votre navigateur.",
+      "faq3Q": "Y a-t-il une limite quotidienne ?",
+      "faq3A": "Non, aucune limite !"
     }
   }
 }
