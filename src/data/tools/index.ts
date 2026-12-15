@@ -2154,9 +2154,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-compound',
     slug: 'compound-interest-calculator',
-    name: 'AI Compound Interest Calculator India (Daily, Monthly, Yearly, SIP & Mutual Fund)',
+    name: 'Compound Interest Calculator – Daily, Monthly & Yearly Investment Growth',
     description:
-      'Free AI Compound Interest Calculator India. Calculate returns on Mutual Fund SIPs, SBI fixed deposits, and PPF with daily, monthly, and yearly compounding, step-up SIP, Rule of 72, and LTCG tax estimator.',
+      'Free Compound Interest Calculator with daily, monthly, quarterly, and yearly compounding. Calculate investment returns, recurring contributions, inflation-adjusted growth, and Rule of 72 charts.',
     categoryId: 'cat-finance',
     tags: [
       'compound',
@@ -2261,11 +2261,15 @@ export const tools: Tool[] = [
   {
     id: 'tool-grade',
     slug: 'grade-calculator',
-    name: 'AI Final Grade Calculator – What If Grade Calculator & Test Grader',
+    name: 'Exam & Final Grade Calculator – Percentage, Weighted GPA & What-If Grader',
     description:
-      'Free online AI Final Grade Calculator & What If Grade Calculator. Calculate weighted college GPA, high school semester grades, test scores with interactive target matrix, and paste Canvas/syllabus text for instant auto-calculation.',
+      'Free online Exam Grade Calculator & Final Grade Calculator. Calculate exam percentages, weighted college & high school GPA, required final exam score, and paste Canvas/syllabus grades.',
     categoryId: 'cat-education',
     tags: [
+      'exam grade calculator',
+      'exam grade calculator percentage',
+      'grade calculator',
+      'grade calculator final',
       'ai final grade calculator university',
       'ai final grade calculator percentages',
       'ai final grade calculator high school',

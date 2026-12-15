@@ -5,8 +5,6 @@ import { useTranslations, useLocale } from 'next-intl';
 import { FeedbackForm } from '@/components/ui';
 import { siteConfig } from '@/config';
 
-const ALL_LOCALES = ['en', 'zh', 'es', 'pt', 'de', 'fr', 'it', 'ja', 'ru', 'ko'] as const;
-
 export interface ToolSeoContentProps {
   toolSlug?: string;
   toolId?: string;
@@ -98,8 +96,8 @@ export function ToolSeoContent({
   const metaDescription = propDescription || toolDictDesc || customAbout || t('about', { name });
   const aboutText = customAbout || toolDictDesc || t('about', { name });
 
-  // URL resolution for hreflang and canonical tags
-  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || 'https://velnoxlabs.com').replace(/\/$/, '');
+  // URL resolution for JSON-LD canonical URL
+  const baseUrl = siteConfig.url.replace(/\/$/, '');
 
   const getLocaleUrl = (loc: string) => {
     if (!slug) return baseUrl;
@@ -149,22 +147,7 @@ export function ToolSeoContent({
 
   return (
     <>
-      {/* 1. Dynamic Localized Title & Meta Description (Hoisted by React 19 / Next.js to <head>) */}
-      <title>{`${name} | ${siteConfig.name}`}</title>
-      <meta name="description" content={metaDescription} />
-      <link rel="canonical" href={canonicalUrl} />
-
-      {/* 2. Hreflang Tags for all 10 Locales + x-default */}
-      {slug && (
-        <>
-          {ALL_LOCALES.map((loc) => (
-            <link key={loc} rel="alternate" hrefLang={loc} href={getLocaleUrl(loc)} />
-          ))}
-          <link rel="alternate" hrefLang="x-default" href={getLocaleUrl('en')} />
-        </>
-      )}
-
-      {/* 3. Dynamic Localized JSON-LD Structured Data */}
+      {/* Dynamic Localized JSON-LD Structured Data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

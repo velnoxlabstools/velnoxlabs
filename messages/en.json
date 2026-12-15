@@ -491,8 +491,8 @@
       "description": "Free AI-powered Discount Calculator with Indian GST slabs (5%, 12%, 18%, 28%) and global sales tax. Calculate retail MRP discounts, wholesale tax, stacked coupons, BOGO deals, and net savings in Rupees (₹) and global currencies."
     },
     "compound-interest-calculator": {
-      "name": "AI Compound Interest Calculator India (Daily, Monthly, Yearly, SIP & Mutual Fund)",
-      "description": "Free AI Compound Interest Calculator India. Calculate returns on Mutual Fund SIPs, SBI fixed deposits, and PPF with daily, monthly, and yearly compounding, step-up SIP, Rule of 72, and LTCG tax estimator."
+      "name": "Compound Interest Calculator – Daily, Monthly & Yearly Investment Growth",
+      "description": "Free Compound Interest Calculator with daily, monthly, quarterly, and yearly compounding. Calculate investment returns, recurring contributions, inflation-adjusted growth, and Rule of 72 charts."
     },
     "loan-emi-calculator": {
       "name": "AI Loan EMI Calculator & Prepayment Optimizer – Home, Car & Personal Loan (Monthly Schedule & Interest Saver)",
@@ -503,8 +503,8 @@
       "description": "Free AI Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, AI freelance rate advisor, after-tax take-home estimates, and 1.5x overtime."
     },
     "grade-calculator": {
-      "name": "AI Final Grade Calculator – What If Grade Calculator & Test Grader",
-      "description": "Free online AI Final Grade Calculator & What If Grade Calculator. Calculate weighted college GPA, high school semester grades, test scores with interactive target matrix, and paste Canvas/syllabus text for instant auto-calculation."
+      "name": "Exam & Final Grade Calculator – Percentage, Weighted GPA & What-If Grader",
+      "description": "Free online Exam Grade Calculator & Final Grade Calculator. Calculate exam percentages, weighted college & high school GPA, required final exam score, and paste Canvas/syllabus grades."
     },
     "fix-my-speaker": {
       "name": "Speaker Cleaner – Fix My Speaker (Water Eject & 10000 Hz Dust Sound)",

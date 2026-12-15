@@ -1,7 +1,13 @@
+import type { Metadata } from 'next';
 import { Link } from '@/i18n/navigation';
 import { getTranslations } from 'next-intl/server';
 import { GlobalContainer } from '@/components/layout';
 import { tools } from '@/data/tools';
+import { buildLocalePageMetadata } from '@/seo/tool-metadata';
+
+export async function generateMetadata(): Promise<Metadata> {
+  return buildLocalePageMetadata('/', 'HomePage', 'heroTitle', 'heroSubtitle');
+}
 
 export default async function Home() {
   const t = await getTranslations('HomePage');
