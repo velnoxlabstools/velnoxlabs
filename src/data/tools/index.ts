@@ -2699,6 +2699,36 @@ export const tools: Tool[] = [
     createdAt: '2026-12-07T00:00:00.000Z',
     updatedAt: '2026-12-07T00:00:00.000Z',
   },
+  {
+    id: 'tool-reaction-time-test',
+    slug: 'reaction-time-test',
+    name: 'Reaction Time Test & Aim Trainer – F1 Start, Sound, Click & Mobile',
+    description:
+      'Test your human reaction time in milliseconds (ms) free online! Features Classic Visual Click/Spacebar/Mobile test, F1 5-Lights Start test, Audio Sound reaction, and 30-Target Aim Trainer for FPS & Valorant.',
+    categoryId: 'cat-games',
+    tags: [
+      'reaction time test',
+      'average reaction time',
+      'reaction time test f1',
+      'reaction time test sound',
+      'reaction time test click',
+      'reaction time test spacebar',
+      'reaction time test mobile',
+      'aim trainer online',
+      'aim test online',
+      'mobile aim trainer',
+      'sniper aim trainer',
+      'human benchmark reaction time',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 18500,
+    createdAt: '2026-12-16T00:00:00.000Z',
+    updatedAt: '2026-12-16T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
