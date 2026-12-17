@@ -2811,6 +2811,34 @@ export const tools: Tool[] = [
     createdAt: '2026-12-16T00:00:00.000Z',
     updatedAt: '2026-12-16T00:00:00.000Z',
   },
+  {
+    id: 'tool-block-puzzle-unlimited',
+    slug: 'block-puzzle-unlimited',
+    name: 'Block Puzzle 8×8 & 10×10 Unlimited – Free Classic & Kids Online Game',
+    description:
+      'Play Block Puzzle 8×8 & 10×10 Unlimited free online with zero forced ads! Features Classic 10×10, Fast 8×8 Block Blast mode, Daily Seed Challenge, Free Undo, Combo Streaks, and smooth mobile touch + desktop drag play.',
+    categoryId: 'cat-games',
+    tags: [
+      'block puzzle online',
+      'block puzzle classic free',
+      'block puzzle game free',
+      'best block puzzle games free',
+      'block puzzle kids',
+      '8x8 block puzzle',
+      '10x10 block puzzle',
+      'block puzzle no ads',
+      'block blast style puzzle',
+      'block puzzle unblocked',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 24500,
+    createdAt: '2026-12-17T00:00:00.000Z',
+    updatedAt: '2026-12-17T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
