@@ -2917,6 +2917,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-17T00:00:00.000Z',
     updatedAt: '2026-12-17T00:00:00.000Z',
   },
+  {
+    id: 'tool-connections-unlimited-game',
+    slug: 'connections-unlimited-game',
+    name: 'Connections Unlimited Free – 16-Word Grouping & Custom Puzzle Game',
+    description:
+      'Play Connections Unlimited free online with zero daily limits and zero ads! Group 16 words into 4 hidden categories across Daily UTC Puzzle, Unlimited Random, Relaxed No-Limit mode, 1 Free Hint Pair, Emoji Share Grid, and Custom Puzzle links.',
+    categoryId: 'cat-games',
+    tags: [
+      'connections unlimited',
+      'connections game free',
+      'connections puzzle online',
+      'connections random puzzle',
+      'connections easy mode',
+      'connections custom creator',
+      '16 word grouping game',
+      'daily word connections',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 23600,
+    createdAt: '2026-12-17T00:00:00.000Z',
+    updatedAt: '2026-12-17T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
