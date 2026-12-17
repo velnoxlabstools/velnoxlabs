@@ -2891,6 +2891,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-17T00:00:00.000Z',
     updatedAt: '2026-12-17T00:00:00.000Z',
   },
+  {
+    id: 'tool-minesweeper-online',
+    slug: 'minesweeper-online',
+    name: 'Infinite Minesweeper Online – Free 9×9, 16×16, Expert & 1000×1000 Game',
+    description:
+      'Play Infinite Minesweeper Online free with zero forced ads and no downloads! Features Classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a massive 1000×1000 pan-and-sweep world with Safe First-Click, 1-Tap Mobile Flag, and Chording.',
+    categoryId: 'cat-games',
+    tags: [
+      'infinite minesweeper online',
+      'minesweeper unlimited free',
+      'minesweeper 1000x1000',
+      'minesweeper unlimited download',
+      'minesweeper online free',
+      'google minesweeper alternative',
+      'minesweeper mobile flag',
+      'minesweeper no ads',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 22900,
+    createdAt: '2026-12-17T00:00:00.000Z',
+    updatedAt: '2026-12-17T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
