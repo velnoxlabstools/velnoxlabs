@@ -2865,6 +2865,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-17T00:00:00.000Z',
     updatedAt: '2026-12-17T00:00:00.000Z',
   },
+  {
+    id: 'tool-draw-perfect-circle-game',
+    slug: 'draw-perfect-circle-game',
+    name: 'Draw a Perfect Circle & Square Online – Free Accuracy Challenge',
+    description:
+      'Test your hand steadiness in the Draw a Perfect Circle, Square & Triangle online game! Get live percentage accuracy, heat-mapped error trails, world record rank badges, practice ghost guides, and shareable high scores free with zero ads.',
+    categoryId: 'cat-games',
+    tags: [
+      'draw a perfect circle',
+      'draw a perfect circle online',
+      'draw a perfect circle game online free',
+      'draw a perfect circle 100 percent',
+      'draw a perfect circle world record',
+      'draw a perfect square game',
+      'draw a perfect triangle game',
+      '100 percent circle challenge',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 21400,
+    createdAt: '2026-12-17T00:00:00.000Z',
+    updatedAt: '2026-12-17T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
