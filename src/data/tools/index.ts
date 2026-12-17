@@ -2839,6 +2839,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-17T00:00:00.000Z',
     updatedAt: '2026-12-17T00:00:00.000Z',
   },
+  {
+    id: 'tool-watermelon-merge-game',
+    slug: 'watermelon-merge-game',
+    name: 'Watermelon Merge Game Online (Suika Drop) – Free No-Ads Fruit Puzzle',
+    description:
+      'Play Watermelon Merge Game (Suika Drop) free online in your browser with zero downloads and zero forced video ads! Features 60fps fruit drop physics, Classic, Combo Blitz & Relax modes, Free Jar Shake, and Double Watermelon pop.',
+    categoryId: 'cat-games',
+    tags: [
+      'watermelon game',
+      'watermelon game online',
+      'watermelon merge game online',
+      'watermelon drop game',
+      'watermelon merge suika',
+      'watermelon game download',
+      'suika game online free',
+      'fruit merge puzzle no ads',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 26800,
+    createdAt: '2026-12-17T00:00:00.000Z',
+    updatedAt: '2026-12-17T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
