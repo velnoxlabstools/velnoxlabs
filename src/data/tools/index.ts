@@ -2997,6 +2997,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-18T00:00:00.000Z',
     updatedAt: '2026-12-18T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-editor-sign-fill',
+    slug: 'pdf-editor-sign-fill',
+    name: 'Fill & Sign PDF Editor Free – Sign PDF, Type Text & Checkboxes Online',
+    description:
+      'Fill out PDF forms, type text, add checkmarks and dates, and place your electronic signature right inside your browser with zero uploads, zero watermarks, and zero login.',
+    categoryId: 'cat-media',
+    tags: [
+      'fill and sign pdf editor online free',
+      'fill and sign pdf',
+      'pdf signature free',
+      'sign pdf online',
+      'adobe fill and sign alternative',
+      'free pdf editor no sign up',
+      'pdf signature online free',
+      'fill out pdf forms free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 31400,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
