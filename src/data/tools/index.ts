@@ -2969,6 +2969,34 @@ export const tools: Tool[] = [
     createdAt: '2026-12-18T00:00:00.000Z',
     updatedAt: '2026-12-18T00:00:00.000Z',
   },
+  {
+    id: 'tool-word-to-pdf-converter',
+    slug: 'word-to-pdf-converter',
+    name: 'Word to PDF Converter Free – Convert .docx to PDF Online & Offline',
+    description:
+      'Convert Word (.docx), RTF, and text documents into crisp PDF files right inside your browser with zero file uploads. Keeps tables, headings, lists, and images intact on desktop or phone.',
+    categoryId: 'cat-media',
+    tags: [
+      'word to pdf',
+      'word to pdf free',
+      'word to pdf free download',
+      'word to pdf converter offline',
+      'word to pdf converter online',
+      'how to convert word to pdf in phone',
+      'best word to pdf converter',
+      'i love word to pdf',
+      'adobe word to pdf alternative',
+      'docx to pdf no upload',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 29100,
+    createdAt: '2026-12-18T00:00:00.000Z',
+    updatedAt: '2026-12-18T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
