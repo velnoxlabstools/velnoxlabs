@@ -2943,6 +2943,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-17T00:00:00.000Z',
     updatedAt: '2026-12-17T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-to-word-converter',
+    slug: 'pdf-to-word-converter',
+    name: 'PDF to Word Converter Free – Editable .docx & Scanned OCR Online',
+    description:
+      'Turn any PDF into an editable Word (.docx) document right inside your browser without uploading files to a server. Keeps headings and paragraphs intact, runs OCR on scanned pages, and lets you edit text before downloading.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf to word',
+      'pdf to word editable',
+      'pdf to word editable free',
+      'pdf to word ocr',
+      'pdf to word converter free offline',
+      'pdf to word free download',
+      'pdf to docx no upload',
+      'adobe pdf to word alternative',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 28400,
+    createdAt: '2026-12-18T00:00:00.000Z',
+    updatedAt: '2026-12-18T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
