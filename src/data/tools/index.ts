@@ -3103,6 +3103,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-watermark-page-numbers',
+    slug: 'pdf-watermark-page-numbers',
+    name: 'Add Watermark, Page Numbers & Legal Bates Stamping to PDF Free',
+    description:
+      'Add diagonal text or logo watermarks, customizable Page X of Y numbering, and sequential legal Bates stamps (CASE-000001) to any PDF locally in your browser with zero upload.',
+    categoryId: 'cat-media',
+    tags: [
+      'watermark pdf',
+      'how to add watermark in pdf for free',
+      'add watermark to pdf free',
+      'add page numbers to pdf online',
+      'pdf page numbering free',
+      'bates numbering online free',
+      'free bates numbering pdf',
+      'legal bates stamp pdf',
+      'confidential pdf watermark',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 24200,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
