@@ -3207,6 +3207,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-excel-to-pdf-converter',
+    slug: 'excel-to-pdf-converter',
+    name: 'Excel to PDF Converter Free – Fit to One Page (.xlsx / .csv to PDF)',
+    description:
+      'Convert Excel (.xlsx) and CSV spreadsheets to crisp PDFs right in your browser. Fit all columns on one page, choose Landscape or Portrait, US Letter or A4, with zero uploads.',
+    categoryId: 'cat-media',
+    tags: [
+      'excel to pdf converter',
+      'excel to pdf converter free',
+      'excel to pdf converter online in one page',
+      'excel to pdf converter in one page',
+      'excel to pdf converter online free without changing format',
+      'bulk excel to pdf converter',
+      'csv to pdf converter',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 24900,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
