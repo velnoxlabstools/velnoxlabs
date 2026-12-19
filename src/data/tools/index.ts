@@ -3023,6 +3023,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-redact-pdf-online',
+    slug: 'redact-pdf-online',
+    name: 'Redact PDF Online Free – Permanently Black Out Sensitive Text & Info',
+    description:
+      'Permanently black out SSNs, bank accounts, addresses, and confidential text from any PDF inside your browser without uploading files. Burns redactions into flattened pixels so hidden text cannot be copied.',
+    categoryId: 'cat-media',
+    tags: [
+      'redact pdf',
+      'redact pdf online free',
+      'black out text in pdf without redact',
+      'how to redact a pdf without adobe pro',
+      'pdf redact blackout sensitive info free',
+      'hide ssn on pdf',
+      'i love pdf redact',
+      'permanent pdf redaction no upload',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 27900,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
