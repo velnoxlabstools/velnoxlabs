@@ -3181,6 +3181,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-to-excel-converter',
+    slug: 'pdf-to-excel-converter',
+    name: 'PDF to Excel Converter Free (.xlsx / .csv) – Bank Statements & Tables',
+    description:
+      'Convert PDF tables and bank statements to editable Excel (.xlsx) or CSV right in your browser without uploading files, sign-up, or email.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf to excel converter',
+      'pdf to excel converter free',
+      'bank statement pdf to excel converter',
+      'pdf to excel converter free no sign up',
+      'pdf to excel converter online free without email',
+      'pdf to excel converter online free without changing format',
+      'pdf to excel converter free offline',
+      'pdf to csv converter',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 26500,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
