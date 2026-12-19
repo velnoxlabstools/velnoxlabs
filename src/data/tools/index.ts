@@ -3130,6 +3130,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-flatten-pdf-online',
+    slug: 'flatten-pdf-online',
+    name: 'Flatten PDF, Grayscale Ink-Saver & Remove Blank Pages Free',
+    description:
+      'Flatten fillable PDF forms and layers for court portals, convert color PDFs to grayscale or toner-saving B&W, and auto-detect & delete blank pages locally in your browser.',
+    categoryId: 'cat-media',
+    tags: [
+      'flatten pdf online',
+      'flatten pdf free',
+      'pdf color to black and white',
+      'grayscale pdf converter',
+      'ink saver pdf print',
+      'remove blank pages from pdf',
+      'flatten fillable pdf forms',
+      'flatten pdf grayscale ink saver',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 23500,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
