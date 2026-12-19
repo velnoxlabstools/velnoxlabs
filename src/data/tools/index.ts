@@ -3156,6 +3156,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-compare-pdf-online',
+    slug: 'compare-pdf-online',
+    name: 'Compare Two PDFs Side-by-Side & Highlight Differences Free',
+    description:
+      'Compare two PDF versions side-by-side right in your browser without uploading files. Highlight added or deleted words, inspect visual pixel differences, and filter changed pages.',
+    categoryId: 'cat-media',
+    tags: [
+      'compare two pdfs side by side online',
+      'compare two pdf documents and highlight differences',
+      'compare two pdfs free',
+      'pdf diff checker without upload',
+      'i love pdf compare',
+      'compare contracts pdf',
+      'find differences between two pdfs',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 22900,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
