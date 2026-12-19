@@ -3076,6 +3076,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-crop-resize-pdf-online',
+    slug: 'crop-resize-pdf-online',
+    name: 'Crop PDF, Resize to US Letter & 4×6 Shipping Label Resizer Free',
+    description:
+      'Crop PDF white margins automatically, convert A4 PDF to US Letter (8.5×11), and resize 8.5×11 shipping labels into 4×6 thermal label PDFs right in your browser on PC or iPhone.',
+    categoryId: 'cat-media',
+    tags: [
+      'crop pdf online free',
+      'auto-crop pdf',
+      'i love pdf crop',
+      'crop pdf and resize to us letter',
+      'convert a4 pdf to us letter',
+      'resize shipping label pdf',
+      'resize shipping label iphone',
+      'pdf label resizer free',
+      '4x6 shipping label cropper pdf',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 25400,
+    createdAt: '2026-12-19T00:00:00.000Z',
+    updatedAt: '2026-12-19T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
