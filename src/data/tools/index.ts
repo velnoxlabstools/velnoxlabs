@@ -3304,6 +3304,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-20T00:00:00.000Z',
     updatedAt: '2026-12-20T00:00:00.000Z',
   },
+  {
+    id: 'tool-ocr-pdf-to-searchable-pdf',
+    slug: 'ocr-pdf-to-searchable-pdf',
+    name: 'OCR PDF to Searchable PDF Free – Scanned PDF Converter',
+    description:
+      'Convert scanned PDFs into searchable, selectable PDFs right in your browser with zero uploads and no sign-up. Supports multiple OCR languages and instant download.',
+    categoryId: 'cat-media',
+    tags: [
+      'ocr pdf to searchable pdf',
+      'ocr pdf to searchable pdf online free',
+      'convert scanned pdf to searchable pdf',
+      'how to make a pdf ocr searchable',
+      'ocr pdf to readable pdf',
+      'pdf to searchable pdf free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 26800,
+    createdAt: '2026-12-20T00:00:00.000Z',
+    updatedAt: '2026-12-20T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

@@ -733,6 +733,10 @@
     "pdf-to-text-extractor": {
       "name": "PDF 텍스트 추출 무료 – 일괄 처리·OCR·편집기",
       "description": "브라우저에서 하나 이상의 PDF에서 텍스트를 바로 추출하세요. 스캔 PDF용 OCR, 내장 편집기, TXT / Markdown 다운로드를 지원합니다."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF 검색 가능한 PDF 변환 무료",
+      "description": "스캔된 PDF를 업로드와 가입 없이 브라우저에서 바로 검색·선택 가능한 PDF로 변환하세요."
     }
   },
   "DocsPage": {
@@ -6448,6 +6452,49 @@
       "faq3A": "네, 자동 OCR 옵션을 켜면 됩니다.",
       "faq4Q": "파일이 업로드되나요?",
       "faq4A": "아니요, 모든 작업은 기기에서 로컬로 진행됩니다."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF 검색 가능한 PDF 변환 무료",
+      "subtitle": "스캔한 이미지 PDF를 브라우저에서 바로 검색 및 복사가 가능한 PDF로 변환하세요. 업로드 없음, 가입 불필요.",
+      "privacyBadge": "100% 로컬 처리 — 파일이 기기 밖으로 나가지 않습니다",
+      "searchableBadge": "투명 텍스트 레이어 • 다국어 OCR",
+      "langLabel": "문서 OCR 언어",
+      "dropTitle": "스캔한 PDF를 여기에 놓거나 클릭하세요",
+      "dropSubtitle": "각 페이지를 브라우저에서 로컬 OCR로 분석합니다.",
+      "chooseFileBtn": "스캔 PDF 선택",
+      "processingStatus": "OCR 처리 중...",
+      "processingProgress": "OCR 처리 중 ({cur} / {tot} 페이지)...",
+      "errInvalidFile": "올바른 PDF 파일을 선택해 주세요.",
+      "errConvertFailed": "이 PDF를 변환하지 못했습니다.",
+      "doneSummary": "검색 가능한 PDF 준비 완료: {pages}페이지 ({size})",
+      "downloadPdfBtn": "검색 가능한 PDF 다운로드",
+      "copyTextBtn": "인식된 텍스트 복사",
+      "copiedBtn": "복사됨!",
+      "previewTitle": "OCR 인식 텍스트 미리보기",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkPdfToText": "PDF 텍스트 추출",
+      "linkPdfToWord": "PDF → Word",
+      "linkCompress": "PDF 압축",
+      "linkScanCleaner": "PDF 스캔 정리",
+      "aboutText": "VelnoxLabs는 브라우저에서 직접 OCR을 실행해 원본 스캔 이미지를 유지한 채 투명한 검색 가능 텍스트 레이어를 추가합니다.",
+      "feature1": "스캔 PDF를 로컬에서 검색 가능한 PDF로 변환.",
+      "feature2": "6개 OCR 언어 지원.",
+      "feature3": "업로드 없음, 가입 불필요, 워터마크 없음.",
+      "feature4": "인식된 텍스트 미리보기 및 원클릭 복사.",
+      "step1Title": "1. 언어 선택",
+      "step1Body": "문서의 주요 언어를 선택하세요.",
+      "step2Title": "2. PDF 드롭",
+      "step2Body": "스캔된 PDF를 위 영역에 놓으세요.",
+      "step3Title": "3. 다운로드",
+      "step3Body": "검색 가능한 PDF를 즉시 저장합니다.",
+      "faq1Q": "무료로 스캔 PDF를 검색 가능하게 만들 수 있나요?",
+      "faq1A": "네, 언어 선택 후 파일을 드롭하기만 하면 됩니다.",
+      "faq2Q": "원본 모양이 유지되나요?",
+      "faq2A": "네, 투명 텍스트 레이어만 추가됩니다.",
+      "faq3Q": "파일이 서버로 전송되나요?",
+      "faq3A": "아니요, 기기 내에서만 처리됩니다.",
+      "faq4Q": "페이지당 몇 초씩 걸리는 이유는?",
+      "faq4A": "개인정보 보호를 위해 기기 CPU에서 직접 OCR을 수행하기 때문입니다."
     }
   }
 }

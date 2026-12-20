@@ -740,6 +740,10 @@
     "pdf-to-text-extractor": {
       "name": "PDF Text extrahieren kostenlos – Stapel, OCR & Editor",
       "description": "Extrahiere Text aus einzelnen oder mehreren PDFs direkt im Browser – mit optionaler OCR für Scans. Bearbeite den Text direkt und speichere ihn als TXT oder Markdown."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF in durchsuchbares PDF kostenlos umwandeln",
+      "description": "Verwandle gescannte PDFs direkt im Browser in durchsuchbare, markierbare PDFs – ohne Upload und ohne Anmeldung."
     }
   },
   "DocsPage": {
@@ -6464,6 +6468,49 @@
       "faq3A": "Ja, aktiviere dazu einfach Auto-OCR.",
       "faq4Q": "Werden meine Dateien hochgeladen?",
       "faq4A": "Nein, alles bleibt lokal auf deinem Gerät."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF in durchsuchbares PDF kostenlos",
+      "subtitle": "Mach gescannte Bild-PDFs direkt im Browser durchsuchbar und markierbar. Kein Adobe Acrobat, kein Upload, keine Anmeldung.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "searchableBadge": "Unsichtbare Textebene • Mehrsprachige OCR",
+      "langLabel": "OCR-Dokumentensprache",
+      "dropTitle": "Gescanntes PDF hier ablegen oder auswählen",
+      "dropSubtitle": "Jede Seite wird lokal im Browser per OCR erkannt.",
+      "chooseFileBtn": "Gescanntes PDF wählen",
+      "processingStatus": "OCR wird ausgeführt...",
+      "processingProgress": "OCR verarbeitet Seite {cur} von {tot}...",
+      "errInvalidFile": "Bitte wähle eine gültige PDF-Datei.",
+      "errConvertFailed": "Konvertierung fehlgeschlagen. Bitte versuche eine andere Datei.",
+      "doneSummary": "Durchsuchbares PDF bereit: {pages} Seiten ({size})",
+      "downloadPdfBtn": "Durchsuchbares PDF laden",
+      "copyTextBtn": "Erkannten Text kopieren",
+      "copiedBtn": "Kopiert!",
+      "previewTitle": "Vorschau des erkannten OCR-Textes",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkPdfToText": "PDF Text extrahieren",
+      "linkPdfToWord": "PDF in Word",
+      "linkCompress": "PDF komprimieren",
+      "linkScanCleaner": "PDF Scan Cleaner",
+      "aboutText": "VelnoxLabs führt OCR direkt im Browser aus und bettet eine unsichtbare, durchsuchbare Textebene unter deinen originalen Scans ein – ganz ohne Server-Upload.",
+      "feature1": "Macht gescannte PDFs lokal durchsuchbar und markierbar.",
+      "feature2": "Unterstützt 6 OCR-Sprachen (DE, EN, ES, FR, IT, PT).",
+      "feature3": "Ohne Upload, ohne Registrierung und ohne Wasserzeichen.",
+      "feature4": "Textvorschau mit Ein-Klick-Kopie.",
+      "step1Title": "1. Sprache wählen",
+      "step1Body": "Wähle die Hauptsprache des gescannten Dokuments.",
+      "step2Title": "2. PDF ablegen",
+      "step2Body": "Ziehe dein gescanntes PDF in das Feld oben.",
+      "step3Title": "3. Durchsuchbares PDF speichern",
+      "step3Body": "Lade das fertige PDF sofort herunter.",
+      "faq1Q": "Wie mache ich ein gescanntes PDF kostenlos durchsuchbar?",
+      "faq1A": "Sprache wählen, PDF ablegen, kurz warten und das durchsuchbare PDF herunterladen.",
+      "faq2Q": "Bleibt das Aussehen der Seiten erhalten?",
+      "faq2A": "Ja, das Originalbild bleibt erhalten, der Text liegt unsichtbar darunter.",
+      "faq3Q": "Wird mein PDF hochgeladen?",
+      "faq3A": "Nein, alles läuft lokal auf deinem Gerät.",
+      "faq4Q": "Warum dauert OCR pro Seite ein paar Sekunden?",
+      "faq4A": "Weil die Texterkennung aus Datenschutzgründen lokal auf deiner CPU läuft."
     }
   }
 }

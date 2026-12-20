@@ -740,6 +740,10 @@
     "pdf-to-text-extractor": {
       "name": "Extraer texto de PDF gratis – Por lotes, OCR y editor",
       "description": "Extrae texto editable de uno o varios PDF directamente en tu navegador, con OCR opcional para escaneos. Edita, copia y descarga en TXT o Markdown sin subidas."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF a PDF con texto buscable gratis",
+      "description": "Convierte PDFs escaneados en PDFs buscables y seleccionables directamente en tu navegador, sin subir archivos ni registrarte."
     }
   },
   "DocsPage": {
@@ -6464,6 +6468,49 @@
       "faq3A": "Sí, activando la opción de OCR automático.",
       "faq4Q": "¿Se suben mis archivos a internet?",
       "faq4A": "No, todo ocurre localmente en tu dispositivo."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF a PDF buscable gratis",
+      "subtitle": "Convierte PDFs escaneados en documentos buscables y seleccionables desde tu navegador. Sin Adobe Acrobat, sin subidas y sin registro.",
+      "privacyBadge": "100% local — Tus archivos no salen de tu dispositivo",
+      "searchableBadge": "Capa de texto invisible • OCR multilingüe",
+      "langLabel": "Idioma OCR del documento",
+      "dropTitle": "Arrastra tu PDF escaneado aquí o haz clic",
+      "dropSubtitle": "Cada página se procesa localmente en tu navegador.",
+      "chooseFileBtn": "Elegir PDF escaneado",
+      "processingStatus": "Ejecutando OCR...",
+      "processingProgress": "Procesando OCR en página {cur} de {tot}...",
+      "errInvalidFile": "Selecciona un archivo PDF válido.",
+      "errConvertFailed": "No se pudo convertir este PDF.",
+      "doneSummary": "PDF buscable listo: {pages} páginas ({size})",
+      "downloadPdfBtn": "Descargar PDF buscable",
+      "copyTextBtn": "Copiar texto reconocido",
+      "copiedBtn": "¡Copiado!",
+      "previewTitle": "Vista previa del texto OCR",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkPdfToText": "Extraer texto de PDF",
+      "linkPdfToWord": "PDF a Word",
+      "linkCompress": "Comprimir PDF",
+      "linkScanCleaner": "Limpiar PDF escaneado",
+      "aboutText": "VelnoxLabs ejecuta OCR en tu navegador e incrusta una capa de texto invisible debajo del escaneo original para que puedas buscar y copiar texto sin subir tus archivos.",
+      "feature1": "Convierte PDFs escaneados en buscables localmente.",
+      "feature2": "Compatible con 6 idiomas OCR.",
+      "feature3": "Sin subidas, sin cuenta y sin marcas de agua.",
+      "feature4": "Vista previa del texto con copia en un clic.",
+      "step1Title": "1. Elige el idioma",
+      "step1Body": "Selecciona el idioma principal del documento escaneado.",
+      "step2Title": "2. Sube tu PDF",
+      "step2Body": "Arrastra el PDF escaneado al recuadro.",
+      "step3Title": "3. Descarga el PDF buscable",
+      "step3Body": "Guarda el nuevo PDF al instante.",
+      "faq1Q": "¿Cómo hacer un PDF escaneado buscable gratis?",
+      "faq1A": "Elige el idioma, arrastra el PDF y descarga el resultado buscable.",
+      "faq2Q": "¿Se mantiene el diseño original?",
+      "faq2A": "Sí, la imagen original permanece intacta con texto invisible.",
+      "faq3Q": "¿Se envía mi archivo a algún servidor?",
+      "faq3A": "No, todo ocurre en tu navegador.",
+      "faq4Q": "¿Por qué tarda unos segundos por página?",
+      "faq4A": "Porque el OCR se ejecuta en tu propio equipo para proteger tu privacidad."
     }
   }
 }

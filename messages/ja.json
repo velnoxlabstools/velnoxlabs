@@ -733,6 +733,10 @@
     "pdf-to-text-extractor": {
       "name": "PDF テキスト抽出 無料 – 一括処理・OCR・エディタ付き",
       "description": "単一または複数のPDFからブラウザ内でテキストを抽出。スキャンPDF用のOCR、編集エディタ、TXT / Markdown ダウンロードに無料対応。"
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF 検索可能PDF変換 無料 – スキャンPDF対応",
+      "description": "スキャンPDFをブラウザ内で検索・選択可能なPDFに変換。アップロード不要・登録不要で多言語OCRに対応。"
     }
   },
   "DocsPage": {
@@ -6448,6 +6452,49 @@
       "faq3A": "はい、自動OCRをオンにすれば読み取れます。",
       "faq4Q": "ファイルはサーバーに送信されますか？",
       "faq4A": "いいえ、端末内だけで処理されます。"
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF 検索可能PDF変換 無料",
+      "subtitle": "スキャンした画像PDFをブラウザ内だけで検索・コピー可能なPDFに変換。Adobe Acrobat不要・アップロードなし。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "searchableBadge": "透明テキスト層 • 多言語OCR",
+      "langLabel": "OCR 認識言語",
+      "dropTitle": "スキャンPDFをドロップ、またはクリックして選択",
+      "dropSubtitle": "各ページをブラウザ内でローカル解析してテキスト層を追加します。",
+      "chooseFileBtn": "スキャンPDFを選択",
+      "processingStatus": "OCR 処理中...",
+      "processingProgress": "OCR 処理中 ({cur} / {tot} ページ)...",
+      "errInvalidFile": "有効なPDFファイルを選択してください。",
+      "errConvertFailed": "このPDFの変換に失敗しました。",
+      "doneSummary": "検索可能PDFの準備完了: {pages} ページ ({size})",
+      "downloadPdfBtn": "検索可能PDFをダウンロード",
+      "copyTextBtn": "認識テキストをコピー",
+      "copiedBtn": "コピーしました！",
+      "previewTitle": "OCR 認識テキストプレビュー",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkPdfToText": "PDF テキスト抽出",
+      "linkPdfToWord": "PDF → Word",
+      "linkCompress": "PDF圧縮",
+      "linkScanCleaner": "PDFスキャン補正",
+      "aboutText": "VelnoxLabs はブラウザ上で OCR を実行し、元のスキャン画像を保ったまま透明な検索可能テキスト層を埋め込みます。",
+      "feature1": "スキャンPDFをローカルで検索可能PDFに変換。",
+      "feature2": "6言語のOCRに対応。",
+      "feature3": "アップロードなし・登録不要・透かしなし。",
+      "feature4": "認識テキストのプレビューとワンクリックコピー。",
+      "step1Title": "1. 言語を選択",
+      "step1Body": "スキャン文書に主に書かれている言語を選びます。",
+      "step2Title": "2. PDFをドロップ",
+      "step2Body": "ファイルを上の枠にドロップします。",
+      "step3Title": "3. ダウンロード",
+      "step3Body": "検索可能なPDFをすぐ保存できます。",
+      "faq1Q": "スキャンPDFを無料で検索可能にできますか？",
+      "faq1A": "はい、言語を選んでファイルをドロップするだけです。",
+      "faq2Q": "元の見た目は変わりますか？",
+      "faq2A": "いいえ、透明なテキスト層を追加するだけなので見た目はそのままです。",
+      "faq3Q": "ファイルは送信されますか？",
+      "faq3A": "いいえ、すべて端末内だけで処理されます。",
+      "faq4Q": "1ページごとに少し時間がかかる理由は？",
+      "faq4A": "プライバシー保護のため、お使いの端末のCPU上でOCRを実行しているためです。"
     }
   }
 }

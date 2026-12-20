@@ -740,6 +740,10 @@
     "pdf-to-text-extractor": {
       "name": "Extrator de Texto PDF Grátis – Em Lote, OCR e Editor",
       "description": "Extraia texto editável de um ou vários PDFs direto no navegador com OCR opcional. Edite, copie e baixe em TXT ou Markdown sem upload."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF para PDF Pesquisável Grátis",
+      "description": "Converta PDFs digitalizados em PDFs pesquisáveis e selecionáveis direto no navegador, sem upload e sem cadastro."
     }
   },
   "DocsPage": {
@@ -6466,6 +6470,49 @@
       "faq3A": "Sim, basta ativar o OCR automático.",
       "faq4Q": "Meus arquivos são enviados online?",
       "faq4A": "Não, tudo fica no seu dispositivo."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF para PDF Pesquisável Grátis",
+      "subtitle": "Transforme PDFs digitalizados em documentos pesquisáveis no seu navegador. Sem Adobe Acrobat, sem upload e sem cadastro.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "searchableBadge": "Camada de texto invisível • OCR multilíngue",
+      "langLabel": "Idioma OCR do documento",
+      "dropTitle": "Arraste seu PDF digitalizado aqui ou clique",
+      "dropSubtitle": "Cada página é analisada localmente no navegador.",
+      "chooseFileBtn": "Escolher PDF digitalizado",
+      "processingStatus": "Executando OCR...",
+      "processingProgress": "Processando OCR na página {cur} de {tot}...",
+      "errInvalidFile": "Selecione um arquivo PDF válido.",
+      "errConvertFailed": "Não foi possível converter este PDF.",
+      "doneSummary": "PDF pesquisável pronto: {pages} páginas ({size})",
+      "downloadPdfBtn": "Baixar PDF pesquisável",
+      "copyTextBtn": "Copiar texto reconhecido",
+      "copiedBtn": "Copiado!",
+      "previewTitle": "Prévia do texto OCR",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkPdfToText": "Extrator de texto PDF",
+      "linkPdfToWord": "PDF para Word",
+      "linkCompress": "Comprimir PDF",
+      "linkScanCleaner": "Limpeza de scan PDF",
+      "aboutText": "A VelnoxLabs executa OCR no navegador e adiciona uma camada de texto invisível sob a imagem original da digitalização.",
+      "feature1": "Converte PDFs digitalizados em pesquisáveis localmente.",
+      "feature2": "Suporta 6 idiomas OCR.",
+      "feature3": "Sem upload, sem cadastro e sem marca d’água.",
+      "feature4": "Prévia do texto com cópia em um clique.",
+      "step1Title": "1. Escolha o idioma",
+      "step1Body": "Selecione o idioma principal do documento.",
+      "step2Title": "2. Arraste o PDF",
+      "step2Body": "Solte seu PDF digitalizado na área acima.",
+      "step3Title": "3. Baixe o PDF pesquisável",
+      "step3Body": "Salve o novo arquivo imediatamente.",
+      "faq1Q": "Como tornar um PDF digitalizado pesquisável grátis?",
+      "faq1A": "Escolha o idioma, solte o arquivo e baixe o resultado.",
+      "faq2Q": "O visual original é mantido?",
+      "faq2A": "Sim, apenas uma camada invisível de texto é adicionada.",
+      "faq3Q": "Meus arquivos são enviados online?",
+      "faq3A": "Não, tudo ocorre localmente.",
+      "faq4Q": "Por que leva alguns segundos por página?",
+      "faq4A": "Porque o OCR roda localmente no seu dispositivo para privacidade."
     }
   }
 }

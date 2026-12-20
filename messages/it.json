@@ -740,6 +740,10 @@
     "pdf-to-text-extractor": {
       "name": "Estrattore testo da PDF gratis – Multipli, OCR ed editor",
       "description": "Estrai testo modificabile da uno o più PDF direttamente nel browser con OCR opzionale. Modifica, copia e scarica in TXT o Markdown."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF in PDF ricercabile gratis",
+      "description": "Converti PDF scansionati in PDF ricercabili e selezionabili nel browser, senza upload e senza registrazione."
     }
   },
   "DocsPage": {
@@ -6464,6 +6468,49 @@
       "faq3A": "Sì, attivando OCR automatico.",
       "faq4Q": "I miei file vengono caricati online?",
       "faq4A": "No, restano sul tuo dispositivo."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF in PDF ricercabile gratis",
+      "subtitle": "Trasforma PDF scansionati in documenti ricercabili direttamente dal browser. Zero upload, nessuna registrazione.",
+      "privacyBadge": "100% locale — I file restano sul tuo dispositivo",
+      "searchableBadge": "Livello di testo invisibile • OCR multilingue",
+      "langLabel": "Lingua OCR del documento",
+      "dropTitle": "Trascina qui il PDF scansionato o clicca",
+      "dropSubtitle": "Ogni pagina viene analizzata localmente nel browser.",
+      "chooseFileBtn": "Scegli PDF scansionato",
+      "processingStatus": "OCR in corso...",
+      "processingProgress": "OCR pagina {cur} di {tot}...",
+      "errInvalidFile": "Seleziona un file PDF valido.",
+      "errConvertFailed": "Impossibile convertire questo PDF.",
+      "doneSummary": "PDF ricercabile pronto: {pages} pagine ({size})",
+      "downloadPdfBtn": "Scarica PDF ricercabile",
+      "copyTextBtn": "Copia testo riconosciuto",
+      "copiedBtn": "Copiato!",
+      "previewTitle": "Anteprima del testo OCR",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkPdfToText": "Estrattore testo PDF",
+      "linkPdfToWord": "PDF in Word",
+      "linkCompress": "Comprimi PDF",
+      "linkScanCleaner": "Pulizia PDF scansionati",
+      "aboutText": "VelnoxLabs esegue l’OCR direttamente nel browser e aggiunge un livello di testo invisibile sotto l’immagine originale della scansione.",
+      "feature1": "Converte PDF scansionati in ricercabili in locale.",
+      "feature2": "Supporta 6 lingue OCR.",
+      "feature3": "Zero upload, nessuna registrazione e nessuna filigrana.",
+      "feature4": "Anteprima testo con copia rapida.",
+      "step1Title": "1. Scegli la lingua",
+      "step1Body": "Seleziona la lingua principale del documento.",
+      "step2Title": "2. Trascina il PDF",
+      "step2Body": "Inserisci il PDF scansionato nel riquadro.",
+      "step3Title": "3. Scarica il PDF ricercabile",
+      "step3Body": "Salva il file finale con un clic.",
+      "faq1Q": "Come rendere ricercabile un PDF scansionato gratis?",
+      "faq1A": "Scegli la lingua, carica il file e scarica il PDF ricercabile.",
+      "faq2Q": "L’aspetto originale viene mantenuto?",
+      "faq2A": "Sì, l’immagine resta identica con un livello di testo invisibile.",
+      "faq3Q": "I miei file vengono caricati online?",
+      "faq3A": "No, tutto avviene nel browser.",
+      "faq4Q": "Perché ci vogliono alcuni secondi per pagina?",
+      "faq4A": "Perché l’OCR gira localmente sulla tua CPU per privacy."
     }
   }
 }

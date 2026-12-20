@@ -740,6 +740,10 @@
     "pdf-to-text-extractor": {
       "name": "Extracteur de texte PDF gratuit – Lot, OCR et éditeur",
       "description": "Extrayez le texte d’un ou plusieurs PDF directement dans votre navigateur avec OCR optionnel. Modifiez, copiez et téléchargez en TXT ou Markdown."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF vers PDF interrogeable gratuit",
+      "description": "Convertissez des PDF scannés en PDF recherchables et sélectionnables directement dans votre navigateur, sans envoi ni inscription."
     }
   },
   "DocsPage": {
@@ -6466,6 +6470,49 @@
       "faq3A": "Oui, en activant l’option OCR automatique.",
       "faq4Q": "Mes fichiers sont-ils envoyés en ligne ?",
       "faq4A": "Non, tout reste local sur votre appareil."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF vers PDF interrogeable gratuit",
+      "subtitle": "Transformez vos PDF scannés en documents recherchables directement dans le navigateur. Sans Adobe Acrobat, sans envoi et sans compte.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "searchableBadge": "Couche texte invisible • OCR multilingue",
+      "langLabel": "Langue OCR du document",
+      "dropTitle": "Déposez votre PDF scanné ici ou cliquez",
+      "dropSubtitle": "Chaque page est analysée localement dans votre navigateur.",
+      "chooseFileBtn": "Choisir un PDF scanné",
+      "processingStatus": "OCR en cours...",
+      "processingProgress": "OCR sur la page {cur} sur {tot}...",
+      "errInvalidFile": "Veuillez sélectionner un fichier PDF valide.",
+      "errConvertFailed": "Impossible de convertir ce PDF.",
+      "doneSummary": "PDF recherchable prêt : {pages} pages ({size})",
+      "downloadPdfBtn": "Télécharger le PDF recherchable",
+      "copyTextBtn": "Copier le texte reconnu",
+      "copiedBtn": "Copié !",
+      "previewTitle": "Aperçu du texte OCR",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkPdfToText": "Extracteur texte PDF",
+      "linkPdfToWord": "PDF en Word",
+      "linkCompress": "Compresser PDF",
+      "linkScanCleaner": "Nettoyeur de scan PDF",
+      "aboutText": "VelnoxLabs exécute l’OCR dans votre navigateur et intègre une couche texte invisible sous l’image originale pour rendre vos scans recherchables sans aucun envoi.",
+      "feature1": "Rend les PDF scannés recherchables en local.",
+      "feature2": "Prend en charge 6 langues OCR.",
+      "feature3": "Sans envoi, sans inscription et sans filigrane.",
+      "feature4": "Aperçu du texte avec copie en un clic.",
+      "step1Title": "1. Choisissez la langue",
+      "step1Body": "Sélectionnez la langue principale du PDF scanné.",
+      "step2Title": "2. Déposez le PDF",
+      "step2Body": "Glissez votre document dans la zone ci-dessus.",
+      "step3Title": "3. Téléchargez le PDF",
+      "step3Body": "Enregistrez le PDF recherchable immédiatement.",
+      "faq1Q": "Comment rendre un PDF scanné recherchable gratuitement ?",
+      "faq1A": "Choisissez la langue, déposez le PDF et téléchargez le résultat.",
+      "faq2Q": "L’apparence d’origine est-elle conservée ?",
+      "faq2A": "Oui, seule une couche texte invisible est ajoutée.",
+      "faq3Q": "Mes fichiers sont-ils envoyés sur un serveur ?",
+      "faq3A": "Non, tout se passe localement.",
+      "faq4Q": "Pourquoi l’OCR prend-il quelques secondes par page ?",
+      "faq4A": "Parce qu’il s’exécute sur votre propre appareil pour préserver votre confidentialité."
     }
   }
 }

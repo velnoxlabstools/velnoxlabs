@@ -733,6 +733,10 @@
     "pdf-to-text-extractor": {
       "name": "PDF to Text Extractor Free – Bulk, OCR & Built-In Editor",
       "description": "Extract clean, editable text from single or multiple PDFs right in your browser with optional OCR for scanned pages. Copy, edit, and download as TXT or Markdown with zero uploads."
+    },
+    "ocr-pdf-to-searchable-pdf": {
+      "name": "OCR PDF to Searchable PDF Free – Scanned PDF Converter",
+      "description": "Convert scanned PDFs into searchable, selectable PDFs right in your browser with zero uploads and no sign-up. Supports multiple OCR languages and instant download."
     }
   },
   "DocsPage": {
@@ -6438,6 +6442,49 @@
       "faq3A": "Yes. Turn on the Auto OCR toggle before dropping a scanned PDF and the tool will run browser-based OCR on pages with little native text.",
       "faq4Q": "Are my PDFs uploaded anywhere?",
       "faq4A": "No. Everything runs locally on your computer or phone."
+    },
+    "ocrPdfToSearchablePdf": {
+      "title": "OCR PDF to Searchable PDF Free",
+      "subtitle": "Turn scanned, image-only PDFs into searchable and selectable PDF files directly in your browser. No Adobe Acrobat needed, zero uploads, and no sign-up required.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "searchableBadge": "Invisible Text Layer • Multi-Language OCR",
+      "langLabel": "Document OCR Language",
+      "dropTitle": "Drop your scanned PDF here or click to browse",
+      "dropSubtitle": "Each page is scanned locally in your browser to add a searchable text layer.",
+      "chooseFileBtn": "Choose Scanned PDF",
+      "processingStatus": "Running OCR on pages...",
+      "processingProgress": "OCR processing page {cur} of {tot}...",
+      "errInvalidFile": "Please select a valid PDF (.pdf) file.",
+      "errConvertFailed": "Could not convert this PDF. Please try another scanned file.",
+      "doneSummary": "Searchable PDF ready: {pages} pages ({size})",
+      "downloadPdfBtn": "Download Searchable PDF",
+      "copyTextBtn": "Copy Recognized Text",
+      "copiedBtn": "Copied!",
+      "previewTitle": "Recognized OCR Text Preview",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkPdfToText": "PDF to Text Extractor",
+      "linkPdfToWord": "PDF to Word Converter",
+      "linkCompress": "Compress PDF Online",
+      "linkScanCleaner": "PDF Scan Cleaner",
+      "aboutText": "Scanned PDFs are just flat pictures of pages, so Ctrl+F cannot find a single word. Instead of paying for Adobe Acrobat or uploading private documents to an online OCR server, VelnoxLabs runs Tesseract OCR right inside your browser tab. It keeps your original page visuals intact and embeds an invisible searchable text layer underneath so you can search, highlight, and copy text normally.",
+      "feature1": "Converts scanned image PDFs into searchable, selectable PDFs locally.",
+      "feature2": "Supports 6 common OCR languages: English, Spanish, French, German, Italian, and Portuguese.",
+      "feature3": "Zero uploads, zero sign-up, and no watermarks on your downloaded PDF.",
+      "feature4": "Includes a recognized text preview so you can verify accuracy or copy text in one click.",
+      "step1Title": "1. Select the document language",
+      "step1Body": "Pick the main language printed inside your scanned PDF for better OCR accuracy.",
+      "step2Title": "2. Drop your scanned PDF",
+      "step2Body": "Choose or drag your PDF into the box. Each page is rendered and scanned locally.",
+      "step3Title": "3. Download your searchable PDF",
+      "step3Body": "Save the new PDF with an embedded text layer or copy the recognized text directly.",
+      "faq1Q": "How do I make a scanned PDF searchable for free?",
+      "faq1A": "Select the document language, drop your scanned PDF into this tool, wait for browser OCR to finish, and download the searchable PDF with no account needed.",
+      "faq2Q": "Does this keep the original look of my scanned pages?",
+      "faq2A": "Yes. The original page image is preserved and an invisible text layer is embedded so the PDF looks identical while becoming searchable.",
+      "faq3Q": "Is my scanned document uploaded to a server?",
+      "faq3A": "No. Both PDF rendering and OCR happen locally inside your browser.",
+      "faq4Q": "Why does OCR take a few seconds per page?",
+      "faq4A": "Because optical character recognition runs entirely on your own device CPU for privacy rather than on a remote cloud server."
     }
   }
 }
