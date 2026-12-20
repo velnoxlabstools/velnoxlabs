@@ -728,6 +728,10 @@
     "excel-to-pdf-converter": {
       "name": "Excel in PDF umwandeln kostenlos – Auf eine Seite anpassen",
       "description": "Excel (.xlsx) und CSV direkt im Browser in PDF konvertieren. Alle Spalten auf eine Seite anpassen, Quer- oder Hochformat, ohne Upload."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "PDF in PowerPoint umwandeln kostenlos (.pptx) – Ohne Limit",
+      "description": "PDF-Dateien ohne Limit direkt im Browser in PowerPoint (.pptx) umwandeln. Original-Layout behalten oder bearbeitbare Textfelder erstellen."
     }
   },
   "DocsPage": {
@@ -6295,6 +6299,60 @@
       "faq3A": "Ja, über die Checkboxen über der Vorschau.",
       "faq4Q": "Werden CSV-Dateien unterstützt?",
       "faq4A": "Ja, .csv und .tsv funktionieren direkt."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "PDF in PowerPoint umwandeln kostenlos (.pptx) – Ohne Limit & Layouttreu",
+      "subtitle": "Wandeln Sie jedes PDF lokal im Browser in echte PowerPoint-Folien (.pptx) um – ohne Upload, ohne Limit und ohne Anmeldung.",
+      "privacyBadge": "100 % lokal – Dateien verlassen Ihr Gerät nie",
+      "noLimitBadge": "Kostenlos • Ohne Limit • Layout bleibt erhalten",
+      "dropTitle": "PDF hier ablegen oder Datei wählen",
+      "dropSubtitle": "Präsentationen lokal in Chrome, Safari oder Edge konvertieren",
+      "chooseFileBtn": "PDF-Datei wählen",
+      "loadingProgress": "Lese PDF-Seite {cur} von {tot}...",
+      "loadingStatus": "PDF-Seiten werden lokal gelesen...",
+      "fileMetaSummary": "{pages} Seiten • {size}",
+      "resetBtn": "Datei wechseln",
+      "modeSectionTitle": "1. Konvertierungsmodus",
+      "modeLayoutLabel": "Exaktes Layout (HD-Folien)",
+      "modeLayoutDesc": "Ideal für Canva, Figma & Design-Decks",
+      "modeEditableLabel": "Bearbeitbare Textfelder",
+      "modeEditableDesc": "Extrahiert Text in echte PowerPoint-Textfelder",
+      "slideSizeTitle": "2. Folienformat",
+      "sizeMatchPdf": "Wie PDF",
+      "qualityLabel": "Bildqualität",
+      "exportSectionTitle": "3. Seiten & Export",
+      "pageRangeLabel": "Seitenbereich (optional)",
+      "pageRangePlaceholder": "Alle Seiten (z. B. 1-5, 8)",
+      "convertBtn": "In .pptx umwandeln & laden",
+      "exportProgress": "Erstelle Folie {cur} von {tot}...",
+      "previewGridTitle": "PDF-Folienvorschau ({count} Seiten)",
+      "doneSummary": "{slides} PowerPoint-Folien erstellt ({size})!",
+      "errInvalidPdf": "Bitte wählen Sie eine gültige PDF-Datei.",
+      "errExportFailed": ".pptx-Datei konnte nicht erstellt werden.",
+      "relatedToolsTitle": "Weitere PDF-Tools",
+      "linkPdfToWord": "PDF in Word (.docx & OCR)",
+      "linkPdfToExcel": "PDF in Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF in JPG & PNG (300 DPI)",
+      "linkCompress": "PDF komprimieren",
+      "aboutText": "Erstellen Sie ohne Tageslimit echte .pptx-Präsentationen direkt im Browser – wahlweise layouttreu oder mit bearbeitbaren Textfeldern.",
+      "feature1": "Kostenlos, ohne Limit und ohne Upload.",
+      "feature2": "Exaktes Layout bewahrt Grafiken und Schriften.",
+      "feature3": "Bearbeitbarer Textmodus für schnelle Änderungen.",
+      "feature4": "16:9, 4:3 oder exaktes PDF-Seitenverhältnis.",
+      "step1Title": "PDF öffnen",
+      "step1Body": "Alle Seiten werden lokal gelesen.",
+      "step2Title": "Modus wählen",
+      "step2Body": "Layouttreu oder Textfelder und Format einstellen.",
+      "step3Title": ".pptx speichern",
+      "step3Body": "Direkt in PowerPoint oder Google Slides öffnen.",
+      "faq1Q": "Gibt es ein Tageslimit?",
+      "faq1A": "Nein, die lokale Nutzung ist unbegrenzt.",
+      "faq2Q": "Bleibt das Layout erhalten?",
+      "faq2A": "Ja, im Modus „Exaktes Layout“.",
+      "faq3Q": "Kann ich Text bearbeiten?",
+      "faq3A": "Ja, im Modus „Bearbeitbare Textfelder“.",
+      "faq4Q": "Ist die Umwandlung privat?",
+      "faq4A": "Ja, 100 % lokal im Browser."
     }
   }
 }

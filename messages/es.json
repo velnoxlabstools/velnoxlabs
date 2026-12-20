@@ -728,6 +728,10 @@
     "excel-to-pdf-converter": {
       "name": "Convertir Excel a PDF Gratis – Ajustar en Una Sola Página",
       "description": "Convierte Excel (.xlsx) y CSV a PDF en tu navegador. Ajusta todas las columnas en una página, horizontal o vertical, sin subir archivos."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "Convertir PDF a PowerPoint Gratis (.pptx) – Sin Límite",
+      "description": "Convierte PDF a diapositivas de PowerPoint (.pptx) gratis y sin límite en tu navegador. Mantén el diseño exacto o extrae cuadros de texto editables."
     }
   },
   "DocsPage": {
@@ -6295,6 +6299,60 @@
       "faq3A": "Sí, marca o desmarca las hojas arriba de la vista previa.",
       "faq4Q": "¿Funciona con archivos CSV?",
       "faq4A": "Sí, admite .csv y .tsv."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "Convertir PDF a PowerPoint Gratis (.pptx) – Sin Límite y Fiel al Diseño",
+      "subtitle": "Convierte cualquier PDF en presentaciones PowerPoint (.pptx) en tu navegador — sin límite, sin registro y sin subir archivos.",
+      "privacyBadge": "100 % local — Tus archivos no salen del equipo",
+      "noLimitBadge": "Gratis • Sin límite • Mantiene el diseño",
+      "dropTitle": "Suelta aquí tu PDF o haz clic para elegir",
+      "dropSubtitle": "Convierte presentaciones localmente en Chrome, Safari o Edge",
+      "chooseFileBtn": "Elegir archivo PDF",
+      "loadingProgress": "Leyendo página {cur} de {tot}...",
+      "loadingStatus": "Leyendo páginas en local...",
+      "fileMetaSummary": "{pages} páginas • {size}",
+      "resetBtn": "Cambiar archivo",
+      "modeSectionTitle": "1. Modo de conversión",
+      "modeLayoutLabel": "Mantener diseño exacto (HD)",
+      "modeLayoutDesc": "Ideal para Canva, Figma y presentaciones gráficas",
+      "modeEditableLabel": "Cuadros de texto editables",
+      "modeEditableDesc": "Extrae texto editable en diapositivas",
+      "slideSizeTitle": "2. Relación de aspecto",
+      "sizeMatchPdf": "Igual al PDF",
+      "qualityLabel": "Calidad de diapositiva",
+      "exportSectionTitle": "3. Páginas y exportación",
+      "pageRangeLabel": "Rango de páginas (opcional)",
+      "pageRangePlaceholder": "Todas (ej. 1-5, 8)",
+      "convertBtn": "Convertir y Descargar .pptx",
+      "exportProgress": "Creando diapositiva {cur} de {tot}...",
+      "previewGridTitle": "Vista previa ({count} páginas)",
+      "doneSummary": "¡{slides} diapositivas creadas ({size})!",
+      "errInvalidPdf": "Por favor elige un PDF válido.",
+      "errExportFailed": "No se pudo generar el archivo .pptx.",
+      "relatedToolsTitle": "Más herramientas PDF",
+      "linkPdfToWord": "PDF a Word (.docx y OCR)",
+      "linkPdfToExcel": "PDF a Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF a JPG y PNG (300 DPI)",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "Crea archivos PowerPoint (.pptx) reales en tu navegador sin límites diarios ni subidas al servidor.",
+      "feature1": "Gratis, sin límite y sin registro.",
+      "feature2": "Conserva el diseño exacto de tus diapositivas.",
+      "feature3": "Modo editable para modificar texto en PowerPoint.",
+      "feature4": "Formatos 16:9, 4:3 o tamaño original PDF.",
+      "step1Title": "Carga tu PDF",
+      "step1Body": "Procesamiento 100 % local.",
+      "step2Title": "Elige modo y formato",
+      "step2Body": "Selecciona diseño exacto o texto editable.",
+      "step3Title": "Descarga .pptx",
+      "step3Body": "Ábrelo en PowerPoint, Keynote o Google Slides.",
+      "faq1Q": "¿Hay límite de archivos o páginas?",
+      "faq1A": "No, todo ocurre localmente sin cuotas.",
+      "faq2Q": "¿Se mantiene el diseño original?",
+      "faq2A": "Sí, usando el modo «Mantener diseño exacto».",
+      "faq3Q": "¿Puedo editar el texto?",
+      "faq3A": "Sí, cambia a «Cuadros de texto editables».",
+      "faq4Q": "¿Es seguro para documentos privados?",
+      "faq4A": "Sí, nunca sale de tu navegador."
     }
   }
 }

@@ -721,6 +721,10 @@
     "excel-to-pdf-converter": {
       "name": "Конвертер Excel в PDF Бесплатно – Уместить на Одну Страницу",
       "description": "Конвертируйте Excel (.xlsx) и CSV в PDF прямо в браузере. Все столбцы на одной странице, альбомная или книжная ориентация, без загрузки."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "Конвертер PDF в PowerPoint Бесплатно (.pptx) – Без Лимитов",
+      "description": "Конвертируйте PDF в слайды PowerPoint (.pptx) бесплатно и без ограничений прямо в браузере. Точная вёрстка или редактируемый текст."
     }
   },
   "DocsPage": {
@@ -6288,6 +6292,60 @@
       "faq3A": "Да, отметьте нужные флажки.",
       "faq4Q": "Поддерживается CSV?",
       "faq4A": "Да, .csv и .tsv."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "Конвертер PDF в PowerPoint Бесплатно (.pptx) – Без Лимитов",
+      "subtitle": "Превращайте любой PDF в презентацию PowerPoint (.pptx) локально в браузере — без лимитов, без регистрации и без загрузки.",
+      "privacyBadge": "100% локально — Файлы не покидают устройство",
+      "noLimitBadge": "Бесплатно • Без лимитов • Сохранение вёрстки",
+      "dropTitle": "Перетащите PDF сюда или нажмите для выбора",
+      "dropSubtitle": "Локальная конвертация в Chrome, Safari или Edge",
+      "chooseFileBtn": "Выбрать PDF-файл",
+      "loadingProgress": "Чтение страницы {cur} из {tot}...",
+      "loadingStatus": "Локальное чтение PDF...",
+      "fileMetaSummary": "{pages} стр. • {size}",
+      "resetBtn": "Другой файл",
+      "modeSectionTitle": "1. Режим конвертации",
+      "modeLayoutLabel": "Сохранить точную вёрстку (HD)",
+      "modeLayoutDesc": "Идеально для Canva, Figma и графических презентаций",
+      "modeEditableLabel": "Редактируемый текст",
+      "modeEditableDesc": "Создаёт текстовые блоки PowerPoint",
+      "slideSizeTitle": "2. Соотношение сторон",
+      "sizeMatchPdf": "Как PDF",
+      "qualityLabel": "Качество слайдов",
+      "exportSectionTitle": "3. Страницы и экспорт",
+      "pageRangeLabel": "Диапазон страниц (необязательно)",
+      "pageRangePlaceholder": "Все (напр. 1-5, 8)",
+      "convertBtn": "Конвертировать и скачать .pptx",
+      "exportProgress": "Создание слайда {cur} из {tot}...",
+      "previewGridTitle": "Предпросмотр страниц ({count})",
+      "doneSummary": "Создано слайдов: {slides} ({size})!",
+      "errInvalidPdf": "Выберите корректный PDF-файл.",
+      "errExportFailed": "Не удалось создать .pptx.",
+      "relatedToolsTitle": "Другие инструменты PDF",
+      "linkPdfToWord": "PDF в Word (.docx и OCR)",
+      "linkPdfToExcel": "PDF в Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF в JPG и PNG",
+      "linkCompress": "Сжать PDF",
+      "aboutText": "Создавайте настоящие презентации PowerPoint (.pptx) из PDF без дневных лимитов и отправки файлов.",
+      "feature1": "Бесплатно и без ограничений.",
+      "feature2": "Точное сохранение дизайна слайдов.",
+      "feature3": "Режим редактируемых текстовых блоков.",
+      "feature4": "Поддержка 16:9, 4:3 и размера PDF.",
+      "step1Title": "Выберите PDF",
+      "step1Body": "Чтение полностью локальное.",
+      "step2Title": "Выберите режим",
+      "step2Body": "Точная вёрстка или редактируемый текст.",
+      "step3Title": "Скачайте .pptx",
+      "step3Body": "Открывается в PowerPoint и Google Презентациях.",
+      "faq1Q": "Есть ли лимиты?",
+      "faq1A": "Нет, конвертация безлимитная.",
+      "faq2Q": "Сохранится ли оформление?",
+      "faq2A": "Да, в режиме точной вёрстки.",
+      "faq3Q": "Можно ли менять текст?",
+      "faq3A": "Да, в режиме редактируемого текста.",
+      "faq4Q": "Безопасно ли это?",
+      "faq4A": "Да, файлы не отправляются в сеть."
     }
   }
 }

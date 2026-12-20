@@ -721,6 +721,10 @@
     "excel-to-pdf-converter": {
       "name": "Excel PDF変換 無料 – 1ページに収める (.xlsx / .csv対応)",
       "description": "サーバー送信なしでExcel(.xlsx)やCSVをPDFに変換。全列を1ページ幅に収めて見切れを防止し、横向き・縦向き・A4/Letterに対応。"
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "PDF PowerPoint変換 無料 (.pptx) – 回数無制限・レイアウト維持",
+      "description": "サーバー送信なしでPDFをPowerPoint(.pptx)に変換。回数無制限・レイアウト維持モードと編集可能テキストモードに対応。"
     }
   },
   "DocsPage": {
@@ -6279,6 +6283,60 @@
       "faq3A": "はい、チェックボックスで選べます。",
       "faq4Q": "CSVにも対応していますか？",
       "faq4A": "はい、.csvと.tsvに対応しています。"
+    },
+    "pdfToPowerpointConverter": {
+      "title": "PDF PowerPoint変換 無料 (.pptx) – 無制限・レイアウトそのまま",
+      "subtitle": "PDF資料をブラウザ内だけで本物のPowerPoint(.pptx)に変換。回数制限なし・登録不要・アップロード不要。",
+      "privacyBadge": "完全ローカル処理 — ファイルは端末外へ送信されません",
+      "noLimitBadge": "無料 • 回数無制限 • レイアウト維持",
+      "dropTitle": "ここにPDFをドロップ、または選択",
+      "dropSubtitle": "Chrome・Safari・Edge上でアップロードなしにスライド変換",
+      "chooseFileBtn": "PDFファイルを選択",
+      "loadingProgress": "PDF読み込み中 ({cur} / {tot})...",
+      "loadingStatus": "ローカルで読み込み中...",
+      "fileMetaSummary": "{pages}ページ • {size}",
+      "resetBtn": "別のPDF",
+      "modeSectionTitle": "1. 変換モード",
+      "modeLayoutLabel": "レイアウト完全維持 (HDスライド)",
+      "modeLayoutDesc": "Canva・Figma等のデザイン崩れを防止",
+      "modeEditableLabel": "編集可能テキストボックス",
+      "modeEditableDesc": "文字を編集できるPowerPoint形式に変換",
+      "slideSizeTitle": "2. スライド比率",
+      "sizeMatchPdf": "PDFに一致",
+      "qualityLabel": "画質設定",
+      "exportSectionTitle": "3. ページ指定・書き出し",
+      "pageRangeLabel": "ページ範囲（任意）",
+      "pageRangePlaceholder": "全ページ（例：1-5, 8）",
+      "convertBtn": ".pptxに変換して保存",
+      "exportProgress": "スライド作成中 ({cur} / {tot})...",
+      "previewGridTitle": "ページ一覧プレビュー（{count}ページ）",
+      "doneSummary": "{slides}枚のスライドを作成しました（{size}）！",
+      "errInvalidPdf": "有効なPDFファイルを選択してください。",
+      "errExportFailed": ".pptxの生成に失敗しました。",
+      "relatedToolsTitle": "関連PDFツール",
+      "linkPdfToWord": "PDF Word変換 (.docx & OCR)",
+      "linkPdfToExcel": "PDF Excel変換 (.xlsx / .csv)",
+      "linkPdfToImage": "PDF JPG・PNG変換 (300 DPI)",
+      "linkCompress": "PDF容量圧縮",
+      "aboutText": "1日の回数制限やレイアウト崩れを気にせず、ブラウザ内でPDFを.pptxに変換できます。",
+      "feature1": "完全無料・回数無制限・登録不要。",
+      "feature2": "レイアウト完全維持モードでデザインをそのまま再現。",
+      "feature3": "編集可能テキストボックス変換にも対応。",
+      "feature4": "PDF一致・16:9・4:3比率に対応。",
+      "step1Title": "PDFを選択",
+      "step1Body": "端末内だけで安全に読み込みます。",
+      "step2Title": "モードを選択",
+      "step2Body": "レイアウト維持またはテキスト編集モードを選択。",
+      "step3Title": ".pptxを保存",
+      "step3Body": "PowerPointやGoogleスライドですぐ開けます。",
+      "faq1Q": "回数やページ数の制限はありますか？",
+      "faq1A": "いいえ、ローカル処理のため無制限です。",
+      "faq2Q": "レイアウトを崩さず変換できますか？",
+      "faq2A": "はい、「レイアウト完全維持」モードをご利用ください。",
+      "faq3Q": "テキストを編集できますか？",
+      "faq3A": "はい、「編集可能テキストボックス」モードで可能です。",
+      "faq4Q": "社外秘資料も安全ですか？",
+      "faq4A": "はい、外部送信は一切ありません。"
     }
   }
 }

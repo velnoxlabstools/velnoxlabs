@@ -728,6 +728,10 @@
     "excel-to-pdf-converter": {
       "name": "Converter Excel para PDF Grátis – Ajustar em Uma Página",
       "description": "Converta planilhas Excel (.xlsx) e CSV para PDF no navegador. Ajuste todas as colunas em uma página, paisagem ou retrato, sem upload."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "Converter PDF para PowerPoint Grátis (.pptx) – Sem Limite",
+      "description": "Converta PDF em slides PowerPoint (.pptx) grátis e sem limite no navegador. Mantenha o layout exato ou extraia caixas de texto editáveis."
     }
   },
   "DocsPage": {
@@ -6297,6 +6301,60 @@
       "faq3A": "Sim, use as caixas acima da prévia.",
       "faq4Q": "Suporta CSV?",
       "faq4A": "Sim, .csv e .tsv."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "Converter PDF para PowerPoint Grátis (.pptx) – Sem Limite",
+      "subtitle": "Transforme qualquer PDF em apresentação PowerPoint (.pptx) direto no navegador — sem limites, sem cadastro e sem upload.",
+      "privacyBadge": "100% local — Seus arquivos não saem do aparelho",
+      "noLimitBadge": "Grátis • Sem limite • Mantém o layout",
+      "dropTitle": "Solte um PDF aqui ou clique para escolher",
+      "dropSubtitle": "Conversão local no Chrome, Safari ou Edge",
+      "chooseFileBtn": "Selecionar PDF",
+      "loadingProgress": "Lendo página {cur} de {tot}...",
+      "loadingStatus": "Lendo PDF em local...",
+      "fileMetaSummary": "{pages} páginas • {size}",
+      "resetBtn": "Trocar arquivo",
+      "modeSectionTitle": "1. Modo de conversão",
+      "modeLayoutLabel": "Manter layout exato (HD)",
+      "modeLayoutDesc": "Ideal para Canva, Figma e apresentações gráficas",
+      "modeEditableLabel": "Caixas de texto editáveis",
+      "modeEditableDesc": "Extrai texto editável nos slides",
+      "slideSizeTitle": "2. Proporção do slide",
+      "sizeMatchPdf": "Igual ao PDF",
+      "qualityLabel": "Qualidade da imagem",
+      "exportSectionTitle": "3. Páginas e exportação",
+      "pageRangeLabel": "Intervalo de páginas (opcional)",
+      "pageRangePlaceholder": "Todas (ex.: 1-5, 8)",
+      "convertBtn": "Converter e Baixar .pptx",
+      "exportProgress": "Gerando slide {cur} de {tot}...",
+      "previewGridTitle": "Prévia das páginas ({count})",
+      "doneSummary": "{slides} slides criados ({size})!",
+      "errInvalidPdf": "Selecione um arquivo PDF válido.",
+      "errExportFailed": "Falha ao gerar o arquivo .pptx.",
+      "relatedToolsTitle": "Mais ferramentas PDF",
+      "linkPdfToWord": "PDF para Word (.docx e OCR)",
+      "linkPdfToExcel": "PDF para Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF para JPG e PNG",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "Converta PDFs em apresentações PowerPoint (.pptx) reais no navegador sem limite diário nem upload.",
+      "feature1": "Grátis, sem limite e sem login.",
+      "feature2": "Preserva o layout original fielmente.",
+      "feature3": "Modo editável para alterar textos.",
+      "feature4": "Formatos 16:9, 4:3 e tamanho PDF.",
+      "step1Title": "Selecione seu PDF",
+      "step1Body": "Processamento 100% local.",
+      "step2Title": "Escolha o modo",
+      "step2Body": "Layout exato ou texto editável.",
+      "step3Title": "Baixe o .pptx",
+      "step3Body": "Abra no PowerPoint ou Google Slides.",
+      "faq1Q": "Há limite de uso?",
+      "faq1A": "Não, uso ilimitado.",
+      "faq2Q": "O layout fica intacto?",
+      "faq2A": "Sim no modo Layout exato.",
+      "faq3Q": "Consigo editar o texto?",
+      "faq3A": "Sim no modo Caixas de texto editáveis.",
+      "faq4Q": "É seguro?",
+      "faq4A": "Sim, nenhum arquivo é enviado online."
     }
   }
 }

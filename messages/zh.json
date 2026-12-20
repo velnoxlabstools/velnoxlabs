@@ -721,6 +721,10 @@
     "excel-to-pdf-converter": {
       "name": "免费 Excel 转 PDF 转换器 – 一页完整排版 (.xlsx / .csv)",
       "description": "无需上传文件，直接在浏览器本地将 Excel (.xlsx) 和 CSV 转为高清 PDF。支持所有列缩放到一页、横向/纵向、A4/Letter。"
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "免费 PDF 转 PowerPoint (.pptx) – 无限制、保留原排版",
+      "description": "无需上传文件，直接在浏览器本地将 PDF 转为 PowerPoint (.pptx) 幻灯片。无次数限制，支持保留原排版或生成可编辑文本框。"
     }
   },
   "DocsPage": {
@@ -6279,6 +6283,60 @@
       "faq3A": "可以，使用预览上方的复选框勾选。",
       "faq4Q": "支持 CSV 吗？",
       "faq4A": "支持 .csv 和 .tsv。"
+    },
+    "pdfToPowerpointConverter": {
+      "title": "免费 PDF 转 PowerPoint (.pptx) – 无限制且保留原排版",
+      "subtitle": "直接在浏览器本地将任意 PDF 转为真实 PowerPoint (.pptx) 幻灯片——无文件限制、免注册、零上传。",
+      "privacyBadge": "100% 浏览器本地处理 — 文件绝不离开设备",
+      "noLimitBadge": "免费 • 无限制 • 保留原始排版",
+      "dropTitle": "把 PDF 拖到这里，或点击选择文件",
+      "dropSubtitle": "在 Chrome、Safari、Edge 中纯本地转换演示文稿",
+      "chooseFileBtn": "选择 PDF 文件",
+      "loadingProgress": "正在读取第 {cur} / {tot} 页...",
+      "loadingStatus": "正在本地读取 PDF...",
+      "fileMetaSummary": "共 {pages} 页 • {size}",
+      "resetBtn": "更换文件",
+      "modeSectionTitle": "1. 转换模式",
+      "modeLayoutLabel": "精确保留原排版 (高清幻灯片)",
+      "modeLayoutDesc": "适合 Canva、Figma 与图文演示文稿",
+      "modeEditableLabel": "可编辑文本框",
+      "modeEditableDesc": "提取文字为可编辑 PPT 文本框",
+      "slideSizeTitle": "2. 幻灯片比例",
+      "sizeMatchPdf": "匹配 PDF",
+      "qualityLabel": "画质选项",
+      "exportSectionTitle": "3. 页码与导出",
+      "pageRangeLabel": "页码范围（可选）",
+      "pageRangePlaceholder": "全部页面（如 1-5, 8）",
+      "convertBtn": "转换并下载 .pptx",
+      "exportProgress": "正在生成第 {cur} / {tot} 页...",
+      "previewGridTitle": "页面预览（共 {count} 页）",
+      "doneSummary": "已生成 {slides} 张幻灯片（{size}）！",
+      "errInvalidPdf": "请选择有效的 PDF 文件。",
+      "errExportFailed": "无法生成 .pptx 文件。",
+      "relatedToolsTitle": "更多实用 PDF 工具",
+      "linkPdfToWord": "PDF 转 Word (.docx 与 OCR)",
+      "linkPdfToExcel": "PDF 转 Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF 转 JPG / PNG",
+      "linkCompress": "PDF 压缩",
+      "aboutText": "告别每天两次的限制与排版错乱，直接在浏览器本地将 PDF 转换为真实 .pptx 幻灯片。",
+      "feature1": "免费、无次数限制、零上传。",
+      "feature2": "高清保留排版与图形设计。",
+      "feature3": "支持可编辑文本框导出。",
+      "feature4": "支持匹配 PDF、16:9 和 4:3 比例。",
+      "step1Title": "选择 PDF",
+      "step1Body": "本地读取，无需上传。",
+      "step2Title": "选择模式与比例",
+      "step2Body": "保留原排版或提取可编辑文字。",
+      "step3Title": "下载 .pptx",
+      "step3Body": "直接用 PowerPoint 或 WPS 打开。",
+      "faq1Q": "有文件或页数限制吗？",
+      "faq1A": "没有，完全本地运行无配额限制。",
+      "faq2Q": "能保持原排版吗？",
+      "faq2A": "选择“精确保留原排版”模式即可。",
+      "faq3Q": "导出的文字能编辑吗？",
+      "faq3A": "选择“可编辑文本框”模式即可。",
+      "faq4Q": "文件安全吗？",
+      "faq4A": "非常安全，全程不上传服务器。"
     }
   }
 }

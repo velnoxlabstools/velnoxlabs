@@ -721,6 +721,10 @@
     "excel-to-pdf-converter": {
       "name": "Excel to PDF Converter Free – Fit to One Page (.xlsx / .csv to PDF)",
       "description": "Convert Excel (.xlsx) and CSV spreadsheets to crisp PDFs in your browser. Fit all columns on one page without cut-off rows, choose Landscape or Portrait, US Letter or A4, zero uploads."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "PDF to PowerPoint Converter Free (.pptx) – No Limit, Keeps Layout",
+      "description": "Convert PDF to PowerPoint (.pptx) slides right in your browser with no file limit, no sign-up, and zero uploads. Maintain exact layout or extract editable text boxes."
     }
   },
   "DocsPage": {
@@ -6269,6 +6273,60 @@
       "faq3A": "Yes. Use the checkboxes above the preview table to include or exclude any worksheet tab.",
       "faq4Q": "Does it support CSV files too?",
       "faq4A": "Yes, both .csv and .tsv files work seamlessly alongside .xlsx workbooks."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "PDF to PowerPoint Converter Free (.pptx) – No Limit & Keeps Layout",
+      "subtitle": "Turn any PDF deck into real PowerPoint (.pptx) slides directly in your browser—no file limits, no sign-up, and no server uploads. Choose exact layout slides or editable text boxes.",
+      "privacyBadge": "100% Browser-Only — Files never leave your device",
+      "noLimitBadge": "Free • No Limit • Maintains Exact Layout",
+      "dropTitle": "Drop a PDF here, or click to select a file",
+      "dropSubtitle": "Convert pitch decks, reports, and slides locally in Chrome, Safari, or Edge",
+      "chooseFileBtn": "Select PDF File",
+      "loadingProgress": "Reading PDF page {cur} of {tot}...",
+      "loadingStatus": "Reading PDF pages locally...",
+      "fileMetaSummary": "{pages} pages • {size}",
+      "resetBtn": "Change File",
+      "modeSectionTitle": "1. Conversion Mode",
+      "modeLayoutLabel": "Maintain Exact Layout (HD Slides)",
+      "modeLayoutDesc": "Best for Canva, Figma & graphic decks—zero broken fonts",
+      "modeEditableLabel": "Editable Text Boxes",
+      "modeEditableDesc": "Extracts text into editable PowerPoint text boxes",
+      "slideSizeTitle": "2. Slide Aspect Ratio",
+      "sizeMatchPdf": "Match PDF",
+      "qualityLabel": "Slide image quality",
+      "exportSectionTitle": "3. Pages & Export",
+      "pageRangeLabel": "Page range (optional)",
+      "pageRangePlaceholder": "All pages (e.g. 1-5, 8)",
+      "convertBtn": "Convert & Download .pptx",
+      "exportProgress": "Building slide {cur} of {tot}...",
+      "previewGridTitle": "PDF Slide Preview ({count} pages)",
+      "doneSummary": "Created {slides} PowerPoint slides ({size})!",
+      "errInvalidPdf": "Please choose a valid PDF file.",
+      "errExportFailed": "Could not generate the .pptx file.",
+      "relatedToolsTitle": "More PDF & Presentation Tools",
+      "linkPdfToWord": "PDF to Word (.docx & OCR)",
+      "linkPdfToExcel": "PDF to Excel (.xlsx / .csv)",
+      "linkPdfToImage": "PDF to JPG & PNG (300 DPI)",
+      "linkCompress": "Compress PDF to Exact Size",
+      "aboutText": "Most free PDF to PowerPoint converters cap you at 2 files per day, force account sign-up, or destroy your slide layout. VelnoxLabs builds real OOXML .pptx presentations right inside your browser with zero uploads and no limit—choose Exact Layout to preserve graphics pixel-for-pixel or Editable Text mode to edit wording directly in PowerPoint, Keynote, or Google Slides.",
+      "feature1": "Free with no daily file limit and zero server upload.",
+      "feature2": "Exact Layout mode keeps pitch deck design, charts, and fonts intact.",
+      "feature3": "Editable Text mode creates native PowerPoint text boxes you can edit.",
+      "feature4": "Supports Match PDF size, 16:9 widescreen, and 4:3 slides.",
+      "step1Title": "Drop your PDF file",
+      "step1Body": "Your browser reads every page locally without uploading anything.",
+      "step2Title": "Pick mode & slide ratio",
+      "step2Body": "Choose Exact Layout or Editable Text, plus 16:9, 4:3, or Match PDF.",
+      "step3Title": "Download your .pptx",
+      "step3Body": "Open immediately in PowerPoint, Google Slides, or Keynote.",
+      "faq1Q": "Is there any file or page limit?",
+      "faq1A": "No. Everything runs locally on your own computer so there are no daily quotas or email gates.",
+      "faq2Q": "How do I keep the exact PDF layout in PowerPoint?",
+      "faq2A": "Use \"Maintain Exact Layout (HD Slides)\" with \"Match PDF\" aspect ratio and HD/Ultra quality.",
+      "faq3Q": "Can I edit text inside the downloaded .pptx?",
+      "faq3A": "Yes—switch to \"Editable Text Boxes\" mode to extract text into real PowerPoint text boxes.",
+      "faq4Q": "Are confidential pitch decks uploaded anywhere?",
+      "faq4A": "Never. Conversion stays 100% inside your browser."
     }
   }
 }

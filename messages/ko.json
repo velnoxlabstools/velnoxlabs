@@ -721,6 +721,10 @@
     "excel-to-pdf-converter": {
       "name": "엑셀 PDF 변환 무료 – 한 페이지에 맞추기 (.xlsx / .csv)",
       "description": "서버 업로드 없이 브라우저에서 Excel(.xlsx)과 CSV를 PDF로 변환하세요. 모든 열을 한 페이지에 맞춰 잘림 없이 출력합니다."
+    },
+    "pdf-to-powerpoint-converter": {
+      "name": "PDF PPT 변환 무료 (.pptx) – 무제한 · 레이아웃 유지",
+      "description": "서버 업로드 없이 브라우저에서 PDF를 PowerPoint(.pptx) 슬라이드로 무제한 무료 변환하세요. 레이아웃 유지 및 편집 가능한 텍스트 지원."
     }
   },
   "DocsPage": {
@@ -6279,6 +6283,60 @@
       "faq3A": "네, 체크박스로 선택할 수 있습니다.",
       "faq4Q": "CSV 파일도 지원하나요?",
       "faq4A": "네, .csv와 .tsv 모두 지원합니다."
+    },
+    "pdfToPowerpointConverter": {
+      "title": "PDF 파워포인트 변환 무료 (.pptx) – 무제한 & 레이아웃 유지",
+      "subtitle": "PDF 문서를 업로드 없이 브라우저에서 바로 PowerPoint(.pptx) 슬라이드로 변환하세요. 제한 없음 · 가입 없음.",
+      "privacyBadge": "100% 브라우저 로컬 처리 — 파일이 외부로 나가지 않습니다",
+      "noLimitBadge": "무료 • 무제한 • 원본 레이아웃 유지",
+      "dropTitle": "PDF 파일을 여기에 끌어다 놓거나 클릭하세요",
+      "dropSubtitle": "Chrome, Safari, Edge에서 업로드 없이 슬라이드 변환",
+      "chooseFileBtn": "PDF 파일 선택",
+      "loadingProgress": "PDF 읽는 중 ({cur} / {tot})...",
+      "loadingStatus": "로컬에서 PDF 읽는 중...",
+      "fileMetaSummary": "{pages}페이지 • {size}",
+      "resetBtn": "다른 파일",
+      "modeSectionTitle": "1. 변환 모드",
+      "modeLayoutLabel": "원본 레이아웃 유지 (HD)",
+      "modeLayoutDesc": "Canva·Figma 등 디자인 슬라이드 깨짐 방지",
+      "modeEditableLabel": "편집 가능한 텍스트 상자",
+      "modeEditableDesc": "텍스트를 편집 가능한 PPT 상자로 추출",
+      "slideSizeTitle": "2. 슬라이드 비율",
+      "sizeMatchPdf": "PDF 맞춤",
+      "qualityLabel": "이미지 화질",
+      "exportSectionTitle": "3. 페이지 & 저장",
+      "pageRangeLabel": "페이지 범위 (선택)",
+      "pageRangePlaceholder": "전체 (예: 1-5, 8)",
+      "convertBtn": ".pptx 변환 및 다운로드",
+      "exportProgress": "슬라이드 생성 중 ({cur} / {tot})...",
+      "previewGridTitle": "PDF 미리보기 ({count}페이지)",
+      "doneSummary": "슬라이드 {slides}장 생성 완료 ({size})!",
+      "errInvalidPdf": "올바른 PDF 파일을 선택해 주세요.",
+      "errExportFailed": ".pptx 생성에 실패했습니다.",
+      "relatedToolsTitle": "관련 PDF 도구",
+      "linkPdfToWord": "PDF 워드 변환 (.docx & OCR)",
+      "linkPdfToExcel": "PDF 엑셀 변환 (.xlsx / .csv)",
+      "linkPdfToImage": "PDF JPG · PNG 변환",
+      "linkCompress": "PDF 용량 압축",
+      "aboutText": "파일 제한이나 업로드 걱정 없이 브라우저 안에서 바로 .pptx 프레젠테이션을 만드세요.",
+      "feature1": "무료 · 무제한 · 회원가입 불필요.",
+      "feature2": "레이아웃 유지 모드로 디자인 원본 보존.",
+      "feature3": "편집 가능한 텍스트 상자 변환 지원.",
+      "feature4": "PDF 맞춤, 16:9, 4:3 비율 지원.",
+      "step1Title": "PDF 선택",
+      "step1Body": "로컬에서만 안전하게 읽습니다.",
+      "step2Title": "모드 선택",
+      "step2Body": "레이아웃 유지 또는 편집 가능 텍스트 선택.",
+      "step3Title": ".pptx 다운로드",
+      "step3Body": "파워포인트·구글 슬라이드에서 바로 열립니다.",
+      "faq1Q": "변환 횟수 제한이 있나요?",
+      "faq1A": "아니요, 무제한 무료입니다.",
+      "faq2Q": "디자인이 그대로 유지되나요?",
+      "faq2A": "네, 원본 레이아웃 유지 모드를 사용하세요.",
+      "faq3Q": "텍스트 수정이 가능한가요?",
+      "faq3A": "네, 편집 가능한 텍스트 상자 모드를 선택하세요.",
+      "faq4Q": "보안이 안전한가요?",
+      "faq4A": "네, 100% 기기 내에서만 처리됩니다."
     }
   }
 }

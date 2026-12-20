@@ -3232,6 +3232,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-19T00:00:00.000Z',
     updatedAt: '2026-12-19T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-to-powerpoint-converter',
+    slug: 'pdf-to-powerpoint-converter',
+    name: 'PDF to PowerPoint Converter Free (.pptx) – No Limit, Keeps Layout',
+    description:
+      'Convert PDF to editable PowerPoint (.pptx) slides right in your browser with no file limit, no sign-up, and zero server uploads. Choose exact layout slides or editable text boxes.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf to powerpoint converter',
+      'pdf to powerpoint converter free no limit',
+      'pdf to powerpoint converter that maintains layout',
+      'pdf to powerpoint converter online free',
+      'best free pdf to powerpoint converter 2026',
+      'pdf to pptx converter free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 25200,
+    createdAt: '2026-12-20T00:00:00.000Z',
+    updatedAt: '2026-12-20T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
