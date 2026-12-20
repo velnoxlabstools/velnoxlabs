@@ -729,6 +729,10 @@
     "powerpoint-to-pdf-converter": {
       "name": "파워포인트 PDF 변환 무료 – 대용량 파일, 가입 불필요",
       "description": "PowerPoint(.pptx) 파일을 업로드와 가입 없이 브라우저에서 바로 PDF로 변환하세요. 대용량 슬라이드와 1·2·4 슬라이드 인쇄용 레이아웃을 지원합니다."
+    },
+    "pdf-to-text-extractor": {
+      "name": "PDF 텍스트 추출 무료 – 일괄 처리·OCR·편집기",
+      "description": "브라우저에서 하나 이상의 PDF에서 텍스트를 바로 추출하세요. 스캔 PDF용 OCR, 내장 편집기, TXT / Markdown 다운로드를 지원합니다."
     }
   },
   "DocsPage": {
@@ -6397,6 +6401,53 @@
       "faq3A": "페이지가 로드되면 인터넷 없이도 변환할 수 있습니다.",
       "faq4Q": "구버전 .ppt 파일은 어떻게 하나요?",
       "faq4A": "PowerPoint나 LibreOffice에서 먼저 .pptx로 저장한 뒤 이용해 주세요."
+    },
+    "pdfToTextExtractor": {
+      "title": "PDF 텍스트 추출 무료 온라인",
+      "subtitle": "서버 업로드 없이 브라우저에서 바로 PDF 텍스트를 추출하세요. 다중 파일 일괄 처리, 자동 OCR, 인라인 편집 및 TXT / Markdown 저장 지원.",
+      "privacyBadge": "100% 로컬 처리 — 파일이 기기 밖으로 나가지 않습니다",
+      "bulkBadge": "다중 PDF • OCR 지원",
+      "ocrToggleLabel": "스캔 페이지 자동 OCR 사용 (속도 느림)",
+      "pageHeadersLabel": "페이지 구분 표시 포함 (--- Page 1 ---)",
+      "dropTitle": "PDF 파일 하나 이상을 여기에 놓으세요",
+      "dropSubtitle": "업로드 및 가입 없이 브라우저에서 작동합니다.",
+      "chooseFilesBtn": "PDF 파일 선택",
+      "processingStatus": "텍스트 추출 중...",
+      "processingProgress": "파일 {fileIndex}/{totalFiles} • {cur}/{tot} 페이지...",
+      "errInvalidFile": "올바른 PDF 파일을 하나 이상 선택해 주세요.",
+      "errExtractFailed": "이 PDF에서 텍스트를 추출하지 못했습니다.",
+      "downloadAllBtn": "전체 다운로드 ({count}개 PDF)",
+      "metaSummary": "{pages}페이지 • {size} • {words}단어 • {chars}자",
+      "clearBtn": "지우기",
+      "copyBtn": "텍스트 복사",
+      "copiedBtn": "복사됨!",
+      "downloadTxtBtn": ".TXT 다운로드",
+      "downloadMdBtn": ".MD 다운로드",
+      "editorPlaceholder": "추출된 텍스트가 여기에 표시됩니다.",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkPdfToWord": "PDF → Word",
+      "linkPdfToExcel": "PDF → Excel",
+      "linkPdfToPptx": "PDF → PowerPoint",
+      "linkCompare": "PDF 비교",
+      "aboutText": "VelnoxLabs는 브라우저에서 직접 PDF 텍스트를 추출해 보안을 지킵니다. 여러 PDF 일괄 처리, 스캔 페이지 OCR, 내장 편집기를 제공합니다.",
+      "feature1": "여러 PDF를 탭으로 전환하며 일괄 추출.",
+      "feature2": "스캔 PDF를 위한 선택형 자동 OCR.",
+      "feature3": "단어/글자 수 표시 내장 편집기.",
+      "feature4": "100% 로컬 처리 및 TXT / Markdown 저장.",
+      "step1Title": "1. PDF 파일 선택",
+      "step1Body": "하나 이상의 PDF를 위 영역에 끌어다 놓습니다.",
+      "step2Title": "2. 텍스트 확인 및 편집",
+      "step2Body": "편집기에서 바로 내용을 다듬습니다.",
+      "step3Title": "3. 복사 또는 다운로드",
+      "step3Body": "복사하거나 .txt / .md로 저장합니다.",
+      "faq1Q": "무료인가요?",
+      "faq1A": "네, 가입 없이 무료로 사용할 수 있습니다.",
+      "faq2Q": "여러 PDF를 한 번에 처리할 수 있나요?",
+      "faq2A": "네, 여러 파일을 선택해 한 번에 추출할 수 있습니다.",
+      "faq3Q": "스캔된 PDF도 되나요?",
+      "faq3A": "네, 자동 OCR 옵션을 켜면 됩니다.",
+      "faq4Q": "파일이 업로드되나요?",
+      "faq4A": "아니요, 모든 작업은 기기에서 로컬로 진행됩니다."
     }
   }
 }

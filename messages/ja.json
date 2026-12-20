@@ -729,6 +729,10 @@
     "powerpoint-to-pdf-converter": {
       "name": "PowerPoint PDF変換 無料 – 大容量ファイル対応・登録不要",
       "description": "PowerPoint (.pptx) をアップロード・登録なしでブラウザ上で直接PDFに変換。大容量ファイルにも対応し、1/2/4スライドの配布資料レイアウトを選べます。"
+    },
+    "pdf-to-text-extractor": {
+      "name": "PDF テキスト抽出 無料 – 一括処理・OCR・エディタ付き",
+      "description": "単一または複数のPDFからブラウザ内でテキストを抽出。スキャンPDF用のOCR、編集エディタ、TXT / Markdown ダウンロードに無料対応。"
     }
   },
   "DocsPage": {
@@ -6397,6 +6401,53 @@
       "faq3A": "一度ページを開けば、オフライン環境でも変換できます。",
       "faq4Q": "古い .ppt ファイルはどうすればいいですか？",
       "faq4A": "先に PowerPoint や LibreOffice で .pptx 形式で保存してからお使いください。"
+    },
+    "pdfToTextExtractor": {
+      "title": "PDF テキスト抽出 無料オンライン",
+      "subtitle": "1つまたは複数のPDFからブラウザ上で直接テキストを抽出。スキャンPDF向けの自動OCR、内蔵エディタ、TXT / Markdown 保存に対応。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "bulkBadge": "一括処理 • OCR対応",
+      "ocrToggleLabel": "スキャンページに自動OCRを使用 (処理が長くなります)",
+      "pageHeadersLabel": "ページ区切りを含める (--- Page 1 ---)",
+      "dropTitle": "PDFファイルを1つ以上ここにドロップ",
+      "dropSubtitle": "アップロード・登録不要でブラウザ内だけで完結します。",
+      "chooseFilesBtn": "PDFファイルを選択",
+      "processingStatus": "テキストを抽出中...",
+      "processingProgress": "ファイル {fileIndex}/{totalFiles} • {cur}/{tot} ページ...",
+      "errInvalidFile": "有効なPDFファイルを1つ以上選択してください。",
+      "errExtractFailed": "このPDFからテキストを抽出できませんでした。",
+      "downloadAllBtn": "すべてダウンロード ({count} PDF)",
+      "metaSummary": "{pages} ページ • {size} • {words} 単語 • {chars} 文字",
+      "clearBtn": "クリア",
+      "copyBtn": "テキストをコピー",
+      "copiedBtn": "コピーしました！",
+      "downloadTxtBtn": ".TXT ダウンロード",
+      "downloadMdBtn": ".MD ダウンロード",
+      "editorPlaceholder": "抽出したテキストがここに表示されます。編集して保存できます。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkPdfToWord": "PDF → Word",
+      "linkPdfToExcel": "PDF → Excel",
+      "linkPdfToPptx": "PDF → PowerPoint",
+      "linkCompare": "PDF 比較",
+      "aboutText": "VelnoxLabs はPDFからテキストをブラウザ内だけで安全に抽出します。複数ファイルの一括処理、スキャンPDF向けの自動OCR、内蔵エディタでの編集に対応しています。",
+      "feature1": "複数PDFを一括で読み込み、タブで切り替え可能。",
+      "feature2": "スキャン画像PDF向けの自動OCRオプション。",
+      "feature3": "単語数・文字数カウント付きの内蔵エディタ。",
+      "feature4": "100% ローカル処理で TXT / Markdown 出力。",
+      "step1Title": "1. PDFファイルを選択",
+      "step1Body": "1つまたは複数のPDFを上の枠にドロップします。",
+      "step2Title": "2. テキストを確認・編集",
+      "step2Body": "内蔵エディタでそのまま修正できます。",
+      "step3Title": "3. コピーまたは保存",
+      "step3Body": "クリップボードにコピーするか、.txt / .md で保存します。",
+      "faq1Q": "無料で使えますか？",
+      "faq1A": "はい、登録不要・無制限で使えます。",
+      "faq2Q": "複数のPDFをまとめて抽出できますか？",
+      "faq2A": "はい、まとめて選択して一括ダウンロードも可能です。",
+      "faq3Q": "スキャンしたPDFにも対応していますか？",
+      "faq3A": "はい、自動OCRをオンにすれば読み取れます。",
+      "faq4Q": "ファイルはサーバーに送信されますか？",
+      "faq4A": "いいえ、端末内だけで処理されます。"
     }
   }
 }

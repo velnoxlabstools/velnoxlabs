@@ -729,6 +729,10 @@
     "powerpoint-to-pdf-converter": {
       "name": "PowerPoint to PDF Converter Free – Large Files, No Sign-Up",
       "description": "Convert PowerPoint (.pptx) presentations to PDF right in your browser with no file upload, no sign-up, and no artificial file-size caps. Choose 1, 2, or 4 slides per page for clean handouts."
+    },
+    "pdf-to-text-extractor": {
+      "name": "PDF to Text Extractor Free – Bulk, OCR & Built-In Editor",
+      "description": "Extract clean, editable text from single or multiple PDFs right in your browser with optional OCR for scanned pages. Copy, edit, and download as TXT or Markdown with zero uploads."
     }
   },
   "DocsPage": {
@@ -6387,6 +6391,53 @@
       "faq3A": "Once the tool page has loaded in your browser, the conversion engine runs completely offline on your device.",
       "faq4Q": "What about older .ppt files?",
       "faq4A": "This browser converter supports modern .pptx files. If you have a legacy .ppt file, save it as .pptx in PowerPoint or LibreOffice first, then drop it here."
+    },
+    "pdfToTextExtractor": {
+      "title": "PDF to Text Extractor Free Online",
+      "subtitle": "Pull clean, editable text from one or multiple PDFs directly in your browser. Turn on Auto OCR for scanned pages, edit the output inline, and export as TXT or Markdown.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "bulkBadge": "Bulk PDFs • Optional OCR",
+      "ocrToggleLabel": "Auto OCR for scanned pages (slower)",
+      "pageHeadersLabel": "Include page markers (--- Page 1 ---)",
+      "dropTitle": "Drop one or more PDF files here",
+      "dropSubtitle": "Works completely in your browser with no file upload and no sign-up.",
+      "chooseFilesBtn": "Choose PDF Files",
+      "processingStatus": "Extracting text...",
+      "processingProgress": "File {fileIndex}/{totalFiles} • Page {cur} of {tot}...",
+      "errInvalidFile": "Please select at least one valid PDF (.pdf) file.",
+      "errExtractFailed": "Could not extract text from this PDF. Please try another file.",
+      "downloadAllBtn": "Download All ({count} PDFs)",
+      "metaSummary": "{pages} pages • {size} • {words} words • {chars} chars",
+      "clearBtn": "Clear",
+      "copyBtn": "Copy Text",
+      "copiedBtn": "Copied!",
+      "downloadTxtBtn": "Download .TXT",
+      "downloadMdBtn": "Download .MD",
+      "editorPlaceholder": "Extracted text will appear here. You can edit it before copying or downloading.",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkPdfToWord": "PDF to Word Converter",
+      "linkPdfToExcel": "PDF to Excel Converter",
+      "linkPdfToPptx": "PDF to PowerPoint Converter",
+      "linkCompare": "Compare PDF Online",
+      "aboutText": "When you just need the words out of a PDF, most online extractors either lock bulk files behind a paywall or upload private contracts to an unknown server. VelnoxLabs runs PDF to text extraction directly inside your browser tab, so you can drop multiple PDFs at once, edit the extracted text inline, and copy or download clean .txt and .md files in seconds.",
+      "feature1": "Bulk PDF to text extraction — drop multiple PDFs and switch between them with tabs.",
+      "feature2": "Optional Auto OCR fallback for scanned image-only PDF pages.",
+      "feature3": "Built-in text editor with live word count, character count, and one-click copy.",
+      "feature4": "100% private client-side processing with TXT and Markdown downloads.",
+      "step1Title": "1. Pick your PDF files",
+      "step1Body": "Drag and drop one or multiple PDFs into the box above. Toggle Auto OCR if your file is scanned.",
+      "step2Title": "2. Review and edit the text",
+      "step2Body": "Switch tabs for bulk files and clean up any formatting right inside the built-in editor.",
+      "step3Title": "3. Copy or download",
+      "step3Body": "Copy to your clipboard or download the text as .txt, .md, or one combined file.",
+      "faq1Q": "Is this PDF to Text Extractor completely free?",
+      "faq1A": "Yes. There is no sign-up, no daily page cap, and no watermark.",
+      "faq2Q": "Can I extract text from multiple PDFs at once?",
+      "faq2A": "Yes. Select several PDF files together, review each in its own tab, or download everything combined in one .txt file.",
+      "faq3Q": "Does it work on scanned PDFs?",
+      "faq3A": "Yes. Turn on the Auto OCR toggle before dropping a scanned PDF and the tool will run browser-based OCR on pages with little native text.",
+      "faq4Q": "Are my PDFs uploaded anywhere?",
+      "faq4A": "No. Everything runs locally on your computer or phone."
     }
   }
 }

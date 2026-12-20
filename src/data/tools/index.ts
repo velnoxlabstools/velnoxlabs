@@ -3280,6 +3280,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-20T00:00:00.000Z',
     updatedAt: '2026-12-20T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-to-text-extractor',
+    slug: 'pdf-to-text-extractor',
+    name: 'PDF to Text Extractor Free – Bulk, OCR & Built-In Editor',
+    description:
+      'Extract clean, editable text from single or multiple PDFs right in your browser with optional OCR for scanned pages. Copy, edit, and download as TXT or Markdown with zero uploads.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf to text extractor',
+      'pdf to text extractor free',
+      'pdf to text extractor online',
+      'bulk pdf to text extractor',
+      'pdf to text extractor ocr',
+      'pdf to text editor',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 26100,
+    createdAt: '2026-12-20T00:00:00.000Z',
+    updatedAt: '2026-12-20T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

@@ -736,6 +736,10 @@
     "powerpoint-to-pdf-converter": {
       "name": "Convertitore PowerPoint in PDF Gratis – File Grandi, Senza Registrazione",
       "description": "Converti presentazioni PowerPoint (.pptx) in PDF direttamente nel browser, senza upload né registrazione. Scegli 1, 2 o 4 slide per pagina."
+    },
+    "pdf-to-text-extractor": {
+      "name": "Estrattore testo da PDF gratis – Multipli, OCR ed editor",
+      "description": "Estrai testo modificabile da uno o più PDF direttamente nel browser con OCR opzionale. Modifica, copia e scarica in TXT o Markdown."
     }
   },
   "DocsPage": {
@@ -6413,6 +6417,53 @@
       "faq3A": "Sì, una volta caricata la pagina funziona senza connessione.",
       "faq4Q": "Come converto un vecchio file .ppt?",
       "faq4A": "Salvalo prima come .pptx in PowerPoint o LibreOffice, poi caricalo qui."
+    },
+    "pdfToTextExtractor": {
+      "title": "Estrattore testo da PDF gratis",
+      "subtitle": "Estrai testo pulito da uno o più PDF nel browser. Attiva OCR automatico per le scansioni, modifica il testo ed esporta in TXT o Markdown.",
+      "privacyBadge": "100% locale — I file restano sul tuo dispositivo",
+      "bulkBadge": "PDF multipli • OCR opzionale",
+      "ocrToggleLabel": "OCR automatico per pagine scansionate (più lento)",
+      "pageHeadersLabel": "Includi indicatori di pagina (--- Page 1 ---)",
+      "dropTitle": "Trascina qui uno o più file PDF",
+      "dropSubtitle": "Funziona interamente nel browser senza upload né registrazione.",
+      "chooseFilesBtn": "Scegli file PDF",
+      "processingStatus": "Estrazione del testo...",
+      "processingProgress": "File {fileIndex}/{totalFiles} • Pagina {cur} di {tot}...",
+      "errInvalidFile": "Seleziona almeno un file PDF valido.",
+      "errExtractFailed": "Impossibile estrarre il testo da questo PDF.",
+      "downloadAllBtn": "Scarica tutto ({count} PDF)",
+      "metaSummary": "{pages} pagine • {size} • {words} parole • {chars} caratteri",
+      "clearBtn": "Svuota",
+      "copyBtn": "Copia testo",
+      "copiedBtn": "Copiato!",
+      "downloadTxtBtn": "Scarica .TXT",
+      "downloadMdBtn": "Scarica .MD",
+      "editorPlaceholder": "Il testo estratto apparirà qui.",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkPdfToWord": "PDF in Word",
+      "linkPdfToExcel": "PDF in Excel",
+      "linkPdfToPptx": "PDF in PowerPoint",
+      "linkCompare": "Confronta PDF",
+      "aboutText": "VelnoxLabs estrae il testo dai PDF direttamente nel browser senza caricare file su server esterni. Gestisce più PDF insieme e offre un editor integrato con esportazione TXT e Markdown.",
+      "feature1": "Estrazione multipla con schede per ogni file.",
+      "feature2": "OCR automatico opzionale per PDF scansionati.",
+      "feature3": "Editor integrato con conteggio parole e caratteri.",
+      "feature4": "100% privato e gratuito senza registrazione.",
+      "step1Title": "1. Scegli i file PDF",
+      "step1Body": "Trascina uno o più PDF nell’area sopra.",
+      "step2Title": "2. Controlla e modifica",
+      "step2Body": "Modifica il testo direttamente nell’editor.",
+      "step3Title": "3. Copia o scarica",
+      "step3Body": "Salva come .txt, .md o file unico combinato.",
+      "faq1Q": "È completamente gratuito?",
+      "faq1A": "Sì, senza account né limiti.",
+      "faq2Q": "Posso estrarre testo da più PDF insieme?",
+      "faq2A": "Sì, seleziona più file in una volta sola.",
+      "faq3Q": "Funziona con i PDF scansionati?",
+      "faq3A": "Sì, attivando OCR automatico.",
+      "faq4Q": "I miei file vengono caricati online?",
+      "faq4A": "No, restano sul tuo dispositivo."
     }
   }
 }

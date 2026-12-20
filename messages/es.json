@@ -736,6 +736,10 @@
     "powerpoint-to-pdf-converter": {
       "name": "Convertir PowerPoint a PDF Gratis – Archivos Grandes, Sin Registro",
       "description": "Convierte presentaciones PowerPoint (.pptx) a PDF directamente en tu navegador sin subir archivos, sin registro y sin límites artificiales. Incluye diseños de 1, 2 o 4 diapositivas por página."
+    },
+    "pdf-to-text-extractor": {
+      "name": "Extraer texto de PDF gratis – Por lotes, OCR y editor",
+      "description": "Extrae texto editable de uno o varios PDF directamente en tu navegador, con OCR opcional para escaneos. Edita, copia y descarga en TXT o Markdown sin subidas."
     }
   },
   "DocsPage": {
@@ -6413,6 +6417,53 @@
       "faq3A": "Una vez cargada la página, la conversión funciona totalmente offline.",
       "faq4Q": "¿Qué pasa con archivos .ppt antiguos?",
       "faq4A": "Esta herramienta admite .pptx. Si tienes un .ppt antiguo, guárdalo primero como .pptx."
+    },
+    "pdfToTextExtractor": {
+      "title": "Extraer texto de PDF gratis online",
+      "subtitle": "Extrae texto limpio de uno o varios PDF en tu navegador. Activa OCR automático para escaneos, edita el resultado y descárgalo en TXT o Markdown.",
+      "privacyBadge": "100% local — Tus archivos no salen de tu dispositivo",
+      "bulkBadge": "Varios PDF • OCR opcional",
+      "ocrToggleLabel": "OCR automático para páginas escaneadas (más lento)",
+      "pageHeadersLabel": "Incluir separadores de página (--- Page 1 ---)",
+      "dropTitle": "Arrastra uno o varios archivos PDF aquí",
+      "dropSubtitle": "Funciona totalmente en tu navegador, sin subidas ni registro.",
+      "chooseFilesBtn": "Elegir archivos PDF",
+      "processingStatus": "Extrayendo texto...",
+      "processingProgress": "Archivo {fileIndex}/{totalFiles} • Página {cur} de {tot}...",
+      "errInvalidFile": "Selecciona al menos un archivo PDF válido.",
+      "errExtractFailed": "No se pudo extraer el texto de este PDF.",
+      "downloadAllBtn": "Descargar todo ({count} PDF)",
+      "metaSummary": "{pages} páginas • {size} • {words} palabras • {chars} caracteres",
+      "clearBtn": "Limpiar",
+      "copyBtn": "Copiar texto",
+      "copiedBtn": "¡Copiado!",
+      "downloadTxtBtn": "Descargar .TXT",
+      "downloadMdBtn": "Descargar .MD",
+      "editorPlaceholder": "El texto extraído aparecerá aquí para editarlo o copiarlo.",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkPdfToWord": "PDF a Word",
+      "linkPdfToExcel": "PDF a Excel",
+      "linkPdfToPptx": "PDF a PowerPoint",
+      "linkCompare": "Comparar PDF",
+      "aboutText": "VelnoxLabs extrae texto de PDFs en tu navegador sin enviar nada a un servidor. Procesa varios archivos a la vez, edita el texto y descarga archivos .txt o .md al instante.",
+      "feature1": "Extracción por lotes para varios PDF con pestañas.",
+      "feature2": "OCR automático opcional para documentos escaneados.",
+      "feature3": "Editor integrado con contador de palabras y caracteres.",
+      "feature4": "100% privado, gratis y sin registro.",
+      "step1Title": "1. Elige tus PDF",
+      "step1Body": "Arrastra uno o varios archivos PDF al recuadro.",
+      "step2Title": "2. Revisa y edita",
+      "step2Body": "Ajusta el texto directamente en el editor integrado.",
+      "step3Title": "3. Copia o descarga",
+      "step3Body": "Guarda el resultado como .txt, .md o todo combinado.",
+      "faq1Q": "¿Es totalmente gratis?",
+      "faq1A": "Sí, sin cuenta ni límites diarios.",
+      "faq2Q": "¿Admite varios PDF a la vez?",
+      "faq2A": "Sí, puedes procesar múltiples archivos y descargarlos juntos.",
+      "faq3Q": "¿Funciona con PDF escaneados?",
+      "faq3A": "Sí, activando la opción de OCR automático.",
+      "faq4Q": "¿Se suben mis archivos a internet?",
+      "faq4A": "No, todo ocurre localmente en tu dispositivo."
     }
   }
 }
