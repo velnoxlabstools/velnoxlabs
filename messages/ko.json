@@ -725,6 +725,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "PDF PPT 변환 무료 (.pptx) – 무제한 · 레이아웃 유지",
       "description": "서버 업로드 없이 브라우저에서 PDF를 PowerPoint(.pptx) 슬라이드로 무제한 무료 변환하세요. 레이아웃 유지 및 편집 가능한 텍스트 지원."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "파워포인트 PDF 변환 무료 – 대용량 파일, 가입 불필요",
+      "description": "PowerPoint(.pptx) 파일을 업로드와 가입 없이 브라우저에서 바로 PDF로 변환하세요. 대용량 슬라이드와 1·2·4 슬라이드 인쇄용 레이아웃을 지원합니다."
     }
   },
   "DocsPage": {
@@ -6337,6 +6341,62 @@
       "faq3A": "네, 편집 가능한 텍스트 상자 모드를 선택하세요.",
       "faq4Q": "보안이 안전한가요?",
       "faq4A": "네, 100% 기기 내에서만 처리됩니다."
+    },
+    "powerpointToPdfConverter": {
+      "title": "파워포인트 PDF 변환 무료 (.pptx → PDF)",
+      "subtitle": "대용량 PowerPoint 파일도 브라우저에서 바로 깔끔한 PDF로 변환하세요. 서버 업로드 없음, 가입 불필요, 1·2·4 슬라이드 유인물 레이아웃 지원.",
+      "privacyBadge": "100% 로컬 처리 — 파일이 기기 밖으로 나가지 않습니다",
+      "largeFileBadge": "대용량 지원 • 가입 불필요",
+      "dropTitle": ".pptx 파일을 여기에 놓거나 클릭해서 선택하세요",
+      "dropSubtitle": "페이지 로드 후 오프라인에서도 작동합니다.",
+      "chooseFileBtn": ".pptx 파일 선택",
+      "loadingStatus": "프레젠테이션 읽는 중...",
+      "loadingProgress": "슬라이드 {cur} / {tot} 분석 중...",
+      "fileMetaSummary": "{slides} 슬라이드 • {size}",
+      "resetBtn": "다른 파일 선택",
+      "layoutTitle": "PDF 레이아웃",
+      "layout1Label": "페이지당 1슬라이드 (전체)",
+      "layout1Desc": "공유 및 보관에 가장 적합합니다.",
+      "layout2Label": "페이지당 2슬라이드 (세로)",
+      "layout2Desc": "읽기 및 인쇄에 편리한 유인물 형식.",
+      "layout4Label": "페이지당 4슬라이드 (2×2)",
+      "layout4Desc": "회의 자료 및 수업 노트 용지 절약.",
+      "optionsTitle": "내보내기 옵션",
+      "showBorderLabel": "각 슬라이드에 얇은 테두리 추가",
+      "showNumbersLabel": "PDF에 슬라이드 번호 표시",
+      "convertBtn": "PDF로 변환 및 다운로드",
+      "doneSummary": "{slides}개 슬라이드를 {size} PDF로 변환했습니다.",
+      "errInvalidFile": "올바른 PowerPoint(.pptx) 파일을 선택해 주세요.",
+      "errEmptyFile": "이 .pptx 파일에서 슬라이드를 찾을 수 없습니다.",
+      "errExportFailed": "PDF를 생성하지 못했습니다. 다른 파일로 시도해 주세요.",
+      "slidesPreviewTitle": "감지된 슬라이드 ({count})",
+      "slideItemTitle": "슬라이드 {num}",
+      "slideImageOnly": "이미지 / 그래픽 슬라이드",
+      "slideCountsMeta": "텍스트 {texts} • 이미지 {images}",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkPdfToPptx": "PDF → PowerPoint",
+      "linkWordToPdf": "Word → PDF",
+      "linkExcelToPdf": "Excel → PDF",
+      "linkCompress": "PDF 압축",
+      "aboutText": "VelnoxLabs는 .pptx 파일을 서버로 보내지 않고 브라우저에서 직접 PDF로 변환합니다. 대용량 자료도 안전하고 빠르게 처리하며 1·2·4 슬라이드 유인물 레이아웃을 바로 선택할 수 있습니다.",
+      "feature1": "대용량 .pptx 파일도 업로드 대기 없이 로컬에서 처리.",
+      "feature2": "가입 불필요, 워터마크 없음, 오프라인 사용 가능.",
+      "feature3": "페이지당 1·2·4 슬라이드 유인물 레이아웃 지원.",
+      "feature4": "테두리 및 슬라이드 번호 옵션으로 깔끔한 인쇄.",
+      "step1Title": "1. .pptx 파일 선택",
+      "step1Body": "PowerPoint 파일을 위 영역에 끌어다 놓습니다.",
+      "step2Title": "2. 레이아웃 선택",
+      "step2Body": "1슬라이드 또는 2·4슬라이드 유인물 형식을 고릅니다.",
+      "step3Title": "3. 변환 및 다운로드",
+      "step3Body": "변환 버튼을 누르면 워터마크 없는 PDF가 즉시 저장됩니다.",
+      "faq1Q": "대용량 파워포인트도 무료로 변환할 수 있나요?",
+      "faq1A": "네. 브라우저 내에서 처리되므로 인위적인 업로드 제한이 없습니다.",
+      "faq2Q": "내 파일이 서버에 업로드되나요?",
+      "faq2A": "아니요. 파일은 항상 기기 내부에만 유지됩니다.",
+      "faq3Q": "오프라인에서도 작동하나요?",
+      "faq3A": "페이지가 로드되면 인터넷 없이도 변환할 수 있습니다.",
+      "faq4Q": "구버전 .ppt 파일은 어떻게 하나요?",
+      "faq4A": "PowerPoint나 LibreOffice에서 먼저 .pptx로 저장한 뒤 이용해 주세요."
     }
   }
 }

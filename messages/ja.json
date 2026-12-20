@@ -725,6 +725,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "PDF PowerPoint変換 無料 (.pptx) – 回数無制限・レイアウト維持",
       "description": "サーバー送信なしでPDFをPowerPoint(.pptx)に変換。回数無制限・レイアウト維持モードと編集可能テキストモードに対応。"
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "PowerPoint PDF変換 無料 – 大容量ファイル対応・登録不要",
+      "description": "PowerPoint (.pptx) をアップロード・登録なしでブラウザ上で直接PDFに変換。大容量ファイルにも対応し、1/2/4スライドの配布資料レイアウトを選べます。"
     }
   },
   "DocsPage": {
@@ -6337,6 +6341,62 @@
       "faq3A": "はい、「編集可能テキストボックス」モードで可能です。",
       "faq4Q": "社外秘資料も安全ですか？",
       "faq4A": "はい、外部送信は一切ありません。"
+    },
+    "powerpointToPdfConverter": {
+      "title": "PowerPoint PDF変換 無料 (.pptx → PDF)",
+      "subtitle": "大容量のパワーポイント資料もブラウザ内で安全にPDF変換。アップロードなし・登録不要で、1・2・4スライドの配布資料形式にも対応しています。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "largeFileBadge": "大容量対応 • 登録不要",
+      "dropTitle": ".pptx ファイルをドロップ、またはクリックして選択",
+      "dropSubtitle": "読み込み後はオフラインでも動作します。",
+      "chooseFileBtn": ".pptx ファイルを選択",
+      "loadingStatus": "プレゼンテーションを読み込み中...",
+      "loadingProgress": "スライド {cur} / {tot} を解析中...",
+      "fileMetaSummary": "{slides} スライド • {size}",
+      "resetBtn": "別のファイルを選択",
+      "layoutTitle": "PDF レイアウト",
+      "layout1Label": "1ページに1スライド (標準)",
+      "layout1Desc": "共有・画面表示・アーカイブに最適。",
+      "layout2Label": "1ページに2スライド (縦並び)",
+      "layout2Desc": "印刷して読みやすい配布資料形式。",
+      "layout4Label": "1ページに4スライド (2×2)",
+      "layout4Desc": "会議資料や授業ノートの用紙を節約。",
+      "optionsTitle": "出力オプション",
+      "showBorderLabel": "各スライドに細い枠線を追加",
+      "showNumbersLabel": "スライド番号を表示",
+      "convertBtn": "PDFに変換してダウンロード",
+      "doneSummary": "{slides} スライドを {size} のPDFに変換しました。",
+      "errInvalidFile": "有効な PowerPoint (.pptx) ファイルを選択してください。",
+      "errEmptyFile": "この .pptx ファイルにスライドが見つかりませんでした。",
+      "errExportFailed": "PDFの作成に失敗しました。別のファイルをお試しください。",
+      "slidesPreviewTitle": "検出されたスライド ({count})",
+      "slideItemTitle": "スライド {num}",
+      "slideImageOnly": "画像・ビジュアルスライド",
+      "slideCountsMeta": "テキスト {texts} • 画像 {images}",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkPdfToPptx": "PDF → PowerPoint",
+      "linkWordToPdf": "Word → PDF",
+      "linkExcelToPdf": "Excel → PDF",
+      "linkCompress": "PDF圧縮",
+      "aboutText": "大容量の PowerPoint ファイルをオンライン変換すると、サイズ制限や会員登録を求められることがよくあります。VelnoxLabs はブラウザ内だけで .pptx を PDF に変換するため、機密資料も外部に送信されず、1・2・4スライドの配布資料もすぐ作成できます。",
+      "feature1": "大容量 .pptx でもアップロード待ちなしで高速処理。",
+      "feature2": "登録不要・透かしなし・読み込み後はオフライン対応。",
+      "feature3": "1ページあたり1・2・4スライドのレイアウト選択が可能。",
+      "feature4": "枠線・スライド番号の追加で見やすい印刷資料を作成。",
+      "step1Title": "1. PowerPointファイルを選択",
+      "step1Body": ".pptx ファイルを上の枠にドラッグ＆ドロップします。",
+      "step2Title": "2. レイアウトを選ぶ",
+      "step2Body": "1スライド表示、または2・4スライドの配布資料形式を選びます。",
+      "step3Title": "3. 変換してダウンロード",
+      "step3Body": "ボタンを押すだけで透かしなしのPDFがすぐ保存されます。",
+      "faq1Q": "大容量の PowerPoint も無料でPDF変換できますか？",
+      "faq1A": "はい。サーバーへアップロードしないため、サイズ制限や課金制限はありません。",
+      "faq2Q": "ファイルはどこかに送信されますか？",
+      "faq2A": "いいえ。すべてお使いの端末内だけで処理されます。",
+      "faq3Q": "オフラインでも使えますか？",
+      "faq3A": "一度ページを開けば、オフライン環境でも変換できます。",
+      "faq4Q": "古い .ppt ファイルはどうすればいいですか？",
+      "faq4A": "先に PowerPoint や LibreOffice で .pptx 形式で保存してからお使いください。"
     }
   }
 }

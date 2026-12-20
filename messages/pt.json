@@ -732,6 +732,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "Converter PDF para PowerPoint Grátis (.pptx) – Sem Limite",
       "description": "Converta PDF em slides PowerPoint (.pptx) grátis e sem limite no navegador. Mantenha o layout exato ou extraia caixas de texto editáveis."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "Conversor PowerPoint para PDF Grátis – Arquivos Grandes, Sem Cadastro",
+      "description": "Converta apresentações PowerPoint (.pptx) para PDF direto no navegador, sem upload e sem cadastro. Escolha 1, 2 ou 4 slides por página."
     }
   },
   "DocsPage": {
@@ -6355,6 +6359,62 @@
       "faq3A": "Sim no modo Caixas de texto editáveis.",
       "faq4Q": "É seguro?",
       "faq4A": "Sim, nenhum arquivo é enviado online."
+    },
+    "powerpointToPdfConverter": {
+      "title": "Converter PowerPoint para PDF Grátis (.pptx para PDF)",
+      "subtitle": "Transforme apresentações grandes do PowerPoint em PDFs limpos no seu navegador. Sem upload, sem cadastro e com layouts de 1, 2 ou 4 slides por página.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "largeFileBadge": "Arquivos grandes • Sem cadastro",
+      "dropTitle": "Arraste seu arquivo .pptx aqui ou clique",
+      "dropSubtitle": "Funciona offline depois de carregado.",
+      "chooseFileBtn": "Escolher arquivo .pptx",
+      "loadingStatus": "Lendo apresentação...",
+      "loadingProgress": "Processando slide {cur} de {tot}...",
+      "fileMetaSummary": "{slides} slides • {size}",
+      "resetBtn": "Escolher outro arquivo",
+      "layoutTitle": "Layout do PDF",
+      "layout1Label": "1 slide por página (Completo)",
+      "layout1Desc": "Ideal para compartilhar e arquivar.",
+      "layout2Label": "2 slides por página (Empilhados)",
+      "layout2Desc": "Prático para leitura e impressão.",
+      "layout4Label": "4 slides por página (Grade 2×2)",
+      "layout4Desc": "Economiza papel em apostilas e reuniões.",
+      "optionsTitle": "Opções de exportação",
+      "showBorderLabel": "Adicionar borda fina em cada slide",
+      "showNumbersLabel": "Mostrar número do slide no PDF",
+      "convertBtn": "Converter para PDF e baixar",
+      "doneSummary": "{slides} slides convertidos em um PDF de {size}.",
+      "errInvalidFile": "Selecione um arquivo PowerPoint (.pptx) válido.",
+      "errEmptyFile": "Nenhum slide encontrado neste arquivo .pptx.",
+      "errExportFailed": "Não foi possível gerar o PDF. Tente outro arquivo.",
+      "slidesPreviewTitle": "Slides detectados ({count})",
+      "slideItemTitle": "Slide {num}",
+      "slideImageOnly": "Slide de imagem",
+      "slideCountsMeta": "{texts} blocos de texto • {images} imagens",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkPdfToPptx": "PDF para PowerPoint",
+      "linkWordToPdf": "Word para PDF",
+      "linkExcelToPdf": "Excel para PDF",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "A VelnoxLabs converte arquivos .pptx em PDF totalmente no navegador, mantendo apresentações grandes privadas e sem exigir cadastro. Escolha entre 1, 2 ou 4 slides por página.",
+      "feature1": "Suporta arquivos .pptx grandes localmente sem limite de upload.",
+      "feature2": "Sem cadastro, sem marca d’água e funciona offline.",
+      "feature3": "Layouts flexíveis: 1, 2 ou 4 slides por página.",
+      "feature4": "Bordas e numeração opcionais para impressão limpa.",
+      "step1Title": "1. Escolha o arquivo .pptx",
+      "step1Body": "Arraste a apresentação para a área acima.",
+      "step2Title": "2. Selecione o layout",
+      "step2Body": "Escolha 1, 2 ou 4 slides por página PDF.",
+      "step3Title": "3. Converta e baixe",
+      "step3Body": "Clique em Converter para PDF e baixar para salvar imediatamente.",
+      "faq1Q": "Posso converter arquivos PowerPoint grandes de graça?",
+      "faq1A": "Sim. Como tudo roda no navegador, não há limites artificiais de upload.",
+      "faq2Q": "Meu arquivo é enviado para algum servidor?",
+      "faq2A": "Não. Ele permanece apenas no seu dispositivo.",
+      "faq3Q": "Funciona offline?",
+      "faq3A": "Sim, depois de carregar a página, a conversão funciona sem internet.",
+      "faq4Q": "E arquivos .ppt antigos?",
+      "faq4A": "Salve-os primeiro como .pptx no PowerPoint ou LibreOffice."
     }
   }
 }

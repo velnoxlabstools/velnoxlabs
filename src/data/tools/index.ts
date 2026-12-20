@@ -3256,6 +3256,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-20T00:00:00.000Z',
     updatedAt: '2026-12-20T00:00:00.000Z',
   },
+  {
+    id: 'tool-powerpoint-to-pdf-converter',
+    slug: 'powerpoint-to-pdf-converter',
+    name: 'PowerPoint to PDF Converter Free (.pptx to PDF) – Large Files, No Sign-Up',
+    description:
+      'Convert PowerPoint (.pptx) presentations to PDF right in your browser with no file-size upload limit, no sign-up, and handout layouts (1, 2, or 4 slides per page).',
+    categoryId: 'cat-media',
+    tags: [
+      'powerpoint to pdf converter',
+      'powerpoint to pdf converter large file',
+      'convert large ppt to pdf',
+      'free online powerpoint to pdf converter no signup',
+      'powerpoint to pdf converter offline',
+      'pptx to pdf converter free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 24600,
+    createdAt: '2026-12-20T00:00:00.000Z',
+    updatedAt: '2026-12-20T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

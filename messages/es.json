@@ -732,6 +732,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "Convertir PDF a PowerPoint Gratis (.pptx) – Sin Límite",
       "description": "Convierte PDF a diapositivas de PowerPoint (.pptx) gratis y sin límite en tu navegador. Mantén el diseño exacto o extrae cuadros de texto editables."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "Convertir PowerPoint a PDF Gratis – Archivos Grandes, Sin Registro",
+      "description": "Convierte presentaciones PowerPoint (.pptx) a PDF directamente en tu navegador sin subir archivos, sin registro y sin límites artificiales. Incluye diseños de 1, 2 o 4 diapositivas por página."
     }
   },
   "DocsPage": {
@@ -6353,6 +6357,62 @@
       "faq3A": "Sí, cambia a «Cuadros de texto editables».",
       "faq4Q": "¿Es seguro para documentos privados?",
       "faq4A": "Sí, nunca sale de tu navegador."
+    },
+    "powerpointToPdfConverter": {
+      "title": "Convertir PowerPoint a PDF Gratis (.pptx a PDF)",
+      "subtitle": "Convierte presentaciones grandes de PowerPoint en archivos PDF limpios desde tu navegador. Sin subidas, sin cuenta y con formatos de 1, 2 o 4 diapositivas por página.",
+      "privacyBadge": "100% local — Tus archivos no salen de tu dispositivo",
+      "largeFileBadge": "Archivos grandes • Sin registro",
+      "dropTitle": "Arrastra tu archivo .pptx aquí o haz clic",
+      "dropSubtitle": "Funciona sin conexión una vez cargado. Ideal para presentaciones pesadas.",
+      "chooseFileBtn": "Elegir archivo .pptx",
+      "loadingStatus": "Leyendo presentación...",
+      "loadingProgress": "Procesando diapositiva {cur} de {tot}...",
+      "fileMetaSummary": "{slides} diapositivas • {size}",
+      "resetBtn": "Elegir otro archivo",
+      "layoutTitle": "Diseño del PDF",
+      "layout1Label": "1 diapositiva por página (Completa)",
+      "layout1Desc": "Ideal para compartir pantallas y archivar.",
+      "layout2Label": "2 diapositivas por página (Vertical)",
+      "layout2Desc": "Formato cómodo para leer o imprimir.",
+      "layout4Label": "4 diapositivas por página (Cuadrícula 2×2)",
+      "layout4Desc": "Ahorra papel en apuntes y reuniones.",
+      "optionsTitle": "Opciones de exportación",
+      "showBorderLabel": "Añadir borde fino a cada diapositiva",
+      "showNumbersLabel": "Mostrar número de diapositiva",
+      "convertBtn": "Convertir a PDF y descargar",
+      "doneSummary": "{slides} diapositivas convertidas en un PDF de {size}.",
+      "errInvalidFile": "Selecciona un archivo PowerPoint (.pptx) válido.",
+      "errEmptyFile": "No se encontraron diapositivas en este archivo .pptx.",
+      "errExportFailed": "No se pudo generar el PDF. Prueba con otro archivo.",
+      "slidesPreviewTitle": "Diapositivas detectadas ({count})",
+      "slideItemTitle": "Diapositiva {num}",
+      "slideImageOnly": "Diapositiva de imagen",
+      "slideCountsMeta": "{texts} bloques de texto • {images} imágenes",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkPdfToPptx": "PDF a PowerPoint",
+      "linkWordToPdf": "Word a PDF",
+      "linkExcelToPdf": "Excel a PDF",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "Muchos conversores gratuitos fallan con presentaciones grandes o te obligan a registrarte. VelnoxLabs convierte tu archivo .pptx a PDF directamente en tu navegador, manteniendo tus diapositivas privadas y sin esperas de subida. Elige entre una diapositiva por página o folletos de 2 y 4 diapositivas.",
+      "feature1": "Maneja archivos .pptx grandes en local sin tiempos de espera.",
+      "feature2": "Sin registro, sin marcas de agua y funciona sin conexión.",
+      "feature3": "Diseños flexibles: 1, 2 o 4 diapositivas por página.",
+      "feature4": "Bordes opcionales y numeración para imprimir con claridad.",
+      "step1Title": "1. Elige tu archivo PowerPoint",
+      "step1Body": "Arrastra cualquier presentación .pptx al recuadro. Se lee en la memoria de tu dispositivo.",
+      "step2Title": "2. Selecciona el diseño",
+      "step2Body": "Elige 1 diapositiva por página o 2 / 4 para crear folletos compactos.",
+      "step3Title": "3. Convierte y descarga",
+      "step3Body": "Pulsa Convertir a PDF y descargar para guardar el PDF al instante.",
+      "faq1Q": "¿Puedo convertir un archivo PowerPoint grande gratis?",
+      "faq1A": "Sí. Al procesarse en tu navegador no hay límites artificiales de subida.",
+      "faq2Q": "¿Se sube mi presentación a algún servidor?",
+      "faq2A": "No. El archivo permanece siempre en tu ordenador o móvil.",
+      "faq3Q": "¿Funciona sin internet?",
+      "faq3A": "Una vez cargada la página, la conversión funciona totalmente offline.",
+      "faq4Q": "¿Qué pasa con archivos .ppt antiguos?",
+      "faq4A": "Esta herramienta admite .pptx. Si tienes un .ppt antiguo, guárdalo primero como .pptx."
     }
   }
 }

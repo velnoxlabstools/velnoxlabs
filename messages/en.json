@@ -725,6 +725,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "PDF to PowerPoint Converter Free (.pptx) – No Limit, Keeps Layout",
       "description": "Convert PDF to PowerPoint (.pptx) slides right in your browser with no file limit, no sign-up, and zero uploads. Maintain exact layout or extract editable text boxes."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "PowerPoint to PDF Converter Free – Large Files, No Sign-Up",
+      "description": "Convert PowerPoint (.pptx) presentations to PDF right in your browser with no file upload, no sign-up, and no artificial file-size caps. Choose 1, 2, or 4 slides per page for clean handouts."
     }
   },
   "DocsPage": {
@@ -6327,6 +6331,62 @@
       "faq3A": "Yes—switch to \"Editable Text Boxes\" mode to extract text into real PowerPoint text boxes.",
       "faq4Q": "Are confidential pitch decks uploaded anywhere?",
       "faq4A": "Never. Conversion stays 100% inside your browser."
+    },
+    "powerpointToPdfConverter": {
+      "title": "PowerPoint to PDF Converter Free (.pptx to PDF)",
+      "subtitle": "Turn large PowerPoint decks into clean, shareable PDFs directly in your browser. Zero uploads, no sign-up required, and handy 1, 2, or 4 slides per page handout layouts.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "largeFileBadge": "Large File Friendly • No Sign-Up",
+      "dropTitle": "Drop your .pptx file here or click to browse",
+      "dropSubtitle": "Works offline in your browser once loaded. Supports large .pptx slide decks.",
+      "chooseFileBtn": "Choose .pptx File",
+      "loadingStatus": "Reading presentation...",
+      "loadingProgress": "Parsing slide {cur} of {tot}...",
+      "fileMetaSummary": "{slides} slides • {size}",
+      "resetBtn": "Choose another file",
+      "layoutTitle": "PDF Handout Layout",
+      "layout1Label": "1 Slide per Page (Full View)",
+      "layout1Desc": "Best for sharing screens, client decks, and archiving.",
+      "layout2Label": "2 Slides per Page (Stacked)",
+      "layout2Desc": "Clean portrait handout for reading or printing.",
+      "layout4Label": "4 Slides per Page (2×2 Grid)",
+      "layout4Desc": "Saves paper for study guides and meeting packets.",
+      "optionsTitle": "Export Options",
+      "showBorderLabel": "Add thin border around each slide",
+      "showNumbersLabel": "Show slide numbers on PDF",
+      "convertBtn": "Convert to PDF & Download",
+      "doneSummary": "Converted {slides} slides into a {size} PDF.",
+      "errInvalidFile": "Please select a valid PowerPoint (.pptx) file.",
+      "errEmptyFile": "No slides were found in this .pptx file.",
+      "errExportFailed": "Could not generate the PDF. Please try another file.",
+      "slidesPreviewTitle": "Detected Slides ({count})",
+      "slideItemTitle": "Slide {num}",
+      "slideImageOnly": "Visual / image slide",
+      "slideCountsMeta": "{texts} text blocks • {images} images",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkPdfToPptx": "PDF to PowerPoint Converter",
+      "linkWordToPdf": "Word to PDF Converter",
+      "linkExcelToPdf": "Excel to PDF Converter",
+      "linkCompress": "Compress PDF Online",
+      "aboutText": "Most free online PowerPoint to PDF converters choke on large decks, lock you behind a sign-up screen, or upload confidential company slides to a remote server. VelnoxLabs runs the entire .pptx to PDF conversion locally inside your browser tab, so big presentations stay private and finish fast without waiting in an upload queue. You can export full-page landscape slides or switch to 2-up and 4-up handout layouts for printing.",
+      "feature1": "Handles large .pptx decks locally without server upload timeouts or paywalls.",
+      "feature2": "Zero sign-up, zero watermarks, and works offline once the page is loaded.",
+      "feature3": "Flexible PDF handout modes: 1 slide per page, 2 stacked, or a 4-slide 2×2 grid.",
+      "feature4": "Optional slide borders and slide numbers for crisp meeting packets and class notes.",
+      "step1Title": "1. Select your PowerPoint file",
+      "step1Body": "Drag and drop any .pptx presentation into the box above. It is read directly in memory on your device.",
+      "step2Title": "2. Pick your PDF layout",
+      "step2Body": "Choose 1 slide per page for full-screen viewing, or 2 / 4 slides per page to create compact printable handouts.",
+      "step3Title": "3. Convert & download",
+      "step3Body": "Click Convert to PDF & Download to save the finished PDF immediately with no watermark or account required.",
+      "faq1Q": "Can I convert a large PowerPoint (.pptx) file to PDF for free?",
+      "faq1A": "Yes. Because your file is processed in your own browser instead of uploaded to a server, there are no artificial upload limits or paid tiers for larger decks.",
+      "faq2Q": "Is my presentation uploaded anywhere?",
+      "faq2A": "No. Your .pptx file stays on your computer or phone the entire time, making it safe for internal reports, client pitches, and school work.",
+      "faq3Q": "Does this converter work offline?",
+      "faq3A": "Once the tool page has loaded in your browser, the conversion engine runs completely offline on your device.",
+      "faq4Q": "What about older .ppt files?",
+      "faq4A": "This browser converter supports modern .pptx files. If you have a legacy .ppt file, save it as .pptx in PowerPoint or LibreOffice first, then drop it here."
     }
   }
 }

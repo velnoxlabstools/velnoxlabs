@@ -732,6 +732,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "Convertir PDF en PowerPoint Gratuit (.pptx) – Sans Limite",
       "description": "Convertissez vos PDF en diapositives PowerPoint (.pptx) sans limite dans votre navigateur. Mise en page exacte ou texte modifiable."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "Convertisseur PowerPoint en PDF Gratuit – Gros Fichiers, Sans Inscription",
+      "description": "Convertissez vos présentations PowerPoint (.pptx) en PDF directement dans votre navigateur, sans envoi ni inscription. Modes 1, 2 ou 4 diapositives par page."
     }
   },
   "DocsPage": {
@@ -6355,6 +6359,62 @@
       "faq3A": "Oui en mode « Zones de texte modifiables ».",
       "faq4Q": "Mes fichiers restent-ils privés ?",
       "faq4A": "Oui, rien n’est envoyé sur Internet."
+    },
+    "powerpointToPdfConverter": {
+      "title": "Convertir PowerPoint en PDF Gratuit (.pptx en PDF)",
+      "subtitle": "Transformez vos présentations PowerPoint volumineuses en PDF propres directement dans le navigateur. Sans envoi, sans inscription et avec mise en page 1, 2 ou 4 diapositives.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "largeFileBadge": "Gros fichiers • Sans inscription",
+      "dropTitle": "Déposez votre fichier .pptx ici ou cliquez",
+      "dropSubtitle": "Fonctionne hors ligne une fois chargé. Adapté aux grandes présentations.",
+      "chooseFileBtn": "Choisir un fichier .pptx",
+      "loadingStatus": "Lecture de la présentation...",
+      "loadingProgress": "Analyse de la diapositive {cur} sur {tot}...",
+      "fileMetaSummary": "{slides} diapositives • {size}",
+      "resetBtn": "Choisir un autre fichier",
+      "layoutTitle": "Mise en page PDF",
+      "layout1Label": "1 diapositive par page (Plein écran)",
+      "layout1Desc": "Idéal pour le partage et l’archivage.",
+      "layout2Label": "2 diapositives par page (Empilées)",
+      "layout2Desc": "Pratique pour la lecture ou l’impression.",
+      "layout4Label": "4 diapositives par page (Grille 2×2)",
+      "layout4Desc": "Économise du papier pour les supports de réunion.",
+      "optionsTitle": "Options d’export",
+      "showBorderLabel": "Ajouter une fine bordure autour des diapositives",
+      "showNumbersLabel": "Afficher les numéros de diapositives",
+      "convertBtn": "Convertir en PDF et télécharger",
+      "doneSummary": "{slides} diapositives converties en PDF ({size}).",
+      "errInvalidFile": "Veuillez sélectionner un fichier PowerPoint (.pptx) valide.",
+      "errEmptyFile": "Aucune diapositive trouvée dans ce fichier .pptx.",
+      "errExportFailed": "Impossible de créer le PDF. Essayez un autre fichier.",
+      "slidesPreviewTitle": "Diapositives détectées ({count})",
+      "slideItemTitle": "Diapositive {num}",
+      "slideImageOnly": "Diapositive visuelle / image",
+      "slideCountsMeta": "{texts} blocs de texte • {images} images",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkPdfToPptx": "PDF en PowerPoint",
+      "linkWordToPdf": "Word en PDF",
+      "linkExcelToPdf": "Excel en PDF",
+      "linkCompress": "Compresser PDF",
+      "aboutText": "De nombreux convertisseurs en ligne bloquent sur les gros fichiers PowerPoint ou imposent un compte. VelnoxLabs traite tout localement dans votre navigateur : vos présentations restent confidentielles et vous choisissez librement entre 1, 2 ou 4 diapositives par page.",
+      "feature1": "Gère les gros fichiers .pptx en local sans erreur de téléversement.",
+      "feature2": "Sans inscription, sans filigrane et utilisable hors ligne.",
+      "feature3": "Mises en page flexibles : 1, 2 ou 4 diapositives par page.",
+      "feature4": "Bordures et numéros optionnels pour des supports nets.",
+      "step1Title": "1. Choisissez votre fichier",
+      "step1Body": "Glissez un fichier .pptx dans la zone ci-dessus. Il est lu localement.",
+      "step2Title": "2. Choisissez le format",
+      "step2Body": "Sélectionnez 1, 2 ou 4 diapositives par page selon votre besoin.",
+      "step3Title": "3. Convertissez et téléchargez",
+      "step3Body": "Cliquez sur Convertir en PDF et télécharger pour obtenir votre fichier immédiatement.",
+      "faq1Q": "Puis-je convertir un gros fichier PowerPoint gratuitement ?",
+      "faq1A": "Oui, comme tout se passe dans votre navigateur, il n’y a pas de limite artificielle d’envoi.",
+      "faq2Q": "Mon fichier est-il envoyé sur un serveur ?",
+      "faq2A": "Non, il reste uniquement sur votre appareil.",
+      "faq3Q": "L’outil fonctionne-t-il hors ligne ?",
+      "faq3A": "Oui, une fois la page chargée, la conversion fonctionne sans connexion.",
+      "faq4Q": "Et les anciens fichiers .ppt ?",
+      "faq4A": "Enregistrez d’abord votre ancien .ppt au format .pptx avant de le convertir ici."
     }
   }
 }

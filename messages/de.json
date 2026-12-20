@@ -732,6 +732,10 @@
     "pdf-to-powerpoint-converter": {
       "name": "PDF in PowerPoint umwandeln kostenlos (.pptx) – Ohne Limit",
       "description": "PDF-Dateien ohne Limit direkt im Browser in PowerPoint (.pptx) umwandeln. Original-Layout behalten oder bearbeitbare Textfelder erstellen."
+    },
+    "powerpoint-to-pdf-converter": {
+      "name": "PowerPoint in PDF umwandeln kostenlos – Große Dateien, ohne Anmeldung",
+      "description": "Konvertiere PowerPoint (.pptx) direkt im Browser in PDF – ohne Upload, ohne Registrierung und ohne Größenlimit. Mit Handout-Layouts für 1, 2 oder 4 Folien pro Seite."
     }
   },
   "DocsPage": {
@@ -6353,6 +6357,62 @@
       "faq3A": "Ja, im Modus „Bearbeitbare Textfelder“.",
       "faq4Q": "Ist die Umwandlung privat?",
       "faq4A": "Ja, 100 % lokal im Browser."
+    },
+    "powerpointToPdfConverter": {
+      "title": "PowerPoint in PDF umwandeln (.pptx zu PDF)",
+      "subtitle": "Verwandle auch große PowerPoint-Präsentationen direkt im Browser in saubere PDFs. Kein Upload, keine Anmeldung und praktische Handout-Layouts.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "largeFileBadge": "Für große Dateien • Ohne Anmeldung",
+      "dropTitle": ".pptx-Datei hier ablegen oder klicken",
+      "dropSubtitle": "Nach dem Laden auch offline nutzbar. Ideal für umfangreiche Foliensätze.",
+      "chooseFileBtn": ".pptx-Datei wählen",
+      "loadingStatus": "Präsentation wird gelesen...",
+      "loadingProgress": "Folie {cur} von {tot} wird verarbeitet...",
+      "fileMetaSummary": "{slides} Folien • {size}",
+      "resetBtn": "Andere Datei wählen",
+      "layoutTitle": "PDF-Handout-Layout",
+      "layout1Label": "1 Folie pro Seite (Vollansicht)",
+      "layout1Desc": "Optimal zum Teilen und Archivieren.",
+      "layout2Label": "2 Folien pro Seite (untereinander)",
+      "layout2Desc": "Übersichtliches Hochformat-Handout zum Drucken.",
+      "layout4Label": "4 Folien pro Seite (2×2-Raster)",
+      "layout4Desc": "Spart Papier für Meetings und Lernunterlagen.",
+      "optionsTitle": "Exportoptionen",
+      "showBorderLabel": "Feinen Rahmen um jede Folie zeichnen",
+      "showNumbersLabel": "Foliennummern im PDF anzeigen",
+      "convertBtn": "In PDF umwandeln & herunterladen",
+      "doneSummary": "{slides} Folien in ein {size}-PDF umgewandelt.",
+      "errInvalidFile": "Bitte wähle eine gültige PowerPoint-Datei (.pptx).",
+      "errEmptyFile": "In dieser .pptx-Datei wurden keine Folien gefunden.",
+      "errExportFailed": "Das PDF konnte nicht erstellt werden. Bitte versuche eine andere Datei.",
+      "slidesPreviewTitle": "Erkannte Folien ({count})",
+      "slideItemTitle": "Folie {num}",
+      "slideImageOnly": "Bild- / Grafikfolie",
+      "slideCountsMeta": "{texts} Textblöcke • {images} Bilder",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkPdfToPptx": "PDF in PowerPoint",
+      "linkWordToPdf": "Word in PDF",
+      "linkExcelToPdf": "Excel in PDF",
+      "linkCompress": "PDF komprimieren",
+      "aboutText": "Viele Online-Konverter für PowerPoint in PDF brechen bei großen Dateien ab oder verlangen eine Anmeldung. VelnoxLabs verarbeitet deine .pptx-Datei vollständig lokal im Browser. Vertrauliche Präsentationen verlassen dein Gerät nicht, und du kannst sofort zwischen Vollbild-Folien oder kompakten 2er- und 4er-Handouts wählen.",
+      "feature1": "Verarbeitet große .pptx-Decks lokal ohne Upload-Timeouts.",
+      "feature2": "Ohne Registrierung, ohne Wasserzeichen und offline nutzbar.",
+      "feature3": "Flexible Handout-Layouts: 1, 2 oder 4 Folien pro PDF-Seite.",
+      "feature4": "Optionale Rahmen und Foliennummern für saubere Ausdrucke.",
+      "step1Title": "1. PowerPoint-Datei auswählen",
+      "step1Body": "Ziehe eine .pptx-Datei in das Feld oben. Sie wird direkt im Speicher deines Geräts gelesen.",
+      "step2Title": "2. Layout festlegen",
+      "step2Body": "Wähle 1 Folie pro Seite für die Ansicht oder 2 / 4 Folien pro Seite für Handouts.",
+      "step3Title": "3. Umwandeln & speichern",
+      "step3Body": "Klicke auf In PDF umwandeln & herunterladen – sofort fertig ohne Wasserzeichen.",
+      "faq1Q": "Kann ich große PowerPoint-Dateien kostenlos in PDF umwandeln?",
+      "faq1A": "Ja. Da kein Server-Upload stattfindet, gibt es keine künstlichen Upload-Limits oder Bezahlstufen.",
+      "faq2Q": "Wird meine Präsentation hochgeladen?",
+      "faq2A": "Nein. Deine Datei bleibt durchgehend auf deinem Computer oder Smartphone.",
+      "faq3Q": "Funktioniert der Konverter auch offline?",
+      "faq3A": "Ja, sobald die Seite einmal geladen ist, läuft die Konvertierung komplett offline im Browser.",
+      "faq4Q": "Was ist mit älteren .ppt-Dateien?",
+      "faq4A": "Unterstützt wird das moderne .pptx-Format. Speichere ältere .ppt-Dateien zuerst als .pptx ab."
     }
   }
 }
