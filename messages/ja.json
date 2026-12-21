@@ -765,6 +765,10 @@
     "heic-to-jpg-png-converter": {
       "name": "HEIC JPG・PNG・WebP 変換 無料 – iPhone写真一括変換",
       "description": "iPhoneのHEIC / HEIF写真をブラウザ内でJPG・PNG・WebPに一括変換。アップロード不要・ZIP保存対応。"
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "WebP・AVIF JPG・PNG 変換 無料オンライン",
+      "description": "WebPやAVIF画像をブラウザ内でJPG・PNGに一括変換。アップロード不要・ZIP保存対応。"
     }
   },
   "DocsPage": {
@@ -6843,6 +6847,49 @@
       "faq3A": "はい、ZIPで一括ダウンロードできます。",
       "faq4Q": "HEIFにも対応していますか？",
       "faq4A": "はい、.heic と .heif の両方に対応。"
+    },
+    "webpToJpgPngConverter": {
+      "title": "WebP・AVIF → JPG / PNG 変換 無料",
+      "subtitle": ".webp / .avif 画像をブラウザ内だけでJPGやPNGに一括変換。ZIPダウンロード対応。",
+      "privacyBadge": "100% ローカル処理 — 画像は端末の外へ送信されません",
+      "bulkBadge": "一括変換 • WebP & AVIF",
+      "formatLabel": "出力形式",
+      "qualityLabel": "画質",
+      "dropTitle": "WebP / AVIF 画像を1枚以上ドロップ",
+      "dropSubtitle": "PNGの透過保持やJPG変換を即座に実行します。",
+      "chooseFilesBtn": "WebP / AVIF を選択",
+      "convertingStatus": "変換中...",
+      "convertingProgress": "{cur} / {tot} 枚目を変換中...",
+      "convertedCount": "{count} 枚を変換しました",
+      "downloadZipBtn": "まとめて保存 (ZIP)",
+      "clearBtn": "クリア",
+      "downloadBtn": "保存",
+      "errInvalidFile": "有効な .webp / .avif ファイルを選択してください。",
+      "errConvertFailed": "変換に失敗しました。",
+      "relatedToolsTitle": "その他の無料画像ツール",
+      "linkHeic": "HEIC → JPG & PNG",
+      "linkCompressor": "画像圧縮",
+      "linkResizer": "画像リサイズ",
+      "linkImgToPdf": "画像 → PDF",
+      "aboutText": "VelnoxLabs は .webp / .avif 画像をブラウザ内で PNG（透過保持）または JPG に一括変換します。",
+      "feature1": "WebP と AVIF を JPG / PNG にローカル変換。",
+      "feature2": "PNGの透過を保持、JPGは白背景を自動適用。",
+      "feature3": "一括変換と ZIP 保存に対応。",
+      "feature4": "100% プライベートでアップロードなし。",
+      "step1Title": "1. PNG または JPG を選択",
+      "step1Body": "透過ならPNG、軽量化ならJPG。",
+      "step2Title": "2. ファイルをドロップ",
+      "step2Body": "まとめて複数枚選択できます。",
+      "step3Title": "3. ダウンロード",
+      "step3Body": "個別または ZIP で保存。",
+      "faq1Q": "WebPをPNGに変換すると透過は残りますか？",
+      "faq1A": "はい、自動で透過が保持されます。",
+      "faq2Q": "AVIFからJPGにも変換できますか？",
+      "faq2A": "はい、ブラウザ内で直接変換できます。",
+      "faq3Q": "画像はサーバーに送信されますか？",
+      "faq3A": "いいえ、端末内だけで処理されます。",
+      "faq4Q": "複数枚まとめて変換できますか？",
+      "faq4A": "はい、ZIPで一括保存できます。"
     }
   }
 }

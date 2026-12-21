@@ -772,6 +772,10 @@
     "heic-to-jpg-png-converter": {
       "name": "Convertir HEIC en JPG, PNG et WebP gratuit",
       "description": "Convertissez vos photos iPhone HEIC et HEIF en JPG, PNG ou WebP dans votre navigateur avec ZIP et sans envoi."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "Convertir WebP et AVIF en JPG et PNG gratuit",
+      "description": "Convertissez vos images WebP et AVIF en JPG ou PNG dans votre navigateur avec ZIP et sans envoi."
     }
   },
   "DocsPage": {
@@ -6861,6 +6865,49 @@
       "faq3A": "Oui, avec téléchargement ZIP.",
       "faq4Q": "Compatible HEIF ?",
       "faq4A": "Oui, .heic et .heif sont supportés."
+    },
+    "webpToJpgPngConverter": {
+      "title": "Convertir WebP et AVIF en JPG et PNG",
+      "subtitle": "Transformez vos fichiers .webp et .avif en JPG ou PNG directement dans votre navigateur.",
+      "privacyBadge": "100 % local — Vos images restent sur votre appareil",
+      "bulkBadge": "Par lot • WebP & AVIF",
+      "formatLabel": "Format de sortie",
+      "qualityLabel": "Qualité",
+      "dropTitle": "Déposez une ou plusieurs images WebP / AVIF ici",
+      "dropSubtitle": "Transparence PNG préservée ou conversion JPG instantanée.",
+      "chooseFilesBtn": "Choisir WebP / AVIF",
+      "convertingStatus": "Conversion en cours...",
+      "convertingProgress": "Conversion image {cur} sur {tot}...",
+      "convertedCount": "{count} image(s) convertie(s)",
+      "downloadZipBtn": "Tout télécharger (ZIP)",
+      "clearBtn": "Effacer",
+      "downloadBtn": "Télécharger",
+      "errInvalidFile": "Veuillez choisir des fichiers .webp ou .avif valides.",
+      "errConvertFailed": "Impossible de convertir cette image.",
+      "relatedToolsTitle": "Autres outils image gratuits",
+      "linkHeic": "HEIC en JPG & PNG",
+      "linkCompressor": "Compresser image",
+      "linkResizer": "Redimensionner image",
+      "linkImgToPdf": "Image en PDF",
+      "aboutText": "VelnoxLabs convertit vos images WebP et AVIF en PNG ou JPG localement sans aucun envoi.",
+      "feature1": "Convertit .webp et .avif en JPG ou PNG.",
+      "feature2": "Transparence préservée en PNG.",
+      "feature3": "Traitement par lot et ZIP.",
+      "feature4": "100 % privé sans envoi.",
+      "step1Title": "1. Choisissez PNG ou JPG",
+      "step1Body": "PNG pour la transparence ou JPG plus léger.",
+      "step2Title": "2. Déposez vos fichiers",
+      "step2Body": "Un ou plusieurs à la fois.",
+      "step3Title": "3. Téléchargez",
+      "step3Body": "À l’unité ou en ZIP.",
+      "faq1Q": "La transparence est-elle conservée en PNG ?",
+      "faq1A": "Oui, automatiquement.",
+      "faq2Q": "Prend-il en charge AVIF vers JPG ?",
+      "faq2A": "Oui, directement dans le navigateur.",
+      "faq3Q": "Mes images sont-elles envoyées ?",
+      "faq3A": "Non, tout reste local.",
+      "faq4Q": "Conversion par lot possible ?",
+      "faq4A": "Oui, avec export ZIP."
     }
   }
 }

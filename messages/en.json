@@ -765,6 +765,10 @@
     "heic-to-jpg-png-converter": {
       "name": "HEIC to JPG, PNG & WebP Converter Free – Bulk iPhone Photo Tool",
       "description": "Convert iPhone HEIC and HEIF photos to JPG, PNG, or WebP right in your browser with bulk ZIP download, zero uploads, and no sign-up required."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "WebP & AVIF to JPG & PNG Converter Free – Bulk & ZIP",
+      "description": "Convert WebP and AVIF images to JPG or PNG right in your browser with bulk ZIP download, quality control, zero uploads, and no sign-up required."
     }
   },
   "DocsPage": {
@@ -6833,6 +6837,49 @@
       "faq3A": "Yes. Drop a whole batch of HEIC photos and download all of them together as a ZIP archive.",
       "faq4Q": "Does this support HEIF files too?",
       "faq4A": "Yes. Both .heic and .heif extensions are supported."
+    },
+    "webpToJpgPngConverter": {
+      "title": "WebP & AVIF to JPG & PNG Converter Free",
+      "subtitle": "Convert modern .webp and .avif web images to universal JPG or PNG files directly in your browser. Bulk convert multiple images at once and download as a ZIP with zero uploads.",
+      "privacyBadge": "100% Local — Images never leave your device",
+      "bulkBadge": "Bulk Convert • WebP & AVIF",
+      "formatLabel": "Output Format",
+      "qualityLabel": "Quality",
+      "dropTitle": "Drop one or more WebP / AVIF images here",
+      "dropSubtitle": "Works right in your browser with instant PNG transparency or JPG conversion.",
+      "chooseFilesBtn": "Choose WebP / AVIF Images",
+      "convertingStatus": "Converting images...",
+      "convertingProgress": "Converting image {cur} of {tot}...",
+      "convertedCount": "Converted {count} image(s)",
+      "downloadZipBtn": "Download All (ZIP)",
+      "clearBtn": "Clear",
+      "downloadBtn": "Download",
+      "errInvalidFile": "Please select valid .webp or .avif image files.",
+      "errConvertFailed": "Could not convert one of the images. Your browser may not support this AVIF variant.",
+      "relatedToolsTitle": "More Free Image Tools",
+      "linkHeic": "HEIC to JPG & PNG Converter",
+      "linkCompressor": "Image Compressor",
+      "linkResizer": "Image Resizer",
+      "linkImgToPdf": "Image to PDF",
+      "aboutText": "Websites increasingly serve images in WebP and AVIF formats that older apps, slide decks, and upload forms still reject. VelnoxLabs converts your .webp and .avif files directly in your browser to crisp PNG (keeping transparency) or JPG images—with bulk ZIP download, zero uploads, and no watermarks.",
+      "feature1": "Converts both .webp and .avif images to JPG or PNG locally.",
+      "feature2": "Preserves transparency for PNG output and adds a clean white background for JPG.",
+      "feature3": "Bulk conversion with live previews and one-click ZIP download.",
+      "feature4": "100% private — your images never leave your device.",
+      "step1Title": "1. Pick PNG or JPG",
+      "step1Body": "Choose PNG to keep transparency or JPG for smaller file sizes.",
+      "step2Title": "2. Drop WebP / AVIF files",
+      "step2Body": "Select one or multiple images at once.",
+      "step3Title": "3. Download individually or as ZIP",
+      "step3Body": "Save each image or download all converted files in a single ZIP.",
+      "faq1Q": "Can I convert WebP to PNG and keep transparency?",
+      "faq1A": "Yes. Select PNG as the output format and transparency is preserved automatically.",
+      "faq2Q": "Does this converter support AVIF to JPG?",
+      "faq2A": "Yes. Drop any .avif image and convert it to JPG or PNG right inside your browser.",
+      "faq3Q": "Are my images uploaded anywhere?",
+      "faq3A": "No. Everything runs locally on your device using your browser’s Canvas API.",
+      "faq4Q": "Can I convert multiple WebP files at once?",
+      "faq4A": "Yes. Drop a batch of images and download them all together in a single ZIP archive."
     }
   }
 }

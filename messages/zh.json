@@ -765,6 +765,10 @@
     "heic-to-jpg-png-converter": {
       "name": "HEIC 转 JPG / PNG / WebP 免费在线 – iPhone 照片批量转换",
       "description": "在浏览器中将 iPhone HEIC / HEIF 照片批量转换为 JPG、PNG 或 WebP，支持 ZIP 打包下载，零上传。"
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "WebP 与 AVIF 转 JPG / PNG 免费在线 – 批量转换",
+      "description": "在浏览器中将 WebP 和 AVIF 图片批量转换为 JPG 或 PNG，支持 ZIP 打包下载，零上传。"
     }
   },
   "DocsPage": {
@@ -6843,6 +6847,49 @@
       "faq3A": "支持，可打包为 ZIP 下载。",
       "faq4Q": "支持 HEIF 格式吗？",
       "faq4A": "支持，同时兼容 .heic 和 .heif。"
+    },
+    "webpToJpgPngConverter": {
+      "title": "WebP 与 AVIF 转 JPG / PNG 免费在线",
+      "subtitle": "在浏览器本地将 .webp 和 .avif 图片转换为通用的 JPG 或 PNG，支持批量转换与 ZIP 下载。",
+      "privacyBadge": "100% 本地处理 — 图片不会离开您的设备",
+      "bulkBadge": "批量转换 • WebP & AVIF",
+      "formatLabel": "输出格式",
+      "qualityLabel": "画质",
+      "dropTitle": "将一张或多张 WebP / AVIF 图片拖到此处",
+      "dropSubtitle": "保留 PNG 透明背景或快速转换为 JPG。",
+      "chooseFilesBtn": "选择 WebP / AVIF 图片",
+      "convertingStatus": "正在转换图片...",
+      "convertingProgress": "正在转换第 {cur} / {tot} 张...",
+      "convertedCount": "已转换 {count} 张图片",
+      "downloadZipBtn": "全部下载 (ZIP)",
+      "clearBtn": "清空",
+      "downloadBtn": "下载",
+      "errInvalidFile": "请选择有效的 .webp 或 .avif 文件。",
+      "errConvertFailed": "部分图片转换失败。",
+      "relatedToolsTitle": "更多免费图片工具",
+      "linkHeic": "HEIC 转 JPG & PNG",
+      "linkCompressor": "图片压缩",
+      "linkResizer": "图片缩放",
+      "linkImgToPdf": "图片转 PDF",
+      "aboutText": "VelnoxLabs 完全在浏览器本地将 WebP 和 AVIF 图片转换为 JPG 或 PNG，零上传、无水印。",
+      "feature1": "本地将 .webp 和 .avif 转换为 JPG 或 PNG。",
+      "feature2": "PNG 自动保留透明背景。",
+      "feature3": "支持批量转换与 ZIP 下载。",
+      "feature4": "100% 隐私安全，图片不离设备。",
+      "step1Title": "1. 选择 PNG 或 JPG",
+      "step1Body": "需要透明选 PNG，体积更小选 JPG。",
+      "step2Title": "2. 拖入文件",
+      "step2Body": "支持一次选择多张。",
+      "step3Title": "3. 下载",
+      "step3Body": "单张保存或下载 ZIP。",
+      "faq1Q": "转成 PNG 会保留透明背景吗？",
+      "faq1A": "会，自动保留。",
+      "faq2Q": "支持 AVIF 转 JPG 吗？",
+      "faq2A": "支持，浏览器内直接完成。",
+      "faq3Q": "图片会上传吗？",
+      "faq3A": "不会，全程本地处理。",
+      "faq4Q": "支持批量转换吗？",
+      "faq4A": "支持，可打包为 ZIP 下载。"
     }
   }
 }

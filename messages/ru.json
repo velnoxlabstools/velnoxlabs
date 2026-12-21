@@ -765,6 +765,10 @@
     "heic-to-jpg-png-converter": {
       "name": "Конвертер HEIC в JPG, PNG и WebP бесплатно",
       "description": "Конвертируйте фото iPhone HEIC и HEIF в JPG, PNG или WebP прямо в браузере с ZIP-архивом и без загрузки."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "Конвертер WebP и AVIF в JPG и PNG бесплатно",
+      "description": "Конвертируйте изображения WebP и AVIF в JPG или PNG прямо в браузере с ZIP-архивом и без загрузки."
     }
   },
   "DocsPage": {
@@ -6852,6 +6856,49 @@
       "faq3A": "Да, со скачиванием в ZIP.",
       "faq4Q": "Поддерживается ли HEIF?",
       "faq4A": "Да, .heic и .heif."
+    },
+    "webpToJpgPngConverter": {
+      "title": "Конвертер WebP и AVIF в JPG и PNG",
+      "subtitle": "Преобразуйте файлы .webp и .avif в JPG или PNG прямо в браузере пакетом и без загрузки.",
+      "privacyBadge": "100% локально — Изображения не покидают устройство",
+      "bulkBadge": "Пакетно • WebP и AVIF",
+      "formatLabel": "Формат вывода",
+      "qualityLabel": "Качество",
+      "dropTitle": "Перетащите одно или несколько фото WebP / AVIF сюда",
+      "dropSubtitle": "Сохранение прозрачности PNG или быстрая конвертация в JPG.",
+      "chooseFilesBtn": "Выбрать WebP / AVIF",
+      "convertingStatus": "Конвертация изображений...",
+      "convertingProgress": "Конвертация изображения {cur} из {tot}...",
+      "convertedCount": "Сконвертировано: {count}",
+      "downloadZipBtn": "Скачать всё (ZIP)",
+      "clearBtn": "Очистить",
+      "downloadBtn": "Скачать",
+      "errInvalidFile": "Выберите корректные файлы .webp или .avif.",
+      "errConvertFailed": "Не удалось конвертировать изображение.",
+      "relatedToolsTitle": "Другие бесплатные инструменты для фото",
+      "linkHeic": "HEIC в JPG и PNG",
+      "linkCompressor": "Сжатие изображений",
+      "linkResizer": "Изменить размер фото",
+      "linkImgToPdf": "Изображение в PDF",
+      "aboutText": "VelnoxLabs конвертирует файлы .webp и .avif в JPG или PNG локально в браузере без отправки на сервер.",
+      "feature1": "Локальная конвертация .webp и .avif в JPG или PNG.",
+      "feature2": "Сохраняет прозрачность для PNG.",
+      "feature3": "Пакетная обработка и ZIP.",
+      "feature4": "100% приватность без загрузки.",
+      "step1Title": "1. Выберите PNG или JPG",
+      "step1Body": "PNG для прозрачности, JPG для меньшего размера.",
+      "step2Title": "2. Добавьте файлы",
+      "step2Body": "Один или сразу несколько.",
+      "step3Title": "3. Скачайте",
+      "step3Body": "По отдельности или в ZIP.",
+      "faq1Q": "Сохраняется ли прозрачность в PNG?",
+      "faq1A": "Да, автоматически.",
+      "faq2Q": "Поддерживается ли AVIF в JPG?",
+      "faq2A": "Да, прямо в браузере.",
+      "faq3Q": "Изображения загружаются на сервер?",
+      "faq3A": "Нет, всё локально.",
+      "faq4Q": "Можно конвертировать пакетом?",
+      "faq4A": "Да, со скачиванием в ZIP."
     }
   }
 }

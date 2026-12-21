@@ -765,6 +765,10 @@
     "heic-to-jpg-png-converter": {
       "name": "HEIC JPG·PNG·WebP 변환 무료 – 아이폰 사진 일괄 변환",
       "description": "아이폰 HEIC/HEIF 사진을 업로드 없이 브라우저에서 JPG, PNG, WebP로 일괄 변환하고 ZIP으로 다운로드하세요."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "WebP·AVIF JPG·PNG 변환 무료 온라인",
+      "description": "WebP 및 AVIF 이미지를 업로드 없이 브라우저에서 JPG나 PNG로 일괄 변환하고 ZIP으로 다운로드하세요."
     }
   },
   "DocsPage": {
@@ -6843,6 +6847,49 @@
       "faq3A": "네, ZIP으로 한 번에 받을 수 있습니다.",
       "faq4Q": "HEIF도 지원하나요?",
       "faq4A": "네, .heic와 .heif 모두 지원합니다."
+    },
+    "webpToJpgPngConverter": {
+      "title": "WebP·AVIF → JPG / PNG 변환 무료",
+      "subtitle": ".webp 및 .avif 이미지를 브라우저에서 바로 JPG나 PNG로 변환하세요. ZIP 일괄 저장 지원.",
+      "privacyBadge": "100% 로컬 처리 — 이미지가 기기 밖으로 나가지 않습니다",
+      "bulkBadge": "일괄 변환 • WebP & AVIF",
+      "formatLabel": "출력 형식",
+      "qualityLabel": "화질",
+      "dropTitle": "WebP / AVIF 이미지를 하나 이상 여기에 놓으세요",
+      "dropSubtitle": "PNG 투명도 유지 또는 JPG 변환 즉시 실행.",
+      "chooseFilesBtn": "WebP / AVIF 선택",
+      "convertingStatus": "변환 중...",
+      "convertingProgress": "{cur} / {tot}장 변환 중...",
+      "convertedCount": "{count}장 변환 완료",
+      "downloadZipBtn": "전체 다운로드 (ZIP)",
+      "clearBtn": "지우기",
+      "downloadBtn": "다운로드",
+      "errInvalidFile": "올바른 .webp 또는 .avif 파일을 선택해 주세요.",
+      "errConvertFailed": "변환에 실패했습니다.",
+      "relatedToolsTitle": "더 많은 무료 이미지 도구",
+      "linkHeic": "HEIC → JPG & PNG",
+      "linkCompressor": "이미지 압축",
+      "linkResizer": "이미지 크기 조절",
+      "linkImgToPdf": "이미지 → PDF",
+      "aboutText": "VelnoxLabs는 .webp 및 .avif 이미지를 서버 업로드 없이 브라우저에서 JPG/PNG로 변환합니다.",
+      "feature1": "WebP 및 AVIF 로컬 변환.",
+      "feature2": "PNG 투명도 자동 유지.",
+      "feature3": "일괄 변환 및 ZIP 다운로드.",
+      "feature4": "100% 비공개 로컬 처리.",
+      "step1Title": "1. PNG 또는 JPG 선택",
+      "step1Body": "투명도는 PNG, 용량 절감은 JPG.",
+      "step2Title": "2. 파일 드롭",
+      "step2Body": "여러 장을 한 번에 선택.",
+      "step3Title": "3. 다운로드",
+      "step3Body": "개별 또는 ZIP으로 저장.",
+      "faq1Q": "PNG 변환 시 투명도가 유지되나요?",
+      "faq1A": "네, 자동으로 유지됩니다.",
+      "faq2Q": "AVIF도 JPG로 바꿀 수 있나요?",
+      "faq2A": "네, 브라우저에서 바로 가능합니다.",
+      "faq3Q": "이미지가 업로드되나요?",
+      "faq3A": "아니요, 기기 내에서만 변환됩니다.",
+      "faq4Q": "여러 장을 한 번에 변환할 수 있나요?",
+      "faq4A": "네, ZIP으로 받을 수 있습니다."
     }
   }
 }

@@ -3496,6 +3496,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-webp-to-jpg-png-converter',
+    slug: 'webp-to-jpg-png-converter',
+    name: 'WebP & AVIF to JPG & PNG Converter Free – Bulk & ZIP',
+    description:
+      'Convert WebP and AVIF images to JPG or PNG right in your browser with bulk ZIP download, quality control, zero uploads, and no sign-up required.',
+    categoryId: 'cat-image',
+    tags: [
+      'webp to jpg & png converter online free',
+      'webp to png converter free',
+      'avif to jpg',
+      'webp to jpg converter',
+      'convert webp to jpg online',
+      'convert avif to png',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 32100,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

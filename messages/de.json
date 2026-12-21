@@ -772,6 +772,10 @@
     "heic-to-jpg-png-converter": {
       "name": "HEIC in JPG, PNG & WebP umwandeln kostenlos",
       "description": "Wandle iPhone HEIC- und HEIF-Fotos direkt im Browser in JPG, PNG oder WebP um – ohne Upload und mit ZIP-Download."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "WebP & AVIF in JPG & PNG umwandeln kostenlos",
+      "description": "Wandle WebP- und AVIF-Bilder direkt im Browser in JPG oder PNG um – mit ZIP-Download und ohne Upload."
     }
   },
   "DocsPage": {
@@ -6859,6 +6863,49 @@
       "faq3A": "Ja, inklusive ZIP-Download.",
       "faq4Q": "Wird auch HEIF unterstützt?",
       "faq4A": "Ja, .heic und .heif werden unterstützt."
+    },
+    "webpToJpgPngConverter": {
+      "title": "WebP & AVIF in JPG & PNG umwandeln",
+      "subtitle": "Konvertiere .webp- und .avif-Bilder direkt im Browser in JPG oder PNG. Mit Stapelverarbeitung und ZIP-Download.",
+      "privacyBadge": "100 % lokal — Bilder bleiben auf deinem Gerät",
+      "bulkBadge": "Stapelkonvertierung • WebP & AVIF",
+      "formatLabel": "Zielformat",
+      "qualityLabel": "Qualität",
+      "dropTitle": "Ein oder mehrere WebP-/AVIF-Bilder hier ablegen",
+      "dropSubtitle": "Sofortige PNG-Transparenz oder JPG-Konvertierung im Browser.",
+      "chooseFilesBtn": "WebP / AVIF wählen",
+      "convertingStatus": "Bilder werden konvertiert...",
+      "convertingProgress": "Konvertiere Bild {cur} von {tot}...",
+      "convertedCount": "{count} Bild(er) umgewandelt",
+      "downloadZipBtn": "Alle laden (ZIP)",
+      "clearBtn": "Leeren",
+      "downloadBtn": "Download",
+      "errInvalidFile": "Bitte wähle gültige .webp- oder .avif-Dateien.",
+      "errConvertFailed": "Konvertierung fehlgeschlagen.",
+      "relatedToolsTitle": "Weitere kostenlose Bild-Tools",
+      "linkHeic": "HEIC in JPG & PNG",
+      "linkCompressor": "Bild komprimieren",
+      "linkResizer": "Bildgröße ändern",
+      "linkImgToPdf": "Bild in PDF",
+      "aboutText": "VelnoxLabs wandelt .webp- und .avif-Dateien lokal im Browser in PNG (mit Transparenz) oder JPG um – ohne Upload.",
+      "feature1": "Wandelt .webp und .avif lokal in JPG oder PNG um.",
+      "feature2": "Erhält Transparenz bei PNG, weißer Hintergrund bei JPG.",
+      "feature3": "Stapelkonvertierung mit ZIP-Download.",
+      "feature4": "100 % privat ohne Server-Upload.",
+      "step1Title": "1. PNG oder JPG wählen",
+      "step1Body": "PNG für Transparenz oder JPG für kleinere Dateien.",
+      "step2Title": "2. Dateien ablegen",
+      "step2Body": "Einzeln oder mehrere auf einmal.",
+      "step3Title": "3. Herunterladen",
+      "step3Body": "Einzeln oder als ZIP speichern.",
+      "faq1Q": "Bleibt die Transparenz bei WebP zu PNG erhalten?",
+      "faq1A": "Ja, bei PNG-Ausgabe automatisch.",
+      "faq2Q": "Unterstützt es AVIF zu JPG?",
+      "faq2A": "Ja, direkt im Browser.",
+      "faq3Q": "Werden meine Bilder hochgeladen?",
+      "faq3A": "Nein, alles läuft lokal.",
+      "faq4Q": "Gehen mehrere Dateien auf einmal?",
+      "faq4A": "Ja, inklusive ZIP-Download."
     }
   }
 }

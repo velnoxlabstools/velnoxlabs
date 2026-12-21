@@ -772,6 +772,10 @@
     "heic-to-jpg-png-converter": {
       "name": "Convertitore HEIC in JPG, PNG e WebP gratis",
       "description": "Converti foto iPhone HEIC e HEIF in JPG, PNG o WebP nel browser con download ZIP e zero upload."
+    },
+    "webp-to-jpg-png-converter": {
+      "name": "Convertitore WebP e AVIF in JPG e PNG gratis",
+      "description": "Converti immagini WebP e AVIF in JPG o PNG nel browser con download ZIP e zero upload."
     }
   },
   "DocsPage": {
@@ -6859,6 +6863,49 @@
       "faq3A": "Sì, con download ZIP.",
       "faq4Q": "Supporta anche HEIF?",
       "faq4A": "Sì, sia .heic che .heif."
+    },
+    "webpToJpgPngConverter": {
+      "title": "Converti WebP e AVIF in JPG e PNG gratis",
+      "subtitle": "Trasforma immagini .webp e .avif in JPG o PNG direttamente nel browser.",
+      "privacyBadge": "100% locale — Le immagini restano sul tuo dispositivo",
+      "bulkBadge": "Multiplo • WebP e AVIF",
+      "formatLabel": "Formato di uscita",
+      "qualityLabel": "Qualità",
+      "dropTitle": "Trascina una o più immagini WebP / AVIF qui",
+      "dropSubtitle": "Trasparenza PNG preservata o conversione JPG rapida.",
+      "chooseFilesBtn": "Scegli WebP / AVIF",
+      "convertingStatus": "Conversione in corso...",
+      "convertingProgress": "Conversione immagine {cur} di {tot}...",
+      "convertedCount": "{count} immagini convertite",
+      "downloadZipBtn": "Scarica tutto (ZIP)",
+      "clearBtn": "Svuota",
+      "downloadBtn": "Scarica",
+      "errInvalidFile": "Seleziona file .webp o .avif validi.",
+      "errConvertFailed": "Impossibile convertire l’immagine.",
+      "relatedToolsTitle": "Altri strumenti immagine gratuiti",
+      "linkHeic": "HEIC in JPG e PNG",
+      "linkCompressor": "Comprimi immagine",
+      "linkResizer": "Ridimensiona immagine",
+      "linkImgToPdf": "Immagine in PDF",
+      "aboutText": "VelnoxLabs converte file .webp e .avif in JPG o PNG localmente nel browser.",
+      "feature1": "Converte .webp e .avif in JPG o PNG.",
+      "feature2": "Mantiene la trasparenza in PNG.",
+      "feature3": "Conversione multipla con ZIP.",
+      "feature4": "100% privato senza upload.",
+      "step1Title": "1. Scegli PNG o JPG",
+      "step1Body": "PNG per trasparenza o JPG più leggero.",
+      "step2Title": "2. Trascina i file",
+      "step2Body": "Uno o più insieme.",
+      "step3Title": "3. Scarica",
+      "step3Body": "Singolarmente o in ZIP.",
+      "faq1Q": "Mantiene la trasparenza in PNG?",
+      "faq1A": "Sì, automaticamente.",
+      "faq2Q": "Supporta AVIF in JPG?",
+      "faq2A": "Sì, direttamente nel browser.",
+      "faq3Q": "Le immagini vengono caricate?",
+      "faq3A": "No, tutto è locale.",
+      "faq4Q": "Posso convertire più immagini?",
+      "faq4A": "Sì, con download ZIP."
     }
   }
 }
