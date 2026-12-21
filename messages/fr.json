@@ -752,6 +752,10 @@
     "unlock-pdf-with-password": {
       "name": "Déverrouiller un PDF avec mot de passe gratuit",
       "description": "Supprimez définitivement le mot de passe de votre PDF dans le navigateur avec votre mot de passe connu."
+    },
+    "pdf-metadata-editor": {
+      "name": "Éditeur de métadonnées PDF gratuit en ligne",
+      "description": "Affichez, modifiez ou supprimez les métadonnées PDF (titre, auteur, mots-clés, date de création) sans perte dans votre navigateur."
     }
   },
   "DocsPage": {
@@ -6618,6 +6622,57 @@
       "faq3A": "Oui, la nouvelle copie n’a plus de mot de passe.",
       "faq4Q": "Compatible Mac et Windows ?",
       "faq4A": "Oui, sur tout navigateur moderne."
+    },
+    "pdfMetadataEditor": {
+      "title": "Éditeur de métadonnées PDF gratuit",
+      "subtitle": "Consultez, modifiez ou effacez les propriétés cachées de vos PDF (titre, auteur, date de création) sans perte ni envoi.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "losslessBadge": "Sans perte • Sans envoi",
+      "dropTitle": "Déposez votre fichier PDF ici ou cliquez",
+      "dropSubtitle": "Fonctionne sur Mac, Windows et Linux.",
+      "chooseFileBtn": "Choisir un PDF",
+      "loadingStatus": "Lecture des métadonnées...",
+      "fileMetaSummary": "{pages} pages • {size}",
+      "resetBtn": "Choisir un autre fichier",
+      "fieldTitle": "Titre",
+      "fieldAuthor": "Auteur",
+      "fieldSubject": "Sujet",
+      "fieldKeywords": "Mots-clés (séparés par des virgules)",
+      "keywordsPlaceholder": "rapport, finance, 2026",
+      "fieldCreator": "Application créatrice",
+      "fieldProducer": "Producteur PDF",
+      "fieldCreationDate": "Date de création",
+      "fieldModDate": "Date de modification",
+      "clearAllBtn": "Effacer toutes les métadonnées",
+      "saveBtn": "Enregistrer et télécharger",
+      "doneSummary": "PDF mis à jour ({size})",
+      "errInvalidFile": "Veuillez sélectionner un PDF valide.",
+      "errReadFailed": "Impossible de lire les métadonnées.",
+      "errSaveFailed": "Impossible d’enregistrer le PDF.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkProtect": "Protéger un PDF",
+      "linkUnlock": "Déverrouiller un PDF",
+      "linkFlatten": "Aplatir PDF",
+      "linkRedact": "Caviarder un PDF",
+      "aboutText": "VelnoxLabs modifie ou supprime les métadonnées PDF directement dans votre navigateur sans altérer vos pages.",
+      "feature1": "Modifiez titre, auteur, sujet, mots-clés et producteur.",
+      "feature2": "Changez la date de création et de modification.",
+      "feature3": "Suppression complète en un clic.",
+      "feature4": "100 % sans perte et local.",
+      "step1Title": "1. Déposez votre PDF",
+      "step1Body": "Visualisez immédiatement ses propriétés.",
+      "step2Title": "2. Modifiez ou effacez",
+      "step2Body": "Mettez à jour les champs ou videz-les.",
+      "step3Title": "3. Enregistrez",
+      "step3Body": "Téléchargez le PDF mis à jour.",
+      "faq1Q": "La qualité des pages change-t-elle ?",
+      "faq1A": "Non, la modification est sans perte.",
+      "faq2Q": "Puis-je modifier la date de création ?",
+      "faq2A": "Oui, avec le sélecteur de date.",
+      "faq3Q": "Le fichier est-il envoyé en ligne ?",
+      "faq3A": "Non, tout reste local.",
+      "faq4Q": "Compatible Mac, Windows et Linux ?",
+      "faq4A": "Oui, dans tout navigateur moderne."
     }
   }
 }

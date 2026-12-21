@@ -745,6 +745,10 @@
     "unlock-pdf-with-password": {
       "name": "PDF 密码解锁免费在线 – 永久移除密码",
       "description": "使用已知密码在浏览器中永久移除 PDF 密码，零上传、支持离线、免注册。"
+    },
+    "pdf-metadata-editor": {
+      "name": "PDF 元数据编辑器免费在线 – 查看、修改与清除",
+      "description": "在浏览器中无损查看、编辑或清除 PDF 元数据（标题、作者、主题、关键词、创建日期），零上传、免注册。"
     }
   },
   "DocsPage": {
@@ -6599,6 +6603,57 @@
       "faq3Q": "会永久解锁吗？",
       "faq3A": "会，下载后的副本不再需要密码。",
       "faq4Q": "支持 Mac 和 Windows 吗？",
+      "faq4A": "支持，所有现代浏览器均可使用。"
+    },
+    "pdfMetadataEditor": {
+      "title": "PDF 元数据编辑器免费在线",
+      "subtitle": "无损查看、编辑或清除 PDF 的标题、作者、关键词及创建日期等隐藏属性，完全在浏览器本地完成。",
+      "privacyBadge": "100% 本地处理 — 文件不会离开您的设备",
+      "losslessBadge": "无损编辑 • 零上传",
+      "dropTitle": "将 PDF 文件拖到此处或点击选择",
+      "dropSubtitle": "支持 Mac、Windows 和 Linux 浏览器。",
+      "chooseFileBtn": "选择 PDF 文件",
+      "loadingStatus": "正在读取元数据...",
+      "fileMetaSummary": "{pages} 页 • {size}",
+      "resetBtn": "选择其他文件",
+      "fieldTitle": "标题",
+      "fieldAuthor": "作者",
+      "fieldSubject": "主题",
+      "fieldKeywords": "关键词（逗号分隔）",
+      "keywordsPlaceholder": "报告, 财务, 2026",
+      "fieldCreator": "创建应用",
+      "fieldProducer": "PDF 生成器",
+      "fieldCreationDate": "创建日期",
+      "fieldModDate": "修改日期",
+      "clearAllBtn": "清除全部元数据",
+      "saveBtn": "保存并下载 PDF",
+      "doneSummary": "已保存更新后的 PDF ({size})",
+      "errInvalidFile": "请选择有效的 PDF 文件。",
+      "errReadFailed": "无法读取此 PDF 的元数据。",
+      "errSaveFailed": "无法保存 PDF。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkProtect": "PDF 加密加密码",
+      "linkUnlock": "PDF 密码解锁",
+      "linkFlatten": "PDF 展平",
+      "linkRedact": "PDF 涂黑脱敏",
+      "aboutText": "VelnoxLabs 直接在浏览器中无损编辑或清除 PDF 元数据，不改变页面画质，零上传。",
+      "feature1": "编辑标题、作者、主题、关键词与生成器。",
+      "feature2": "直接修改创建日期与修改日期。",
+      "feature3": "一键清除全部元数据。",
+      "feature4": "100% 无损本地处理。",
+      "step1Title": "1. 拖入 PDF",
+      "step1Body": "立即查看所有元数据字段。",
+      "step2Title": "2. 编辑或清除",
+      "step2Body": "更新字段或一键清空。",
+      "step3Title": "3. 保存并下载",
+      "step3Body": "无损保存更新后的 PDF。",
+      "faq1Q": "会影响页面画质吗？",
+      "faq1A": "不会，仅无损更新元数据。",
+      "faq2Q": "可以修改创建日期吗？",
+      "faq2A": "可以，通过日期选择器即可修改。",
+      "faq3Q": "文件会上传吗？",
+      "faq3A": "不会，完全在本地运行。",
+      "faq4Q": "支持 Mac、Windows 和 Linux 吗？",
       "faq4A": "支持，所有现代浏览器均可使用。"
     }
   }

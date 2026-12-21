@@ -745,6 +745,10 @@
     "unlock-pdf-with-password": {
       "name": "Unlock PDF with Password Free – Permanently Remove PDF Lock",
       "description": "Permanently remove the password from your own locked PDF right in your browser using the known password. Zero uploads, works offline, and no sign-up required."
+    },
+    "pdf-metadata-editor": {
+      "name": "PDF Metadata Editor Free Online – View, Edit & Clear PDF Info",
+      "description": "View, edit, or strip PDF metadata (Title, Author, Subject, Keywords, Creator, Producer, Creation Date) losslessly right in your browser with zero uploads and no sign-up."
     }
   },
   "DocsPage": {
@@ -6590,6 +6594,57 @@
       "faq3A": "Yes. The downloaded copy has no password protection, so it opens directly on any device.",
       "faq4Q": "Does it work on Mac and Windows?",
       "faq4A": "Yes. It works in any modern browser across Mac, Windows, iOS, and Android."
+    },
+    "pdfMetadataEditor": {
+      "title": "PDF Metadata Editor Free Online",
+      "subtitle": "View, edit, or clear hidden PDF properties including Title, Author, Subject, Keywords, Creator, Producer, and Creation Date. Lossless, browser-local, and zero uploads.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "losslessBadge": "Lossless • No Re-Compression",
+      "dropTitle": "Drop your PDF file here or click to browse",
+      "dropSubtitle": "Works on Mac, Windows, and Linux right inside your browser.",
+      "chooseFileBtn": "Choose PDF File",
+      "loadingStatus": "Reading PDF metadata...",
+      "fileMetaSummary": "{pages} pages • {size}",
+      "resetBtn": "Choose another file",
+      "fieldTitle": "Title",
+      "fieldAuthor": "Author",
+      "fieldSubject": "Subject",
+      "fieldKeywords": "Keywords (comma-separated)",
+      "keywordsPlaceholder": "report, finance, 2026",
+      "fieldCreator": "Creator Application",
+      "fieldProducer": "PDF Producer",
+      "fieldCreationDate": "Creation Date",
+      "fieldModDate": "Modification Date",
+      "clearAllBtn": "Clear All Metadata",
+      "saveBtn": "Save & Download PDF",
+      "doneSummary": "Updated PDF saved ({size})",
+      "errInvalidFile": "Please select a valid PDF (.pdf) file.",
+      "errReadFailed": "Could not read metadata from this PDF. If it is password-locked, unlock it first.",
+      "errSaveFailed": "Could not save the updated PDF. Please try another file.",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkProtect": "Protect PDF with Password",
+      "linkUnlock": "Unlock PDF with Password",
+      "linkFlatten": "Flatten PDF Online",
+      "linkRedact": "Redact PDF Online",
+      "aboutText": "Every PDF quietly stores hidden properties like your name, the software used to export it, and exact creation timestamps. VelnoxLabs lets you view, update, or wipe those metadata fields directly inside your browser without altering a single pixel or character on your pages. Everything happens locally with zero uploads.",
+      "feature1": "View and edit Title, Author, Subject, Keywords, Creator, and Producer.",
+      "feature2": "Edit Creation Date and Modification Date timestamps directly.",
+      "feature3": "One-click Clear All Metadata button to strip personal info before sharing.",
+      "feature4": "100% lossless editing via pdf-lib with zero server uploads.",
+      "step1Title": "1. Drop your PDF",
+      "step1Body": "Select any PDF to instantly inspect its embedded metadata fields.",
+      "step2Title": "2. Edit or clear properties",
+      "step2Body": "Update the fields you want—including creation date—or wipe everything in one click.",
+      "step3Title": "3. Save & download",
+      "step3Body": "Download the updated PDF with all original pages preserved losslessly.",
+      "faq1Q": "Does editing PDF metadata change the page quality?",
+      "faq1A": "No. Metadata is updated losslessly inside the PDF dictionary without re-rendering your pages.",
+      "faq2Q": "Can I change a PDF creation date online for free?",
+      "faq2A": "Yes. Pick the new Creation Date and Modification Date using the date/time pickers and click Save & Download PDF.",
+      "faq3Q": "Is my file uploaded to a server?",
+      "faq3A": "No. Your PDF is read and saved entirely inside your browser.",
+      "faq4Q": "Does this work on Mac, Windows, and Linux?",
+      "faq4A": "Yes. It runs in any modern browser on Mac, Windows, Linux, and mobile devices."
     }
   }
 }

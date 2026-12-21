@@ -752,6 +752,10 @@
     "unlock-pdf-with-password": {
       "name": "Sblocca PDF con password gratis – Permanente",
       "description": "Rimuovi definitivamente la password dal tuo PDF nel browser usando la password che conosci."
+    },
+    "pdf-metadata-editor": {
+      "name": "Editor metadati PDF gratis online",
+      "description": "Visualizza, modifica o rimuovi i metadati PDF (titolo, autore, parole chiave, data di creazione) senza perdita nel browser."
     }
   },
   "DocsPage": {
@@ -6616,6 +6620,57 @@
       "faq3A": "Sì, la copia scaricata non ha più password.",
       "faq4Q": "Funziona su Mac e Windows?",
       "faq4A": "Sì, in qualsiasi browser moderno."
+    },
+    "pdfMetadataEditor": {
+      "title": "Editor metadati PDF gratis",
+      "subtitle": "Modifica o cancella le proprietà nascoste dei PDF come titolo, autore e data di creazione direttamente nel browser.",
+      "privacyBadge": "100% locale — I file restano sul tuo dispositivo",
+      "losslessBadge": "Senza perdita • Zero upload",
+      "dropTitle": "Trascina qui il file PDF o clicca",
+      "dropSubtitle": "Funziona su Mac, Windows e Linux.",
+      "chooseFileBtn": "Scegli file PDF",
+      "loadingStatus": "Lettura metadati...",
+      "fileMetaSummary": "{pages} pagine • {size}",
+      "resetBtn": "Scegli un altro file",
+      "fieldTitle": "Titolo",
+      "fieldAuthor": "Autore",
+      "fieldSubject": "Oggetto",
+      "fieldKeywords": "Parole chiave (separate da virgola)",
+      "keywordsPlaceholder": "report, finanza, 2026",
+      "fieldCreator": "Applicazione creatrice",
+      "fieldProducer": "Produttore PDF",
+      "fieldCreationDate": "Data di creazione",
+      "fieldModDate": "Data di modifica",
+      "clearAllBtn": "Cancella tutti i metadati",
+      "saveBtn": "Salva e scarica PDF",
+      "doneSummary": "PDF aggiornato salvato ({size})",
+      "errInvalidFile": "Seleziona un file PDF valido.",
+      "errReadFailed": "Impossibile leggere i metadati.",
+      "errSaveFailed": "Impossibile salvare il PDF.",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkProtect": "Proteggi PDF",
+      "linkUnlock": "Sblocca PDF",
+      "linkFlatten": "Appiattisci PDF",
+      "linkRedact": "Oscura PDF",
+      "aboutText": "VelnoxLabs modifica o cancella i metadati PDF localmente senza alterare la qualità delle pagine.",
+      "feature1": "Modifica titolo, autore, oggetto e parole chiave.",
+      "feature2": "Aggiorna data di creazione e modifica.",
+      "feature3": "Cancella tutto con un clic.",
+      "feature4": "100% senza perdita e locale.",
+      "step1Title": "1. Carica il PDF",
+      "step1Body": "Visualizza subito le proprietà.",
+      "step2Title": "2. Modifica o cancella",
+      "step2Body": "Aggiorna i campi desiderati.",
+      "step3Title": "3. Salva e scarica",
+      "step3Body": "Scarica il PDF aggiornato.",
+      "faq1Q": "Cambia la qualità delle pagine?",
+      "faq1A": "No, l’operazione è senza perdita.",
+      "faq2Q": "Posso cambiare la data di creazione?",
+      "faq2A": "Sì, dal selettore data.",
+      "faq3Q": "I file vengono caricati?",
+      "faq3A": "No, tutto resta nel browser.",
+      "faq4Q": "Funziona su Mac, Windows e Linux?",
+      "faq4A": "Sì, su qualsiasi browser moderno."
     }
   }
 }

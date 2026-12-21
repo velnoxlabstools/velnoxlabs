@@ -3376,6 +3376,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-pdf-metadata-editor',
+    slug: 'pdf-metadata-editor',
+    name: 'PDF Metadata Editor Free Online – View, Edit & Clear PDF Info',
+    description:
+      'View, edit, or strip PDF metadata (Title, Author, Subject, Keywords, Creator, Producer, Creation Date) losslessly right in your browser with zero uploads and no sign-up.',
+    categoryId: 'cat-media',
+    tags: [
+      'pdf metadata editor',
+      'pdf metadata editor online',
+      'pdf metadata viewer',
+      'pdf metadata editor creation date',
+      'free pdf metadata editor',
+      'pdf metadata editor mac',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 28600,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

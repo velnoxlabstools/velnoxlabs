@@ -752,6 +752,10 @@
     "unlock-pdf-with-password": {
       "name": "PDF Passwort entfernen kostenlos – Dauerhaft entsperren",
       "description": "Entferne das Passwort deines eigenen PDFs dauerhaft direkt im Browser mit dem bekannten Passwort. Ohne Upload und ohne Anmeldung."
+    },
+    "pdf-metadata-editor": {
+      "name": "PDF Metadaten bearbeiten kostenlos online",
+      "description": "PDF-Metadaten wie Titel, Autor, Thema, Schlagwörter und Erstellungsdatum verlustfrei im Browser anzeigen, ändern oder löschen."
     }
   },
   "DocsPage": {
@@ -6615,6 +6619,57 @@
       "faq3Q": "Bleibt die Datei dauerhaft entsperrt?",
       "faq3A": "Ja, die heruntergeladene Kopie hat keinen Passwortschutz mehr.",
       "faq4Q": "Läuft es auf Mac und Windows?",
+      "faq4A": "Ja, in jedem modernen Browser."
+    },
+    "pdfMetadataEditor": {
+      "title": "PDF Metadaten Editor kostenlos online",
+      "subtitle": "Bearbeite oder lösche versteckte PDF-Eigenschaften wie Titel, Autor, Erstellungsdatum und mehr – verlustfrei und ohne Upload.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "losslessBadge": "Verlustfrei • Ohne Upload",
+      "dropTitle": "PDF-Datei hier ablegen oder klicken",
+      "dropSubtitle": "Läuft auf Mac, Windows und Linux direkt im Browser.",
+      "chooseFileBtn": "PDF-Datei wählen",
+      "loadingStatus": "Metadaten werden gelesen...",
+      "fileMetaSummary": "{pages} Seiten • {size}",
+      "resetBtn": "Andere Datei wählen",
+      "fieldTitle": "Titel",
+      "fieldAuthor": "Autor",
+      "fieldSubject": "Thema",
+      "fieldKeywords": "Schlagwörter (kommagetrennt)",
+      "keywordsPlaceholder": "bericht, finanzen, 2026",
+      "fieldCreator": "Erstellungsanwendung",
+      "fieldProducer": "PDF-Ersteller (Producer)",
+      "fieldCreationDate": "Erstellungsdatum",
+      "fieldModDate": "Änderungsdatum",
+      "clearAllBtn": "Alle Metadaten löschen",
+      "saveBtn": "Speichern & PDF laden",
+      "doneSummary": "Aktualisiertes PDF gespeichert ({size})",
+      "errInvalidFile": "Bitte wähle eine gültige PDF-Datei.",
+      "errReadFailed": "Metadaten konnten nicht gelesen werden.",
+      "errSaveFailed": "Das PDF konnte nicht gespeichert werden.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkProtect": "PDF mit Passwort schützen",
+      "linkUnlock": "PDF Passwort entfernen",
+      "linkFlatten": "PDF glätten",
+      "linkRedact": "PDF schwärzen",
+      "aboutText": "VelnoxLabs lässt dich PDF-Metadaten direkt im Browser ansehen, bearbeiten oder komplett entfernen – 100 % verlustfrei und ohne Server-Upload.",
+      "feature1": "Titel, Autor, Thema, Keywords, Creator und Producer bearbeiten.",
+      "feature2": "Erstellungs- und Änderungsdatum direkt anpassen.",
+      "feature3": "Alle Metadaten mit einem Klick löschen.",
+      "feature4": "100 % verlustfrei und lokal im Browser.",
+      "step1Title": "1. PDF ablegen",
+      "step1Body": "Wähle ein PDF, um alle Felder sofort zu sehen.",
+      "step2Title": "2. Felder anpassen oder leeren",
+      "step2Body": "Bearbeite die gewünschten Angaben oder lösche alle.",
+      "step3Title": "3. Speichern & herunterladen",
+      "step3Body": "Lade das aktualisierte PDF verlustfrei herunter.",
+      "faq1Q": "Ändert sich die Qualität der Seiten?",
+      "faq1A": "Nein, die Bearbeitung erfolgt komplett verlustfrei.",
+      "faq2Q": "Kann ich das Erstellungsdatum ändern?",
+      "faq2A": "Ja, einfach im Datumsfeld neu setzen und speichern.",
+      "faq3Q": "Wird meine Datei hochgeladen?",
+      "faq3A": "Nein, alles bleibt lokal auf deinem Gerät.",
+      "faq4Q": "Funktioniert es auf Mac, Windows und Linux?",
       "faq4A": "Ja, in jedem modernen Browser."
     }
   }

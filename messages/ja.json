@@ -745,6 +745,10 @@
     "unlock-pdf-with-password": {
       "name": "PDF パスワード解除 無料 – 永久ロック解除",
       "description": "知っているパスワードを使って、ブラウザ上でPDFのパスワードを永久に解除。アップロード不要・登録不要。"
+    },
+    "pdf-metadata-editor": {
+      "name": "PDF メタデータ編集 無料オンライン – 確認・削除",
+      "description": "PDFのタイトル・作成者・キーワード・作成日時などを無劣化でブラウザ上で確認・編集・削除。アップロード不要。"
     }
   },
   "DocsPage": {
@@ -6599,6 +6603,57 @@
       "faq3Q": "永久に解除されますか？",
       "faq3A": "はい、保存したコピーはパスワードなしで開けます。",
       "faq4Q": "MacとWindowsの両方で使えますか？",
+      "faq4A": "はい、最新ブラウザなら動作します。"
+    },
+    "pdfMetadataEditor": {
+      "title": "PDF メタデータ編集 無料オンライン",
+      "subtitle": "タイトル・作成者・件名・キーワード・作成日時などのPDFプロパティを無劣化で編集・削除できます。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "losslessBadge": "無劣化 • アップロードなし",
+      "dropTitle": "PDFファイルをドロップ、またはクリックして選択",
+      "dropSubtitle": "Mac・Windows・Linux のブラウザで動作します。",
+      "chooseFileBtn": "PDFファイルを選択",
+      "loadingStatus": "メタデータを読み込み中...",
+      "fileMetaSummary": "{pages} ページ • {size}",
+      "resetBtn": "別のファイルを選択",
+      "fieldTitle": "タイトル",
+      "fieldAuthor": "作成者",
+      "fieldSubject": "サブタイトル / 件名",
+      "fieldKeywords": "キーワード (カンマ区切り)",
+      "keywordsPlaceholder": "report, finance, 2026",
+      "fieldCreator": "作成アプリケーション",
+      "fieldProducer": "PDF 変換 (Producer)",
+      "fieldCreationDate": "作成日時",
+      "fieldModDate": "更新日時",
+      "clearAllBtn": "すべてのメタデータを削除",
+      "saveBtn": "保存してPDFをダウンロード",
+      "doneSummary": "更新済みPDFを保存しました ({size})",
+      "errInvalidFile": "有効なPDFファイルを選択してください。",
+      "errReadFailed": "メタデータを読み込めませんでした。",
+      "errSaveFailed": "PDFの保存に失敗しました。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkProtect": "PDF パスワード保護",
+      "linkUnlock": "PDF パスワード解除",
+      "linkFlatten": "PDF フラット化",
+      "linkRedact": "PDF 黒塗り",
+      "aboutText": "VelnoxLabs はPDFのメタデータをブラウザ内だけで無劣化に確認・編集・削除します。",
+      "feature1": "タイトル・作成者・キーワード・Producer を編集。",
+      "feature2": "作成日時・更新日時を直接変更可能。",
+      "feature3": "ワンクリックで全メタデータを消去。",
+      "feature4": "無劣化・ローカル処理で安心。",
+      "step1Title": "1. PDFをドロップ",
+      "step1Body": "埋め込まれたメタデータを即表示します。",
+      "step2Title": "2. 編集または削除",
+      "step2Body": "必要な項目を更新するか一括消去します。",
+      "step3Title": "3. 保存してダウンロード",
+      "step3Body": "元の画質を保ったまま保存できます。",
+      "faq1Q": "画質やページ内容は変わりますか？",
+      "faq1A": "いいえ、無劣化でメタデータのみ更新します。",
+      "faq2Q": "作成日時を変更できますか？",
+      "faq2A": "はい、日付ピッカーから変更できます。",
+      "faq3Q": "ファイルは送信されますか？",
+      "faq3A": "いいえ、端末内だけで処理されます。",
+      "faq4Q": "Mac・Windows・Linuxに対応していますか？",
       "faq4A": "はい、最新ブラウザなら動作します。"
     }
   }

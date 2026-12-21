@@ -752,6 +752,10 @@
     "unlock-pdf-with-password": {
       "name": "Desbloquear PDF com Senha Grátis – Permanente",
       "description": "Remova permanentemente a senha do seu PDF direto no navegador usando a senha conhecida."
+    },
+    "pdf-metadata-editor": {
+      "name": "Editor de Metadados PDF Grátis Online",
+      "description": "Veja, edite ou limpe metadados de PDF (título, autor, palavras-chave, data de criação) sem perda no navegador."
     }
   },
   "DocsPage": {
@@ -6617,6 +6621,57 @@
       "faq3Q": "Fica desbloqueado para sempre?",
       "faq3A": "Sim, a nova cópia não pede mais senha.",
       "faq4Q": "Funciona no Mac e Windows?",
+      "faq4A": "Sim, em qualquer navegador moderno."
+    },
+    "pdfMetadataEditor": {
+      "title": "Editor de Metadados PDF Grátis",
+      "subtitle": "Edite ou apague propriedades ocultas do PDF como título, autor e data de criação sem upload.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "losslessBadge": "Sem perda • Zero upload",
+      "dropTitle": "Arraste seu PDF aqui ou clique",
+      "dropSubtitle": "Funciona no Mac, Windows e Linux.",
+      "chooseFileBtn": "Escolher arquivo PDF",
+      "loadingStatus": "Lendo metadados...",
+      "fileMetaSummary": "{pages} páginas • {size}",
+      "resetBtn": "Escolher outro arquivo",
+      "fieldTitle": "Título",
+      "fieldAuthor": "Autor",
+      "fieldSubject": "Assunto",
+      "fieldKeywords": "Palavras-chave (separadas por vírgula)",
+      "keywordsPlaceholder": "relatório, finanças, 2026",
+      "fieldCreator": "Aplicativo criador",
+      "fieldProducer": "Produtor PDF",
+      "fieldCreationDate": "Data de criação",
+      "fieldModDate": "Data de modificação",
+      "clearAllBtn": "Limpar todos os metadados",
+      "saveBtn": "Salvar e baixar PDF",
+      "doneSummary": "PDF atualizado salvo ({size})",
+      "errInvalidFile": "Selecione um PDF válido.",
+      "errReadFailed": "Não foi possível ler os metadados.",
+      "errSaveFailed": "Não foi possível salvar o PDF.",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkProtect": "Proteger PDF",
+      "linkUnlock": "Desbloquear PDF",
+      "linkFlatten": "Achatar PDF",
+      "linkRedact": "Tarjar PDF",
+      "aboutText": "A VelnoxLabs edita ou limpa metadados de PDF diretamente no navegador sem alterar a qualidade das páginas.",
+      "feature1": "Edite título, autor, assunto e palavras-chave.",
+      "feature2": "Altere data de criação e modificação.",
+      "feature3": "Limpe tudo com um clique.",
+      "feature4": "100% sem perda e local.",
+      "step1Title": "1. Solte seu PDF",
+      "step1Body": "Veja as propriedades imediatamente.",
+      "step2Title": "2. Edite ou limpe",
+      "step2Body": "Atualize os campos desejados.",
+      "step3Title": "3. Salve e baixe",
+      "step3Body": "Baixe o PDF atualizado sem perda.",
+      "faq1Q": "A qualidade das páginas muda?",
+      "faq1A": "Não, a edição é totalmente sem perda.",
+      "faq2Q": "Posso mudar a data de criação?",
+      "faq2A": "Sim, pelo seletor de data.",
+      "faq3Q": "Meu arquivo é enviado online?",
+      "faq3A": "Não, tudo fica no navegador.",
+      "faq4Q": "Funciona em Mac, Windows e Linux?",
       "faq4A": "Sim, em qualquer navegador moderno."
     }
   }
