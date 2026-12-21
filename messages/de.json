@@ -748,6 +748,10 @@
     "protect-pdf-with-password": {
       "name": "PDF mit Passwort schützen kostenlos – Offline verschlüsseln",
       "description": "Schütze und verschlüssele PDF-Dateien direkt im Browser ohne Upload und ohne Adobe Acrobat."
+    },
+    "unlock-pdf-with-password": {
+      "name": "PDF Passwort entfernen kostenlos – Dauerhaft entsperren",
+      "description": "Entferne das Passwort deines eigenen PDFs dauerhaft direkt im Browser mit dem bekannten Passwort. Ohne Upload und ohne Anmeldung."
     }
   },
   "DocsPage": {
@@ -6568,6 +6572,50 @@
       "faq3A": "Ja, sobald die Seite geladen ist.",
       "faq4Q": "Was passiert, wenn ich das Passwort vergesse?",
       "faq4A": "Wir speichern nichts und können es nicht wiederherstellen."
+    },
+    "unlockPdfWithPassword": {
+      "title": "PDF mit Passwort dauerhaft entsperren",
+      "subtitle": "Gib dein bekanntes PDF-Passwort einmal ein und speichere eine dauerhaft entsperrte Kopie lokal im Browser. Kein Upload, offline nutzbar.",
+      "privacyBadge": "100 % lokal — Passwort & PDF verlassen dein Gerät nicht",
+      "knownPwdBadge": "Mit bekanntem Passwort • Dauerhaft entsperrt",
+      "dropTitle": "Gesperrtes PDF hier ablegen oder klicken",
+      "dropSubtitle": "Entferne die Passwortabfrage von Dokumenten, auf die du Zugriff hast.",
+      "chooseFileBtn": "Gesperrtes PDF wählen",
+      "resetBtn": "Andere Datei wählen",
+      "passwordSectionTitle": "Aktuelles PDF-Passwort eingeben",
+      "passwordPlaceholder": "Passwort für dieses PDF eingeben",
+      "unlockBtn": "PDF dauerhaft entsperren",
+      "processingProgress": "Entsperre Seite {cur} von {tot}...",
+      "doneSummary": "Entsperrtes PDF bereit: {pages} Seiten ({size})",
+      "downloadBtn": "Entsperrtes PDF laden",
+      "errInvalidFile": "Bitte wähle eine gültige PDF-Datei.",
+      "errEmptyPassword": "Bitte gib das aktuelle Passwort ein.",
+      "errWrongPassword": "Falsches Passwort. Bitte prüfe es und versuche es erneut.",
+      "errUnlockFailed": "Das PDF konnte nicht entsperrt werden.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkProtect": "PDF mit Passwort schützen",
+      "linkMerge": "PDF zusammenfügen & teilen",
+      "linkCompress": "PDF komprimieren",
+      "linkPdfToWord": "PDF in Word",
+      "aboutText": "VelnoxLabs entsperrt dein PDF direkt im Browser mit dem dir bekannten Passwort. Weder Datei noch Passwort werden hochgeladen.",
+      "feature1": "Entfernt die Passwortabfrage dauerhaft.",
+      "feature2": "100 % lokal ohne Server-Upload.",
+      "feature3": "Funktioniert auf Windows, Mac und offline.",
+      "feature4": "Ohne Registrierung und ohne Wasserzeichen.",
+      "step1Title": "1. Gesperrtes PDF wählen",
+      "step1Body": "Ziehe dein geschütztes PDF in das Feld oben.",
+      "step2Title": "2. Bekanntes Passwort eingeben",
+      "step2Body": "Tippe das Passwort ein, das du zum Öffnen nutzt.",
+      "step3Title": "3. Entsperrtes PDF laden",
+      "step3Body": "Speichere die freie Kopie sofort ab.",
+      "faq1Q": "Funktioniert das ohne Passwort?",
+      "faq1A": "Nein, du musst das Passwort kennen. Unbekannte Passwörter werden nicht geknackt.",
+      "faq2Q": "Wird mein PDF hochgeladen?",
+      "faq2A": "Nein, alles bleibt lokal auf deinem Gerät.",
+      "faq3Q": "Bleibt die Datei dauerhaft entsperrt?",
+      "faq3A": "Ja, die heruntergeladene Kopie hat keinen Passwortschutz mehr.",
+      "faq4Q": "Läuft es auf Mac und Windows?",
+      "faq4A": "Ja, in jedem modernen Browser."
     }
   }
 }

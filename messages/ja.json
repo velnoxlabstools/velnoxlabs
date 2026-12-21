@@ -741,6 +741,10 @@
     "protect-pdf-with-password": {
       "name": "PDF パスワード保護 無料 – オフライン暗号化",
       "description": "PDFにパスワードを設定してブラウザ内で直接暗号化。アップロード不要・Adobe Acrobat不要。"
+    },
+    "unlock-pdf-with-password": {
+      "name": "PDF パスワード解除 無料 – 永久ロック解除",
+      "description": "知っているパスワードを使って、ブラウザ上でPDFのパスワードを永久に解除。アップロード不要・登録不要。"
     }
   },
   "DocsPage": {
@@ -6552,6 +6556,50 @@
       "faq3A": "はい、ページを開いた後なら使えます。",
       "faq4Q": "パスワードを忘れたら？",
       "faq4A": "保存していないため復元できません。大切に保管してください。"
+    },
+    "unlockPdfWithPassword": {
+      "title": "PDF パスワード解除 無料",
+      "subtitle": "パスワードを一度入力するだけで、パスワードなしのPDFをブラウザ内に保存できます。アップロードなし・オフライン対応。",
+      "privacyBadge": "100% ローカル処理 — パスワードもPDFも端末外に出ません",
+      "knownPwdBadge": "既知のパスワードで永久解除",
+      "dropTitle": "ロックされたPDFをドロップ、またはクリック",
+      "dropSubtitle": "毎回パスワード入力が面倒な書類を安全に解除できます。",
+      "chooseFileBtn": "ロックされたPDFを選択",
+      "resetBtn": "別のファイルを選択",
+      "passwordSectionTitle": "現在のPDFパスワードを入力",
+      "passwordPlaceholder": "このPDFのパスワードを入力",
+      "unlockBtn": "PDFのロックを永久解除",
+      "processingProgress": "解除中 ({cur} / {tot} ページ)...",
+      "doneSummary": "解除済みPDF準備完了: {pages} ページ ({size})",
+      "downloadBtn": "解除済みPDFをダウンロード",
+      "errInvalidFile": "有効なPDFファイルを選択してください。",
+      "errEmptyPassword": "現在のパスワードを入力してください。",
+      "errWrongPassword": "パスワードが正しくありません。",
+      "errUnlockFailed": "PDFの解除に失敗しました。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkProtect": "PDF パスワード保護",
+      "linkMerge": "PDF 結合・分割",
+      "linkCompress": "PDF圧縮",
+      "linkPdfToWord": "PDF → Word",
+      "aboutText": "VelnoxLabs は既知のパスワードを使い、ブラウザ内だけでPDFのロックを永久解除します。サーバーへの送信は一切ありません。",
+      "feature1": "パスワード入力の手間を永久に解消。",
+      "feature2": "100% ローカル処理で安心。",
+      "feature3": "Mac / Windows / オフライン対応。",
+      "feature4": "登録不要・透かしなし。",
+      "step1Title": "1. PDFを選択",
+      "step1Body": "ロックされたPDFをドロップします。",
+      "step2Title": "2. パスワードを入力",
+      "step2Body": "普段使っているパスワードを入力します。",
+      "step3Title": "3. 解除済みPDFを保存",
+      "step3Body": "パスワードなしのPDFをダウンロード。",
+      "faq1Q": "パスワードが分からなくても解除できますか？",
+      "faq1A": "いいえ。既知のパスワードのみ対応しています。",
+      "faq2Q": "ファイルは送信されますか？",
+      "faq2A": "いいえ、端末内だけで処理されます。",
+      "faq3Q": "永久に解除されますか？",
+      "faq3A": "はい、保存したコピーはパスワードなしで開けます。",
+      "faq4Q": "MacとWindowsの両方で使えますか？",
+      "faq4A": "はい、最新ブラウザなら動作します。"
     }
   }
 }

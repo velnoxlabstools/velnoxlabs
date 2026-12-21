@@ -741,6 +741,10 @@
     "protect-pdf-with-password": {
       "name": "Protect PDF with Password Free – Lock & Encrypt PDF Offline",
       "description": "Password-protect and encrypt PDF files right in your browser with zero uploads and no Adobe Acrobat needed. Restrict printing, copying, and editing in one click."
+    },
+    "unlock-pdf-with-password": {
+      "name": "Unlock PDF with Password Free – Permanently Remove PDF Lock",
+      "description": "Permanently remove the password from your own locked PDF right in your browser using the known password. Zero uploads, works offline, and no sign-up required."
     }
   },
   "DocsPage": {
@@ -6542,6 +6546,50 @@
       "faq3A": "Yes. It runs in Chrome, Safari, Edge, and Firefox across Mac and Windows, and continues working offline once loaded.",
       "faq4Q": "What if I forget the password?",
       "faq4A": "Because we never store your password or file, we cannot recover it. Keep a copy of the password somewhere safe."
+    },
+    "unlockPdfWithPassword": {
+      "title": "Unlock PDF with Password Free",
+      "subtitle": "Enter your PDF password once and save a permanently unlocked copy directly in your browser. Zero server uploads, works offline on Mac and Windows, and no sign-up needed.",
+      "privacyBadge": "100% Local — Password & PDF never leave your device",
+      "knownPwdBadge": "Uses Your Known Password • Permanent Unlock",
+      "dropTitle": "Drop your locked PDF here or click to browse",
+      "dropSubtitle": "Remove the password prompt from bank statements, bills, or reports you already have access to.",
+      "chooseFileBtn": "Choose Locked PDF",
+      "resetBtn": "Choose another file",
+      "passwordSectionTitle": "Enter Current PDF Password",
+      "passwordPlaceholder": "Type the password for this PDF",
+      "unlockBtn": "Unlock PDF Permanently",
+      "processingProgress": "Unlocking page {cur} of {tot}...",
+      "doneSummary": "Unlocked PDF ready: {pages} pages ({size})",
+      "downloadBtn": "Download Unlocked PDF",
+      "errInvalidFile": "Please select a valid PDF (.pdf) file.",
+      "errEmptyPassword": "Please enter the current password for this PDF.",
+      "errWrongPassword": "Incorrect password. Please double-check and try again.",
+      "errUnlockFailed": "Could not unlock this PDF. Please verify the file and password.",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkProtect": "Protect PDF with Password",
+      "linkMerge": "Merge & Split PDF",
+      "linkCompress": "Compress PDF Online",
+      "linkPdfToWord": "PDF to Word Converter",
+      "aboutText": "If you get tired of typing the same password every time you open a bank statement or tax document, you can permanently unlock it right inside your browser. VelnoxLabs decrypts your PDF locally using the password you provide and saves a clean copy without any password prompt. Neither your PDF nor your password ever leaves your device.",
+      "feature1": "Permanently removes password prompts from PDFs you already own.",
+      "feature2": "100% local decryption — your file and password stay on your device.",
+      "feature3": "Works offline on Windows, Mac, and mobile once the page is loaded.",
+      "feature4": "Zero sign-up, zero watermarks, and instant download.",
+      "step1Title": "1. Select your locked PDF",
+      "step1Body": "Drag and drop the password-protected PDF into the box above.",
+      "step2Title": "2. Enter the known password",
+      "step2Body": "Type the password you normally use to open the file.",
+      "step3Title": "3. Download the unlocked PDF",
+      "step3Body": "Save the new unlocked copy so you never have to enter the password again.",
+      "faq1Q": "Can this tool unlock a PDF without the password?",
+      "faq1A": "No. This tool only removes the password prompt from PDFs where you already know the password. It does not crack unknown passwords.",
+      "faq2Q": "Is my PDF or password uploaded anywhere?",
+      "faq2A": "No. Everything runs locally inside your browser tab with zero server uploads.",
+      "faq3Q": "Will the unlocked PDF stay unlocked permanently?",
+      "faq3A": "Yes. The downloaded copy has no password protection, so it opens directly on any device.",
+      "faq4Q": "Does it work on Mac and Windows?",
+      "faq4A": "Yes. It works in any modern browser across Mac, Windows, iOS, and Android."
     }
   }
 }

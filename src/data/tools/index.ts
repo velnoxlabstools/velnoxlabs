@@ -3352,6 +3352,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-unlock-pdf-with-password',
+    slug: 'unlock-pdf-with-password',
+    name: 'Unlock PDF with Password Free – Permanently Remove PDF Lock',
+    description:
+      'Permanently remove the password from your own locked PDF right in your browser using the known password. Zero uploads, works offline, and no sign-up required.',
+    categoryId: 'cat-media',
+    tags: [
+      'unlock pdf with password',
+      'permanently unlock pdf with password',
+      'unlock pdf with password online free',
+      'how to unlock a locked pdf with password',
+      'unlock pdf with password mac',
+      'remove pdf password online free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 27900,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

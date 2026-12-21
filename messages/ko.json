@@ -741,6 +741,10 @@
     "protect-pdf-with-password": {
       "name": "PDF 비밀번호 설정 무료 – 오프라인 암호화",
       "description": "업로드 없이 브라우저에서 바로 PDF에 비밀번호를 걸고 암호화하세요. 인쇄·복사·편집 제한 지원."
+    },
+    "unlock-pdf-with-password": {
+      "name": "PDF 비밀번호 해제 무료 – 영구 잠금 해제",
+      "description": "알고 있는 비밀번호로 브라우저에서 PDF 암호를 영구적으로 제거하세요. 업로드 없음, 가입 불필요."
     }
   },
   "DocsPage": {
@@ -6552,6 +6556,50 @@
       "faq3A": "네, 페이지 로드 후 가능합니다.",
       "faq4Q": "비밀번호를 잊어버리면?",
       "faq4A": "복구할 수 없으니 안전하게 보관하세요."
+    },
+    "unlockPdfWithPassword": {
+      "title": "PDF 비밀번호 해제 무료",
+      "subtitle": "비밀번호를 한 번만 입력해 암호가 없는 PDF 사본을 브라우저에 바로 저장하세요.",
+      "privacyBadge": "100% 로컬 처리 — 비밀번호와 PDF가 기기 밖으로 나가지 않습니다",
+      "knownPwdBadge": "알고 있는 비밀번호로 영구 해제",
+      "dropTitle": "잠긴 PDF 파일을 여기에 놓거나 클릭하세요",
+      "dropSubtitle": "권한이 있는 문서의 비밀번호 입력을 제거합니다.",
+      "chooseFileBtn": "잠긴 PDF 선택",
+      "resetBtn": "다른 파일 선택",
+      "passwordSectionTitle": "현재 PDF 비밀번호 입력",
+      "passwordPlaceholder": "이 PDF의 비밀번호를 입력하세요",
+      "unlockBtn": "PDF 영구 잠금 해제",
+      "processingProgress": "해제 중 ({cur} / {tot} 페이지)...",
+      "doneSummary": "해제된 PDF 준비 완료: {pages}페이지 ({size})",
+      "downloadBtn": "해제된 PDF 다운로드",
+      "errInvalidFile": "올바른 PDF 파일을 선택해 주세요.",
+      "errEmptyPassword": "현재 비밀번호를 입력해 주세요.",
+      "errWrongPassword": "비밀번호가 올바르지 않습니다.",
+      "errUnlockFailed": "PDF를 해제하지 못했습니다.",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkProtect": "PDF 비밀번호 설정",
+      "linkMerge": "PDF 병합 및 분할",
+      "linkCompress": "PDF 압축",
+      "linkPdfToWord": "PDF → Word",
+      "aboutText": "VelnoxLabs는 알고 있는 비밀번호로 브라우저에서 직접 PDF 암호를 제거하며 파일을 서버로 보내지 않습니다.",
+      "feature1": "비밀번호 입력 창을 영구적으로 제거.",
+      "feature2": "100% 로컬 복호화.",
+      "feature3": "Mac, Windows, 오프라인 지원.",
+      "feature4": "가입 불필요, 워터마크 없음.",
+      "step1Title": "1. 잠긴 PDF 선택",
+      "step1Body": "파일을 위 영역에 놓으세요.",
+      "step2Title": "2. 비밀번호 입력",
+      "step2Body": "열 때 쓰는 비밀번호를 입력하세요.",
+      "step3Title": "3. 해제된 PDF 저장",
+      "step3Body": "암호 없는 사본을 즉시 다운로드합니다.",
+      "faq1Q": "비밀번호를 몰라도 해제할 수 있나요?",
+      "faq1A": "아니요, 알고 있는 비밀번호만 해제할 수 있습니다.",
+      "faq2Q": "파일이 업로드되나요?",
+      "faq2A": "아니요, 기기 내에서만 처리됩니다.",
+      "faq3Q": "영구적으로 해제되나요?",
+      "faq3A": "네, 다운로드한 사본은 암호 없이 열립니다.",
+      "faq4Q": "Mac과 Windows에서 되나요?",
+      "faq4A": "네, 모든 최신 브라우저에서 작동합니다."
     }
   }
 }

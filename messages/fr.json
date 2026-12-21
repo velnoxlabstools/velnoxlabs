@@ -748,6 +748,10 @@
     "protect-pdf-with-password": {
       "name": "Protéger un PDF par mot de passe gratuit – Hors ligne",
       "description": "Chiffrez et verrouillez vos PDF par mot de passe directement dans votre navigateur, sans envoi ni Adobe Acrobat."
+    },
+    "unlock-pdf-with-password": {
+      "name": "Déverrouiller un PDF avec mot de passe gratuit",
+      "description": "Supprimez définitivement le mot de passe de votre PDF dans le navigateur avec votre mot de passe connu."
     }
   },
   "DocsPage": {
@@ -6570,6 +6574,50 @@
       "faq3A": "Oui, après chargement de la page.",
       "faq4Q": "Et si j’oublie le mot de passe ?",
       "faq4A": "Nous ne pouvons pas le récupérer."
+    },
+    "unlockPdfWithPassword": {
+      "title": "Déverrouiller un PDF avec mot de passe gratuit",
+      "subtitle": "Saisissez votre mot de passe une seule fois et enregistrez une copie définitivement déverrouillée dans votre navigateur.",
+      "privacyBadge": "100 % local — Mot de passe et PDF restent sur votre appareil",
+      "knownPwdBadge": "Mot de passe connu • Déverrouillage permanent",
+      "dropTitle": "Déposez votre PDF verrouillé ici ou cliquez",
+      "dropSubtitle": "Supprimez la demande de mot de passe de vos propres documents.",
+      "chooseFileBtn": "Choisir un PDF verrouillé",
+      "resetBtn": "Choisir un autre fichier",
+      "passwordSectionTitle": "Entrez le mot de passe actuel",
+      "passwordPlaceholder": "Saisissez le mot de passe du PDF",
+      "unlockBtn": "Déverrouiller définitivement",
+      "processingProgress": "Déverrouillage page {cur} sur {tot}...",
+      "doneSummary": "PDF déverrouillé prêt : {pages} pages ({size})",
+      "downloadBtn": "Télécharger le PDF déverrouillé",
+      "errInvalidFile": "Veuillez sélectionner un PDF valide.",
+      "errEmptyPassword": "Veuillez saisir le mot de passe actuel.",
+      "errWrongPassword": "Mot de passe incorrect. Veuillez réessayer.",
+      "errUnlockFailed": "Impossible de déverrouiller ce PDF.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkProtect": "Protéger un PDF",
+      "linkMerge": "Fusionner & diviser PDF",
+      "linkCompress": "Compresser PDF",
+      "linkPdfToWord": "PDF en Word",
+      "aboutText": "VelnoxLabs déchiffre votre PDF localement avec votre mot de passe connu pour enregistrer une copie libre sans aucun envoi.",
+      "feature1": "Suppression définitive du mot de passe.",
+      "feature2": "100 % local sans serveur.",
+      "feature3": "Fonctionne sur Mac, Windows et hors ligne.",
+      "feature4": "Sans inscription ni filigrane.",
+      "step1Title": "1. Choisissez le PDF",
+      "step1Body": "Déposez le fichier verrouillé ci-dessus.",
+      "step2Title": "2. Entrez le mot de passe",
+      "step2Body": "Saisissez le mot de passe habituel du fichier.",
+      "step3Title": "3. Téléchargez la copie libre",
+      "step3Body": "Enregistrez le PDF sans mot de passe.",
+      "faq1Q": "Cela fonctionne-t-il sans mot de passe ?",
+      "faq1A": "Non, vous devez connaître le mot de passe actuel.",
+      "faq2Q": "Mon fichier est-il envoyé en ligne ?",
+      "faq2A": "Non, tout reste sur votre appareil.",
+      "faq3Q": "Le PDF reste-t-il déverrouillé ?",
+      "faq3A": "Oui, la nouvelle copie n’a plus de mot de passe.",
+      "faq4Q": "Compatible Mac et Windows ?",
+      "faq4A": "Oui, sur tout navigateur moderne."
     }
   }
 }

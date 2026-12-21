@@ -741,6 +741,10 @@
     "protect-pdf-with-password": {
       "name": "PDF 加密加密码免费在线 – 本地离线保护",
       "description": "无需上传、无需 Adobe Acrobat，直接在浏览器中为 PDF 设置密码并限制打印、复制和编辑。"
+    },
+    "unlock-pdf-with-password": {
+      "name": "PDF 密码解锁免费在线 – 永久移除密码",
+      "description": "使用已知密码在浏览器中永久移除 PDF 密码，零上传、支持离线、免注册。"
     }
   },
   "DocsPage": {
@@ -6552,6 +6556,50 @@
       "faq3A": "支持，页面加载后即可离线使用。",
       "faq4Q": "忘记密码怎么办？",
       "faq4A": "我们不保存任何密码，请妥善保管。"
+    },
+    "unlockPdfWithPassword": {
+      "title": "PDF 密码解锁免费在线",
+      "subtitle": "输入一次密码即可在浏览器本地保存永久解锁的 PDF 副本。零上传、支持离线。",
+      "privacyBadge": "100% 本地处理 — 密码和 PDF 不会离开您的设备",
+      "knownPwdBadge": "已知密码 • 永久解锁",
+      "dropTitle": "将加密 PDF 拖到此处或点击选择",
+      "dropSubtitle": "移除您已有访问权限的 PDF 密码提示。",
+      "chooseFileBtn": "选择加密 PDF",
+      "resetBtn": "选择其他文件",
+      "passwordSectionTitle": "输入当前 PDF 密码",
+      "passwordPlaceholder": "输入此 PDF 的密码",
+      "unlockBtn": "永久解锁 PDF",
+      "processingProgress": "正在解锁第 {cur} / {tot} 页...",
+      "doneSummary": "已解锁 PDF 就绪：{pages} 页 ({size})",
+      "downloadBtn": "下载已解锁 PDF",
+      "errInvalidFile": "请选择有效的 PDF 文件。",
+      "errEmptyPassword": "请输入当前密码。",
+      "errWrongPassword": "密码错误，请重试。",
+      "errUnlockFailed": "无法解锁此 PDF。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkProtect": "PDF 加密加密码",
+      "linkMerge": "PDF 合并与拆分",
+      "linkCompress": "PDF 压缩",
+      "linkPdfToWord": "PDF 转 Word",
+      "aboutText": "VelnoxLabs 使用您已知的密码在浏览器本地解密 PDF，文件和密码绝不会离开您的设备。",
+      "feature1": "永久移除 PDF 密码提示。",
+      "feature2": "100% 本地解密，零上传。",
+      "feature3": "支持 Mac、Windows 及离线使用。",
+      "feature4": "免注册、无水印。",
+      "step1Title": "1. 选择加密 PDF",
+      "step1Body": "将文件拖入上方区域。",
+      "step2Title": "2. 输入已知密码",
+      "step2Body": "输入打开该文件所需的密码。",
+      "step3Title": "3. 下载无密码副本",
+      "step3Body": "立即保存永久解锁后的 PDF。",
+      "faq1Q": "不知道密码能解锁吗？",
+      "faq1A": "不能，本工具仅移除已知密码的提示。",
+      "faq2Q": "文件会上传吗？",
+      "faq2A": "不会，完全在本地浏览器运行。",
+      "faq3Q": "会永久解锁吗？",
+      "faq3A": "会，下载后的副本不再需要密码。",
+      "faq4Q": "支持 Mac 和 Windows 吗？",
+      "faq4A": "支持，所有现代浏览器均可使用。"
     }
   }
 }

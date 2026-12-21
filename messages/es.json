@@ -748,6 +748,10 @@
     "protect-pdf-with-password": {
       "name": "Proteger PDF con contraseña gratis – Sin subir archivos",
       "description": "Bloquea y cifra archivos PDF con contraseña directamente en tu navegador, sin Adobe Acrobat ni subidas."
+    },
+    "unlock-pdf-with-password": {
+      "name": "Desbloquear PDF con contraseña gratis – Permanente",
+      "description": "Quita permanentemente la contraseña de tu propio PDF directamente en el navegador usando la contraseña conocida."
     }
   },
   "DocsPage": {
@@ -6568,6 +6572,50 @@
       "faq3A": "Sí, una vez cargada la página.",
       "faq4Q": "¿Y si olvido la contraseña?",
       "faq4A": "No la almacenamos, así que guárdala en un lugar seguro."
+    },
+    "unlockPdfWithPassword": {
+      "title": "Desbloquear PDF con contraseña gratis",
+      "subtitle": "Introduce tu contraseña una sola vez y guarda una copia desbloqueada para siempre en tu navegador. Sin subidas y funciona offline.",
+      "privacyBadge": "100% local — Contraseña y PDF no salen de tu dispositivo",
+      "knownPwdBadge": "Con tu contraseña • Desbloqueo permanente",
+      "dropTitle": "Arrastra tu PDF bloqueado aquí o haz clic",
+      "dropSubtitle": "Elimina la contraseña de documentos a los que ya tienes acceso.",
+      "chooseFileBtn": "Elegir PDF bloqueado",
+      "resetBtn": "Elegir otro archivo",
+      "passwordSectionTitle": "Introduce la contraseña actual",
+      "passwordPlaceholder": "Escribe la contraseña de este PDF",
+      "unlockBtn": "Desbloquear PDF permanentemente",
+      "processingProgress": "Desbloqueando página {cur} de {tot}...",
+      "doneSummary": "PDF desbloqueado listo: {pages} páginas ({size})",
+      "downloadBtn": "Descargar PDF desbloqueado",
+      "errInvalidFile": "Selecciona un archivo PDF válido.",
+      "errEmptyPassword": "Introduce la contraseña actual.",
+      "errWrongPassword": "Contraseña incorrecta. Revisa e inténtalo de nuevo.",
+      "errUnlockFailed": "No se pudo desbloquear este PDF.",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkProtect": "Proteger PDF con contraseña",
+      "linkMerge": "Unir y dividir PDF",
+      "linkCompress": "Comprimir PDF",
+      "linkPdfToWord": "PDF a Word",
+      "aboutText": "VelnoxLabs quita la contraseña de tu PDF localmente en tu navegador usando la contraseña que ya conoces, sin subir archivos.",
+      "feature1": "Elimina el bloqueo de contraseña de forma permanente.",
+      "feature2": "Descifrado 100% local sin servidor.",
+      "feature3": "Funciona en Mac, Windows y sin conexión.",
+      "feature4": "Sin registro y sin marcas de agua.",
+      "step1Title": "1. Elige tu PDF bloqueado",
+      "step1Body": "Arrastra el archivo protegido al recuadro.",
+      "step2Title": "2. Escribe la contraseña",
+      "step2Body": "Introduce la contraseña que usas para abrirlo.",
+      "step3Title": "3. Descarga la copia libre",
+      "step3Body": "Guarda el PDF sin contraseña al instante.",
+      "faq1Q": "¿Funciona sin saber la contraseña?",
+      "faq1A": "No, solo quita la protección si conoces la contraseña actual.",
+      "faq2Q": "¿Se sube mi archivo?",
+      "faq2A": "No, todo ocurre en tu navegador.",
+      "faq3Q": "¿Queda desbloqueado para siempre?",
+      "faq3A": "Sí, la copia descargada ya no pedirá contraseña.",
+      "faq4Q": "¿Sirve en Mac y Windows?",
+      "faq4A": "Sí, en cualquier navegador moderno."
     }
   }
 }
