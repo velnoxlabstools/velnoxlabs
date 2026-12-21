@@ -753,6 +753,10 @@
     "remove-pdf-metadata": {
       "name": "PDF メタデータ削除 無料オンライン – 作成者・情報消去",
       "description": "1つまたは複数のPDFから作成者・タイトル・キーワードなどの隠しメタデータを無劣化で一括削除。"
+    },
+    "repair-pdf": {
+      "name": "PDF 修復 無料オンライン – 破損PDFを復旧",
+      "description": "破損・エラーで開けないPDFをブラウザ内で修復。アップロード不要・登録不要。"
     }
   },
   "DocsPage": {
@@ -6701,6 +6705,46 @@
       "faq3A": "はい、最新ブラウザで動作します。",
       "faq4Q": "ファイルは送信されますか？",
       "faq4A": "いいえ、端末内だけで処理されます。"
+    },
+    "repairPdf": {
+      "title": "PDF 修復 無料オンライン",
+      "subtitle": "破損したPDFをブラウザ内だけで修復。ヘッダー・EOF補完、構造再構築、ページ救出に自動対応。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "engineBadge": "3段階修復 • 登録不要",
+      "dropTitle": "破損したPDFをここにドロップ",
+      "dropSubtitle": "ヘッダー/EOF修復・構造再構築・画像救出を自動実行。",
+      "chooseFileBtn": "破損PDFを選択",
+      "repairingStatus": "PDFを解析・修復中...",
+      "salvagingProgress": "ページ {cur} / {tot} を救出中...",
+      "doneTitle": "PDFの修復が完了しました",
+      "doneStats": "{pages} ページ復旧 • {before} → {after}",
+      "downloadBtn": "修復済みPDFをダウンロード",
+      "notesTitle": "修復ログ",
+      "errRepairFailed": "読み取れるページを復旧できませんでした。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkCompress": "PDF圧縮",
+      "linkFlatten": "PDF フラット化",
+      "linkMetadata": "PDF メタデータ編集",
+      "linkUnlock": "PDF パスワード解除",
+      "aboutText": "VelnoxLabs はブラウザ内だけで3段階のPDF修復を実行し、読み取れるページを安全に復旧します。",
+      "feature1": "欠損した %PDF- ヘッダーや %%EOF を補完。",
+      "feature2": "破損した参照テーブルをローカルで再構築。",
+      "feature3": "重度破損時のページ画像救出フォールバック。",
+      "feature4": "100% ローカル処理・修復ログ付き。",
+      "step1Title": "1. 破損PDFをドロップ",
+      "step1Body": "ファイルを上の枠にドロップします。",
+      "step2Title": "2. 自動3段階修復",
+      "step2Body": "ブラウザが自動で復旧を試みます。",
+      "step3Title": "3. 修復済みPDFを保存",
+      "step3Body": "ログを確認してすぐダウンロード。",
+      "faq1Q": "破損PDFを無料で修復できますか？",
+      "faq1A": "はい、ドロップするだけで自動修復されます。",
+      "faq2Q": "どんな破損に対応しますか？",
+      "faq2A": "EOF欠損や構造破損、一部読み取り可能なPDFに対応します。",
+      "faq3Q": "ファイルは送信されますか？",
+      "faq3A": "いいえ、端末内だけで処理されます。",
+      "faq4Q": "復旧できないページがある場合は？",
+      "faq4A": "読み取れるページだけを新しいPDFに救出します。"
     }
   }
 }

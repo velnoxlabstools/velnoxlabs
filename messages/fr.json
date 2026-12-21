@@ -760,6 +760,10 @@
     "remove-pdf-metadata": {
       "name": "Supprimer les métadonnées PDF gratuit en ligne",
       "description": "Supprimez auteur, titre, mots-clés et données cachées d’un ou plusieurs PDF directement dans votre navigateur."
+    },
+    "repair-pdf": {
+      "name": "Réparer un PDF gratuit en ligne – Fichiers corrompus",
+      "description": "Réparez vos fichiers PDF corrompus ou endommagés directement dans votre navigateur sans envoi."
     }
   },
   "DocsPage": {
@@ -6719,6 +6723,46 @@
       "faq3A": "Oui, dans tout navigateur moderne.",
       "faq4Q": "Mes fichiers sont-ils envoyés ?",
       "faq4A": "Non, tout reste local."
+    },
+    "repairPdf": {
+      "title": "Réparer un PDF gratuit en ligne",
+      "subtitle": "Corrigez les PDF endommagés dans votre navigateur : marqueurs EOF manquants, structure reconstruite et récupération visuelle.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "engineBadge": "Récupération en 3 étapes • Sans inscription",
+      "dropTitle": "Déposez votre PDF endommagé ici ou cliquez",
+      "dropSubtitle": "Réparation d’en-tête/EOF, reconstruction et récupération visuelle.",
+      "chooseFileBtn": "Choisir un PDF corrompu",
+      "repairingStatus": "Analyse et réparation du PDF...",
+      "salvagingProgress": "Récupération de la page {cur} sur {tot}...",
+      "doneTitle": "PDF réparé avec succès",
+      "doneStats": "{pages} pages récupérées • {before} → {after}",
+      "downloadBtn": "Télécharger le PDF réparé",
+      "notesTitle": "Journal de réparation",
+      "errRepairFailed": "Impossible de récupérer des pages lisibles.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkCompress": "Compresser PDF",
+      "linkFlatten": "Aplatir PDF",
+      "linkMetadata": "Éditeur de métadonnées PDF",
+      "linkUnlock": "Déverrouiller un PDF",
+      "aboutText": "VelnoxLabs répare les PDF endommagés localement dans le navigateur en 3 étapes sans aucun envoi serveur.",
+      "feature1": "Corrige les en-têtes %PDF- et marqueurs %%EOF.",
+      "feature2": "Reconstruit les tables xref cassées.",
+      "feature3": "Récupération visuelle de secours.",
+      "feature4": "100 % local avec journal détaillé.",
+      "step1Title": "1. Déposez le PDF endommagé",
+      "step1Body": "Glissez le fichier dans la zone ci-dessus.",
+      "step2Title": "2. Réparation automatique",
+      "step2Body": "Le moteur tente les 3 niveaux de récupération.",
+      "step3Title": "3. Téléchargez le PDF réparé",
+      "step3Body": "Enregistrez votre fichier récupéré.",
+      "faq1Q": "Comment réparer un PDF gratuitement ?",
+      "faq1A": "Déposez le fichier et téléchargez la copie réparée.",
+      "faq2Q": "Quels problèmes sont corrigés ?",
+      "faq2A": "EOF manquants, tables xref cassées et fichiers partiellement lisibles.",
+      "faq3Q": "Mes fichiers sont-ils envoyés ?",
+      "faq3A": "Non, tout reste local.",
+      "faq4Q": "Et si une page est illisible ?",
+      "faq4A": "Les autres pages lisibles sont sauvegardées."
     }
   }
 }

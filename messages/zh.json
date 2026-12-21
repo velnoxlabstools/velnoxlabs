@@ -753,6 +753,10 @@
     "remove-pdf-metadata": {
       "name": "清除 PDF 元数据免费在线 – 删除作者与隐藏信息",
       "description": "在浏览器中无损清除单个或多个 PDF 中的作者、标题、关键词和隐藏信息，并提供前后对比报告。"
+    },
+    "repair-pdf": {
+      "name": "PDF 修复免费在线 – 恢复损坏的 PDF 文件",
+      "description": "在浏览器本地修复损坏或无法打开的 PDF 文件，自动修复 EOF 标记并挽救可读页面，零上传。"
     }
   },
   "DocsPage": {
@@ -6701,6 +6705,46 @@
       "faq3A": "支持，所有现代浏览器均可使用。",
       "faq4Q": "文件会上传吗？",
       "faq4A": "不会，完全在本地完成。"
+    },
+    "repairPdf": {
+      "title": "PDF 修复免费在线",
+      "subtitle": "在浏览器中直接修复损坏或无法读取的 PDF 文件。支持缺失 EOF 修复、结构重建与可视化页面挽救。",
+      "privacyBadge": "100% 本地处理 — 文件不会离开您的设备",
+      "engineBadge": "三阶段恢复 • 免注册",
+      "dropTitle": "将损坏的 PDF 拖到此处或点击选择",
+      "dropSubtitle": "自动尝试文件头/EOF 修复、结构重建与页面挽救。",
+      "chooseFileBtn": "选择损坏的 PDF",
+      "repairingStatus": "正在分析并修复 PDF...",
+      "salvagingProgress": "正在挽救第 {cur} / {tot} 页...",
+      "doneTitle": "PDF 修复成功",
+      "doneStats": "已恢复 {pages} 页 • {before} → {after}",
+      "downloadBtn": "下载修复后的 PDF",
+      "notesTitle": "修复日志",
+      "errRepairFailed": "无法从此文件中恢复任何可读页面。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkCompress": "PDF 压缩",
+      "linkFlatten": "PDF 展平",
+      "linkMetadata": "PDF 元数据编辑器",
+      "linkUnlock": "PDF 密码解锁",
+      "aboutText": "VelnoxLabs 在浏览器本地运行三阶段修复流程，自动修补缺失标记并挽救可读页面，零上传更安全。",
+      "feature1": "修复缺失的 %PDF- 文件头和 %%EOF 结尾标记。",
+      "feature2": "本地重建损坏的 xref 交叉引用表。",
+      "feature3": "严重损坏时自动启用页面图像挽救。",
+      "feature4": "100% 本地运行，提供完整修复日志。",
+      "step1Title": "1. 拖入损坏的 PDF",
+      "step1Body": "将文件拖入上方区域即可开始。",
+      "step2Title": "2. 自动三阶段修复",
+      "step2Body": "浏览器自动尝试多种修复方式。",
+      "step3Title": "3. 下载修复后的 PDF",
+      "step3Body": "查看修复日志并立即保存。",
+      "faq1Q": "如何免费修复损坏的 PDF？",
+      "faq1A": "将文件拖入本页，浏览器会自动修复并提供下载。",
+      "faq2Q": "支持修复哪些损坏？",
+      "faq2A": "支持缺失 EOF 标记、损坏的 xref 表以及部分可读的文件。",
+      "faq3Q": "文件会上传吗？",
+      "faq3A": "不会，所有操作均在本地完成。",
+      "faq4Q": "如果某些页面无法读取怎么办？",
+      "faq4A": "工具会将所有可读页面挽救到新的 PDF 中。"
     }
   }
 }

@@ -760,6 +760,10 @@
     "remove-pdf-metadata": {
       "name": "Remover Metadados PDF Grátis Online",
       "description": "Remova autor, título, palavras-chave e dados ocultos de um ou vários PDFs direto no navegador."
+    },
+    "repair-pdf": {
+      "name": "Reparar PDF Grátis Online – Corrigir PDF Corrompido",
+      "description": "Repare arquivos PDF corrompidos ou danificados direto no navegador sem upload."
     }
   },
   "DocsPage": {
@@ -6719,6 +6723,46 @@
       "faq3A": "Sim, em qualquer navegador moderno.",
       "faq4Q": "Meus arquivos são enviados?",
       "faq4A": "Não, tudo fica no seu dispositivo."
+    },
+    "repairPdf": {
+      "title": "Reparar PDF Grátis Online",
+      "subtitle": "Corrija PDFs danificados ou corrompidos no navegador. Repara EOF ausente, reconstrói estruturas e resgata páginas legíveis.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "engineBadge": "Recuperação em 3 etapas • Sem cadastro",
+      "dropTitle": "Arraste seu PDF danificado aqui ou clique",
+      "dropSubtitle": "Tenta correção de cabeçalho/EOF, reconstrução e resgate visual.",
+      "chooseFileBtn": "Escolher PDF corrompido",
+      "repairingStatus": "Analisando e reparando...",
+      "salvagingProgress": "Recuperando página {cur} de {tot}...",
+      "doneTitle": "PDF reparado com sucesso",
+      "doneStats": "{pages} páginas recuperadas • {before} → {after}",
+      "downloadBtn": "Baixar PDF reparado",
+      "notesTitle": "Log de reparo",
+      "errRepairFailed": "Não foi possível recuperar páginas legíveis.",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkCompress": "Comprimir PDF",
+      "linkFlatten": "Achatar PDF",
+      "linkMetadata": "Editor de Metadados PDF",
+      "linkUnlock": "Desbloquear PDF",
+      "aboutText": "A VelnoxLabs repara PDFs corrompidos localmente no navegador em 3 etapas, sem enviar arquivos.",
+      "feature1": "Corrige cabeçalhos %PDF- e marcadores %%EOF.",
+      "feature2": "Reconstrói tabelas xref quebradas.",
+      "feature3": "Resgate visual automático como fallback.",
+      "feature4": "100% local com log de reparo.",
+      "step1Title": "1. Solte seu PDF danificado",
+      "step1Body": "Arraste o arquivo acima.",
+      "step2Title": "2. Reparo automático",
+      "step2Body": "O motor executa as 3 etapas de recuperação.",
+      "step3Title": "3. Baixe o PDF reparado",
+      "step3Body": "Salve o arquivo recuperado imediatamente.",
+      "faq1Q": "Como reparar um PDF corrompido grátis?",
+      "faq1A": "Solte o PDF aqui e baixe a cópia reparada.",
+      "faq2Q": "Quais erros são corrigidos?",
+      "faq2A": "EOF ausente, tabelas xref quebradas e arquivos parcialmente legíveis.",
+      "faq3Q": "Meus arquivos são enviados?",
+      "faq3A": "Não, tudo é local.",
+      "faq4Q": "E se uma página estiver ilegível?",
+      "faq4A": "As páginas legíveis são salvas em um novo PDF."
     }
   }
 }

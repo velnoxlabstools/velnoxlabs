@@ -760,6 +760,10 @@
     "remove-pdf-metadata": {
       "name": "Eliminar metadatos PDF gratis online – Borrar autor e info",
       "description": "Elimina autor, título, palabras clave y metadatos ocultos de uno o varios PDF directamente en tu navegador."
+    },
+    "repair-pdf": {
+      "name": "Reparar PDF gratis online – Arreglar PDF dañados",
+      "description": "Repara archivos PDF corruptos o dañados directamente en tu navegador sin subir archivos."
     }
   },
   "DocsPage": {
@@ -6717,6 +6721,46 @@
       "faq3A": "Sí, en cualquier navegador moderno.",
       "faq4Q": "¿Se suben mis archivos?",
       "faq4A": "No, todo es local."
+    },
+    "repairPdf": {
+      "title": "Reparar PDF gratis online",
+      "subtitle": "Arregla archivos PDF corruptos o dañados en tu navegador. Corrige marcadores EOF faltantes y reconstruye estructuras dañadas.",
+      "privacyBadge": "100% local — Tus archivos no salen de tu dispositivo",
+      "engineBadge": "Recuperación en 3 pasos • Sin registro",
+      "dropTitle": "Arrastra tu PDF dañado aquí o haz clic",
+      "dropSubtitle": "Intenta reparación de encabezado/EOF, reconstrucción y rescate visual.",
+      "chooseFileBtn": "Elegir PDF dañado",
+      "repairingStatus": "Analizando y reparando PDF...",
+      "salvagingProgress": "Recuperando página {cur} de {tot}...",
+      "doneTitle": "PDF reparado con éxito",
+      "doneStats": "{pages} páginas recuperadas • {before} → {after}",
+      "downloadBtn": "Descargar PDF reparado",
+      "notesTitle": "Registro de reparación",
+      "errRepairFailed": "No se pudieron recuperar páginas legibles de este archivo.",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkCompress": "Comprimir PDF",
+      "linkFlatten": "Aplanar PDF",
+      "linkMetadata": "Editor de metadatos PDF",
+      "linkUnlock": "Desbloquear PDF",
+      "aboutText": "VelnoxLabs repara PDFs dañados directamente en tu navegador corrigiendo encabezados, tablas xref y rescatando páginas legibles.",
+      "feature1": "Repara encabezados %PDF- y marcadores %%EOF faltantes.",
+      "feature2": "Reconstruye tablas xref rotas en local.",
+      "feature3": "Recuperación visual automática como respaldo.",
+      "feature4": "100% privado con registro de reparación.",
+      "step1Title": "1. Sube tu PDF dañado",
+      "step1Body": "Arrastra el archivo al recuadro superior.",
+      "step2Title": "2. Reparación automática",
+      "step2Body": "El motor de 3 fases repara el archivo.",
+      "step3Title": "3. Descarga el PDF reparado",
+      "step3Body": "Guarda la copia recuperada al instante.",
+      "faq1Q": "¿Cómo reparar un PDF dañado gratis?",
+      "faq1A": "Suelta tu PDF aquí y descarga el archivo recuperado.",
+      "faq2Q": "¿Qué daños puede arreglar?",
+      "faq2A": "Marcadores EOF faltantes, tablas xref rotas y PDFs parcialmente legibles.",
+      "faq3Q": "¿Se sube mi archivo?",
+      "faq3A": "No, todo ocurre localmente.",
+      "faq4Q": "¿Qué pasa si una página está dañada?",
+      "faq4A": "Se recuperan todas las páginas legibles posibles."
     }
   }
 }

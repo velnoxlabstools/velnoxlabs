@@ -3424,6 +3424,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-repair-pdf',
+    slug: 'repair-pdf',
+    name: 'Repair PDF Free Online – Fix Corrupted & Damaged PDF Files',
+    description:
+      'Repair corrupted or damaged PDF files right in your browser. Fixes missing EOF markers, rebuilds broken xref structures, and salvages readable pages with zero uploads.',
+    categoryId: 'cat-media',
+    tags: [
+      'repair pdf',
+      'repair pdf file',
+      'repair pdf files',
+      'how to repair a corrupted pdf file',
+      'how to repair pdf file',
+      'repair pdf online free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 29700,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

@@ -753,6 +753,10 @@
     "remove-pdf-metadata": {
       "name": "Remove PDF Metadata Free Online – Strip Hidden Author & Info",
       "description": "Strip hidden author, title, subject, keywords, creator, producer, and timestamps from single or multiple PDFs right in your browser with a before/after privacy report."
+    },
+    "repair-pdf": {
+      "name": "Repair PDF Free Online – Fix Corrupted & Damaged PDF Files",
+      "description": "Repair corrupted or damaged PDF files right in your browser. Fixes missing EOF markers, rebuilds broken xref structures, and salvages readable pages with zero uploads."
     }
   },
   "DocsPage": {
@@ -6691,6 +6695,46 @@
       "faq3A": "Yes. It runs directly in Chrome, Safari, Edge, and Firefox across Mac, Windows, and Linux.",
       "faq4Q": "Are my PDFs uploaded to a server?",
       "faq4A": "No. Every file is cleaned completely locally on your device."
+    },
+    "repairPdf": {
+      "title": "Repair PDF Free Online",
+      "subtitle": "Fix corrupted, damaged, or unreadable PDF files directly in your browser. Repairs missing headers and EOF markers, rebuilds broken cross-reference tables, and salvages readable pages.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "engineBadge": "3-Stage Recovery • Zero Sign-Up",
+      "dropTitle": "Drop your damaged PDF file here or click to browse",
+      "dropSubtitle": "Tries header/EOF repair, structural rebuild, and visual page salvage locally.",
+      "chooseFileBtn": "Choose Corrupted PDF",
+      "repairingStatus": "Analyzing and repairing PDF...",
+      "salvagingProgress": "Recovering readable page {cur} of {tot}...",
+      "doneTitle": "PDF Repaired Successfully",
+      "doneStats": "{pages} pages recovered • {before} → {after}",
+      "downloadBtn": "Download Repaired PDF",
+      "notesTitle": "Repair Log",
+      "errRepairFailed": "Could not recover any readable pages from this file. It may be severely truncated or not a PDF.",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkCompress": "Compress PDF Online",
+      "linkFlatten": "Flatten PDF Online",
+      "linkMetadata": "PDF Metadata Editor",
+      "linkUnlock": "Unlock PDF with Password",
+      "aboutText": "PDFs often break during interrupted downloads, bad email attachments, or sudden crashes. Instead of uploading private documents to an unknown repair server, VelnoxLabs runs a 3-stage repair pipeline inside your browser: it patches missing %PDF headers and %%EOF markers, rebuilds cross-reference tables with pdf-lib, and falls back to visual page recovery when the structure is heavily damaged.",
+      "feature1": "Fixes missing %PDF- headers and truncated %%EOF end-of-file markers.",
+      "feature2": "Rebuilds broken PDF cross-reference tables locally with pdf-lib.",
+      "feature3": "Automatic visual salvage fallback recovers readable pages from severely damaged files.",
+      "feature4": "100% private client-side recovery with a clear repair log and zero sign-up.",
+      "step1Title": "1. Upload your damaged PDF",
+      "step1Body": "Drop the corrupted PDF into the box above. Nothing leaves your computer.",
+      "step2Title": "2. Automatic 3-stage repair",
+      "step2Body": "The tool repairs headers, rebuilds structure, or salvages readable pages automatically.",
+      "step3Title": "3. Download the repaired PDF",
+      "step3Body": "Review the repair log and save your recovered PDF immediately.",
+      "faq1Q": "How do I repair a corrupted PDF file for free?",
+      "faq1A": "Just drop your damaged PDF into this page. Our browser engine automatically attempts header repair, structural rebuild, and page salvage, then gives you a clean download.",
+      "faq2Q": "What types of PDF damage can this fix?",
+      "faq2A": "It can fix missing %%EOF markers, garbage bytes before the header, broken cross-reference tables, and partially readable files.",
+      "faq3Q": "Is my corrupted PDF uploaded to a server?",
+      "faq3A": "No. Every recovery step runs locally inside your browser tab.",
+      "faq4Q": "What if a page cannot be recovered?",
+      "faq4A": "If a file is completely overwritten or zero bytes are readable, no tool can reconstruct lost data. Otherwise readable pages are salvaged into a new PDF."
     }
   }
 }

@@ -760,6 +760,10 @@
     "remove-pdf-metadata": {
       "name": "PDF Metadaten entfernen kostenlos online – Autor & Info löschen",
       "description": "Entferne Autor, Titel, Schlagwörter, Creator und Producer aus einer oder mehreren PDF-Dateien lokal im Browser."
+    },
+    "repair-pdf": {
+      "name": "PDF reparieren kostenlos online – Beschädigte PDFs retten",
+      "description": "Repariere beschädigte oder defekte PDF-Dateien direkt im Browser – ohne Upload und ohne Anmeldung."
     }
   },
   "DocsPage": {
@@ -6717,6 +6721,46 @@
       "faq3A": "Ja, in jedem modernen Browser.",
       "faq4Q": "Werden meine Dateien hochgeladen?",
       "faq4A": "Nein, alles bleibt lokal auf deinem Gerät."
+    },
+    "repairPdf": {
+      "title": "PDF reparieren kostenlos online",
+      "subtitle": "Stelle beschädigte oder unlesbare PDF-Dateien lokal im Browser wieder her. Repariert fehlende EOF-Markierungen und defekte Strukturen.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "engineBadge": "3-Stufen-Rettung • Ohne Anmeldung",
+      "dropTitle": "Beschädigtes PDF hier ablegen oder klicken",
+      "dropSubtitle": "Prüft Header/EOF, Struktur und visuelle Seitenwiederherstellung.",
+      "chooseFileBtn": "Defektes PDF wählen",
+      "repairingStatus": "PDF wird analysiert und repariert...",
+      "salvagingProgress": "Rette lesbare Seite {cur} von {tot}...",
+      "doneTitle": "PDF erfolgreich repariert",
+      "doneStats": "{pages} Seiten gerettet • {before} → {after}",
+      "downloadBtn": "Repariertes PDF laden",
+      "notesTitle": "Reparaturprotokoll",
+      "errRepairFailed": "Aus dieser Datei konnten keine lesbaren Seiten wiederhergestellt werden.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkCompress": "PDF komprimieren",
+      "linkFlatten": "PDF glätten",
+      "linkMetadata": "PDF Metadaten Editor",
+      "linkUnlock": "PDF Passwort entfernen",
+      "aboutText": "VelnoxLabs repariert beschädigte PDFs direkt im Browser: fehlende Header/%%EOF-Marker, defekte xref-Tabellen und visuelle Seitenrettung.",
+      "feature1": "Repariert fehlende %PDF-Header und %%EOF-Marker.",
+      "feature2": "Baut defekte PDF-Strukturen mit pdf-lib neu auf.",
+      "feature3": "Visueller Fallback rettet lesbare Seiten.",
+      "feature4": "100 % lokal mit Reparaturprotokoll.",
+      "step1Title": "1. Defektes PDF ablegen",
+      "step1Body": "Ziehe die Datei in das Feld oben.",
+      "step2Title": "2. Automatische Reparatur",
+      "step2Body": "Die 3-Stufen-Engine startet automatisch.",
+      "step3Title": "3. Repariertes PDF laden",
+      "step3Body": "Speichere die gerettete Datei sofort.",
+      "faq1Q": "Wie repariere ich ein defektes PDF kostenlos?",
+      "faq1A": "Einfach ablegen – die Reparatur läuft sofort im Browser.",
+      "faq2Q": "Welche Schäden lassen sich beheben?",
+      "faq2A": "Fehlende EOF-Marker, defekte xref-Tabellen und teilweise lesbare Dateien.",
+      "faq3Q": "Wird mein PDF hochgeladen?",
+      "faq3A": "Nein, alles bleibt lokal auf deinem Gerät.",
+      "faq4Q": "Was ist bei stark zerstörten Dateien?",
+      "faq4A": "Lesbare Seiten werden als neues PDF gerettet."
     }
   }
 }

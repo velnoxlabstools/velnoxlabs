@@ -760,6 +760,10 @@
     "remove-pdf-metadata": {
       "name": "Rimuovi metadati PDF gratis online",
       "description": "Rimuovi autore, titolo, parole chiave e dati nascosti da uno o più PDF direttamente nel browser."
+    },
+    "repair-pdf": {
+      "name": "Ripara PDF gratis online – File danneggiati",
+      "description": "Ripara file PDF corrotti o danneggiati direttamente nel browser senza upload."
     }
   },
   "DocsPage": {
@@ -6717,6 +6721,46 @@
       "faq3A": "Sì, su qualsiasi browser moderno.",
       "faq4Q": "I miei file vengono caricati?",
       "faq4A": "No, tutto resta locale."
+    },
+    "repairPdf": {
+      "title": "Ripara PDF gratis online",
+      "subtitle": "Ripristina file PDF danneggiati nel browser correggendo header/EOF e ricostruendo la struttura.",
+      "privacyBadge": "100% locale — I file restano sul tuo dispositivo",
+      "engineBadge": "Recupero in 3 fasi • Senza registrazione",
+      "dropTitle": "Trascina qui il PDF danneggiato o clicca",
+      "dropSubtitle": "Riparazione header/EOF, struttura e recupero visivo.",
+      "chooseFileBtn": "Scegli PDF corrotto",
+      "repairingStatus": "Analisi e riparazione...",
+      "salvagingProgress": "Recupero pagina {cur} di {tot}...",
+      "doneTitle": "PDF riparato con successo",
+      "doneStats": "{pages} pagine recuperate • {before} → {after}",
+      "downloadBtn": "Scarica PDF riparato",
+      "notesTitle": "Log di riparazione",
+      "errRepairFailed": "Impossibile recuperare pagine leggibili.",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkCompress": "Comprimi PDF",
+      "linkFlatten": "Appiattisci PDF",
+      "linkMetadata": "Editor metadati PDF",
+      "linkUnlock": "Sblocca PDF",
+      "aboutText": "VelnoxLabs ripara i PDF corrotti direttamente nel browser in 3 fasi senza upload.",
+      "feature1": "Ripara header %PDF- e marker %%EOF mancanti.",
+      "feature2": "Ricostruisce le tabelle xref danneggiate.",
+      "feature3": "Fallback di recupero visivo automatico.",
+      "feature4": "100% locale con log dettagliato.",
+      "step1Title": "1. Carica il PDF danneggiato",
+      "step1Body": "Trascina il file nel riquadro.",
+      "step2Title": "2. Riparazione automatica",
+      "step2Body": "Il motore esegue il recupero in 3 fasi.",
+      "step3Title": "3. Scarica il PDF riparato",
+      "step3Body": "Salva subito il file recuperato.",
+      "faq1Q": "Come riparare un PDF danneggiato gratis?",
+      "faq1A": "Carica il file e scarica la copia riparata.",
+      "faq2Q": "Che errori corregge?",
+      "faq2A": "EOF mancanti, tabelle xref rotte e file parzialmente leggibili.",
+      "faq3Q": "I file vengono caricati?",
+      "faq3A": "No, tutto è locale.",
+      "faq4Q": "Se una pagina non è leggibile?",
+      "faq4A": "Le altre pagine leggibili vengono salvate."
     }
   }
 }
