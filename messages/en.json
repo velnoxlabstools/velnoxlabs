@@ -749,6 +749,10 @@
     "pdf-metadata-editor": {
       "name": "PDF Metadata Editor Free Online – View, Edit & Clear PDF Info",
       "description": "View, edit, or strip PDF metadata (Title, Author, Subject, Keywords, Creator, Producer, Creation Date) losslessly right in your browser with zero uploads and no sign-up."
+    },
+    "remove-pdf-metadata": {
+      "name": "Remove PDF Metadata Free Online – Strip Hidden Author & Info",
+      "description": "Strip hidden author, title, subject, keywords, creator, producer, and timestamps from single or multiple PDFs right in your browser with a before/after privacy report."
     }
   },
   "DocsPage": {
@@ -6645,6 +6649,48 @@
       "faq3A": "No. Your PDF is read and saved entirely inside your browser.",
       "faq4Q": "Does this work on Mac, Windows, and Linux?",
       "faq4A": "Yes. It runs in any modern browser on Mac, Windows, Linux, and mobile devices."
+    },
+    "removePdfMetadata": {
+      "title": "Remove PDF Metadata Free Online",
+      "subtitle": "Clean hidden author names, titles, keywords, creator apps, and timestamps from one or multiple PDFs in seconds. Lossless, zero uploads, and a before/after privacy report.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "bulkBadge": "Bulk Clean • Before/After Report",
+      "dropTitle": "Drop one or more PDF files here to clean metadata",
+      "dropSubtitle": "Strips personal metadata automatically on Mac, Windows, and Linux.",
+      "chooseFilesBtn": "Choose PDF Files",
+      "processingStatus": "Removing metadata...",
+      "cleanedSummaryTitle": "Cleaned {count} PDF file(s)",
+      "clearBtn": "Clear",
+      "fileStats": "{pages} pages • {before} → {after}",
+      "downloadBtn": "Download Clean PDF",
+      "removedFieldsTitle": "Removed {count} metadata field(s):",
+      "noMetadataFound": "No hidden info-dictionary metadata was found in this PDF.",
+      "errInvalidFile": "Please select at least one valid PDF (.pdf) file.",
+      "errStripFailed": "Could not remove metadata from this PDF. If it is password-locked, unlock it first.",
+      "relatedToolsTitle": "More Free PDF Privacy Tools",
+      "linkEditor": "PDF Metadata Editor",
+      "linkRedact": "Redact PDF Online",
+      "linkProtect": "Protect PDF with Password",
+      "linkFlatten": "Flatten PDF Online",
+      "aboutText": "Before sharing a resume, invoice, contract, or legal brief, it is smart to strip the hidden author name, software version, and creation date stored inside the PDF. VelnoxLabs removes metadata from single or multiple PDFs locally in your browser without re-compressing pages, and shows an exact report of every field that was wiped.",
+      "feature1": "Bulk clean one or multiple PDFs at the same time.",
+      "feature2": "Shows a clear before/after list of every removed metadata field.",
+      "feature3": "Lossless cleaning via pdf-lib — original page quality stays untouched.",
+      "feature4": "100% local on Mac, Windows, and Linux with zero server uploads.",
+      "step1Title": "1. Drop your PDF files",
+      "step1Body": "Select one or multiple PDFs. Cleaning starts automatically inside your browser.",
+      "step2Title": "2. Review removed fields",
+      "step2Body": "Check the privacy report to see which hidden author, title, or creator tags were stripped.",
+      "step3Title": "3. Download clean PDFs",
+      "step3Body": "Save each metadata-free PDF instantly with no sign-up or watermark.",
+      "faq1Q": "How do I remove metadata from a PDF for free?",
+      "faq1A": "Just drop your PDF into this tool. It automatically strips Title, Author, Subject, Keywords, Creator, and Producer fields in your browser and lets you download the clean copy.",
+      "faq2Q": "Does printing to PDF remove metadata?",
+      "faq2A": "Sometimes printing to PDF leaves behind new producer tags and creation timestamps, and it can alter fonts or links. A dedicated metadata remover cleans fields losslessly.",
+      "faq3Q": "Does this work on Mac and Windows without Adobe Acrobat?",
+      "faq3A": "Yes. It runs directly in Chrome, Safari, Edge, and Firefox across Mac, Windows, and Linux.",
+      "faq4Q": "Are my PDFs uploaded to a server?",
+      "faq4A": "No. Every file is cleaned completely locally on your device."
     }
   }
 }

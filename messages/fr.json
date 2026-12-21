@@ -756,6 +756,10 @@
     "pdf-metadata-editor": {
       "name": "Éditeur de métadonnées PDF gratuit en ligne",
       "description": "Affichez, modifiez ou supprimez les métadonnées PDF (titre, auteur, mots-clés, date de création) sans perte dans votre navigateur."
+    },
+    "remove-pdf-metadata": {
+      "name": "Supprimer les métadonnées PDF gratuit en ligne",
+      "description": "Supprimez auteur, titre, mots-clés et données cachées d’un ou plusieurs PDF directement dans votre navigateur."
     }
   },
   "DocsPage": {
@@ -6673,6 +6677,48 @@
       "faq3A": "Non, tout reste local.",
       "faq4Q": "Compatible Mac, Windows et Linux ?",
       "faq4A": "Oui, dans tout navigateur moderne."
+    },
+    "removePdfMetadata": {
+      "title": "Supprimer les métadonnées PDF gratuit",
+      "subtitle": "Effacez les auteurs, titres et métadonnées cachées de vos PDF en quelques secondes. Sans perte et sans envoi.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "bulkBadge": "Traitement par lot • Rapport avant/après",
+      "dropTitle": "Déposez un ou plusieurs fichiers PDF ici",
+      "dropSubtitle": "Fonctionne sur Mac, Windows et Linux.",
+      "chooseFilesBtn": "Choisir des fichiers PDF",
+      "processingStatus": "Suppression des métadonnées...",
+      "cleanedSummaryTitle": "{count} PDF nettoyé(s)",
+      "clearBtn": "Effacer",
+      "fileStats": "{pages} pages • {before} → {after}",
+      "downloadBtn": "Télécharger le PDF propre",
+      "removedFieldsTitle": "{count} champ(s) supprimé(s) :",
+      "noMetadataFound": "Aucune métadonnée cachée trouvée.",
+      "errInvalidFile": "Veuillez sélectionner au moins un PDF valide.",
+      "errStripFailed": "Impossible de supprimer les métadonnées.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkEditor": "Éditeur de métadonnées PDF",
+      "linkRedact": "Caviarder un PDF",
+      "linkProtect": "Protéger un PDF",
+      "linkFlatten": "Aplatir PDF",
+      "aboutText": "VelnoxLabs nettoie les métadonnées d’un ou plusieurs PDF localement sans compresser les pages.",
+      "feature1": "Nettoyage par lot de plusieurs PDF.",
+      "feature2": "Rapport détaillé des champs supprimés.",
+      "feature3": "Sans perte de qualité.",
+      "feature4": "100 % local sans envoi.",
+      "step1Title": "1. Déposez vos PDF",
+      "step1Body": "Le nettoyage démarre automatiquement.",
+      "step2Title": "2. Vérifiez le rapport",
+      "step2Body": "Consultez les champs supprimés.",
+      "step3Title": "3. Téléchargez",
+      "step3Body": "Enregistrez vos PDF propres sans inscription.",
+      "faq1Q": "Comment supprimer les métadonnées d’un PDF gratuitement ?",
+      "faq1A": "Déposez le fichier et téléchargez la copie nettoyée.",
+      "faq2Q": "Imprimer en PDF supprime-t-il les métadonnées ?",
+      "faq2A": "Pas toujours, et cela peut modifier les polices.",
+      "faq3Q": "Compatible Mac et Windows ?",
+      "faq3A": "Oui, dans tout navigateur moderne.",
+      "faq4Q": "Mes fichiers sont-ils envoyés ?",
+      "faq4A": "Non, tout reste local."
     }
   }
 }

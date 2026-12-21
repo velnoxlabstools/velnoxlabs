@@ -749,6 +749,10 @@
     "pdf-metadata-editor": {
       "name": "PDF メタデータ編集 無料オンライン – 確認・削除",
       "description": "PDFのタイトル・作成者・キーワード・作成日時などを無劣化でブラウザ上で確認・編集・削除。アップロード不要。"
+    },
+    "remove-pdf-metadata": {
+      "name": "PDF メタデータ削除 無料オンライン – 作成者・情報消去",
+      "description": "1つまたは複数のPDFから作成者・タイトル・キーワードなどの隠しメタデータを無劣化で一括削除。"
     }
   },
   "DocsPage": {
@@ -6655,6 +6659,48 @@
       "faq3A": "いいえ、端末内だけで処理されます。",
       "faq4Q": "Mac・Windows・Linuxに対応していますか？",
       "faq4A": "はい、最新ブラウザなら動作します。"
+    },
+    "removePdfMetadata": {
+      "title": "PDF メタデータ削除 無料",
+      "subtitle": "PDFに埋め込まれた作成者名・タイトル・キーワードなどをブラウザ内だけで安全に一括消去します。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "bulkBadge": "一括削除 • 前後レポート付き",
+      "dropTitle": "PDFファイルを1つ以上ドロップして削除",
+      "dropSubtitle": "Mac・Windows・Linux で動作します。",
+      "chooseFilesBtn": "PDFファイルを選択",
+      "processingStatus": "メタデータを削除中...",
+      "cleanedSummaryTitle": "{count} 件のPDFをクリーンアップしました",
+      "clearBtn": "クリア",
+      "fileStats": "{pages} ページ • {before} → {after}",
+      "downloadBtn": "クリーンPDFをダウンロード",
+      "removedFieldsTitle": "{count} 個のメタデータを削除:",
+      "noMetadataFound": "隠しメタデータは見つかりませんでした。",
+      "errInvalidFile": "有効なPDFファイルを1つ以上選択してください。",
+      "errStripFailed": "メタデータの削除に失敗しました。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkEditor": "PDF メタデータ編集",
+      "linkRedact": "PDF 黒塗り",
+      "linkProtect": "PDF パスワード保護",
+      "linkFlatten": "PDF フラット化",
+      "aboutText": "VelnoxLabs はPDFの隠しメタデータを画質劣化なしで削除し、消去した項目をレポート表示します。",
+      "feature1": "複数PDFをまとめて一括クリーニング。",
+      "feature2": "削除されたメタデータ項目を一覧表示。",
+      "feature3": "無劣化で元ページの品質を保持。",
+      "feature4": "100% ローカル処理でアップロードなし。",
+      "step1Title": "1. PDFをドロップ",
+      "step1Body": "自動でクリーンアップが始まります。",
+      "step2Title": "2. レポートを確認",
+      "step2Body": "削除された作成者やタイトル情報を確認。",
+      "step3Title": "3. クリーンPDFを保存",
+      "step3Body": "登録不要ですぐダウンロード。",
+      "faq1Q": "無料でPDFメタデータを削除できますか？",
+      "faq1A": "はい、ファイルをドロップするだけです。",
+      "faq2Q": "PDF印刷でメタデータは消えますか？",
+      "faq2A": "新しい作成元タグが残ることがあるため、専用ツールが確実です。",
+      "faq3Q": "MacとWindowsで使えますか？",
+      "faq3A": "はい、最新ブラウザで動作します。",
+      "faq4Q": "ファイルは送信されますか？",
+      "faq4A": "いいえ、端末内だけで処理されます。"
     }
   }
 }

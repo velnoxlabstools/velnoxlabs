@@ -756,6 +756,10 @@
     "pdf-metadata-editor": {
       "name": "Editor de Metadados PDF Grátis Online",
       "description": "Veja, edite ou limpe metadados de PDF (título, autor, palavras-chave, data de criação) sem perda no navegador."
+    },
+    "remove-pdf-metadata": {
+      "name": "Remover Metadados PDF Grátis Online",
+      "description": "Remova autor, título, palavras-chave e dados ocultos de um ou vários PDFs direto no navegador."
     }
   },
   "DocsPage": {
@@ -6673,6 +6677,48 @@
       "faq3A": "Não, tudo fica no navegador.",
       "faq4Q": "Funciona em Mac, Windows e Linux?",
       "faq4A": "Sim, em qualquer navegador moderno."
+    },
+    "removePdfMetadata": {
+      "title": "Remover Metadados PDF Grátis",
+      "subtitle": "Apague nomes de autor, títulos e dados ocultos de um ou vários PDFs sem perda e sem upload.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "bulkBadge": "Em lote • Relatório antes/depois",
+      "dropTitle": "Arraste um ou mais PDFs aqui",
+      "dropSubtitle": "Limpa metadados no Mac, Windows e Linux.",
+      "chooseFilesBtn": "Escolher arquivos PDF",
+      "processingStatus": "Removendo metadados...",
+      "cleanedSummaryTitle": "{count} PDF(s) limpo(s)",
+      "clearBtn": "Limpar",
+      "fileStats": "{pages} páginas • {before} → {after}",
+      "downloadBtn": "Baixar PDF limpo",
+      "removedFieldsTitle": "{count} campo(s) removido(s):",
+      "noMetadataFound": "Nenhum metadato oculto encontrado.",
+      "errInvalidFile": "Selecione pelo menos um PDF válido.",
+      "errStripFailed": "Não foi possível remover os metadados.",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkEditor": "Editor de Metadados PDF",
+      "linkRedact": "Tarjar PDF",
+      "linkProtect": "Proteger PDF",
+      "linkFlatten": "Achatar PDF",
+      "aboutText": "A VelnoxLabs remove metadados de um ou vários PDFs localmente sem alterar a qualidade das páginas.",
+      "feature1": "Limpeza em lote de vários PDFs.",
+      "feature2": "Relatório claro dos campos removidos.",
+      "feature3": "Sem perda de qualidade.",
+      "feature4": "100% local sem upload.",
+      "step1Title": "1. Arraste seus PDFs",
+      "step1Body": "A limpeza começa automaticamente.",
+      "step2Title": "2. Veja o relatório",
+      "step2Body": "Confira o que foi apagado.",
+      "step3Title": "3. Baixe os PDFs limpos",
+      "step3Body": "Salve sem cadastro.",
+      "faq1Q": "Como remover metadados de PDF grátis?",
+      "faq1A": "Solte o arquivo aqui e baixe a cópia limpa.",
+      "faq2Q": "Imprimir para PDF remove metadados?",
+      "faq2A": "Nem sempre; um removedor dedicado é mais seguro.",
+      "faq3Q": "Funciona no Mac e Windows?",
+      "faq3A": "Sim, em qualquer navegador moderno.",
+      "faq4Q": "Meus arquivos são enviados?",
+      "faq4A": "Não, tudo fica no seu dispositivo."
     }
   }
 }

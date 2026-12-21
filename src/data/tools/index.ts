@@ -3400,6 +3400,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-remove-pdf-metadata',
+    slug: 'remove-pdf-metadata',
+    name: 'Remove PDF Metadata Free Online – Strip Hidden Author & Info',
+    description:
+      'Strip hidden author, title, subject, keywords, creator, producer, and timestamps from single or multiple PDFs right in your browser with a before/after privacy report.',
+    categoryId: 'cat-media',
+    tags: [
+      'remove pdf metadata',
+      'how to remove metadata from pdf',
+      'remove pdf metadata online',
+      'remove pdf metadata mac',
+      'remove author metadata from pdf',
+      'strip pdf metadata free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 29100,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

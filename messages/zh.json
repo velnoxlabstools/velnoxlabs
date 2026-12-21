@@ -749,6 +749,10 @@
     "pdf-metadata-editor": {
       "name": "PDF 元数据编辑器免费在线 – 查看、修改与清除",
       "description": "在浏览器中无损查看、编辑或清除 PDF 元数据（标题、作者、主题、关键词、创建日期），零上传、免注册。"
+    },
+    "remove-pdf-metadata": {
+      "name": "清除 PDF 元数据免费在线 – 删除作者与隐藏信息",
+      "description": "在浏览器中无损清除单个或多个 PDF 中的作者、标题、关键词和隐藏信息，并提供前后对比报告。"
     }
   },
   "DocsPage": {
@@ -6655,6 +6659,48 @@
       "faq3A": "不会，完全在本地运行。",
       "faq4Q": "支持 Mac、Windows 和 Linux 吗？",
       "faq4A": "支持，所有现代浏览器均可使用。"
+    },
+    "removePdfMetadata": {
+      "title": "清除 PDF 元数据免费在线",
+      "subtitle": "快速清除单个或多个 PDF 中的隐藏作者、标题、关键词与时间戳。无损处理、零上传，附带清理报告。",
+      "privacyBadge": "100% 本地处理 — 文件不会离开您的设备",
+      "bulkBadge": "批量清理 • 前后对比报告",
+      "dropTitle": "将一个或多个 PDF 文件拖到此处",
+      "dropSubtitle": "支持 Mac、Windows 和 Linux。",
+      "chooseFilesBtn": "选择 PDF 文件",
+      "processingStatus": "正在清除元数据...",
+      "cleanedSummaryTitle": "已清理 {count} 个 PDF 文件",
+      "clearBtn": "清空",
+      "fileStats": "{pages} 页 • {before} → {after}",
+      "downloadBtn": "下载干净的 PDF",
+      "removedFieldsTitle": "已移除 {count} 个元数据字段：",
+      "noMetadataFound": "此 PDF 中未发现隐藏元数据。",
+      "errInvalidFile": "请至少选择一个有效的 PDF 文件。",
+      "errStripFailed": "无法清除此 PDF 的元数据。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkEditor": "PDF 元数据编辑器",
+      "linkRedact": "PDF 涂黑脱敏",
+      "linkProtect": "PDF 加密加密码",
+      "linkFlatten": "PDF 展平",
+      "aboutText": "VelnoxLabs 在浏览器本地无损清除 PDF 隐藏元数据，不降低画质，并显示已清除字段的详细报告。",
+      "feature1": "支持多个 PDF 批量清理。",
+      "feature2": "清晰列出每个已移除的字段。",
+      "feature3": "无损处理，保留原始页面质量。",
+      "feature4": "100% 本地运行，零上传。",
+      "step1Title": "1. 拖入 PDF",
+      "step1Body": "浏览器内自动开始清理。",
+      "step2Title": "2. 查看报告",
+      "step2Body": "确认哪些作者或标题信息被删除。",
+      "step3Title": "3. 下载干净 PDF",
+      "step3Body": "免注册直接保存。",
+      "faq1Q": "如何免费删除 PDF 元数据？",
+      "faq1A": "将文件拖入即可自动清除并下载。",
+      "faq2Q": "打印为 PDF 能清除元数据吗？",
+      "faq2A": "有时会留下新的生成器标签，专用工具更彻底。",
+      "faq3Q": "支持 Mac 和 Windows 吗？",
+      "faq3A": "支持，所有现代浏览器均可使用。",
+      "faq4Q": "文件会上传吗？",
+      "faq4A": "不会，完全在本地完成。"
     }
   }
 }

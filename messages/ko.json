@@ -749,6 +749,10 @@
     "pdf-metadata-editor": {
       "name": "PDF 메타데이터 편집기 무료 온라인",
       "description": "제목, 작성자, 키워드, 생성 날짜 등 PDF 메타데이터를 업로드 없이 브라우저에서 무손실로 확인·수정·삭제하세요."
+    },
+    "remove-pdf-metadata": {
+      "name": "PDF 메타데이터 제거 무료 온라인 – 작성자·정보 삭제",
+      "description": "브라우저에서 하나 이상의 PDF에 숨겨진 작성자, 제목, 키워드 메타데이터를 무손실로 삭제하세요."
     }
   },
   "DocsPage": {
@@ -6655,6 +6659,48 @@
       "faq3A": "아니요, 기기 내에서만 처리됩니다.",
       "faq4Q": "Mac, Windows, Linux에서 되나요?",
       "faq4A": "네, 모든 최신 브라우저에서 작동합니다."
+    },
+    "removePdfMetadata": {
+      "title": "PDF 메타데이터 제거 무료",
+      "subtitle": "PDF의 숨겨진 작성자 이름, 제목, 키워드를 업로드 없이 브라우저에서 깔끔하게 제거하세요.",
+      "privacyBadge": "100% 로컬 처리 — 파일이 기기 밖으로 나가지 않습니다",
+      "bulkBadge": "일괄 삭제 • 전후 리포트",
+      "dropTitle": "PDF 파일 하나 이상을 여기에 놓으세요",
+      "dropSubtitle": "Mac, Windows, Linux에서 작동합니다.",
+      "chooseFilesBtn": "PDF 파일 선택",
+      "processingStatus": "메타데이터 제거 중...",
+      "cleanedSummaryTitle": "{count}개 PDF 정리 완료",
+      "clearBtn": "지우기",
+      "fileStats": "{pages}페이지 • {before} → {after}",
+      "downloadBtn": "정리된 PDF 다운로드",
+      "removedFieldsTitle": "{count}개 메타데이터 제거됨:",
+      "noMetadataFound": "숨겨진 메타데이터가 없습니다.",
+      "errInvalidFile": "올바른 PDF 파일을 선택해 주세요.",
+      "errStripFailed": "메타데이터를 제거하지 못했습니다.",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkEditor": "PDF 메타데이터 편집기",
+      "linkRedact": "PDF 가리기",
+      "linkProtect": "PDF 비밀번호 설정",
+      "linkFlatten": "PDF 병합(플래튼)",
+      "aboutText": "VelnoxLabs는 페이지 화질을 건드리지 않고 여러 PDF의 숨겨진 메타데이터를 로컬에서 제거합니다.",
+      "feature1": "여러 PDF 일괄 정리.",
+      "feature2": "제거된 항목을 리포트로 확인.",
+      "feature3": "무손실 정리.",
+      "feature4": "100% 로컬 처리.",
+      "step1Title": "1. PDF 드롭",
+      "step1Body": "자동으로 정리가 시작됩니다.",
+      "step2Title": "2. 리포트 확인",
+      "step2Body": "삭제된 작성자/제목 항목을 확인합니다.",
+      "step3Title": "3. 다운로드",
+      "step3Body": "가입 없이 바로 저장합니다.",
+      "faq1Q": "무료로 메타데이터를 지울 수 있나요?",
+      "faq1A": "네, 파일을 놓기만 하면 됩니다.",
+      "faq2Q": "PDF 인쇄로 메타데이터가 지워지나요?",
+      "faq2A": "새 시스템 태그가 남을 수 있어 전용 제거기가 더 확실합니다.",
+      "faq3Q": "Mac과 Windows에서 되나요?",
+      "faq3A": "네, 최신 브라우저에서 작동합니다.",
+      "faq4Q": "파일이 업로드되나요?",
+      "faq4A": "아니요, 기기 내에서만 처리됩니다."
     }
   }
 }

@@ -756,6 +756,10 @@
     "pdf-metadata-editor": {
       "name": "PDF Metadaten bearbeiten kostenlos online",
       "description": "PDF-Metadaten wie Titel, Autor, Thema, Schlagwörter und Erstellungsdatum verlustfrei im Browser anzeigen, ändern oder löschen."
+    },
+    "remove-pdf-metadata": {
+      "name": "PDF Metadaten entfernen kostenlos online – Autor & Info löschen",
+      "description": "Entferne Autor, Titel, Schlagwörter, Creator und Producer aus einer oder mehreren PDF-Dateien lokal im Browser."
     }
   },
   "DocsPage": {
@@ -6671,6 +6675,48 @@
       "faq3A": "Nein, alles bleibt lokal auf deinem Gerät.",
       "faq4Q": "Funktioniert es auf Mac, Windows und Linux?",
       "faq4A": "Ja, in jedem modernen Browser."
+    },
+    "removePdfMetadata": {
+      "title": "PDF Metadaten entfernen kostenlos",
+      "subtitle": "Lösche versteckte Autorennamen, Titel und Ersteller-Infos aus einer oder mehreren PDF-Dateien – verlustfrei und ohne Upload.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "bulkBadge": "Stapelreinigung • Vorher/Nachher-Bericht",
+      "dropTitle": "Eine oder mehrere PDF-Dateien hier ablegen",
+      "dropSubtitle": "Entfernt persönliche Metadaten auf Mac, Windows und Linux.",
+      "chooseFilesBtn": "PDF-Dateien wählen",
+      "processingStatus": "Metadaten werden entfernt...",
+      "cleanedSummaryTitle": "{count} PDF-Datei(en) bereinigt",
+      "clearBtn": "Leeren",
+      "fileStats": "{pages} Seiten • {before} → {after}",
+      "downloadBtn": "Bereinigtes PDF laden",
+      "removedFieldsTitle": "{count} Metadatenfeld(er) entfernt:",
+      "noMetadataFound": "Keine versteckten Metadaten gefunden.",
+      "errInvalidFile": "Bitte wähle mindestens eine gültige PDF-Datei.",
+      "errStripFailed": "Metadaten konnten nicht entfernt werden.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkEditor": "PDF Metadaten Editor",
+      "linkRedact": "PDF schwärzen",
+      "linkProtect": "PDF mit Passwort schützen",
+      "linkFlatten": "PDF glätten",
+      "aboutText": "VelnoxLabs entfernt Metadaten aus einer oder mehreren PDFs direkt im Browser, verlustfrei und mit klarem Bericht über alle entfernten Felder.",
+      "feature1": "Mehrere PDFs gleichzeitig bereinigen.",
+      "feature2": "Zeigt genau, welche Felder entfernt wurden.",
+      "feature3": "Verlustfreie Bereinigung ohne Qualitätsverlust.",
+      "feature4": "100 % lokal ohne Server-Upload.",
+      "step1Title": "1. PDF-Dateien ablegen",
+      "step1Body": "Die Bereinigung startet sofort im Browser.",
+      "step2Title": "2. Bericht prüfen",
+      "step2Body": "Sieh alle entfernten Autoren- und Titel-Tags.",
+      "step3Title": "3. Saubere PDFs laden",
+      "step3Body": "Sofort ohne Registrierung herunterladen.",
+      "faq1Q": "Wie entferne ich Metadaten kostenlos aus einem PDF?",
+      "faq1A": "Einfach PDF ablegen und die bereinigte Kopie herunterladen.",
+      "faq2Q": "Entfernt „Als PDF drucken“ Metadaten?",
+      "faq2A": "Nur teilweise, dabei können neue Producer-Tags entstehen. Ein echtes Entfernen ist verlustfrei.",
+      "faq3Q": "Funktioniert es auf Mac und Windows?",
+      "faq3A": "Ja, in jedem modernen Browser.",
+      "faq4Q": "Werden meine Dateien hochgeladen?",
+      "faq4A": "Nein, alles bleibt lokal auf deinem Gerät."
     }
   }
 }
