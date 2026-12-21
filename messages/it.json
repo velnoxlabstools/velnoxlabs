@@ -764,6 +764,10 @@
     "repair-pdf": {
       "name": "Ripara PDF gratis online – File danneggiati",
       "description": "Ripara file PDF corrotti o danneggiati direttamente nel browser senza upload."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "Elimina ed estrai pagine PDF gratis online",
+      "description": "Rimuovi pagine indesiderate o estrai intervalli di pagine da un PDF senza perdita nel browser."
     }
   },
   "DocsPage": {
@@ -6761,6 +6765,53 @@
       "faq3A": "No, tutto è locale.",
       "faq4Q": "Se una pagina non è leggibile?",
       "faq4A": "Le altre pagine leggibili vengono salvate."
+    },
+    "deleteExtractPdfPages": {
+      "title": "Elimina ed estrai pagine PDF",
+      "subtitle": "Rimuovi le pagine che non servono o estrai solo quelle che ti interessano senza upload.",
+      "privacyBadge": "100% locale — I file restano sul tuo dispositivo",
+      "losslessBadge": "Senza perdita • Download istantaneo",
+      "dropTitle": "Trascina qui il file PDF o clicca",
+      "dropSubtitle": "Clicca sulle pagine o scrivi 1-3, 5, 8.",
+      "chooseFileBtn": "Scegli file PDF",
+      "loadingStatus": "Lettura pagine...",
+      "fileMetaSummary": "{pages} pagine • {size}",
+      "resetBtn": "Scegli un altro file",
+      "modeExtractLabel": "Estrai pagine selezionate",
+      "modeDeleteLabel": "Elimina pagine selezionate",
+      "rangeLabel": "Pagine selezionate ({count} di {total}) — es. 1-3, 5, 8",
+      "extractBtn": "Estrai e scarica PDF",
+      "deleteBtn": "Elimina e scarica PDF",
+      "doneSummary": "{pages} pagine salvate ({size})",
+      "errInvalidFile": "Seleziona un file PDF valido.",
+      "errReadFailed": "Impossibile leggere questo PDF.",
+      "errNoPagesSelected": "Seleziona almeno una pagina.",
+      "errNoPagesLeft": "Non puoi eliminare tutte le pagine.",
+      "errProcessFailed": "Impossibile elaborare questo PDF.",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkMerge": "Unisci e dividi PDF",
+      "linkCompress": "Comprimi PDF",
+      "linkRepair": "Ripara PDF",
+      "linkMetadata": "Editor metadati PDF",
+      "aboutText": "VelnoxLabs estrae o elimina pagine PDF senza perdita direttamente nel browser.",
+      "feature1": "Due modalità: Estrai o Elimina.",
+      "feature2": "Intervalli (1-3, 5) o clic sulle pagine.",
+      "feature3": "100% senza perdita con pdf-lib.",
+      "feature4": "Zero upload e nessuna filigrana.",
+      "step1Title": "1. Carica il PDF",
+      "step1Body": "Visualizza subito tutte le pagine.",
+      "step2Title": "2. Scegli modalità e pagine",
+      "step2Body": "Clicca i numeri o inserisci l’intervallo.",
+      "step3Title": "3. Scarica il PDF",
+      "step3Body": "Salva subito senza perdita di qualità.",
+      "faq1Q": "Come estrarre pagine gratis?",
+      "faq1A": "Seleziona le pagine e clicca Estrai.",
+      "faq2Q": "Come eliminare pagine?",
+      "faq2A": "Passa a Elimina, seleziona e scarica.",
+      "faq3Q": "La qualità diminuisce?",
+      "faq3A": "No, è senza perdita.",
+      "faq4Q": "I file vengono caricati?",
+      "faq4A": "No, tutto è locale."
     }
   }
 }

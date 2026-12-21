@@ -764,6 +764,10 @@
     "repair-pdf": {
       "name": "Réparer un PDF gratuit en ligne – Fichiers corrompus",
       "description": "Réparez vos fichiers PDF corrompus ou endommagés directement dans votre navigateur sans envoi."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "Supprimer et extraire des pages PDF gratuit",
+      "description": "Supprimez des pages ou extrayez une plage précise d’un PDF sans perte dans votre navigateur."
     }
   },
   "DocsPage": {
@@ -6763,6 +6767,53 @@
       "faq3A": "Non, tout reste local.",
       "faq4Q": "Et si une page est illisible ?",
       "faq4A": "Les autres pages lisibles sont sauvegardées."
+    },
+    "deleteExtractPdfPages": {
+      "title": "Supprimer et extraire des pages PDF",
+      "subtitle": "Retirez les pages inutiles ou extrayez seulement celles dont vous avez besoin, sans perte ni envoi.",
+      "privacyBadge": "100 % local — Vos fichiers restent sur votre appareil",
+      "losslessBadge": "Sans perte • Téléchargement immédiat",
+      "dropTitle": "Déposez votre fichier PDF ici ou cliquez",
+      "dropSubtitle": "Cliquez sur les numéros ou tapez 1-3, 5, 8.",
+      "chooseFileBtn": "Choisir un PDF",
+      "loadingStatus": "Lecture des pages...",
+      "fileMetaSummary": "{pages} pages • {size}",
+      "resetBtn": "Choisir un autre fichier",
+      "modeExtractLabel": "Extraire les pages sélectionnées",
+      "modeDeleteLabel": "Supprimer les pages sélectionnées",
+      "rangeLabel": "Pages sélectionnées ({count} sur {total}) — ex. 1-3, 5, 8",
+      "extractBtn": "Extraire et télécharger",
+      "deleteBtn": "Supprimer et télécharger",
+      "doneSummary": "{pages} pages enregistrées ({size})",
+      "errInvalidFile": "Veuillez sélectionner un PDF valide.",
+      "errReadFailed": "Impossible de lire ce PDF.",
+      "errNoPagesSelected": "Sélectionnez au moins une page.",
+      "errNoPagesLeft": "Impossible de supprimer toutes les pages.",
+      "errProcessFailed": "Impossible de traiter ce PDF.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkMerge": "Fusionner & diviser PDF",
+      "linkCompress": "Compresser PDF",
+      "linkRepair": "Réparer PDF",
+      "linkMetadata": "Éditeur de métadonnées PDF",
+      "aboutText": "VelnoxLabs extrait ou supprime des pages PDF sans perte directement dans le navigateur.",
+      "feature1": "Deux modes : Extraire ou Supprimer.",
+      "feature2": "Plages (1-3, 5) ou sélection par clic.",
+      "feature3": "100 % sans perte via pdf-lib.",
+      "feature4": "Sans envoi ni filigrane.",
+      "step1Title": "1. Déposez votre PDF",
+      "step1Body": "Visualisez le nombre total de pages.",
+      "step2Title": "2. Choisissez mode et pages",
+      "step2Body": "Sélectionnez les numéros ou tapez une plage.",
+      "step3Title": "3. Téléchargez",
+      "step3Body": "Enregistrez le nouveau PDF sans perte.",
+      "faq1Q": "Comment extraire des pages gratuitement ?",
+      "faq1A": "Sélectionnez-les et cliquez sur Extraire.",
+      "faq2Q": "Comment supprimer des pages ?",
+      "faq2A": "Passez en mode Supprimer, choisissez les pages et téléchargez.",
+      "faq3Q": "La qualité est-elle réduite ?",
+      "faq3A": "Non, c’est sans perte.",
+      "faq4Q": "Mon PDF est-il envoyé en ligne ?",
+      "faq4A": "Non, tout reste local."
     }
   }
 }

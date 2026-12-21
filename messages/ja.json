@@ -757,6 +757,10 @@
     "repair-pdf": {
       "name": "PDF 修復 無料オンライン – 破損PDFを復旧",
       "description": "破損・エラーで開けないPDFをブラウザ内で修復。アップロード不要・登録不要。"
+    },
+    "delete-extract-pdf-pages": {
+      "name": "PDF ページ削除・抽出 無料オンライン",
+      "description": "不要なページの削除や指定ページの抽出を無劣化でブラウザ上で実行。アップロード不要。"
     }
   },
   "DocsPage": {
@@ -6745,6 +6749,53 @@
       "faq3A": "いいえ、端末内だけで処理されます。",
       "faq4Q": "復旧できないページがある場合は？",
       "faq4A": "読み取れるページだけを新しいPDFに救出します。"
+    },
+    "deleteExtractPdfPages": {
+      "title": "PDF ページ削除・抽出 無料",
+      "subtitle": "不要なページを削除したり、必要なページ範囲だけを無劣化で抽出できます。アップロード不要。",
+      "privacyBadge": "100% ローカル処理 — ファイルは端末の外へ送信されません",
+      "losslessBadge": "無劣化 • 即ダウンロード",
+      "dropTitle": "PDFファイルをドロップ、またはクリック",
+      "dropSubtitle": "ページ番号をクリックするか 1-3, 5, 8 のように入力。",
+      "chooseFileBtn": "PDFファイルを選択",
+      "loadingStatus": "ページを読み込み中...",
+      "fileMetaSummary": "{pages} ページ • {size}",
+      "resetBtn": "別のファイルを選択",
+      "modeExtractLabel": "選択したページを抽出",
+      "modeDeleteLabel": "選択したページを削除",
+      "rangeLabel": "選択中 ({count} / {total} ページ) — 例: 1-3, 5, 8",
+      "extractBtn": "ページを抽出して保存",
+      "deleteBtn": "ページを削除して保存",
+      "doneSummary": "{pages} ページを保存しました ({size})",
+      "errInvalidFile": "有効なPDFファイルを選択してください。",
+      "errReadFailed": "PDFを読み込めませんでした。",
+      "errNoPagesSelected": "1ページ以上選択してください。",
+      "errNoPagesLeft": "すべてのページを削除することはできません。",
+      "errProcessFailed": "処理に失敗しました。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkMerge": "PDF 結合・分割",
+      "linkCompress": "PDF圧縮",
+      "linkRepair": "PDF 修復",
+      "linkMetadata": "PDF メタデータ編集",
+      "aboutText": "VelnoxLabs はブラウザ内だけでPDFのページ削除・抽出を無劣化で実行します。",
+      "feature1": "抽出と削除の2モード搭載。",
+      "feature2": "範囲指定 (1-3, 5) とクリック選択の両対応。",
+      "feature3": "pdf-lib による完全無劣化コピー。",
+      "feature4": "アップロードなし・登録不要。",
+      "step1Title": "1. PDFを選択",
+      "step1Body": "総ページ数がすぐ表示されます。",
+      "step2Title": "2. モードとページを選択",
+      "step2Body": "抽出または削除を選び、ページを指定します。",
+      "step3Title": "3. 保存",
+      "step3Body": "無劣化のまま即ダウンロードできます。",
+      "faq1Q": "無料でPDFページを抽出できますか？",
+      "faq1A": "はい、ページを選んで抽出を押すだけです。",
+      "faq2Q": "不要なページを削除するには？",
+      "faq2A": "削除モードに切り替えてページを選びます。",
+      "faq3Q": "画質は落ちますか？",
+      "faq3A": "いいえ、無劣化です。",
+      "faq4Q": "ファイルは送信されますか？",
+      "faq4A": "いいえ、端末内だけで処理されます。"
     }
   }
 }

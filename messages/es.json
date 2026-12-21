@@ -764,6 +764,10 @@
     "repair-pdf": {
       "name": "Reparar PDF gratis online – Arreglar PDF dañados",
       "description": "Repara archivos PDF corruptos o dañados directamente en tu navegador sin subir archivos."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "Eliminar y extraer páginas de PDF gratis online",
+      "description": "Elimina páginas no deseadas o extrae rangos específicos de un PDF sin pérdida y sin subir archivos."
     }
   },
   "DocsPage": {
@@ -6761,6 +6765,53 @@
       "faq3A": "No, todo ocurre localmente.",
       "faq4Q": "¿Qué pasa si una página está dañada?",
       "faq4A": "Se recuperan todas las páginas legibles posibles."
+    },
+    "deleteExtractPdfPages": {
+      "title": "Eliminar y extraer páginas de PDF",
+      "subtitle": "Quita páginas sobrantes o extrae solo las que necesitas en tu navegador. Sin pérdida y sin subidas.",
+      "privacyBadge": "100% local — Tus archivos no salen de tu dispositivo",
+      "losslessBadge": "Sin pérdida • Descarga inmediata",
+      "dropTitle": "Arrastra tu archivo PDF aquí o haz clic",
+      "dropSubtitle": "Haz clic en las páginas o escribe rangos como 1-3, 5, 8.",
+      "chooseFileBtn": "Elegir archivo PDF",
+      "loadingStatus": "Leyendo páginas...",
+      "fileMetaSummary": "{pages} páginas • {size}",
+      "resetBtn": "Elegir otro archivo",
+      "modeExtractLabel": "Extraer páginas seleccionadas",
+      "modeDeleteLabel": "Eliminar páginas seleccionadas",
+      "rangeLabel": "Páginas seleccionadas ({count} de {total}) — ej. 1-3, 5, 8",
+      "extractBtn": "Extraer páginas y descargar",
+      "deleteBtn": "Eliminar páginas y descargar",
+      "doneSummary": "{pages} páginas guardadas ({size})",
+      "errInvalidFile": "Selecciona un archivo PDF válido.",
+      "errReadFailed": "No se pudo leer este PDF.",
+      "errNoPagesSelected": "Selecciona al menos una página.",
+      "errNoPagesLeft": "No puedes eliminar todas las páginas.",
+      "errProcessFailed": "No se pudo procesar este PDF.",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkMerge": "Unir y dividir PDF",
+      "linkCompress": "Comprimir PDF",
+      "linkRepair": "Reparar PDF",
+      "linkMetadata": "Editor de metadatos PDF",
+      "aboutText": "VelnoxLabs elimina o extrae páginas de un PDF sin pérdida directamente en tu navegador.",
+      "feature1": "Dos modos: Extraer o Eliminar.",
+      "feature2": "Rangos flexibles (1-3, 5) y botones de página.",
+      "feature3": "100% sin pérdida con pdf-lib.",
+      "feature4": "Sin subidas ni marcas de agua.",
+      "step1Title": "1. Sube tu PDF",
+      "step1Body": "Carga el archivo para ver sus páginas.",
+      "step2Title": "2. Elige modo y páginas",
+      "step2Body": "Marca las páginas o escribe el rango.",
+      "step3Title": "3. Descarga tu PDF",
+      "step3Body": "Guarda el resultado al instante.",
+      "faq1Q": "¿Cómo extraer páginas de un PDF gratis?",
+      "faq1A": "Selecciona las páginas y pulsa Extraer.",
+      "faq2Q": "¿Cómo borrar páginas de un PDF?",
+      "faq2A": "Cambia al modo Eliminar, selecciona las páginas y descarga.",
+      "faq3Q": "¿Baja la calidad?",
+      "faq3A": "No, es 100% sin pérdida.",
+      "faq4Q": "¿Se sube el archivo?",
+      "faq4A": "No, todo ocurre localmente."
     }
   }
 }

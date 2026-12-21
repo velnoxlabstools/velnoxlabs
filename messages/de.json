@@ -764,6 +764,10 @@
     "repair-pdf": {
       "name": "PDF reparieren kostenlos online – Beschädigte PDFs retten",
       "description": "Repariere beschädigte oder defekte PDF-Dateien direkt im Browser – ohne Upload und ohne Anmeldung."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "PDF Seiten löschen & extrahieren kostenlos online",
+      "description": "Lösche unerwünschte Seiten oder extrahiere bestimmte Seitenbereiche verlustfrei direkt im Browser – ohne Upload."
     }
   },
   "DocsPage": {
@@ -6761,6 +6765,53 @@
       "faq3A": "Nein, alles bleibt lokal auf deinem Gerät.",
       "faq4Q": "Was ist bei stark zerstörten Dateien?",
       "faq4A": "Lesbare Seiten werden als neues PDF gerettet."
+    },
+    "deleteExtractPdfPages": {
+      "title": "PDF Seiten löschen & extrahieren",
+      "subtitle": "Entferne unerwünschte Seiten oder speichere einzelne Seitenbereiche verlustfrei und ohne Upload im Browser.",
+      "privacyBadge": "100 % lokal — Dateien bleiben auf deinem Gerät",
+      "losslessBadge": "Verlustfrei • Sofortiger Download",
+      "dropTitle": "PDF-Datei hier ablegen oder klicken",
+      "dropSubtitle": "Seiten anklicken oder Bereich wie 1-3, 5, 8 eingeben.",
+      "chooseFileBtn": "PDF-Datei wählen",
+      "loadingStatus": "Seiten werden gelesen...",
+      "fileMetaSummary": "{pages} Seiten • {size}",
+      "resetBtn": "Andere Datei wählen",
+      "modeExtractLabel": "Ausgewählte Seiten extrahieren",
+      "modeDeleteLabel": "Ausgewählte Seiten löschen",
+      "rangeLabel": "Ausgewählte Seiten ({count} von {total}) — z. B. 1-3, 5, 8",
+      "extractBtn": "Seiten extrahieren & laden",
+      "deleteBtn": "Seiten löschen & laden",
+      "doneSummary": "{pages} Seiten gespeichert ({size})",
+      "errInvalidFile": "Bitte wähle eine gültige PDF-Datei.",
+      "errReadFailed": "Dieses PDF konnte nicht gelesen werden.",
+      "errNoPagesSelected": "Bitte wähle mindestens eine Seite.",
+      "errNoPagesLeft": "Du kannst nicht alle Seiten löschen.",
+      "errProcessFailed": "Verarbeitung fehlgeschlagen.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkMerge": "PDF zusammenfügen & teilen",
+      "linkCompress": "PDF komprimieren",
+      "linkRepair": "PDF reparieren",
+      "linkMetadata": "PDF Metadaten Editor",
+      "aboutText": "VelnoxLabs löscht oder extrahiert PDF-Seiten verlustfrei direkt im Browser ohne Server-Upload.",
+      "feature1": "Zwei Modi: Extrahieren oder Löschen.",
+      "feature2": "Seitenbereiche (1-3, 5) oder Klick-Auswahl.",
+      "feature3": "100 % verlustfrei via pdf-lib.",
+      "feature4": "Ohne Upload, ohne Wasserzeichen, ohne Anmeldung.",
+      "step1Title": "1. PDF ablegen",
+      "step1Body": "Wähle dein PDF oben aus.",
+      "step2Title": "2. Modus & Seiten wählen",
+      "step2Body": "Extrahieren oder Löschen wählen und Seiten markieren.",
+      "step3Title": "3. Neues PDF laden",
+      "step3Body": "Sofort verlustfrei herunterladen.",
+      "faq1Q": "Wie extrahiere ich bestimmte PDF-Seiten?",
+      "faq1A": "Seiten markieren und auf Extrahieren klicken.",
+      "faq2Q": "Wie lösche ich Seiten aus einem PDF?",
+      "faq2A": "Auf Löschen umschalten, Seiten wählen und speichern.",
+      "faq3Q": "Leidet die Qualität?",
+      "faq3A": "Nein, alles bleibt verlustfrei.",
+      "faq4Q": "Wird mein PDF hochgeladen?",
+      "faq4A": "Nein, alles läuft lokal."
     }
   }
 }

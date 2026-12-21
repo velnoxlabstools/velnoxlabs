@@ -757,6 +757,10 @@
     "repair-pdf": {
       "name": "Repair PDF Free Online – Fix Corrupted & Damaged PDF Files",
       "description": "Repair corrupted or damaged PDF files right in your browser. Fixes missing EOF markers, rebuilds broken xref structures, and salvages readable pages with zero uploads."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "Delete & Extract PDF Pages Free Online – Lossless Page Tool",
+      "description": "Delete unwanted pages or extract specific page ranges from any PDF right in your browser. 100% lossless, zero uploads, and no sign-up required."
     }
   },
   "DocsPage": {
@@ -6735,6 +6739,53 @@
       "faq3A": "No. Every recovery step runs locally inside your browser tab.",
       "faq4Q": "What if a page cannot be recovered?",
       "faq4A": "If a file is completely overwritten or zero bytes are readable, no tool can reconstruct lost data. Otherwise readable pages are salvaged into a new PDF."
+    },
+    "deleteExtractPdfPages": {
+      "title": "Delete & Extract PDF Pages Free",
+      "subtitle": "Remove unwanted pages or extract specific ranges from any PDF directly in your browser. Click page numbers or type ranges like 1-3, 5, 8. Lossless and zero uploads.",
+      "privacyBadge": "100% Local — Files never leave your device",
+      "losslessBadge": "Lossless • Instant Download",
+      "dropTitle": "Drop your PDF file here or click to browse",
+      "dropSubtitle": "Select pages visually or type a custom range with zero sign-up.",
+      "chooseFileBtn": "Choose PDF File",
+      "loadingStatus": "Reading PDF pages...",
+      "fileMetaSummary": "{pages} pages • {size}",
+      "resetBtn": "Choose another file",
+      "modeExtractLabel": "Extract Selected Pages",
+      "modeDeleteLabel": "Delete Selected Pages",
+      "rangeLabel": "Selected pages ({count} of {total}) — type ranges like 1-3, 5, 8",
+      "extractBtn": "Extract Pages & Download PDF",
+      "deleteBtn": "Delete Pages & Download PDF",
+      "doneSummary": "Saved {pages} pages ({size})",
+      "errInvalidFile": "Please select a valid PDF (.pdf) file.",
+      "errReadFailed": "Could not read this PDF. If it is password-locked, unlock it first.",
+      "errNoPagesSelected": "Please select at least one page.",
+      "errNoPagesLeft": "You cannot delete every page in the PDF.",
+      "errProcessFailed": "Could not process this PDF. Please try another file.",
+      "relatedToolsTitle": "More Free PDF Tools",
+      "linkMerge": "Merge & Split PDF",
+      "linkCompress": "Compress PDF Online",
+      "linkRepair": "Repair PDF",
+      "linkMetadata": "PDF Metadata Editor",
+      "aboutText": "Need just pages 2–5 of a huge report, or want to delete blank and cover pages before sending a file? VelnoxLabs lets you click individual page numbers or type ranges like 1-3, 7, 10 and download a clean, lossless PDF immediately. Everything runs inside your browser with zero uploads.",
+      "feature1": "Two modes in one tool: Extract Selected Pages or Delete Selected Pages.",
+      "feature2": "Supports flexible page ranges (e.g. 1-3, 5, 8-12) and clickable page chips.",
+      "feature3": "100% lossless copying via pdf-lib — original fonts and images stay crisp.",
+      "feature4": "Zero uploads, zero watermarks, and no sign-up required.",
+      "step1Title": "1. Drop your PDF",
+      "step1Body": "Select any PDF to see its total page count and quick page selector.",
+      "step2Title": "2. Choose Extract or Delete",
+      "step2Body": "Click page numbers or type a range such as 1-3, 5, 8.",
+      "step3Title": "3. Download your new PDF",
+      "step3Body": "Save the extracted or cleaned PDF instantly with no quality loss.",
+      "faq1Q": "How do I extract certain pages from a PDF for free?",
+      "faq1A": "Upload your PDF, keep Extract Selected Pages active, pick your page numbers or range, and click Extract Pages & Download PDF.",
+      "faq2Q": "How do I delete unwanted pages from a PDF?",
+      "faq2A": "Switch to Delete Selected Pages, select the pages you want gone, and download the cleaned PDF.",
+      "faq3Q": "Does this reduce the PDF quality?",
+      "faq3A": "No. Pages are copied losslessly without re-rendering.",
+      "faq4Q": "Are my files uploaded to a server?",
+      "faq4A": "No. Everything runs locally in your browser."
     }
   }
 }

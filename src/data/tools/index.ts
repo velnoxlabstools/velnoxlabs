@@ -3448,6 +3448,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-delete-extract-pdf-pages',
+    slug: 'delete-extract-pdf-pages',
+    name: 'Delete & Extract PDF Pages Free Online – Lossless Page Tool',
+    description:
+      'Delete unwanted pages or extract specific page ranges from any PDF right in your browser. 100% lossless, zero uploads, and no sign-up required.',
+    categoryId: 'cat-media',
+    tags: [
+      'delete and extract pdf pages',
+      'delete and extract pdf pages online free',
+      'delete pages from pdf free',
+      'how to extract pages from pdf free',
+      'remove pages from pdf',
+      'extract pdf pages online',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 30200,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

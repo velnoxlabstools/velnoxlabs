@@ -764,6 +764,10 @@
     "repair-pdf": {
       "name": "Reparar PDF Grátis Online – Corrigir PDF Corrompido",
       "description": "Repare arquivos PDF corrompidos ou danificados direto no navegador sem upload."
+    },
+    "delete-extract-pdf-pages": {
+      "name": "Excluir e extrair páginas de PDF grátis online",
+      "description": "Exclua páginas indesejadas ou extraia intervalos específicos de um PDF sem perda no navegador."
     }
   },
   "DocsPage": {
@@ -6763,6 +6767,53 @@
       "faq3A": "Não, tudo é local.",
       "faq4Q": "E se uma página estiver ilegível?",
       "faq4A": "As páginas legíveis são salvas em um novo PDF."
+    },
+    "deleteExtractPdfPages": {
+      "title": "Excluir e extrair páginas de PDF",
+      "subtitle": "Remova páginas desnecessárias ou extraia apenas as que precisa direto no navegador.",
+      "privacyBadge": "100% local — Seus arquivos não saem do seu dispositivo",
+      "losslessBadge": "Sem perda • Download instantâneo",
+      "dropTitle": "Arraste seu PDF aqui ou clique",
+      "dropSubtitle": "Clique nas páginas ou digite intervalos como 1-3, 5, 8.",
+      "chooseFileBtn": "Escolher arquivo PDF",
+      "loadingStatus": "Lendo páginas...",
+      "fileMetaSummary": "{pages} páginas • {size}",
+      "resetBtn": "Escolher outro arquivo",
+      "modeExtractLabel": "Extrair páginas selecionadas",
+      "modeDeleteLabel": "Excluir páginas selecionadas",
+      "rangeLabel": "Selecionadas ({count} de {total}) — ex. 1-3, 5, 8",
+      "extractBtn": "Extrair e baixar PDF",
+      "deleteBtn": "Excluir e baixar PDF",
+      "doneSummary": "{pages} páginas salvas ({size})",
+      "errInvalidFile": "Selecione um PDF válido.",
+      "errReadFailed": "Não foi possível ler este PDF.",
+      "errNoPagesSelected": "Selecione pelo menos uma página.",
+      "errNoPagesLeft": "Você não pode excluir todas as páginas.",
+      "errProcessFailed": "Não foi possível processar este PDF.",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkMerge": "Juntar e dividir PDF",
+      "linkCompress": "Comprimir PDF",
+      "linkRepair": "Reparar PDF",
+      "linkMetadata": "Editor de Metadados PDF",
+      "aboutText": "A VelnoxLabs remove ou extrai páginas de PDF sem perda diretamente no navegador.",
+      "feature1": "Dois modos: Extrair ou Excluir.",
+      "feature2": "Intervalos (1-3, 5) ou clique nas páginas.",
+      "feature3": "100% sem perda via pdf-lib.",
+      "feature4": "Sem upload e sem cadastro.",
+      "step1Title": "1. Solte seu PDF",
+      "step1Body": "Veja o total de páginas imediatamente.",
+      "step2Title": "2. Escolha modo e páginas",
+      "step2Body": "Selecione os números ou digite o intervalo.",
+      "step3Title": "3. Baixe o PDF",
+      "step3Body": "Salve sem perda de qualidade.",
+      "faq1Q": "Como extrair páginas grátis?",
+      "faq1A": "Selecione as páginas e clique em Extrair.",
+      "faq2Q": "Como excluir páginas?",
+      "faq2A": "Mude para Excluir, selecione e baixe.",
+      "faq3Q": "A qualidade diminui?",
+      "faq3A": "Não, é sem perda.",
+      "faq4Q": "Meus arquivos são enviados?",
+      "faq4A": "Não, tudo é local."
     }
   }
 }

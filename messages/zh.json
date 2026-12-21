@@ -757,6 +757,10 @@
     "repair-pdf": {
       "name": "PDF 修复免费在线 – 恢复损坏的 PDF 文件",
       "description": "在浏览器本地修复损坏或无法打开的 PDF 文件，自动修复 EOF 标记并挽救可读页面，零上传。"
+    },
+    "delete-extract-pdf-pages": {
+      "name": "删除与提取 PDF 页面免费在线 – 无损页面工具",
+      "description": "在浏览器中无损删除不需要的页面或提取指定页码范围，零上传、免注册。"
     }
   },
   "DocsPage": {
@@ -6745,6 +6749,53 @@
       "faq3A": "不会，所有操作均在本地完成。",
       "faq4Q": "如果某些页面无法读取怎么办？",
       "faq4A": "工具会将所有可读页面挽救到新的 PDF 中。"
+    },
+    "deleteExtractPdfPages": {
+      "title": "删除与提取 PDF 页面免费在线",
+      "subtitle": "在浏览器本地快速删除多余页面或提取指定页码范围（如 1-3, 5, 8）。无损、零上传。",
+      "privacyBadge": "100% 本地处理 — 文件不会离开您的设备",
+      "losslessBadge": "无损处理 • 即时下载",
+      "dropTitle": "将 PDF 文件拖到此处或点击选择",
+      "dropSubtitle": "点击页码或输入范围如 1-3, 5, 8。",
+      "chooseFileBtn": "选择 PDF 文件",
+      "loadingStatus": "正在读取页面...",
+      "fileMetaSummary": "{pages} 页 • {size}",
+      "resetBtn": "选择其他文件",
+      "modeExtractLabel": "提取选中页面",
+      "modeDeleteLabel": "删除选中页面",
+      "rangeLabel": "已选 {count} / {total} 页 — 例如 1-3, 5, 8",
+      "extractBtn": "提取页面并下载",
+      "deleteBtn": "删除页面并下载",
+      "doneSummary": "已保存 {pages} 页 ({size})",
+      "errInvalidFile": "请选择有效的 PDF 文件。",
+      "errReadFailed": "无法读取此 PDF。",
+      "errNoPagesSelected": "请至少选择一页。",
+      "errNoPagesLeft": "不能删除 PDF 的全部页面。",
+      "errProcessFailed": "处理此 PDF 失败。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkMerge": "PDF 合并与拆分",
+      "linkCompress": "PDF 压缩",
+      "linkRepair": "PDF 修复",
+      "linkMetadata": "PDF 元数据编辑器",
+      "aboutText": "VelnoxLabs 完全在浏览器中无损删除或提取 PDF 页面，零上传。",
+      "feature1": "支持提取与删除两种模式。",
+      "feature2": "支持页码范围 (1-3, 5) 与点击选择。",
+      "feature3": "基于 pdf-lib 的 100% 无损复制。",
+      "feature4": "零上传、免注册、无水印。",
+      "step1Title": "1. 拖入 PDF",
+      "step1Body": "立即显示总页数。",
+      "step2Title": "2. 选择模式与页码",
+      "step2Body": "勾选页码或输入范围。",
+      "step3Title": "3. 下载新 PDF",
+      "step3Body": "无损保存结果文件。",
+      "faq1Q": "如何免费提取 PDF 页面？",
+      "faq1A": "选择页码后点击提取并下载即可。",
+      "faq2Q": "如何删除 PDF 页面？",
+      "faq2A": "切换到删除模式并选择要移除的页码。",
+      "faq3Q": "会降低画质吗？",
+      "faq3A": "不会，完全无损。",
+      "faq4Q": "文件会上传吗？",
+      "faq4A": "不会，全程本地处理。"
     }
   }
 }
