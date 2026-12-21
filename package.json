@@ -31,6 +31,7 @@
   "dependencies": {
     "cronstrue": "^3.32.0",
     "crypto-js": "^4.2.0",
+    "heic2any": "^0.0.4",
     "jsbarcode": "^3.12.3",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.2",

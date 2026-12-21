@@ -761,6 +761,10 @@
     "delete-extract-pdf-pages": {
       "name": "PDF 페이지 삭제 및 추출 무료 온라인",
       "description": "업로드 없이 브라우저에서 PDF의 불필요한 페이지를 삭제하거나 원하는 페이지 범위만 무손실로 추출하세요."
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "HEIC JPG·PNG·WebP 변환 무료 – 아이폰 사진 일괄 변환",
+      "description": "아이폰 HEIC/HEIF 사진을 업로드 없이 브라우저에서 JPG, PNG, WebP로 일괄 변환하고 ZIP으로 다운로드하세요."
     }
   },
   "DocsPage": {
@@ -6796,6 +6800,49 @@
       "faq3A": "아니요, 무손실입니다.",
       "faq4Q": "파일이 업로드되나요?",
       "faq4A": "아니요, 기기 내에서만 처리됩니다."
+    },
+    "heicToJpgPngConverter": {
+      "title": "HEIC → JPG / PNG / WebP 변환 무료",
+      "subtitle": "아이폰 .heic / .heif 사진을 브라우저에서 바로 JPG, PNG, WebP로 변환하세요. ZIP 일괄 저장 지원.",
+      "privacyBadge": "100% 로컬 처리 — 사진이 기기 밖으로 나가지 않습니다",
+      "bulkBadge": "일괄 변환 • ZIP 다운로드",
+      "formatLabel": "출력 형식",
+      "qualityLabel": "화질",
+      "dropTitle": "HEIC / HEIF 사진을 하나 이상 여기에 놓으세요",
+      "dropSubtitle": "Windows, Mac, Android, iPhone에서 작동합니다.",
+      "chooseFilesBtn": "HEIC 사진 선택",
+      "convertingStatus": "변환 중...",
+      "convertingProgress": "{cur} / {tot}장 변환 중...",
+      "convertedCount": "{count}장 변환 완료",
+      "downloadZipBtn": "전체 다운로드 (ZIP)",
+      "clearBtn": "지우기",
+      "downloadBtn": "다운로드",
+      "errInvalidFile": "올바른 .heic 또는 .heif 파일을 선택해 주세요.",
+      "errConvertFailed": "HEIC 파일을 변환하지 못했습니다.",
+      "relatedToolsTitle": "더 많은 무료 이미지 도구",
+      "linkCompressor": "이미지 압축",
+      "linkResizer": "이미지 크기 조절",
+      "linkFormat": "이미지 형식 변환",
+      "linkImgToPdf": "이미지 → PDF",
+      "aboutText": "VelnoxLabs는 아이폰 HEIC/HEIF 사진을 서버 업로드 없이 브라우저에서 바로 JPG, PNG, WebP로 변환합니다.",
+      "feature1": "HEIC/HEIF를 JPG, PNG, WebP로 로컬 변환.",
+      "feature2": "다중 일괄 변환 및 ZIP 다운로드.",
+      "feature3": "JPG/WebP 화질 조절 슬라이더.",
+      "feature4": "100% 비공개 로컬 처리.",
+      "step1Title": "1. 형식 선택",
+      "step1Body": "JPG, PNG, WebP 중 선택.",
+      "step2Title": "2. HEIC 사진 드롭",
+      "step2Body": "여러 장을 한 번에 선택.",
+      "step3Title": "3. 다운로드",
+      "step3Body": "개별 또는 ZIP으로 저장.",
+      "faq1Q": "무료인가요?",
+      "faq1A": "네, 가입과 워터마크가 없습니다.",
+      "faq2Q": "사진이 업로드되나요?",
+      "faq2A": "아니요, 기기 내에서만 변환됩니다.",
+      "faq3Q": "여러 장을 한 번에 바꿀 수 있나요?",
+      "faq3A": "네, ZIP으로 한 번에 받을 수 있습니다.",
+      "faq4Q": "HEIF도 지원하나요?",
+      "faq4A": "네, .heic와 .heif 모두 지원합니다."
     }
   }
 }

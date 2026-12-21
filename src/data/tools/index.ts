@@ -3472,6 +3472,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-heic-to-jpg-png-converter',
+    slug: 'heic-to-jpg-png-converter',
+    name: 'HEIC to JPG, PNG & WebP Converter Free – Bulk iPhone Photo Tool',
+    description:
+      'Convert iPhone HEIC and HEIF photos to JPG, PNG, or WebP right in your browser with bulk ZIP download, zero uploads, and no sign-up required.',
+    categoryId: 'cat-image',
+    tags: [
+      'heic to jpg converter free',
+      'heic to png converter free',
+      'heic to jpg png webp converter',
+      'heif to jpg converter',
+      'heic to jpg online free',
+      'convert iphone heic to jpg',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 31500,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

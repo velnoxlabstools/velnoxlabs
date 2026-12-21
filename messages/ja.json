@@ -761,6 +761,10 @@
     "delete-extract-pdf-pages": {
       "name": "PDF ページ削除・抽出 無料オンライン",
       "description": "不要なページの削除や指定ページの抽出を無劣化でブラウザ上で実行。アップロード不要。"
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "HEIC JPG・PNG・WebP 変換 無料 – iPhone写真一括変換",
+      "description": "iPhoneのHEIC / HEIF写真をブラウザ内でJPG・PNG・WebPに一括変換。アップロード不要・ZIP保存対応。"
     }
   },
   "DocsPage": {
@@ -6796,6 +6800,49 @@
       "faq3A": "いいえ、無劣化です。",
       "faq4Q": "ファイルは送信されますか？",
       "faq4A": "いいえ、端末内だけで処理されます。"
+    },
+    "heicToJpgPngConverter": {
+      "title": "HEIC → JPG / PNG / WebP 変換 無料",
+      "subtitle": "iPhoneの .heic / .heif 写真をブラウザ内だけでJPG・PNG・WebPに一括変換。ZIPダウンロード対応。",
+      "privacyBadge": "100% ローカル処理 — 写真は端末の外へ送信されません",
+      "bulkBadge": "一括変換 • ZIPダウンロード",
+      "formatLabel": "出力形式",
+      "qualityLabel": "画質",
+      "dropTitle": "HEIC / HEIF 写真を1枚以上ここにドロップ",
+      "dropSubtitle": "Windows・Mac・Android・iPhone で動作します。",
+      "chooseFilesBtn": "HEIC写真を選択",
+      "convertingStatus": "変換中...",
+      "convertingProgress": "{cur} / {tot} 枚目を変換中...",
+      "convertedCount": "{count} 枚を変換しました",
+      "downloadZipBtn": "まとめて保存 (ZIP)",
+      "clearBtn": "クリア",
+      "downloadBtn": "保存",
+      "errInvalidFile": "有効な .heic / .heif ファイルを選択してください。",
+      "errConvertFailed": "HEICファイルの変換に失敗しました。",
+      "relatedToolsTitle": "その他の無料画像ツール",
+      "linkCompressor": "画像圧縮",
+      "linkResizer": "画像リサイズ",
+      "linkFormat": "画像形式変換",
+      "linkImgToPdf": "画像 → PDF",
+      "aboutText": "VelnoxLabs は iPhone の HEIC/HEIF 写真をサーバーへ送信せず、ブラウザ内で JPG・PNG・WebP に一括変換します。",
+      "feature1": "HEIC/HEIF を JPG・PNG・WebP にローカル変換。",
+      "feature2": "複数枚の一括変換と ZIP 保存に対応。",
+      "feature3": "JPG / WebP の画質スライダー付き。",
+      "feature4": "100% プライベートでアップロードなし。",
+      "step1Title": "1. 出力形式を選択",
+      "step1Body": "JPG・PNG・WebP から選びます。",
+      "step2Title": "2. HEIC写真をドロップ",
+      "step2Body": "まとめて複数枚選択できます。",
+      "step3Title": "3. ダウンロード",
+      "step3Body": "個別または ZIP で一括保存。",
+      "faq1Q": "無料で使えますか？",
+      "faq1A": "はい、登録不要・透かしなしです。",
+      "faq2Q": "写真はサーバーに送信されますか？",
+      "faq2A": "いいえ、端末内だけで変換されます。",
+      "faq3Q": "複数枚まとめて変換できますか？",
+      "faq3A": "はい、ZIPで一括ダウンロードできます。",
+      "faq4Q": "HEIFにも対応していますか？",
+      "faq4A": "はい、.heic と .heif の両方に対応。"
     }
   }
 }

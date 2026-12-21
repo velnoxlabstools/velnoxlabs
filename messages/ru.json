@@ -761,6 +761,10 @@
     "delete-extract-pdf-pages": {
       "name": "Удалить и извлечь страницы PDF бесплатно онлайн",
       "description": "Удаляйте лишние страницы или извлекайте нужные диапазоны из PDF без потерь прямо в браузере."
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "Конвертер HEIC в JPG, PNG и WebP бесплатно",
+      "description": "Конвертируйте фото iPhone HEIC и HEIF в JPG, PNG или WebP прямо в браузере с ZIP-архивом и без загрузки."
     }
   },
   "DocsPage": {
@@ -6805,6 +6809,49 @@
       "faq3A": "Нет, всё без потерь.",
       "faq4Q": "Файлы загружаются на сервер?",
       "faq4A": "Нет, всё локально."
+    },
+    "heicToJpgPngConverter": {
+      "title": "Конвертер HEIC в JPG, PNG и WebP",
+      "subtitle": "Преобразуйте фото iPhone .heic и .heif в JPG, PNG или WebP прямо в браузере пакетом и без загрузки.",
+      "privacyBadge": "100% локально — Фото не покидают устройство",
+      "bulkBadge": "Пакетно • ZIP-архив",
+      "formatLabel": "Формат вывода",
+      "qualityLabel": "Качество",
+      "dropTitle": "Перетащите одно или несколько фото HEIC/HEIF сюда",
+      "dropSubtitle": "Работает на Windows, Mac, Android и iPhone.",
+      "chooseFilesBtn": "Выбрать фото HEIC",
+      "convertingStatus": "Конвертация фото...",
+      "convertingProgress": "Конвертация фото {cur} из {tot}...",
+      "convertedCount": "Сконвертировано фото: {count}",
+      "downloadZipBtn": "Скачать всё (ZIP)",
+      "clearBtn": "Очистить",
+      "downloadBtn": "Скачать",
+      "errInvalidFile": "Выберите корректные файлы .heic или .heif.",
+      "errConvertFailed": "Не удалось конвертировать один из файлов HEIC.",
+      "relatedToolsTitle": "Другие бесплатные инструменты для фото",
+      "linkCompressor": "Сжатие изображений",
+      "linkResizer": "Изменить размер фото",
+      "linkFormat": "Конвертер форматов",
+      "linkImgToPdf": "Изображение в PDF",
+      "aboutText": "VelnoxLabs конвертирует фото iPhone HEIC/HEIF в JPG, PNG и WebP локально в браузере без отправки на сервер.",
+      "feature1": "Локальная конвертация HEIC/HEIF в JPG, PNG и WebP.",
+      "feature2": "Пакетная обработка и ZIP-архив.",
+      "feature3": "Регулятор качества для JPG и WebP.",
+      "feature4": "100% приватность без загрузки.",
+      "step1Title": "1. Выберите формат",
+      "step1Body": "JPG, PNG или WebP.",
+      "step2Title": "2. Добавьте фото HEIC",
+      "step2Body": "Одно или сразу несколько.",
+      "step3Title": "3. Скачайте",
+      "step3Body": "По отдельности или в ZIP.",
+      "faq1Q": "Это бесплатно?",
+      "faq1A": "Да, без регистрации и водяных знаков.",
+      "faq2Q": "Фото загружаются на сервер?",
+      "faq2A": "Нет, всё обрабатывается локально.",
+      "faq3Q": "Можно конвертировать пакетом?",
+      "faq3A": "Да, со скачиванием в ZIP.",
+      "faq4Q": "Поддерживается ли HEIF?",
+      "faq4A": "Да, .heic и .heif."
     }
   }
 }

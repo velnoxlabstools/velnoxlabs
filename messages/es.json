@@ -768,6 +768,10 @@
     "delete-extract-pdf-pages": {
       "name": "Eliminar y extraer páginas de PDF gratis online",
       "description": "Elimina páginas no deseadas o extrae rangos específicos de un PDF sin pérdida y sin subir archivos."
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "Convertir HEIC a JPG, PNG y WebP gratis",
+      "description": "Convierte fotos HEIC y HEIF de iPhone a JPG, PNG o WebP en tu navegador con descarga ZIP y sin subidas."
     }
   },
   "DocsPage": {
@@ -6812,6 +6816,49 @@
       "faq3A": "No, es 100% sin pérdida.",
       "faq4Q": "¿Se sube el archivo?",
       "faq4A": "No, todo ocurre localmente."
+    },
+    "heicToJpgPngConverter": {
+      "title": "Convertir HEIC a JPG, PNG y WebP gratis",
+      "subtitle": "Convierte fotos .heic y .heif de iPhone a JPG, PNG o WebP directamente en tu navegador, en lote y sin subidas.",
+      "privacyBadge": "100% local — Tus fotos no salen de tu dispositivo",
+      "bulkBadge": "Por lotes • Descarga ZIP",
+      "formatLabel": "Formato de salida",
+      "qualityLabel": "Calidad",
+      "dropTitle": "Arrastra una o varias fotos HEIC/HEIF aquí",
+      "dropSubtitle": "Funciona en Windows, Mac, Android y iPhone.",
+      "chooseFilesBtn": "Elegir fotos HEIC",
+      "convertingStatus": "Convirtiendo fotos...",
+      "convertingProgress": "Convirtiendo foto {cur} de {tot}...",
+      "convertedCount": "{count} foto(s) convertida(s)",
+      "downloadZipBtn": "Descargar todo (ZIP)",
+      "clearBtn": "Limpiar",
+      "downloadBtn": "Descargar",
+      "errInvalidFile": "Selecciona archivos .heic o .heif válidos.",
+      "errConvertFailed": "No se pudo convertir una de las fotos HEIC.",
+      "relatedToolsTitle": "Más herramientas de imagen gratis",
+      "linkCompressor": "Comprimir imagen",
+      "linkResizer": "Redimensionar imagen",
+      "linkFormat": "Convertidor de imágenes",
+      "linkImgToPdf": "Imagen a PDF",
+      "aboutText": "VelnoxLabs convierte fotos HEIC y HEIF de iPhone en JPG, PNG o WebP directamente en tu navegador sin subir nada.",
+      "feature1": "Convierte HEIC/HEIF a JPG, PNG o WebP en local.",
+      "feature2": "Conversión por lotes con vista previa y ZIP.",
+      "feature3": "Control de calidad para JPG y WebP.",
+      "feature4": "100% privado sin subidas.",
+      "step1Title": "1. Elige el formato",
+      "step1Body": "Selecciona JPG, PNG o WebP.",
+      "step2Title": "2. Sube tus fotos HEIC",
+      "step2Body": "Una o varias a la vez.",
+      "step3Title": "3. Descarga",
+      "step3Body": "Individualmente o en un archivo ZIP.",
+      "faq1Q": "¿Es totalmente gratis?",
+      "faq1A": "Sí, sin cuenta ni marcas de agua.",
+      "faq2Q": "¿Se suben mis fotos?",
+      "faq2A": "No, todo ocurre localmente.",
+      "faq3Q": "¿Puedo convertir varias fotos a la vez?",
+      "faq3A": "Sí, con descarga ZIP.",
+      "faq4Q": "¿Admite archivos HEIF?",
+      "faq4A": "Sí, tanto .heic como .heif."
     }
   }
 }

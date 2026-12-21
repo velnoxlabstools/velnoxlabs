@@ -761,6 +761,10 @@
     "delete-extract-pdf-pages": {
       "name": "删除与提取 PDF 页面免费在线 – 无损页面工具",
       "description": "在浏览器中无损删除不需要的页面或提取指定页码范围，零上传、免注册。"
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "HEIC 转 JPG / PNG / WebP 免费在线 – iPhone 照片批量转换",
+      "description": "在浏览器中将 iPhone HEIC / HEIF 照片批量转换为 JPG、PNG 或 WebP，支持 ZIP 打包下载，零上传。"
     }
   },
   "DocsPage": {
@@ -6796,6 +6800,49 @@
       "faq3A": "不会，完全无损。",
       "faq4Q": "文件会上传吗？",
       "faq4A": "不会，全程本地处理。"
+    },
+    "heicToJpgPngConverter": {
+      "title": "HEIC 转 JPG / PNG / WebP 免费在线",
+      "subtitle": "在浏览器本地将 iPhone .heic / .heif 照片转换为通用的 JPG、PNG 或 WebP，支持批量转换与 ZIP 下载。",
+      "privacyBadge": "100% 本地处理 — 照片不会离开您的设备",
+      "bulkBadge": "批量转换 • ZIP 下载",
+      "formatLabel": "输出格式",
+      "qualityLabel": "画质",
+      "dropTitle": "将一张或多张 HEIC / HEIF 照片拖到此处",
+      "dropSubtitle": "支持 Windows、Mac、Android 和 iPhone。",
+      "chooseFilesBtn": "选择 HEIC 照片",
+      "convertingStatus": "正在转换照片...",
+      "convertingProgress": "正在转换第 {cur} / {tot} 张...",
+      "convertedCount": "已转换 {count} 张照片",
+      "downloadZipBtn": "全部下载 (ZIP)",
+      "clearBtn": "清空",
+      "downloadBtn": "下载",
+      "errInvalidFile": "请选择有效的 .heic 或 .heif 文件。",
+      "errConvertFailed": "部分 HEIC 文件转换失败。",
+      "relatedToolsTitle": "更多免费图片工具",
+      "linkCompressor": "图片压缩",
+      "linkResizer": "图片缩放",
+      "linkFormat": "图片格式转换",
+      "linkImgToPdf": "图片转 PDF",
+      "aboutText": "VelnoxLabs 完全在浏览器本地将 iPhone HEIC/HEIF 照片转换为 JPG、PNG 或 WebP，零上传、无水印。",
+      "feature1": "本地将 HEIC/HEIF 转换为 JPG、PNG 或 WebP。",
+      "feature2": "支持批量转换、缩略图预览与 ZIP 下载。",
+      "feature3": "可调节 JPG 和 WebP 输出画质。",
+      "feature4": "100% 隐私安全，照片不离设备。",
+      "step1Title": "1. 选择输出格式",
+      "step1Body": "选择 JPG、PNG 或 WebP。",
+      "step2Title": "2. 拖入 HEIC 照片",
+      "step2Body": "支持一次选择多张照片。",
+      "step3Title": "3. 下载",
+      "step3Body": "单张保存或一键下载 ZIP。",
+      "faq1Q": "完全免费吗？",
+      "faq1A": "是的，免注册且无水印。",
+      "faq2Q": "照片会上传到服务器吗？",
+      "faq2A": "不会，完全在浏览器本地完成。",
+      "faq3Q": "支持批量转换吗？",
+      "faq3A": "支持，可打包为 ZIP 下载。",
+      "faq4Q": "支持 HEIF 格式吗？",
+      "faq4A": "支持，同时兼容 .heic 和 .heif。"
     }
   }
 }

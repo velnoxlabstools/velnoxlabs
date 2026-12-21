@@ -761,6 +761,10 @@
     "delete-extract-pdf-pages": {
       "name": "Delete & Extract PDF Pages Free Online – Lossless Page Tool",
       "description": "Delete unwanted pages or extract specific page ranges from any PDF right in your browser. 100% lossless, zero uploads, and no sign-up required."
+    },
+    "heic-to-jpg-png-converter": {
+      "name": "HEIC to JPG, PNG & WebP Converter Free – Bulk iPhone Photo Tool",
+      "description": "Convert iPhone HEIC and HEIF photos to JPG, PNG, or WebP right in your browser with bulk ZIP download, zero uploads, and no sign-up required."
     }
   },
   "DocsPage": {
@@ -6786,6 +6790,49 @@
       "faq3A": "No. Pages are copied losslessly without re-rendering.",
       "faq4Q": "Are my files uploaded to a server?",
       "faq4A": "No. Everything runs locally in your browser."
+    },
+    "heicToJpgPngConverter": {
+      "title": "HEIC to JPG, PNG & WebP Converter Free",
+      "subtitle": "Convert iPhone .heic and .heif photos to universal JPG, PNG, or WebP images right inside your browser. Bulk convert multiple photos at once and download as a ZIP with zero uploads.",
+      "privacyBadge": "100% Local — Photos never leave your device",
+      "bulkBadge": "Bulk Convert • ZIP Download",
+      "formatLabel": "Output Format",
+      "qualityLabel": "Quality",
+      "dropTitle": "Drop one or more HEIC / HEIF photos here",
+      "dropSubtitle": "Works right in your browser on Windows, Mac, Android, and iPhone.",
+      "chooseFilesBtn": "Choose HEIC Photos",
+      "convertingStatus": "Converting photos...",
+      "convertingProgress": "Converting photo {cur} of {tot}...",
+      "convertedCount": "Converted {count} photo(s)",
+      "downloadZipBtn": "Download All (ZIP)",
+      "clearBtn": "Clear",
+      "downloadBtn": "Download",
+      "errInvalidFile": "Please select valid .heic or .heif image files.",
+      "errConvertFailed": "Could not convert one of the HEIC files. Please try another photo.",
+      "relatedToolsTitle": "More Free Image Tools",
+      "linkCompressor": "Image Compressor",
+      "linkResizer": "Image Resizer",
+      "linkFormat": "Image Format Converter",
+      "linkImgToPdf": "Image to PDF",
+      "aboutText": "Apple iPhones save photos in the HEIC/HEIF format by default, which still fails to open on many Windows PCs, older apps, and upload portals. VelnoxLabs converts your HEIC and HEIF photos directly inside your browser into crisp JPG, PNG, or WebP images—with zero server uploads, no watermarks, and bulk ZIP download.",
+      "feature1": "Convert .heic and .heif photos to JPG, PNG, or WebP locally.",
+      "feature2": "Bulk conversion with live thumbnail previews and one-click ZIP download.",
+      "feature3": "Adjustable quality slider for JPG and WebP output.",
+      "feature4": "100% private — your personal photos never leave your device.",
+      "step1Title": "1. Choose JPG, PNG, or WebP",
+      "step1Body": "Pick your target format and adjust the quality slider if needed.",
+      "step2Title": "2. Drop your HEIC photos",
+      "step2Body": "Select one or multiple iPhone .heic / .heif photos at once.",
+      "step3Title": "3. Download individually or as ZIP",
+      "step3Body": "Save each converted image or grab everything together in a single ZIP file.",
+      "faq1Q": "Is this HEIC to JPG & PNG converter completely free?",
+      "faq1A": "Yes. There is no sign-up, no file count limit, and no watermark.",
+      "faq2Q": "Are my iPhone photos uploaded to a server?",
+      "faq2A": "No. Every photo is decoded and converted locally inside your browser tab.",
+      "faq3Q": "Can I convert multiple HEIC files at once?",
+      "faq3A": "Yes. Drop a whole batch of HEIC photos and download all of them together as a ZIP archive.",
+      "faq4Q": "Does this support HEIF files too?",
+      "faq4A": "Yes. Both .heic and .heif extensions are supported."
     }
   }
 }
