@@ -737,6 +737,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF to Searchable PDF Free – Scanned PDF Converter",
       "description": "Convert scanned PDFs into searchable, selectable PDFs right in your browser with zero uploads and no sign-up. Supports multiple OCR languages and instant download."
+    },
+    "protect-pdf-with-password": {
+      "name": "Protect PDF with Password Free – Lock & Encrypt PDF Offline",
+      "description": "Password-protect and encrypt PDF files right in your browser with zero uploads and no Adobe Acrobat needed. Restrict printing, copying, and editing in one click."
     }
   },
   "DocsPage": {
@@ -6485,6 +6489,59 @@
       "faq3A": "No. Both PDF rendering and OCR happen locally inside your browser.",
       "faq4Q": "Why does OCR take a few seconds per page?",
       "faq4A": "Because optical character recognition runs entirely on your own device CPU for privacy rather than on a remote cloud server."
+    },
+    "protectPdfWithPassword": {
+      "title": "Protect PDF with Password Free",
+      "subtitle": "Lock and encrypt PDF documents directly in your browser without Adobe Acrobat. Zero uploads, works offline once loaded, and lets you restrict printing, copying, and editing.",
+      "privacyBadge": "100% Local — Password & PDF never leave your device",
+      "offlineBadge": "Works Offline • No Sign-Up",
+      "dropTitle": "Drop your PDF file here or click to browse",
+      "dropSubtitle": "Protect bank statements, contracts, or tax forms safely on your own computer.",
+      "chooseFileBtn": "Choose PDF File",
+      "resetBtn": "Choose another file",
+      "passwordSectionTitle": "Set Password",
+      "passwordPlaceholder": "Enter a strong password",
+      "confirmPasswordPlaceholder": "Confirm password",
+      "strengthPrefix": "Strength",
+      "strengthWeak": "Weak",
+      "strengthMedium": "Medium",
+      "strengthStrong": "Strong",
+      "permissionsTitle": "PDF Permissions",
+      "allowPrintLabel": "Allow printing",
+      "allowCopyLabel": "Allow copying text & images",
+      "allowModifyLabel": "Allow editing & comments",
+      "protectBtn": "Protect PDF & Encrypt",
+      "processingProgress": "Encrypting page {cur} of {tot}...",
+      "doneSummary": "Protected PDF ready: {pages} pages ({size})",
+      "downloadBtn": "Download Protected PDF",
+      "errInvalidFile": "Please select a valid PDF (.pdf) file.",
+      "errEmptyPassword": "Please enter a password to lock this PDF.",
+      "errPasswordMismatch": "Passwords do not match.",
+      "errEncryptFailed": "Could not encrypt this PDF. Please try another file.",
+      "relatedToolsTitle": "More Free PDF Security Tools",
+      "linkRedact": "Redact PDF Online",
+      "linkWatermark": "PDF Watermark & Page Numbers",
+      "linkFlatten": "Flatten PDF Online",
+      "linkCompress": "Compress PDF Online",
+      "aboutText": "Uploading a confidential PDF and typing a password on a stranger’s server defeats the whole point of security. VelnoxLabs encrypts your PDF right inside your browser tab, so neither the document nor your password ever travels over the internet. You can also control whether recipients are allowed to print, copy, or modify the file without paying for Adobe Acrobat.",
+      "feature1": "100% client-side encryption — your PDF and password never leave your device.",
+      "feature2": "Works offline on Windows, Mac, and mobile once the page has loaded.",
+      "feature3": "Built-in password strength meter and confirm-password check.",
+      "feature4": "Optional permission controls to restrict printing, copying, and editing.",
+      "step1Title": "1. Choose your PDF",
+      "step1Body": "Drag and drop any PDF you want to lock into the box above.",
+      "step2Title": "2. Set password & permissions",
+      "step2Body": "Type your password twice and choose whether readers can print, copy, or edit.",
+      "step3Title": "3. Download encrypted PDF",
+      "step3Body": "Click Protect PDF & Encrypt to save your password-locked PDF immediately.",
+      "faq1Q": "How can I protect a PDF with a password without Adobe Acrobat?",
+      "faq1A": "Just drop your PDF here, set a password, choose your permissions, and download the locked PDF for free with no software install.",
+      "faq2Q": "Is my password or PDF sent to your server?",
+      "faq2A": "No. Everything runs locally inside your browser so your password stays strictly on your device.",
+      "faq3Q": "Does this work on Mac, Windows, and offline?",
+      "faq3A": "Yes. It runs in Chrome, Safari, Edge, and Firefox across Mac and Windows, and continues working offline once loaded.",
+      "faq4Q": "What if I forget the password?",
+      "faq4A": "Because we never store your password or file, we cannot recover it. Keep a copy of the password somewhere safe."
     }
   }
 }

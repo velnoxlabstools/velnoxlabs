@@ -737,6 +737,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF 转可搜索 PDF 免费在线 – 扫描件转换",
       "description": "在浏览器中直接将扫描版 PDF 转换为可搜索、可复制的 PDF，无需上传、免注册，支持多语言 OCR。"
+    },
+    "protect-pdf-with-password": {
+      "name": "PDF 加密加密码免费在线 – 本地离线保护",
+      "description": "无需上传、无需 Adobe Acrobat，直接在浏览器中为 PDF 设置密码并限制打印、复制和编辑。"
     }
   },
   "DocsPage": {
@@ -6495,6 +6499,59 @@
       "faq3A": "不会，所有处理都在您的设备上完成。",
       "faq4Q": "为什么每页需要几秒钟？",
       "faq4A": "因为为了保护隐私，OCR 完全在您的设备 CPU 上运行。"
+    },
+    "protectPdfWithPassword": {
+      "title": "PDF 加密加密码免费在线",
+      "subtitle": "在浏览器本地锁定和加密 PDF 文件，无需 Adobe Acrobat。零上传、支持离线，可限制打印、复制与编辑。",
+      "privacyBadge": "100% 本地处理 — 密码和 PDF 不会离开您的设备",
+      "offlineBadge": "支持离线 • 免注册",
+      "dropTitle": "将 PDF 文件拖到此处或点击选择",
+      "dropSubtitle": "安全保护合同、账单和重要文档。",
+      "chooseFileBtn": "选择 PDF 文件",
+      "resetBtn": "选择其他文件",
+      "passwordSectionTitle": "设置密码",
+      "passwordPlaceholder": "输入强密码",
+      "confirmPasswordPlaceholder": "确认密码",
+      "strengthPrefix": "强度",
+      "strengthWeak": "弱",
+      "strengthMedium": "中",
+      "strengthStrong": "强",
+      "permissionsTitle": "PDF 权限",
+      "allowPrintLabel": "允许打印",
+      "allowCopyLabel": "允许复制文本和图片",
+      "allowModifyLabel": "允许编辑和批注",
+      "protectBtn": "保护并加密 PDF",
+      "processingProgress": "正在加密第 {cur} / {tot} 页...",
+      "doneSummary": "已加密 PDF 就绪：{pages} 页 ({size})",
+      "downloadBtn": "下载加密 PDF",
+      "errInvalidFile": "请选择有效的 PDF 文件。",
+      "errEmptyPassword": "请输入密码。",
+      "errPasswordMismatch": "两次输入的密码不一致。",
+      "errEncryptFailed": "加密失败，请重试。",
+      "relatedToolsTitle": "更多免费 PDF 工具",
+      "linkRedact": "PDF 涂黑脱敏",
+      "linkWatermark": "PDF 水印与页码",
+      "linkFlatten": "PDF 展平",
+      "linkCompress": "PDF 压缩",
+      "aboutText": "VelnoxLabs 完全在浏览器本地加密 PDF，文件和密码绝不会上传到服务器。",
+      "feature1": "100% 本地加密。",
+      "feature2": "支持 Windows、Mac 及离线使用。",
+      "feature3": "内置密码强度检测。",
+      "feature4": "可限制打印、复制与编辑权限。",
+      "step1Title": "1. 选择 PDF",
+      "step1Body": "将文件拖入上方区域。",
+      "step2Title": "2. 设置密码与权限",
+      "step2Body": "输入两次密码并勾选权限。",
+      "step3Title": "3. 下载加密 PDF",
+      "step3Body": "点击按钮即可立即下载。",
+      "faq1Q": "需要 Adobe Acrobat 吗？",
+      "faq1A": "不需要，浏览器内即可免费完成。",
+      "faq2Q": "密码会上传到服务器吗？",
+      "faq2A": "不会，完全在本地运行。",
+      "faq3Q": "支持离线使用吗？",
+      "faq3A": "支持，页面加载后即可离线使用。",
+      "faq4Q": "忘记密码怎么办？",
+      "faq4A": "我们不保存任何密码，请妥善保管。"
     }
   }
 }

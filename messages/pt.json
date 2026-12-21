@@ -744,6 +744,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF para PDF Pesquisável Grátis",
       "description": "Converta PDFs digitalizados em PDFs pesquisáveis e selecionáveis direto no navegador, sem upload e sem cadastro."
+    },
+    "protect-pdf-with-password": {
+      "name": "Proteger PDF com Senha Grátis – Criptografar Offline",
+      "description": "Bloqueie e criptografe PDFs com senha direto no navegador, sem upload e sem Adobe Acrobat."
     }
   },
   "DocsPage": {
@@ -6513,6 +6517,59 @@
       "faq3A": "Não, tudo ocorre localmente.",
       "faq4Q": "Por que leva alguns segundos por página?",
       "faq4A": "Porque o OCR roda localmente no seu dispositivo para privacidade."
+    },
+    "protectPdfWithPassword": {
+      "title": "Proteger PDF com Senha Grátis",
+      "subtitle": "Criptografe PDFs direto no navegador sem Adobe Acrobat. Zero upload, funciona offline e permite restringir impressão, cópia e edição.",
+      "privacyBadge": "100% local — Senha e PDF não saem do seu dispositivo",
+      "offlineBadge": "Funciona offline • Sem cadastro",
+      "dropTitle": "Arraste seu PDF aqui ou clique",
+      "dropSubtitle": "Proteja contratos e documentos confidenciais com segurança.",
+      "chooseFileBtn": "Escolher arquivo PDF",
+      "resetBtn": "Escolher outro arquivo",
+      "passwordSectionTitle": "Definir senha",
+      "passwordPlaceholder": "Digite uma senha forte",
+      "confirmPasswordPlaceholder": "Confirmar senha",
+      "strengthPrefix": "Força",
+      "strengthWeak": "Fraca",
+      "strengthMedium": "Média",
+      "strengthStrong": "Forte",
+      "permissionsTitle": "Permissões do PDF",
+      "allowPrintLabel": "Permitir impressão",
+      "allowCopyLabel": "Permitir cópia",
+      "allowModifyLabel": "Permitir edição",
+      "protectBtn": "Proteger e criptografar PDF",
+      "processingProgress": "Criptografando página {cur} de {tot}...",
+      "doneSummary": "PDF protegido pronto: {pages} páginas ({size})",
+      "downloadBtn": "Baixar PDF protegido",
+      "errInvalidFile": "Selecione um PDF válido.",
+      "errEmptyPassword": "Digite uma senha.",
+      "errPasswordMismatch": "As senhas não coincidem.",
+      "errEncryptFailed": "Não foi possível criptografar o PDF.",
+      "relatedToolsTitle": "Mais ferramentas PDF grátis",
+      "linkRedact": "Tarjar PDF",
+      "linkWatermark": "Marca d’água PDF",
+      "linkFlatten": "Achatar PDF",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "A VelnoxLabs criptografa seu PDF localmente no navegador, sem enviar arquivo ou senha para servidores.",
+      "feature1": "Criptografia 100% local.",
+      "feature2": "Funciona no Windows, Mac e offline.",
+      "feature3": "Medidor de força da senha.",
+      "feature4": "Controle de impressão, cópia e edição.",
+      "step1Title": "1. Escolha o PDF",
+      "step1Body": "Arraste o arquivo para a área acima.",
+      "step2Title": "2. Senha e permissões",
+      "step2Body": "Digite a senha duas vezes.",
+      "step3Title": "3. Baixe o PDF protegido",
+      "step3Body": "Salve imediatamente no seu dispositivo.",
+      "faq1Q": "Preciso do Adobe Acrobat?",
+      "faq1A": "Não, tudo funciona grátis no navegador.",
+      "faq2Q": "Minha senha é enviada online?",
+      "faq2A": "Não, fica apenas no seu dispositivo.",
+      "faq3Q": "Funciona offline?",
+      "faq3A": "Sim, após carregar a página.",
+      "faq4Q": "E se eu esquecer a senha?",
+      "faq4A": "Não armazenamos senhas, então guarde com segurança."
     }
   }
 }

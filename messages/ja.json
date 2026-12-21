@@ -737,6 +737,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF 検索可能PDF変換 無料 – スキャンPDF対応",
       "description": "スキャンPDFをブラウザ内で検索・選択可能なPDFに変換。アップロード不要・登録不要で多言語OCRに対応。"
+    },
+    "protect-pdf-with-password": {
+      "name": "PDF パスワード保護 無料 – オフライン暗号化",
+      "description": "PDFにパスワードを設定してブラウザ内で直接暗号化。アップロード不要・Adobe Acrobat不要。"
     }
   },
   "DocsPage": {
@@ -6495,6 +6499,59 @@
       "faq3A": "いいえ、すべて端末内だけで処理されます。",
       "faq4Q": "1ページごとに少し時間がかかる理由は？",
       "faq4A": "プライバシー保護のため、お使いの端末のCPU上でOCRを実行しているためです。"
+    },
+    "protectPdfWithPassword": {
+      "title": "PDF パスワード保護 無料",
+      "subtitle": "Adobe Acrobat なしでPDFをブラウザ内だけで暗号化。印刷・コピー・編集の制限にも対応し、オフラインで安全に使えます。",
+      "privacyBadge": "100% ローカル処理 — パスワードもPDFも端末外に出ません",
+      "offlineBadge": "オフライン対応 • 登録不要",
+      "dropTitle": "PDFファイルをドロップ、またはクリックして選択",
+      "dropSubtitle": "契約書や請求書を安全にパスワード保護できます。",
+      "chooseFileBtn": "PDFファイルを選択",
+      "resetBtn": "別のファイルを選択",
+      "passwordSectionTitle": "パスワード設定",
+      "passwordPlaceholder": "強力なパスワードを入力",
+      "confirmPasswordPlaceholder": "パスワードを再入力",
+      "strengthPrefix": "強度",
+      "strengthWeak": "弱い",
+      "strengthMedium": "普通",
+      "strengthStrong": "強い",
+      "permissionsTitle": "PDF 権限設定",
+      "allowPrintLabel": "印刷を許可",
+      "allowCopyLabel": "テキスト・画像のコピーを許可",
+      "allowModifyLabel": "編集・注釈を許可",
+      "protectBtn": "PDFを保護・暗号化",
+      "processingProgress": "暗号化中 ({cur} / {tot} ページ)...",
+      "doneSummary": "保護済みPDF準備完了: {pages} ページ ({size})",
+      "downloadBtn": "保護済みPDFをダウンロード",
+      "errInvalidFile": "有効なPDFファイルを選択してください。",
+      "errEmptyPassword": "パスワードを入力してください。",
+      "errPasswordMismatch": "パスワードが一致しません。",
+      "errEncryptFailed": "暗号化に失敗しました。",
+      "relatedToolsTitle": "その他の無料PDFツール",
+      "linkRedact": "PDF 黒塗り",
+      "linkWatermark": "PDF 透かし・ページ番号",
+      "linkFlatten": "PDF フラット化",
+      "linkCompress": "PDF圧縮",
+      "aboutText": "VelnoxLabs はブラウザ内だけでPDFを暗号化するため、ファイルもパスワードも外部サーバーへ送信されません。",
+      "feature1": "100% ローカル暗号化で安心。",
+      "feature2": "読み込み後はオフラインでも動作。",
+      "feature3": "パスワード強度チェック付き。",
+      "feature4": "印刷・コピー・編集の権限制限が可能。",
+      "step1Title": "1. PDFを選択",
+      "step1Body": "PDFを上の枠にドロップします。",
+      "step2Title": "2. パスワードと権限を設定",
+      "step2Body": "パスワードを2回入力し権限を選びます。",
+      "step3Title": "3. 保護済みPDFを保存",
+      "step3Body": "ボタンを押してすぐダウンロード。",
+      "faq1Q": "Adobe Acrobatなしでロックできますか？",
+      "faq1A": "はい、無料でブラウザ上から設定できます。",
+      "faq2Q": "パスワードは送信されますか？",
+      "faq2A": "いいえ、端末内だけで処理されます。",
+      "faq3Q": "オフラインでも使えますか？",
+      "faq3A": "はい、ページを開いた後なら使えます。",
+      "faq4Q": "パスワードを忘れたら？",
+      "faq4A": "保存していないため復元できません。大切に保管してください。"
     }
   }
 }

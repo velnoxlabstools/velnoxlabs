@@ -737,6 +737,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF 검색 가능한 PDF 변환 무료",
       "description": "스캔된 PDF를 업로드와 가입 없이 브라우저에서 바로 검색·선택 가능한 PDF로 변환하세요."
+    },
+    "protect-pdf-with-password": {
+      "name": "PDF 비밀번호 설정 무료 – 오프라인 암호화",
+      "description": "업로드 없이 브라우저에서 바로 PDF에 비밀번호를 걸고 암호화하세요. 인쇄·복사·편집 제한 지원."
     }
   },
   "DocsPage": {
@@ -6495,6 +6499,59 @@
       "faq3A": "아니요, 기기 내에서만 처리됩니다.",
       "faq4Q": "페이지당 몇 초씩 걸리는 이유는?",
       "faq4A": "개인정보 보호를 위해 기기 CPU에서 직접 OCR을 수행하기 때문입니다."
+    },
+    "protectPdfWithPassword": {
+      "title": "PDF 비밀번호 설정 무료",
+      "subtitle": "Adobe Acrobat 없이 브라우저에서 PDF를 안전하게 암호화하세요. 업로드 없음, 오프라인 사용 가능.",
+      "privacyBadge": "100% 로컬 처리 — 비밀번호와 PDF가 기기 밖으로 나가지 않습니다",
+      "offlineBadge": "오프라인 지원 • 가입 불필요",
+      "dropTitle": "PDF 파일을 여기에 놓거나 클릭하세요",
+      "dropSubtitle": "계약서나 중요 문서를 안전하게 잠그세요.",
+      "chooseFileBtn": "PDF 파일 선택",
+      "resetBtn": "다른 파일 선택",
+      "passwordSectionTitle": "비밀번호 설정",
+      "passwordPlaceholder": "강력한 비밀번호 입력",
+      "confirmPasswordPlaceholder": "비밀번호 확인",
+      "strengthPrefix": "보안 강도",
+      "strengthWeak": "약함",
+      "strengthMedium": "보통",
+      "strengthStrong": "강함",
+      "permissionsTitle": "PDF 권한",
+      "allowPrintLabel": "인쇄 허용",
+      "allowCopyLabel": "복사 허용",
+      "allowModifyLabel": "편집 및 주석 허용",
+      "protectBtn": "PDF 보호 및 암호화",
+      "processingProgress": "암호화 중 ({cur} / {tot} 페이지)...",
+      "doneSummary": "보호된 PDF 준비 완료: {pages}페이지 ({size})",
+      "downloadBtn": "보호된 PDF 다운로드",
+      "errInvalidFile": "올바른 PDF 파일을 선택해 주세요.",
+      "errEmptyPassword": "비밀번호를 입력해 주세요.",
+      "errPasswordMismatch": "비밀번호가 일치하지 않습니다.",
+      "errEncryptFailed": "암호화에 실패했습니다.",
+      "relatedToolsTitle": "더 많은 무료 PDF 도구",
+      "linkRedact": "PDF 가리기",
+      "linkWatermark": "PDF 워터마크",
+      "linkFlatten": "PDF 병합(플래튼)",
+      "linkCompress": "PDF 압축",
+      "aboutText": "VelnoxLabs는 브라우저에서 직접 PDF를 암호화해 파일과 비밀번호가 외부로 전송되지 않습니다.",
+      "feature1": "100% 로컬 암호화.",
+      "feature2": "오프라인에서도 작동.",
+      "feature3": "비밀번호 강도 표시.",
+      "feature4": "인쇄·복사·편집 권한 설정.",
+      "step1Title": "1. PDF 선택",
+      "step1Body": "파일을 위 영역에 놓으세요.",
+      "step2Title": "2. 비밀번호 및 권한 설정",
+      "step2Body": "비밀번호를 두 번 입력합니다.",
+      "step3Title": "3. 다운로드",
+      "step3Body": "보호된 PDF를 즉시 저장합니다.",
+      "faq1Q": "Adobe Acrobat이 필요한가요?",
+      "faq1A": "아니요, 브라우저에서 무료로 가능합니다.",
+      "faq2Q": "비밀번호가 서버로 전송되나요?",
+      "faq2A": "아니요, 기기 내에서만 처리됩니다.",
+      "faq3Q": "오프라인에서 되나요?",
+      "faq3A": "네, 페이지 로드 후 가능합니다.",
+      "faq4Q": "비밀번호를 잊어버리면?",
+      "faq4A": "복구할 수 없으니 안전하게 보관하세요."
     }
   }
 }

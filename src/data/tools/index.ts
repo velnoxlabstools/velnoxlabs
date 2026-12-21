@@ -3328,6 +3328,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-20T00:00:00.000Z',
     updatedAt: '2026-12-20T00:00:00.000Z',
   },
+  {
+    id: 'tool-protect-pdf-with-password',
+    slug: 'protect-pdf-with-password',
+    name: 'Protect PDF with Password Free – Lock & Encrypt PDF Offline',
+    description:
+      'Password-protect and encrypt PDF files right in your browser with zero uploads and no Adobe Acrobat needed. Restrict printing, copying, and editing in one click.',
+    categoryId: 'cat-media',
+    tags: [
+      'protect pdf with password',
+      'protect pdf with password online free',
+      'how to protect pdf with password without adobe',
+      'protect pdf with password offline',
+      'protect pdf from editing',
+      'protect pdf from copying',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 27400,
+    createdAt: '2026-12-21T00:00:00.000Z',
+    updatedAt: '2026-12-21T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

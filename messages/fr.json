@@ -744,6 +744,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF vers PDF interrogeable gratuit",
       "description": "Convertissez des PDF scannés en PDF recherchables et sélectionnables directement dans votre navigateur, sans envoi ni inscription."
+    },
+    "protect-pdf-with-password": {
+      "name": "Protéger un PDF par mot de passe gratuit – Hors ligne",
+      "description": "Chiffrez et verrouillez vos PDF par mot de passe directement dans votre navigateur, sans envoi ni Adobe Acrobat."
     }
   },
   "DocsPage": {
@@ -6513,6 +6517,59 @@
       "faq3A": "Non, tout se passe localement.",
       "faq4Q": "Pourquoi l’OCR prend-il quelques secondes par page ?",
       "faq4A": "Parce qu’il s’exécute sur votre propre appareil pour préserver votre confidentialité."
+    },
+    "protectPdfWithPassword": {
+      "title": "Protéger un PDF par mot de passe gratuit",
+      "subtitle": "Verrouillez vos PDF directement dans le navigateur. Sans envoi, utilisable hors ligne, avec restrictions d’impression, copie et modification.",
+      "privacyBadge": "100 % local — Mot de passe et PDF restent sur votre appareil",
+      "offlineBadge": "Hors ligne • Sans inscription",
+      "dropTitle": "Déposez votre fichier PDF ici ou cliquez",
+      "dropSubtitle": "Protégez contrats et documents sensibles en toute sécurité.",
+      "chooseFileBtn": "Choisir un PDF",
+      "resetBtn": "Choisir un autre fichier",
+      "passwordSectionTitle": "Définir le mot de passe",
+      "passwordPlaceholder": "Entrez un mot de passe fort",
+      "confirmPasswordPlaceholder": "Confirmer le mot de passe",
+      "strengthPrefix": "Force",
+      "strengthWeak": "Faible",
+      "strengthMedium": "Moyenne",
+      "strengthStrong": "Forte",
+      "permissionsTitle": "Permissions PDF",
+      "allowPrintLabel": "Autoriser l’impression",
+      "allowCopyLabel": "Autoriser la copie",
+      "allowModifyLabel": "Autoriser la modification",
+      "protectBtn": "Protéger et chiffrer le PDF",
+      "processingProgress": "Chiffrement page {cur} sur {tot}...",
+      "doneSummary": "PDF protégé prêt : {pages} pages ({size})",
+      "downloadBtn": "Télécharger le PDF protégé",
+      "errInvalidFile": "Veuillez sélectionner un PDF valide.",
+      "errEmptyPassword": "Veuillez saisir un mot de passe.",
+      "errPasswordMismatch": "Les mots de passe ne correspondent pas.",
+      "errEncryptFailed": "Impossible de chiffrer ce PDF.",
+      "relatedToolsTitle": "Autres outils PDF gratuits",
+      "linkRedact": "Caviarder un PDF",
+      "linkWatermark": "Filigrane PDF",
+      "linkFlatten": "Aplatir PDF",
+      "linkCompress": "Compresser PDF",
+      "aboutText": "VelnoxLabs chiffre vos PDF localement dans le navigateur : ni le fichier ni votre mot de passe ne sont envoyés en ligne.",
+      "feature1": "Chiffrement 100 % local sans envoi.",
+      "feature2": "Fonctionne sur Windows, Mac et hors ligne.",
+      "feature3": "Indicateur de force du mot de passe.",
+      "feature4": "Restrictions d’impression, copie et édition.",
+      "step1Title": "1. Choisissez le PDF",
+      "step1Body": "Déposez votre fichier dans la zone ci-dessus.",
+      "step2Title": "2. Mot de passe et droits",
+      "step2Body": "Saisissez le mot de passe deux fois.",
+      "step3Title": "3. Téléchargez",
+      "step3Body": "Enregistrez le PDF chiffré immédiatement.",
+      "faq1Q": "Faut-il Adobe Acrobat ?",
+      "faq1A": "Non, tout fonctionne gratuitement ici.",
+      "faq2Q": "Mon mot de passe est-il envoyé ?",
+      "faq2A": "Non, il reste sur votre appareil.",
+      "faq3Q": "Fonctionne-t-il hors ligne ?",
+      "faq3A": "Oui, après chargement de la page.",
+      "faq4Q": "Et si j’oublie le mot de passe ?",
+      "faq4A": "Nous ne pouvons pas le récupérer."
     }
   }
 }

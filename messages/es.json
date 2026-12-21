@@ -744,6 +744,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF a PDF con texto buscable gratis",
       "description": "Convierte PDFs escaneados en PDFs buscables y seleccionables directamente en tu navegador, sin subir archivos ni registrarte."
+    },
+    "protect-pdf-with-password": {
+      "name": "Proteger PDF con contraseña gratis – Sin subir archivos",
+      "description": "Bloquea y cifra archivos PDF con contraseña directamente en tu navegador, sin Adobe Acrobat ni subidas."
     }
   },
   "DocsPage": {
@@ -6511,6 +6515,59 @@
       "faq3A": "No, todo ocurre en tu navegador.",
       "faq4Q": "¿Por qué tarda unos segundos por página?",
       "faq4A": "Porque el OCR se ejecuta en tu propio equipo para proteger tu privacidad."
+    },
+    "protectPdfWithPassword": {
+      "title": "Proteger PDF con contraseña gratis",
+      "subtitle": "Cifra tus PDF en tu navegador sin Adobe Acrobat. Sin subidas, funciona sin conexión y permite restringir impresión, copia y edición.",
+      "privacyBadge": "100% local — Contraseña y PDF no salen de tu dispositivo",
+      "offlineBadge": "Offline • Sin registro",
+      "dropTitle": "Arrastra tu archivo PDF aquí o haz clic",
+      "dropSubtitle": "Protege contratos o documentos confidenciales de forma segura.",
+      "chooseFileBtn": "Elegir archivo PDF",
+      "resetBtn": "Elegir otro archivo",
+      "passwordSectionTitle": "Establecer contraseña",
+      "passwordPlaceholder": "Introduce una contraseña segura",
+      "confirmPasswordPlaceholder": "Confirmar contraseña",
+      "strengthPrefix": "Seguridad",
+      "strengthWeak": "Débil",
+      "strengthMedium": "Media",
+      "strengthStrong": "Fuerte",
+      "permissionsTitle": "Permisos del PDF",
+      "allowPrintLabel": "Permitir imprimir",
+      "allowCopyLabel": "Permitir copiar texto e imágenes",
+      "allowModifyLabel": "Permitir editar y comentar",
+      "protectBtn": "Proteger y cifrar PDF",
+      "processingProgress": "Cifrando página {cur} de {tot}...",
+      "doneSummary": "PDF protegido listo: {pages} páginas ({size})",
+      "downloadBtn": "Descargar PDF protegido",
+      "errInvalidFile": "Selecciona un archivo PDF válido.",
+      "errEmptyPassword": "Introduce una contraseña.",
+      "errPasswordMismatch": "Las contraseñas no coinciden.",
+      "errEncryptFailed": "No se pudo cifrar este PDF.",
+      "relatedToolsTitle": "Más herramientas PDF gratis",
+      "linkRedact": "Censurar PDF",
+      "linkWatermark": "Marca de agua PDF",
+      "linkFlatten": "Aplanar PDF",
+      "linkCompress": "Comprimir PDF",
+      "aboutText": "VelnoxLabs cifra tu PDF directamente en tu navegador. Ni el archivo ni tu contraseña salen de tu equipo.",
+      "feature1": "Cifrado 100% local sin subidas.",
+      "feature2": "Funciona en Mac, Windows y sin conexión.",
+      "feature3": "Indicador de seguridad de contraseña.",
+      "feature4": "Control de permisos para imprimir, copiar y editar.",
+      "step1Title": "1. Elige tu PDF",
+      "step1Body": "Arrastra el archivo al recuadro superior.",
+      "step2Title": "2. Contraseña y permisos",
+      "step2Body": "Escribe tu contraseña dos veces y ajusta los permisos.",
+      "step3Title": "3. Descarga el PDF protegido",
+      "step3Body": "Guarda tu PDF cifrado al instante.",
+      "faq1Q": "¿Necesito Adobe Acrobat?",
+      "faq1A": "No, todo funciona gratis en tu navegador.",
+      "faq2Q": "¿Se envía mi contraseña a un servidor?",
+      "faq2A": "No, permanece siempre en tu dispositivo.",
+      "faq3Q": "¿Funciona offline?",
+      "faq3A": "Sí, una vez cargada la página.",
+      "faq4Q": "¿Y si olvido la contraseña?",
+      "faq4A": "No la almacenamos, así que guárdala en un lugar seguro."
     }
   }
 }

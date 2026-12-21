@@ -744,6 +744,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF in durchsuchbares PDF kostenlos umwandeln",
       "description": "Verwandle gescannte PDFs direkt im Browser in durchsuchbare, markierbare PDFs – ohne Upload und ohne Anmeldung."
+    },
+    "protect-pdf-with-password": {
+      "name": "PDF mit Passwort schützen kostenlos – Offline verschlüsseln",
+      "description": "Schütze und verschlüssele PDF-Dateien direkt im Browser ohne Upload und ohne Adobe Acrobat."
     }
   },
   "DocsPage": {
@@ -6511,6 +6515,59 @@
       "faq3A": "Nein, alles läuft lokal auf deinem Gerät.",
       "faq4Q": "Warum dauert OCR pro Seite ein paar Sekunden?",
       "faq4A": "Weil die Texterkennung aus Datenschutzgründen lokal auf deiner CPU läuft."
+    },
+    "protectPdfWithPassword": {
+      "title": "PDF mit Passwort schützen kostenlos",
+      "subtitle": "Verschlüssele PDF-Dokumente direkt im Browser ohne Adobe Acrobat. Kein Upload, offline nutzbar, mit Schutz vor Drucken, Kopieren und Bearbeiten.",
+      "privacyBadge": "100 % lokal — Passwort & PDF verlassen dein Gerät nicht",
+      "offlineBadge": "Offline nutzbar • Ohne Anmeldung",
+      "dropTitle": "PDF-Datei hier ablegen oder klicken",
+      "dropSubtitle": "Schütze Verträge, Kontoauszüge oder Steuerunterlagen sicher lokal.",
+      "chooseFileBtn": "PDF-Datei wählen",
+      "resetBtn": "Andere Datei wählen",
+      "passwordSectionTitle": "Passwort festlegen",
+      "passwordPlaceholder": "Starkes Passwort eingeben",
+      "confirmPasswordPlaceholder": "Passwort bestätigen",
+      "strengthPrefix": "Stärke",
+      "strengthWeak": "Schwach",
+      "strengthMedium": "Mittel",
+      "strengthStrong": "Stark",
+      "permissionsTitle": "PDF-Berechtigungen",
+      "allowPrintLabel": "Drucken erlauben",
+      "allowCopyLabel": "Kopieren von Text & Bildern erlauben",
+      "allowModifyLabel": "Bearbeiten & Kommentare erlauben",
+      "protectBtn": "PDF schützen & verschlüsseln",
+      "processingProgress": "Verschlüssele Seite {cur} von {tot}...",
+      "doneSummary": "Geschütztes PDF bereit: {pages} Seiten ({size})",
+      "downloadBtn": "Geschütztes PDF laden",
+      "errInvalidFile": "Bitte wähle eine gültige PDF-Datei.",
+      "errEmptyPassword": "Bitte gib ein Passwort ein.",
+      "errPasswordMismatch": "Die Passwörter stimmen nicht überein.",
+      "errEncryptFailed": "Verschlüsselung fehlgeschlagen.",
+      "relatedToolsTitle": "Weitere kostenlose PDF-Tools",
+      "linkRedact": "PDF schwärzen",
+      "linkWatermark": "PDF Wasserzeichen",
+      "linkFlatten": "PDF glätten",
+      "linkCompress": "PDF komprimieren",
+      "aboutText": "VelnoxLabs verschlüsselt deine PDF-Datei direkt im Browser. Weder das Dokument noch dein Passwort werden hochgeladen.",
+      "feature1": "100 % lokale Verschlüsselung ohne Server-Upload.",
+      "feature2": "Funktioniert auf Windows, Mac und offline.",
+      "feature3": "Integrierte Passwort-Stärkeanzeige.",
+      "feature4": "Berechtigungen für Drucken, Kopieren und Bearbeiten.",
+      "step1Title": "1. PDF wählen",
+      "step1Body": "Ziehe dein PDF in das Feld oben.",
+      "step2Title": "2. Passwort & Rechte festlegen",
+      "step2Body": "Gib dein Passwort zweimal ein und wähle die Berechtigungen.",
+      "step3Title": "3. Geschütztes PDF laden",
+      "step3Body": "Klicke auf Verschlüsseln und lade die Datei sofort herunter.",
+      "faq1Q": "Geht das ohne Adobe Acrobat?",
+      "faq1A": "Ja, komplett kostenlos direkt im Browser.",
+      "faq2Q": "Wird mein Passwort übertragen?",
+      "faq2A": "Nein, alles bleibt auf deinem Gerät.",
+      "faq3Q": "Funktioniert es offline?",
+      "faq3A": "Ja, sobald die Seite geladen ist.",
+      "faq4Q": "Was passiert, wenn ich das Passwort vergesse?",
+      "faq4A": "Wir speichern nichts und können es nicht wiederherstellen."
     }
   }
 }

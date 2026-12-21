@@ -744,6 +744,10 @@
     "ocr-pdf-to-searchable-pdf": {
       "name": "OCR PDF in PDF ricercabile gratis",
       "description": "Converti PDF scansionati in PDF ricercabili e selezionabili nel browser, senza upload e senza registrazione."
+    },
+    "protect-pdf-with-password": {
+      "name": "Proteggi PDF con password gratis – Offline",
+      "description": "Blocca e crittografa file PDF con password direttamente nel browser senza upload né Adobe Acrobat."
     }
   },
   "DocsPage": {
@@ -6511,6 +6515,59 @@
       "faq3A": "No, tutto avviene nel browser.",
       "faq4Q": "Perché ci vogliono alcuni secondi per pagina?",
       "faq4A": "Perché l’OCR gira localmente sulla tua CPU per privacy."
+    },
+    "protectPdfWithPassword": {
+      "title": "Proteggi PDF con password gratis",
+      "subtitle": "Crittografa i tuoi PDF direttamente nel browser. Zero upload, funziona offline e limita stampa, copia e modifica.",
+      "privacyBadge": "100% locale — Password e PDF restano sul tuo dispositivo",
+      "offlineBadge": "Offline • Senza registrazione",
+      "dropTitle": "Trascina qui il file PDF o clicca",
+      "dropSubtitle": "Proteggi documenti e contratti in modo sicuro.",
+      "chooseFileBtn": "Scegli file PDF",
+      "resetBtn": "Scegli un altro file",
+      "passwordSectionTitle": "Imposta password",
+      "passwordPlaceholder": "Inserisci una password sicura",
+      "confirmPasswordPlaceholder": "Conferma password",
+      "strengthPrefix": "Sicurezza",
+      "strengthWeak": "Debole",
+      "strengthMedium": "Media",
+      "strengthStrong": "Forte",
+      "permissionsTitle": "Permessi PDF",
+      "allowPrintLabel": "Consenti stampa",
+      "allowCopyLabel": "Consenti copia",
+      "allowModifyLabel": "Consenti modifica",
+      "protectBtn": "Proteggi e crittografa PDF",
+      "processingProgress": "Crittografia pagina {cur} di {tot}...",
+      "doneSummary": "PDF protetto pronto: {pages} pagine ({size})",
+      "downloadBtn": "Scarica PDF protetto",
+      "errInvalidFile": "Seleziona un file PDF valido.",
+      "errEmptyPassword": "Inserisci una password.",
+      "errPasswordMismatch": "Le password non coincidono.",
+      "errEncryptFailed": "Impossibile crittografare il PDF.",
+      "relatedToolsTitle": "Altri strumenti PDF gratuiti",
+      "linkRedact": "Oscura PDF",
+      "linkWatermark": "Filigrana PDF",
+      "linkFlatten": "Appiattisci PDF",
+      "linkCompress": "Comprimi PDF",
+      "aboutText": "VelnoxLabs crittografa i PDF direttamente nel browser senza caricare file o password online.",
+      "feature1": "Crittografia 100% locale.",
+      "feature2": "Funziona su Windows, Mac e offline.",
+      "feature3": "Indicatore di sicurezza password.",
+      "feature4": "Controllo permessi di stampa, copia e modifica.",
+      "step1Title": "1. Scegli il PDF",
+      "step1Body": "Trascina il file nel riquadro.",
+      "step2Title": "2. Password e permessi",
+      "step2Body": "Imposta la password e le opzioni.",
+      "step3Title": "3. Scarica il PDF protetto",
+      "step3Body": "Salva subito il file bloccato.",
+      "faq1Q": "Serve Adobe Acrobat?",
+      "faq1A": "No, funziona gratis nel browser.",
+      "faq2Q": "La password viene inviata online?",
+      "faq2A": "No, resta sul tuo dispositivo.",
+      "faq3Q": "Funziona offline?",
+      "faq3A": "Sì, una volta caricata la pagina.",
+      "faq4Q": "Se dimentico la password?",
+      "faq4A": "Non la salviamo, quindi conservala con cura."
     }
   }
 }
