@@ -780,6 +780,10 @@
     "svg-to-png-jpg-converter": {
       "name": "Convertitore SVG in PNG, JPG e WebP gratis – Alta risoluzione e codice",
       "description": "Converti file SVG o codice SVG grezzo in PNG, JPG o WebP ad alta risoluzione nel browser. Scala fino a 8×, trasparenza e ZIP senza upload."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "Visualizzatore metadati & rimozione EXIF gratis – GPS",
+      "description": "Visualizza EXIF, posizione GPS, XMP e IPTC e rimuovi i metadati senza perdita nel browser. Pulizia multipla JPG, PNG e WebP senza upload."
     }
   },
   "DocsPage": {
@@ -6968,6 +6972,58 @@
       "faq3A": "Sì per PNG e WebP con Sfondo trasparente attivo. Per JPG puoi scegliere un colore pieno.",
       "faq4Q": "I miei loghi vengono caricati online?",
       "faq4A": "No, tutto viene elaborato localmente nel browser."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "Visualizzatore metadati & rimozione EXIF gratis",
+      "subtitle": "Controlla metadati nascosti EXIF, GPS, date e XMP in foto JPG, PNG e WebP e rimuovili senza perdita nel browser.",
+      "privacyBadge": "100% locale — Le foto restano sul tuo dispositivo",
+      "losslessBadge": "Senza perdita • Controllo GPS",
+      "keepIccLabel": "Mantieni il profilo colore (ICC)",
+      "fixOrientationLabel": "Correggi automaticamente l’orientamento prima di rimuovere EXIF",
+      "dropTitle": "Trascina una o più foto JPG, PNG o WebP qui",
+      "dropSubtitle": "Controlla i tag EXIF e verifica subito l’eliminazione del GPS.",
+      "chooseFilesBtn": "Scegli foto",
+      "processingStatus": "Analisi e pulizia metadati...",
+      "processingProgress": "Analisi foto {cur} di {tot}...",
+      "cleanedCount": "{count} foto pulite e verificate",
+      "downloadZipBtn": "Scarica tutto (ZIP)",
+      "clearBtn": "Svuota",
+      "gpsFoundBadge": "Posizione GPS rilevata!",
+      "noGpsBadge": "Nessun GPS",
+      "verifiedCleanBadge": "Verificata pulita • {removed} rimossi, {left} rimasti",
+      "methodLossless": "Pulizia senza perdita",
+      "methodCanvas": "Ruotata e pulita",
+      "downloadBtn": "Scarica foto pulita",
+      "copyJsonBtn": "Copia JSON",
+      "copiedJsonBtn": "Copiato!",
+      "inspectorTitle": "Metadati originali trovati ({count} tag)",
+      "noMetadataFound": "Nessun tag EXIF, GPS, XMP o commento trovato.",
+      "errInvalidFile": "Seleziona immagini JPG, PNG o WebP valide.",
+      "errProcessFailed": "Impossibile elaborare una foto. Riprova con un altro file.",
+      "relatedToolsTitle": "Altri strumenti privacy e immagine gratuiti",
+      "linkPdfMeta": "Rimuovi metadati PDF",
+      "linkHeic": "HEIC in JPG e PNG",
+      "linkWebp": "WebP e AVIF in JPG e PNG",
+      "linkCompressor": "Comprimi immagine",
+      "aboutText": "VelnoxLabs analizza e rimuove EXIF, GPS, XMP, IPTC e commenti da foto JPG, PNG e WebP localmente nel browser senza upload.",
+      "feature1": "Mostra fotocamera, obiettivo, ISO, esposizione, date e GPS.",
+      "feature2": "Rimozione binaria senza perdita senza ricompressione.",
+      "feature3": "Verifica reale prima/dopo sul file ripulito.",
+      "feature4": "Pulizia multipla con download ZIP e profilo ICC opzionale.",
+      "step1Title": "1. Carica le foto",
+      "step1Body": "Seleziona una o più immagini JPG, PNG o WebP.",
+      "step2Title": "2. Controlla EXIF e GPS",
+      "step2Body": "Verifica se sono presenti coordinate GPS o dati sensibili.",
+      "step3Title": "3. Scarica le copie pulite",
+      "step3Body": "Salva ogni file singolarmente o in ZIP.",
+      "faq1Q": "Come rimuovere i metadati su iPhone o Android?",
+      "faq1A": "Apri la pagina su Safari o Chrome, scegli le foto e scarica la copia pulita.",
+      "faq2Q": "Si perde qualità?",
+      "faq2A": "No, vengono rimossi solo i segmenti metadati senza ricodificare i pixel.",
+      "faq3Q": "Le mie foto vengono caricate?",
+      "faq3A": "No, tutto avviene localmente nel browser.",
+      "faq4Q": "Quali metadati vengono rimossi?",
+      "faq4A": "EXIF, GPS, XMP, IPTC/Photoshop, commenti JPEG e chunk testo/data PNG."
     }
   }
 }

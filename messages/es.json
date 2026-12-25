@@ -780,6 +780,10 @@
     "svg-to-png-jpg-converter": {
       "name": "Convertir SVG a PNG, JPG y WebP gratis – Alta resolución y código",
       "description": "Convierte archivos SVG o código SVG sin procesar a PNG, JPG o WebP en alta resolución dentro de tu navegador. Escala hasta 8×, transparencia y ZIP sin subidas."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "Visor de metadatos y eliminador EXIF gratis – Quitar GPS",
+      "description": "Mira metadatos EXIF, ubicación GPS, XMP e IPTC y elimínalos sin pérdida en tu navegador. Limpieza por lotes JPG, PNG y WebP sin subidas."
     }
   },
   "DocsPage": {
@@ -6968,6 +6972,58 @@
       "faq3A": "Sí en PNG y WebP con Fondo transparente activado. En JPG puedes elegir cualquier color sólido.",
       "faq4Q": "¿Mis diseños se suben a algún servidor?",
       "faq4A": "No, todo se analiza y renderiza localmente en tu navegador."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "Visor de metadatos y eliminador EXIF gratis",
+      "subtitle": "Revisa datos ocultos EXIF, GPS, fecha y XMP en fotos JPG, PNG y WebP y bórralos sin pérdida en tu navegador. Compatible con iPhone, Android, Mac y Windows.",
+      "privacyBadge": "100% local — Tus fotos no salen de tu dispositivo",
+      "losslessBadge": "Sin pérdida • Verificación GPS",
+      "keepIccLabel": "Conservar perfil de color (ICC) para colores exactos",
+      "fixOrientationLabel": "Corregir orientación automáticamente antes de borrar EXIF",
+      "dropTitle": "Arrastra una o varias fotos JPG, PNG o WebP aquí",
+      "dropSubtitle": "Revisa las etiquetas EXIF y confirma al instante que el GPS fue eliminado.",
+      "chooseFilesBtn": "Elegir fotos",
+      "processingStatus": "Analizando y limpiando metadatos...",
+      "processingProgress": "Analizando foto {cur} de {tot}...",
+      "cleanedCount": "{count} foto(s) limpiada(s) y verificada(s)",
+      "downloadZipBtn": "Descargar todo (ZIP)",
+      "clearBtn": "Limpiar",
+      "gpsFoundBadge": "¡Ubicación GPS detectada!",
+      "noGpsBadge": "Sin GPS",
+      "verifiedCleanBadge": "Verificada limpia • {removed} borradas, {left} restantes",
+      "methodLossless": "Limpieza sin pérdida",
+      "methodCanvas": "Rotada y limpia",
+      "downloadBtn": "Descargar foto limpia",
+      "copyJsonBtn": "Copiar JSON",
+      "copiedJsonBtn": "¡Copiado!",
+      "inspectorTitle": "Metadatos originales encontrados ({count} etiquetas)",
+      "noMetadataFound": "No se encontraron etiquetas EXIF, GPS, XMP ni comentarios ocultos.",
+      "errInvalidFile": "Selecciona imágenes JPG, PNG o WebP válidas.",
+      "errProcessFailed": "No se pudo procesar una de las fotos. Prueba con otro archivo.",
+      "relatedToolsTitle": "Más herramientas gratis de privacidad e imagen",
+      "linkPdfMeta": "Eliminar metadatos PDF",
+      "linkHeic": "HEIC a JPG y PNG",
+      "linkWebp": "WebP y AVIF a JPG y PNG",
+      "linkCompressor": "Comprimir imagen",
+      "aboutText": "VelnoxLabs inspecciona y elimina metadatos EXIF, GPS, XMP, IPTC y comentarios de fotos JPG, PNG y WebP localmente en tu navegador, sin pérdida de calidad ni subidas.",
+      "feature1": "Muestra cámara, lente, ISO, exposición, fecha y coordenadas GPS.",
+      "feature2": "Eliminación binaria sin pérdida para JPG, PNG y WebP.",
+      "feature3": "Verificación real antes y después para confirmar que el GPS desapareció.",
+      "feature4": "Limpieza por lotes con ZIP y opción para conservar el perfil ICC.",
+      "step1Title": "1. Sube tus fotos",
+      "step1Body": "Selecciona una o varias imágenes JPG, PNG o WebP.",
+      "step2Title": "2. Revisa EXIF y GPS",
+      "step2Body": "Comprueba si la foto incluye ubicación o datos de cámara.",
+      "step3Title": "3. Descarga copias limpias",
+      "step3Body": "Guarda cada foto o todo el lote en ZIP.",
+      "faq1Q": "¿Cómo quitar metadatos de fotos en iPhone o Android?",
+      "faq1A": "Abre esta página en Safari o Chrome, elige tus fotos y descarga la copia limpia sin metadatos.",
+      "faq2Q": "¿Pierde calidad la foto al quitar EXIF?",
+      "faq2A": "No, solo se eliminan los segmentos de metadatos sin recomprimir los píxeles.",
+      "faq3Q": "¿Se suben mis fotos a algún servidor?",
+      "faq3A": "No, todo ocurre localmente en tu navegador.",
+      "faq4Q": "¿Qué información oculta elimina?",
+      "faq4A": "EXIF, GPS, XMP, IPTC/Photoshop, comentarios JPEG y bloques de texto/fecha PNG."
     }
   }
 }

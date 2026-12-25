@@ -773,6 +773,10 @@
     "svg-to-png-jpg-converter": {
       "name": "SVG 转 PNG / JPG / WebP 免费在线 – 高清缩放与代码转换",
       "description": "在浏览器中将 SVG 文件或原始 SVG 代码转换为高清 PNG、JPG 或 WebP。支持最高 8 倍缩放、透明背景与 ZIP 打包下载，零上传。"
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "图片元数据查看与 EXIF 清除免费在线 – 删除 GPS 位置",
+      "description": "在浏览器本地查看 JPG、PNG、WebP 的相机 EXIF、GPS 定位、XMP 和 IPTC 信息并无损清除。支持批量清理与 ZIP 下载，零上传。"
     }
   },
   "DocsPage": {
@@ -6952,6 +6956,58 @@
       "faq3A": "PNG 和 WebP 勾选“保持透明背景”即可保留；JPG 不支持透明，可自由选择背景颜色。",
       "faq4Q": "我的 SVG 图标会上传到服务器吗？",
       "faq4A": "不会，所有解析和渲染都在您的浏览器本地完成。"
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "图片元数据查看与 EXIF 清除免费在线",
+      "subtitle": "在浏览器本地查看 JPG、PNG、WebP 照片中的 EXIF、GPS 坐标、拍摄时间与 XMP 信息，并无损彻底清除。支持 iPhone、Android、Mac 和 Windows。",
+      "privacyBadge": "100% 本地处理 — 照片不会离开您的设备",
+      "losslessBadge": "无损清除 • GPS 隐私检测",
+      "keepIccLabel": "保留颜色配置文件 (ICC) 以保证色彩准确",
+      "fixOrientationLabel": "清除 EXIF 前自动修正照片旋转方向",
+      "dropTitle": "将一张或多张 JPG、PNG 或 WebP 照片拖到此处",
+      "dropSubtitle": "立即查看 EXIF 标签，并自动复检确认 GPS 已清除。",
+      "chooseFilesBtn": "选择照片",
+      "processingStatus": "正在检测并清除元数据...",
+      "processingProgress": "正在检测第 {cur} / {tot} 张...",
+      "cleanedCount": "已清理并验证 {count} 张照片",
+      "downloadZipBtn": "全部下载 (ZIP)",
+      "clearBtn": "清空",
+      "gpsFoundBadge": "检测到 GPS 位置！",
+      "noGpsBadge": "未发现 GPS",
+      "verifiedCleanBadge": "已验证干净 • 删除 {removed} 项，剩余 {left} 项",
+      "methodLossless": "无损二进制清除",
+      "methodCanvas": "旋转修正并清除",
+      "downloadBtn": "下载干净照片",
+      "copyJsonBtn": "复制 JSON",
+      "copiedJsonBtn": "已复制！",
+      "inspectorTitle": "检测到的原始元数据 ({count} 项)",
+      "noMetadataFound": "未在此照片中发现隐藏的 EXIF、GPS、XMP 或注释信息。",
+      "errInvalidFile": "请选择有效的 JPG、PNG 或 WebP 图片。",
+      "errProcessFailed": "部分照片处理失败，请尝试其他文件。",
+      "relatedToolsTitle": "更多免费隐私与图片工具",
+      "linkPdfMeta": "清除 PDF 元数据",
+      "linkHeic": "HEIC 转 JPG & PNG",
+      "linkWebp": "WebP & AVIF 转 JPG & PNG",
+      "linkCompressor": "图片压缩",
+      "aboutText": "VelnoxLabs 在浏览器本地解析并清除 JPG、PNG、WebP 中的 EXIF、GPS 位置、XMP、IPTC 与注释数据，无需上传服务器，并采用无损二进制清理以保持原始画质。",
+      "feature1": "查看相机型号、镜头、ISO、快门光圈、拍摄时间及 GPS 坐标。",
+      "feature2": "JPG、PNG、WebP 无损二进制清除，不重新压缩像素。",
+      "feature3": "清除后自动重新扫描文件，真实确认标签已移除。",
+      "feature4": "支持批量清理、一键 ZIP 下载与可选 ICC 色彩配置保留。",
+      "step1Title": "1. 拖入照片",
+      "step1Body": "选择一张或多张 JPG、PNG、WebP 图片。",
+      "step2Title": "2. 检查 EXIF 与 GPS",
+      "step2Body": "查看是否包含位置坐标、设备序列号或时间戳。",
+      "step3Title": "3. 下载干净副本",
+      "step3Body": "单张保存或一键下载全部 ZIP 打包文件。",
+      "faq1Q": "如何在 iPhone 或 Android 上免费删除照片元数据？",
+      "faq1A": "在手机浏览器打开本页，点击选择照片后直接下载清理后的无元数据副本即可。",
+      "faq2Q": "清除 EXIF 会降低照片画质吗？",
+      "faq2A": "不会。普通 JPG、PNG、WebP 只移除元数据段，不重编码像素；若照片依赖旋转标记，开启自动修正可避免显示歪斜。",
+      "faq3Q": "照片或 GPS 坐标会上传到服务器吗？",
+      "faq3A": "不会，所有解析和清理都在您的浏览器本地完成。",
+      "faq4Q": "会清除哪些隐藏信息？",
+      "faq4A": "清除 EXIF 相机信息、GPS 经纬度/海拔、XMP、IPTC/Photoshop、JPEG 注释及 PNG 文本/时间块。"
     }
   }
 }

@@ -773,6 +773,10 @@
     "svg-to-png-jpg-converter": {
       "name": "SVG PNG・JPG・WebP 変換 無料 – 高解像度・コード貼り付け対応",
       "description": "SVGファイルや生SVGコードをブラウザ内で高解像度PNG・JPG・WebPに変換。最大8倍出力、透過保持、ZIP一括保存、アップロード不要。"
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "画像メタデータ確認 & EXIF削除 無料 – GPS位置情報消去",
+      "description": "JPG・PNG・WebPのEXIF、GPS位置情報、XMP、IPTCをブラウザ内で確認・無劣化削除。アップロード不要・ZIP一括保存対応。"
     }
   },
   "DocsPage": {
@@ -6952,6 +6956,58 @@
       "faq3A": "PNGとWebPで「透過背景を保持」がオンなら維持されます。JPGでは任意の背景色を選べます。",
       "faq4Q": "ロゴやSVGデータはサーバーに送信されますか？",
       "faq4A": "いいえ。解析から画像書き出しまで、すべて端末内だけで完了します。"
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "画像メタデータ確認 & EXIF削除 無料",
+      "subtitle": "JPG・PNG・WebP写真に埋め込まれたカメラ情報・GPS座標・撮影日時・XMPを確認し、ブラウザ内だけで無劣化削除できます。",
+      "privacyBadge": "100% ローカル処理 — 写真は端末の外へ出ません",
+      "losslessBadge": "無劣化削除 • GPSプライバシー確認",
+      "keepIccLabel": "色味を維持するためカラープロファイル (ICC) を残す",
+      "fixOrientationLabel": "EXIF削除前に写真の回転向きを自動補正する",
+      "dropTitle": "JPG・PNG・WebP写真を1枚以上ドロップ",
+      "dropSubtitle": "EXIFタグを確認し、GPSが完全に消去されたか自動検証します。",
+      "chooseFilesBtn": "写真を選択",
+      "processingStatus": "メタデータをスキャン・削除中...",
+      "processingProgress": "{cur} / {tot} 枚目をスキャン中...",
+      "cleanedCount": "{count} 枚を消去・検証しました",
+      "downloadZipBtn": "まとめて保存 (ZIP)",
+      "clearBtn": "クリア",
+      "gpsFoundBadge": "GPS位置情報を検出！",
+      "noGpsBadge": "GPS情報なし",
+      "verifiedCleanBadge": "検証済みクリーン • {removed} 件削除、残り {left} 件",
+      "methodLossless": "無劣化バイナリ削除",
+      "methodCanvas": "回転補正 & 削除",
+      "downloadBtn": "クリーン画像を保存",
+      "copyJsonBtn": "JSONをコピー",
+      "copiedJsonBtn": "コピーしました！",
+      "inspectorTitle": "検出された元メタデータ ({count} タグ)",
+      "noMetadataFound": "EXIF・GPS・XMP・コメント情報は検出されませんでした。",
+      "errInvalidFile": "有効な JPG・PNG・WebP 画像を選択してください。",
+      "errProcessFailed": "写真の処理に失敗しました。別のファイルをお試しください。",
+      "relatedToolsTitle": "その他の無料プライバシー・画像ツール",
+      "linkPdfMeta": "PDF メタデータ削除",
+      "linkHeic": "HEIC → JPG & PNG",
+      "linkWebp": "WebP & AVIF → JPG & PNG",
+      "linkCompressor": "画像圧縮",
+      "aboutText": "VelnoxLabs は JPG・PNG・WebP 写真の EXIF・GPS・XMP・IPTC・コメント情報を外部に送信せず、ブラウザ内で無劣化削除します。削除後に再スキャンして本当に消えたことを確認できます。",
+      "feature1": "カメラ機種・レンズ・ISO・露出・日時・GPS座標を一覧表示。",
+      "feature2": "画素を再圧縮しない無劣化バイナリ削除 (JPG/PNG/WebP)。",
+      "feature3": "削除後の再スキャンでタグ残数を実際に検証。",
+      "feature4": "複数枚一括クリーン・ZIP保存・ICC保持オプション付き。",
+      "step1Title": "1. 写真をドロップ",
+      "step1Body": "JPG・PNG・WebP画像を1枚以上選択します。",
+      "step2Title": "2. EXIF・GPSを確認",
+      "step2Body": "位置情報や撮影機器情報が含まれていないか確認。",
+      "step3Title": "3. クリーン画像を保存",
+      "step3Body": "個別またはZIPで一括ダウンロードできます。",
+      "faq1Q": "iPhoneやAndroidで写真のメタデータを削除できますか？",
+      "faq1A": "はい。SafariやChromeでこのページを開き、写真を選んで保存するだけです。",
+      "faq2Q": "EXIFを削除すると画質は落ちますか？",
+      "faq2A": "いいえ。通常のJPG・PNG・WebPはメタデータ領域だけを削除するため無劣化です。",
+      "faq3Q": "写真やGPS情報はサーバーに送信されますか？",
+      "faq3A": "いいえ。すべてブラウザ内だけで完結します。",
+      "faq4Q": "どの情報が削除されますか？",
+      "faq4A": "EXIF、GPS座標、XMP、IPTC/Photoshop、JPEGコメント、PNGテキスト/時刻情報などを削除します。"
     }
   }
 }

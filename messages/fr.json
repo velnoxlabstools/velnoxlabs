@@ -780,6 +780,10 @@
     "svg-to-png-jpg-converter": {
       "name": "Convertir SVG en PNG, JPG et WebP gratuit – Haute résolution & code",
       "description": "Convertissez des fichiers SVG ou du code SVG brut en PNG, JPG ou WebP haute résolution dans votre navigateur. Échelle jusqu’à 8×, transparence et ZIP sans envoi."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "Visionneuse métadonnées & suppresseur EXIF gratuit – GPS",
+      "description": "Affichez EXIF, GPS, XMP et IPTC puis supprimez les métadonnées photo sans perte dans votre navigateur. Lot JPG, PNG et WebP sans envoi."
     }
   },
   "DocsPage": {
@@ -6970,6 +6974,58 @@
       "faq3A": "Oui pour PNG et WebP si Fond transparent est coché. Pour JPG, choisissez une couleur unie.",
       "faq4Q": "Mes logos SVG sont-ils envoyés en ligne ?",
       "faq4A": "Non, tout est traité localement dans votre navigateur."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "Visionneuse métadonnées & suppresseur EXIF gratuit",
+      "subtitle": "Inspectez les données cachées EXIF, GPS, date et XMP des photos JPG, PNG et WebP, puis supprimez-les sans perte dans votre navigateur.",
+      "privacyBadge": "100 % local — Vos photos restent sur votre appareil",
+      "losslessBadge": "Sans perte • Vérification GPS",
+      "keepIccLabel": "Conserver le profil colorimétrique (ICC)",
+      "fixOrientationLabel": "Corriger la rotation avant suppression EXIF",
+      "dropTitle": "Déposez une ou plusieurs photos JPG, PNG ou WebP ici",
+      "dropSubtitle": "Consultez les balises EXIF et vérifiez que le GPS a disparu.",
+      "chooseFilesBtn": "Choisir des photos",
+      "processingStatus": "Analyse et nettoyage...",
+      "processingProgress": "Analyse photo {cur} sur {tot}...",
+      "cleanedCount": "{count} photo(s) nettoyée(s) et vérifiée(s)",
+      "downloadZipBtn": "Tout télécharger (ZIP)",
+      "clearBtn": "Effacer",
+      "gpsFoundBadge": "Position GPS détectée !",
+      "noGpsBadge": "Aucun GPS",
+      "verifiedCleanBadge": "Vérifiée propre • {removed} retirées, {left} restantes",
+      "methodLossless": "Nettoyage sans perte",
+      "methodCanvas": "Pivotée et nettoyée",
+      "downloadBtn": "Télécharger la photo propre",
+      "copyJsonBtn": "Copier JSON",
+      "copiedJsonBtn": "Copié !",
+      "inspectorTitle": "Métadonnées originales détectées ({count} balises)",
+      "noMetadataFound": "Aucune balise EXIF, GPS, XMP ou commentaire détectée.",
+      "errInvalidFile": "Veuillez choisir des images JPG, PNG ou WebP valides.",
+      "errProcessFailed": "Impossible de traiter une photo. Essayez un autre fichier.",
+      "relatedToolsTitle": "Autres outils confidentialité & image gratuits",
+      "linkPdfMeta": "Supprimer métadonnées PDF",
+      "linkHeic": "HEIC en JPG & PNG",
+      "linkWebp": "WebP & AVIF en JPG & PNG",
+      "linkCompressor": "Compresser image",
+      "aboutText": "VelnoxLabs inspecte et supprime les données EXIF, GPS, XMP, IPTC et commentaires des images JPG, PNG et WebP localement dans votre navigateur sans envoi serveur.",
+      "feature1": "Affiche appareil photo, objectif, ISO, exposition, date et GPS.",
+      "feature2": "Suppression binaire sans perte sans recompression.",
+      "feature3": "Vérification réelle avant/après sur le fichier nettoyé.",
+      "feature4": "Nettoyage par lot avec ZIP et conservation ICC optionnelle.",
+      "step1Title": "1. Déposez vos photos",
+      "step1Body": "Sélectionnez une ou plusieurs images JPG, PNG ou WebP.",
+      "step2Title": "2. Vérifiez EXIF et GPS",
+      "step2Body": "Repérez les coordonnées GPS ou numéros de série cachés.",
+      "step3Title": "3. Téléchargez les copies propres",
+      "step3Body": "Enregistrez chaque photo ou l’ensemble en ZIP.",
+      "faq1Q": "Comment retirer les métadonnées sur iPhone ou Android ?",
+      "faq1A": "Ouvrez cette page dans Safari ou Chrome, choisissez vos photos et téléchargez la version propre.",
+      "faq2Q": "La qualité est-elle réduite ?",
+      "faq2A": "Non, seuls les segments de métadonnées sont retirés sans réencoder l’image.",
+      "faq3Q": "Mes photos sont-elles envoyées en ligne ?",
+      "faq3A": "Non, tout se déroule localement dans votre navigateur.",
+      "faq4Q": "Quelles métadonnées sont effacées ?",
+      "faq4A": "EXIF, GPS, XMP, IPTC/Photoshop, commentaires JPEG et blocs texte/date PNG."
     }
   }
 }

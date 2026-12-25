@@ -780,6 +780,10 @@
     "svg-to-png-jpg-converter": {
       "name": "SVG in PNG, JPG & WebP umwandeln kostenlos – Hochauflösend & Code",
       "description": "Wandle SVG-Dateien oder SVG-Code direkt im Browser gestochen scharf in PNG, JPG oder WebP um. Bis zu 8× Skalierung, Transparenz, ZIP-Download und ohne Upload."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "Bild-Metadaten anzeigen & EXIF entfernen kostenlos – GPS löschen",
+      "description": "Kamera-EXIF, GPS-Standort, XMP und IPTC im Browser anzeigen und verlustfrei entfernen. Stapelreinigung für JPG, PNG und WebP ohne Upload."
     }
   },
   "DocsPage": {
@@ -6968,6 +6972,58 @@
       "faq3A": "Ja für PNG und WebP bei aktiver Transparenz-Option. Für JPG kannst du eine beliebige Hintergrundfarbe wählen.",
       "faq4Q": "Werden meine Logos hochgeladen?",
       "faq4A": "Nein, das gesamte Parsing und Rendering läuft lokal im Browser."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "Bild-Metadaten Viewer & EXIF Remover kostenlos",
+      "subtitle": "Prüfe versteckte Kamera-EXIF-, GPS-, Zeitstempel- und XMP-Daten in JPG, PNG und WebP und entferne sie verlustfrei direkt im Browser — ohne Upload.",
+      "privacyBadge": "100 % lokal — Fotos verlassen dein Gerät nie",
+      "losslessBadge": "Verlustfrei • GPS-Datenschutzprüfung",
+      "keepIccLabel": "Farbprofil (ICC) für korrekte Farben behalten",
+      "fixOrientationLabel": "Foto-Ausrichtung vor dem Löschen automatisch korrigieren",
+      "dropTitle": "Ein oder mehrere JPG-, PNG- oder WebP-Fotos hier ablegen",
+      "dropSubtitle": "EXIF-Tags sofort prüfen und bestätigen, dass GPS entfernt wurde.",
+      "chooseFilesBtn": "Fotos wählen",
+      "processingStatus": "Scanne & bereinige Metadaten...",
+      "processingProgress": "Scanne Foto {cur} von {tot}...",
+      "cleanedCount": "{count} Foto(s) bereinigt & geprüft",
+      "downloadZipBtn": "Alle laden (ZIP)",
+      "clearBtn": "Leeren",
+      "gpsFoundBadge": "GPS-Standort gefunden!",
+      "noGpsBadge": "Kein GPS gefunden",
+      "verifiedCleanBadge": "Geprüft sauber • {removed} entfernt, {left} übrig",
+      "methodLossless": "Verlustfreie Bereinigung",
+      "methodCanvas": "Gedreht & bereinigt",
+      "downloadBtn": "Sauberes Foto laden",
+      "copyJsonBtn": "Metadaten-JSON kopieren",
+      "copiedJsonBtn": "Kopiert!",
+      "inspectorTitle": "Gefundene Original-Metadaten ({count} Tags)",
+      "noMetadataFound": "Keine versteckten EXIF-, GPS-, XMP- oder Kommentar-Tags gefunden.",
+      "errInvalidFile": "Bitte wähle gültige JPG-, PNG- oder WebP-Dateien.",
+      "errProcessFailed": "Ein Foto konnte nicht verarbeitet werden. Versuche eine andere Datei.",
+      "relatedToolsTitle": "Weitere kostenlose Datenschutz- & Bild-Tools",
+      "linkPdfMeta": "PDF Metadaten entfernen",
+      "linkHeic": "HEIC in JPG & PNG",
+      "linkWebp": "WebP & AVIF in JPG & PNG",
+      "linkCompressor": "Bild komprimieren",
+      "aboutText": "VelnoxLabs liest und entfernt EXIF-, GPS-, XMP-, IPTC- und Kommentar-Daten aus JPG-, PNG- und WebP-Fotos vollständig lokal im Browser — verlustfrei und ohne Upload.",
+      "feature1": "Zeigt Kamera, Objektiv, ISO, Belichtung, Zeitstempel und GPS-Koordinaten.",
+      "feature2": "Verlustfreies Entfernen ohne Neukompression der Bildpixel.",
+      "feature3": "Echte Vorher/Nachher-Prüfung scannt die bereinigte Datei erneut.",
+      "feature4": "Stapelverarbeitung mit ZIP-Download und optionalem ICC-Farbprofil.",
+      "step1Title": "1. Fotos ablegen",
+      "step1Body": "Wähle ein oder mehrere JPG-, PNG- oder WebP-Bilder aus.",
+      "step2Title": "2. EXIF & GPS prüfen",
+      "step2Body": "Kontrolliere versteckte Standort- und Kameradaten.",
+      "step3Title": "3. Saubere Kopien laden",
+      "step3Body": "Speichere die geprüften Bilder einzeln oder als ZIP.",
+      "faq1Q": "Wie entferne ich Foto-Metadaten auf iPhone oder Android?",
+      "faq1A": "Öffne diese Seite in Safari oder Chrome, wähle deine Fotos und lade die bereinigte Kopie herunter.",
+      "faq2Q": "Sinkt die Bildqualität beim EXIF-Entfernen?",
+      "faq2A": "Nein, bei normalen JPG-, PNG- und WebP-Bildern werden nur Metadaten-Segmente verlustfrei entfernt.",
+      "faq3Q": "Werden meine Fotos hochgeladen?",
+      "faq3A": "Nein, alles passiert vollständig lokal im Browser.",
+      "faq4Q": "Welche Daten werden entfernt?",
+      "faq4A": "EXIF, GPS-Koordinaten, XMP, IPTC/Photoshop-Blöcke, JPEG-Kommentare und PNG-Text/Zeit-Chunks."
     }
   }
 }

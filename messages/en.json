@@ -773,6 +773,10 @@
     "svg-to-png-jpg-converter": {
       "name": "SVG to PNG, JPG & WebP Converter Free – High-Res & Code Mode",
       "description": "Convert SVG files or raw SVG code to crisp high-resolution PNG, JPG, or WebP right in your browser. Scale up to 8×, keep transparency, bulk ZIP export, and zero uploads."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "Image Metadata Viewer & EXIF Remover Free – Strip GPS & Photo Info",
+      "description": "View camera EXIF, GPS location, XMP, and IPTC metadata, then strip hidden photo data losslessly in your browser. Bulk clean JPG, PNG, and WebP with zero uploads."
     }
   },
   "DocsPage": {
@@ -6942,6 +6946,58 @@
       "faq3A": "Yes for PNG and WebP when Transparent background is checked. For JPG, which does not support transparency, you can pick any solid background color.",
       "faq4Q": "Are my SVG logos or designs uploaded to a server?",
       "faq4A": "No. Every SVG is parsed and rendered locally inside your browser tab with zero uploads and no watermarks."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "Image Metadata Viewer & EXIF Remover Free",
+      "subtitle": "Inspect hidden camera EXIF, GPS coordinates, timestamps, and XMP data inside JPG, PNG, and WebP photos, then strip it all losslessly right in your browser. Works on iPhone, Android, Mac, and Windows with zero uploads.",
+      "privacyBadge": "100% Local — Photos never leave your device",
+      "losslessBadge": "Lossless Strip • GPS Privacy Check",
+      "keepIccLabel": "Keep color profile (ICC) so colors stay accurate",
+      "fixOrientationLabel": "Auto-fix photo rotation before stripping EXIF",
+      "dropTitle": "Drop one or more JPG, PNG, or WebP photos here",
+      "dropSubtitle": "Instantly view EXIF tags and verify GPS data is gone after cleaning.",
+      "chooseFilesBtn": "Choose Photos",
+      "processingStatus": "Scanning & cleaning metadata...",
+      "processingProgress": "Scanning photo {cur} of {tot}...",
+      "cleanedCount": "Cleaned & verified {count} photo(s)",
+      "downloadZipBtn": "Download All (ZIP)",
+      "clearBtn": "Clear",
+      "gpsFoundBadge": "GPS Location Detected!",
+      "noGpsBadge": "No GPS Found",
+      "verifiedCleanBadge": "Verified Clean • {removed} removed, {left} left",
+      "methodLossless": "Lossless Binary Strip",
+      "methodCanvas": "Rotated & Cleaned",
+      "downloadBtn": "Download Clean Photo",
+      "copyJsonBtn": "Copy Metadata JSON",
+      "copiedJsonBtn": "Copied!",
+      "inspectorTitle": "Original Metadata Found ({count} tags)",
+      "noMetadataFound": "No hidden EXIF, GPS, XMP, or comment tags were found in this photo.",
+      "errInvalidFile": "Please select valid JPG, PNG, or WebP image files.",
+      "errProcessFailed": "Could not read or clean one of the photos. Please try another file.",
+      "relatedToolsTitle": "More Free Privacy & Image Tools",
+      "linkPdfMeta": "Remove PDF Metadata",
+      "linkHeic": "HEIC to JPG & PNG Converter",
+      "linkWebp": "WebP & AVIF to JPG & PNG",
+      "linkCompressor": "Image Compressor",
+      "aboutText": "Photos shot on an iPhone, Android phone, or DSLR quietly carry hidden EXIF metadata—including exact GPS coordinates, camera serial numbers, lens info, and capture timestamps. Uploading personal pictures to a remote server just to delete that location data defeats the point of privacy. VelnoxLabs inspects and strips EXIF, GPS, XMP, IPTC, and comment blocks locally inside your browser, using lossless binary stripping for JPG, PNG, and WebP so your image quality stays intact.",
+      "feature1": "Inspect camera make/model, lens, exposure, ISO, timestamps, software, and GPS coordinates.",
+      "feature2": "Lossless binary metadata stripping for JPG, PNG, and WebP without re-compressing pixels.",
+      "feature3": "Real before-and-after verification re-scans the cleaned photo to confirm tags are gone.",
+      "feature4": "Bulk photo cleaning with one-click ZIP download and optional ICC color profile preservation.",
+      "step1Title": "1. Drop your photos",
+      "step1Body": "Select one or multiple JPG, PNG, or WebP images. Nothing is uploaded anywhere.",
+      "step2Title": "2. Review hidden EXIF & GPS data",
+      "step2Body": "Check whether GPS coordinates, camera serial numbers, or timestamps were stored inside the file.",
+      "step3Title": "3. Download verified clean copies",
+      "step3Body": "Save each cleaned image individually or download the entire batch as a ZIP archive.",
+      "faq1Q": "How do I remove photo metadata on iPhone or Android for free?",
+      "faq1A": "Open this page in Safari or Chrome on your phone, tap Choose Photos, review the detected EXIF and GPS tags, then tap Download Clean Photo to save a metadata-free copy.",
+      "faq2Q": "Does stripping EXIF data lower photo quality?",
+      "faq2A": "No for normal JPG, PNG, and WebP photos—we remove only the metadata segments losslessly without re-encoding image pixels. If an image relies on an EXIF rotation flag, we safely bake the correct orientation when Auto-fix rotation is checked.",
+      "faq3Q": "Are my photos or GPS coordinates uploaded to a server?",
+      "faq3A": "Never. All binary parsing, metadata inspection, and cleaning happen entirely inside your browser tab.",
+      "faq4Q": "What hidden information does this EXIF remover strip?",
+      "faq4A": "It strips camera EXIF tags, GPS latitude/longitude/altitude, XMP packets, IPTC/Photoshop blocks, JPEG comments, and PNG text/time chunks while optionally keeping your ICC color profile."
     }
   }
 }

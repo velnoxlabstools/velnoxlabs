@@ -773,6 +773,10 @@
     "svg-to-png-jpg-converter": {
       "name": "SVG PNG·JPG·WebP 변환 무료 – 고해상도 및 코드 붙여넣기",
       "description": "업로드 없이 브라우저에서 SVG 파일이나 원본 SVG 코드를 고해상도 PNG, JPG, WebP로 변환하세요. 최대 8배 확대, 투명 배경 유지, ZIP 저장 지원."
+    },
+    "image-metadata-viewer-exif-remover": {
+      "name": "이미지 메타데이터 뷰어 & EXIF 제거 무료 – GPS 삭제",
+      "description": "JPG, PNG, WebP 사진의 EXIF, GPS 위치, XMP, IPTC 정보를 브라우저에서 확인하고 무손실로 제거하세요. 업로드 없음, ZIP 지원."
     }
   },
   "DocsPage": {
@@ -6952,6 +6956,58 @@
       "faq3A": "PNG와 WebP에서 투명 배경 유지가 켜져 있으면 그대로 유지됩니다. JPG는 원하는 배경색을 지정할 수 있습니다.",
       "faq4Q": "내 SVG 파일이 서버로 전송되나요?",
       "faq4A": "아니요. 모든 작업은 기기 브라우저 안에서만 처리됩니다."
+    },
+    "imageMetadataViewerExifRemover": {
+      "title": "이미지 메타데이터 뷰어 & EXIF 제거 무료",
+      "subtitle": "JPG, PNG, WebP에 숨겨진 카메라 EXIF, GPS 좌표, 촬영 날짜, XMP를 확인하고 브라우저에서 바로 무손실 삭제하세요.",
+      "privacyBadge": "100% 로컬 처리 — 사진이 기기 밖으로 나가지 않습니다",
+      "losslessBadge": "무손실 삭제 • GPS 보안 점검",
+      "keepIccLabel": "정확한 색감을 위해 ICC 색상 프로필 유지",
+      "fixOrientationLabel": "EXIF 제거 전 사진 회전 방향 자동 보정",
+      "dropTitle": "JPG, PNG 또는 WebP 사진 하나 이상을 놓으세요",
+      "dropSubtitle": "EXIF 태그를 확인하고 GPS 정보가 사라졌는지 자동 검증합니다.",
+      "chooseFilesBtn": "사진 선택",
+      "processingStatus": "메타데이터 검사 및 삭제 중...",
+      "processingProgress": "{cur} / {tot}장 검사 중...",
+      "cleanedCount": "{count}장 정리 및 검증 완료",
+      "downloadZipBtn": "전체 다운로드 (ZIP)",
+      "clearBtn": "지우기",
+      "gpsFoundBadge": "GPS 위치 정보 발견!",
+      "noGpsBadge": "GPS 없음",
+      "verifiedCleanBadge": "검증 완료 • {removed}개 제거, {left}개 남음",
+      "methodLossless": "무손실 바이너리 제거",
+      "methodCanvas": "회전 보정 및 정리",
+      "downloadBtn": "정리된 사진 다운로드",
+      "copyJsonBtn": "JSON 복사",
+      "copiedJsonBtn": "복사됨!",
+      "inspectorTitle": "원본 메타데이터 ({count}개 태그)",
+      "noMetadataFound": "숨겨진 EXIF, GPS, XMP 또는 주석 태그가 없습니다.",
+      "errInvalidFile": "올바른 JPG, PNG 또는 WebP 이미지를 선택해 주세요.",
+      "errProcessFailed": "사진을 처리하지 못했습니다. 다른 파일로 시도해 주세요.",
+      "relatedToolsTitle": "더 많은 무료 개인정보 및 이미지 도구",
+      "linkPdfMeta": "PDF 메타데이터 제거",
+      "linkHeic": "HEIC → JPG & PNG",
+      "linkWebp": "WebP & AVIF → JPG & PNG",
+      "linkCompressor": "이미지 압축",
+      "aboutText": "VelnoxLabs는 JPG, PNG, WebP 사진의 EXIF, GPS, XMP, IPTC 및 주석 데이터를 서버 업로드 없이 브라우저에서 무손실로 확인하고 제거합니다.",
+      "feature1": "카메라 기종, 렌즈, ISO, 노출, 촬영 시각, GPS 좌표 확인.",
+      "feature2": "픽셀 재압축 없는 무손실 바이너리 제거 (JPG/PNG/WebP).",
+      "feature3": "정리된 파일을 다시 스캔해 실제 제거 여부를 검증.",
+      "feature4": "일괄 정리, ZIP 다운로드 및 ICC 프로필 유지 옵션 지원.",
+      "step1Title": "1. 사진 드롭",
+      "step1Body": "JPG, PNG 또는 WebP 이미지를 하나 이상 선택하세요.",
+      "step2Title": "2. EXIF 및 GPS 확인",
+      "step2Body": "위치 정보나 기기 정보가 들어있는지 점검하세요.",
+      "step3Title": "3. 정리된 사진 다운로드",
+      "step3Body": "개별 또는 ZIP 아카이브로 저장하세요.",
+      "faq1Q": "아이폰이나 안드로이드에서 사진 메타데이터를 지울 수 있나요?",
+      "faq1A": "네. Safari나 Chrome에서 이 페이지를 열고 사진을 선택해 정리된 사본을 저장하세요.",
+      "faq2Q": "EXIF를 지우면 화질이 떨어지나요?",
+      "faq2A": "아니요. 메타데이터 구간만 제거하므로 픽셀 화질이 유지됩니다.",
+      "faq3Q": "사진이나 GPS 정보가 서버로 업로드되나요?",
+      "faq3A": "아니요. 모든 작업은 기기 브라우저 안에서만 진행됩니다.",
+      "faq4Q": "어떤 정보가 삭제되나요?",
+      "faq4A": "EXIF, GPS 좌표, XMP, IPTC/Photoshop, JPEG 주석, PNG 텍스트/시간 청크가 삭제됩니다."
     }
   }
 }

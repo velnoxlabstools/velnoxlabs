@@ -3544,6 +3544,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-25T00:00:00.000Z',
     updatedAt: '2026-12-25T00:00:00.000Z',
   },
+  {
+    id: 'tool-image-metadata-viewer-exif-remover',
+    slug: 'image-metadata-viewer-exif-remover',
+    name: 'Image Metadata Viewer & EXIF Remover Free – Strip GPS & Photo Info',
+    description:
+      'View camera EXIF, GPS location, XMP, and IPTC metadata, then strip hidden photo data losslessly in your browser. Bulk clean JPG, PNG, and WebP with zero uploads.',
+    categoryId: 'cat-image',
+    tags: [
+      'image metadata viewer & exif remover',
+      'image metadata remover online',
+      'photo metadata exif remover',
+      'remove photo metadata iphone',
+      'remove metadata from photo android',
+      'remove metadata from image free',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 33400,
+    createdAt: '2026-12-25T00:00:00.000Z',
+    updatedAt: '2026-12-25T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
