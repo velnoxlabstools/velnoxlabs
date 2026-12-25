@@ -3568,6 +3568,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-25T00:00:00.000Z',
     updatedAt: '2026-12-25T00:00:00.000Z',
   },
+  {
+    id: 'tool-gif-frame-extractor',
+    slug: 'gif-frame-extractor',
+    name: 'GIF Frame Extractor & Splitter Free – Extract Animated GIF to PNG',
+    description:
+      'Extract every frame from an animated GIF to PNG, JPG, or WebP right in your browser. Download ZIP, reduce frame count to shrink GIFs, export sprite sheets, and zero uploads.',
+    categoryId: 'cat-image',
+    tags: [
+      'gif frame extractor',
+      'gif frame extractor online',
+      'gif frame extractor free',
+      'gif frame extractor to png',
+      'gif splitter',
+      'animated gif frame extractor',
+      'gif frame reducer',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 34100,
+    createdAt: '2026-12-25T00:00:00.000Z',
+    updatedAt: '2026-12-25T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
