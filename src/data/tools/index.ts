@@ -3520,6 +3520,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-21T00:00:00.000Z',
     updatedAt: '2026-12-21T00:00:00.000Z',
   },
+  {
+    id: 'tool-svg-to-png-jpg-converter',
+    slug: 'svg-to-png-jpg-converter',
+    name: 'SVG to PNG, JPG & WebP Converter Free – High-Res & Code Mode',
+    description:
+      'Convert SVG files or raw SVG code to crisp high-resolution PNG, JPG, or WebP right in your browser. Scale up to 8×, keep transparency, bulk ZIP export, and zero uploads.',
+    categoryId: 'cat-image',
+    tags: [
+      'svg to png converter',
+      'svg code to png',
+      'svg to jpg high-quality',
+      'convert svg to png high-quality',
+      'svg to png converter without losing quality',
+      'svg text to png',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 32800,
+    createdAt: '2026-12-25T00:00:00.000Z',
+    updatedAt: '2026-12-25T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
