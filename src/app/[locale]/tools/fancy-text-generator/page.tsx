@@ -1,14 +1,23 @@
 'use client';
 
-import React, { useState, useMemo, useCallback } from 'react';
-import { useTranslations } from 'next-intl';
+import React, { useState, useMemo, useCallback, useRef } from 'react';
+import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
-import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { siteConfig } from '@/config';
+import {
+  STYLES_CONFIG,
+  STYLES_BY_ID,
+  SYMBOL_CATEGORIES,
+  PLATFORM_CONFIGS,
+  PLATFORM_IDS,
+  type PlatformId,
+} from './unicodeEngine';
 import {
   Copy,
   Check,
   RotateCcw,
+  Trash2,
   Sparkles,
   CheckCircle2,
   MessageSquare,
@@ -20,798 +29,94 @@ import {
   PenTool,
   Star,
   Share2,
+  Info,
+  ShieldCheck,
+  Globe,
+  AlertTriangle,
 } from 'lucide-react';
 
-// Character maps for unicode transformations
-const SCRIPT_MAP: Record<string, string> = {
-  A: '𝒜',
-  B: 'ℬ',
-  C: '𝒞',
-  D: '𝒟',
-  E: 'ℰ',
-  F: 'ℱ',
-  G: '𝒢',
-  H: 'ℋ',
-  I: 'ℐ',
-  J: '𝒥',
-  K: '𝒦',
-  L: 'ℒ',
-  M: 'ℳ',
-  N: '𝒩',
-  O: '𝒪',
-  P: '𝒫',
-  Q: '𝒬',
-  R: 'ℛ',
-  S: '𝒮',
-  T: '𝒯',
-  U: '𝒰',
-  V: '𝒱',
-  W: '𝒲',
-  X: '𝒳',
-  Y: '𝒴',
-  Z: '𝒵',
-  a: '𝒶',
-  b: '𝒷',
-  c: '𝒸',
-  d: '𝒹',
-  e: 'ℯ',
-  f: '𝒻',
-  g: 'ℊ',
-  h: '𝒽',
-  i: '𝒾',
-  j: '𝒿',
-  k: '𝓀',
-  l: '𝓁',
-  m: '𝓂',
-  n: '𝓃',
-  o: 'ℴ',
-  p: '𝓅',
-  q: '𝓆',
-  r: '𝓇',
-  s: '𝓈',
-  t: '𝓉',
-  u: '𝓊',
-  v: '𝓋',
-  w: '𝓌',
-  x: '𝓍',
-  y: '𝓎',
-  z: '𝓏',
-};
-
-const FRAKTUR_MAP: Record<string, string> = {
-  C: 'ℭ',
-  H: 'ℌ',
-  I: 'ℑ',
-  R: 'ℜ',
-  Z: 'ℨ',
-};
-
-const DOUBLE_STRUCK_MAP: Record<string, string> = {
-  C: 'ℂ',
-  H: 'ℍ',
-  N: 'ℕ',
-  P: 'ℙ',
-  Q: 'ℚ',
-  R: 'ℝ',
-  Z: 'ℤ',
-};
-
-const SMALL_CAPS_MAP: Record<string, string> = {
-  a: 'ᴀ',
-  b: 'ʙ',
-  c: 'ᴄ',
-  d: 'ᴅ',
-  e: 'ᴇ',
-  f: 'ғ',
-  g: 'ɢ',
-  h: 'ʜ',
-  i: 'ɪ',
-  j: 'ᴊ',
-  k: 'ᴋ',
-  l: 'ʟ',
-  m: 'ᴍ',
-  n: 'ɴ',
-  o: 'ᴏ',
-  p: 'ᴘ',
-  q: 'ǫ',
-  r: 'ʀ',
-  s: 's',
-  t: 'ᴛ',
-  u: 'ᴜ',
-  v: 'ᴠ',
-  w: 'ᴡ',
-  x: 'x',
-  y: 'ʏ',
-  z: 'ᴢ',
-};
-
-const INVERT_MAP: Record<string, string> = {
-  a: 'ɐ',
-  b: 'q',
-  c: 'ɔ',
-  d: 'p',
-  e: 'ǝ',
-  f: 'ɟ',
-  g: 'ƃ',
-  h: 'ɥ',
-  i: 'ᴉ',
-  j: 'ɾ',
-  k: 'ʞ',
-  l: 'l',
-  m: 'ɯ',
-  n: 'u',
-  o: 'o',
-  p: 'd',
-  q: 'b',
-  r: 'ɹ',
-  s: 's',
-  t: 'ʇ',
-  u: 'n',
-  v: 'ʌ',
-  w: 'ʍ',
-  x: 'x',
-  y: 'ʎ',
-  z: 'z',
-  A: '∀',
-  B: '𐐒',
-  C: 'Ɔ',
-  D: 'p',
-  E: 'Ǝ',
-  F: 'Ⅎ',
-  G: '⅁',
-  H: 'H',
-  I: 'I',
-  J: 'ſ',
-  K: 'ʞ',
-  L: '˥',
-  M: 'W',
-  N: 'N',
-  O: 'O',
-  P: 'Ԁ',
-  Q: 'Ò',
-  R: 'ᴚ',
-  S: 'S',
-  T: '⊥',
-  U: '∩',
-  V: 'Λ',
-  W: 'M',
-  X: 'X',
-  Y: '⅄',
-  Z: 'Z',
-  '1': 'Ɩ',
-  '2': 'ᄅ',
-  '3': 'Ɛ',
-  '4': 'ㄣ',
-  '5': 'ϛ',
-  '6': '9',
-  '7': 'ㄥ',
-  '8': '8',
-  '9': '6',
-  '0': '0',
-  '?': '¿',
-  '!': '¡',
-  '.': '˙',
-  ',': "'",
-  '(': ')',
-  ')': '(',
-  '[': ']',
-  ']': '[',
-  '{': '}',
-  '}': '{',
-};
-
-function transformText(str: string, mapFn: (char: string) => string): string {
-  return str.split('').map(mapFn).join('');
+async function safeCopyToClipboard(text: string): Promise<boolean> {
+  if (!text) return false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    // Fall through to legacy textarea copy
+  }
+  try {
+    const el = document.createElement('textarea');
+    el.value = text;
+    el.setAttribute('readonly', '');
+    el.style.position = 'fixed';
+    el.style.opacity = '0';
+    document.body.appendChild(el);
+    el.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(el);
+    return ok;
+  } catch {
+    return false;
+  }
 }
 
-type StyleNameKey =
-  | 'styleBold'
-  | 'styleItalic'
-  | 'styleBoldItalic'
-  | 'styleScript'
-  | 'styleBoldScript'
-  | 'styleFraktur'
-  | 'styleBoldFraktur'
-  | 'styleDoubleStruck'
-  | 'styleSans'
-  | 'styleMonospace'
-  | 'styleCircled'
-  | 'styleSmallCaps'
-  | 'styleStrikethrough'
-  | 'styleUnderline'
-  | 'styleInverted'
-  | 'styleFullwidth'
-  | 'styleSquared'
-  | 'styleBlueText'
-  | 'styleBlueSquared'
-  | 'styleBlueTick'
-  | 'styleWhatsAppBold'
-  | 'styleWhatsAppMono'
-  | 'styleGamingWings'
-  | 'styleGamingStars'
-  | 'styleAestheticHearts'
-  | 'styleAestheticSparkles'
-  | 'styleGlitchZalgo'
-  | 'styleCalligraphySwash'
-  | 'styleCalligraphyRoyal'
-  | 'styleCalligraphyWings'
-  | 'styleBlueButterfly'
-  | 'styleBlueOcean'
-  | 'styleBlueDiamond'
-  | 'styleBlueIce'
-  | 'styleBlueEvilEye'
-  | 'styleBlueTickSuper';
-
-interface StyleConfig {
-  id: string;
-  nameKey: StyleNameKey;
-  category: 'trending' | 'calligraphy' | 'blue' | 'badges' | 'whatsapp' | 'gaming' | 'aesthetic';
-  isPopular21?: boolean;
-  transform: (text: string) => string;
-  badge?: string;
-}
-
-const STYLES_CONFIG: StyleConfig[] = [
-  // Trending & Core Typography (PartOf 21 styles)
-  {
-    id: 'bold',
-    nameKey: 'styleBold',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d5d4 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d5ee + code - 97);
-        if (code >= 48 && code <= 57) return String.fromCodePoint(0x1d7ec + code - 48);
-        return c;
-      }),
-  },
-  {
-    id: 'italic',
-    nameKey: 'styleItalic',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d608 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d622 + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'boldItalic',
-    nameKey: 'styleBoldItalic',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d63c + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d656 + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'script',
-    nameKey: 'styleScript',
-    category: 'calligraphy',
-    isPopular21: true,
-    badge: '✒️ Cursive',
-    transform: (t) => transformText(t, (c) => SCRIPT_MAP[c] || c),
-  },
-  {
-    id: 'boldScript',
-    nameKey: 'styleBoldScript',
-    category: 'calligraphy',
-    isPopular21: true,
-    badge: '✒️ Bold',
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d4d0 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d4ea + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'calligraphySwash',
-    nameKey: 'styleCalligraphySwash',
-    category: 'calligraphy',
-    isPopular21: true,
-    badge: '༺ ༻',
-    transform: (t) => `༺ ${transformText(t, (c) => SCRIPT_MAP[c] || c)} ༻`,
-  },
-  {
-    id: 'calligraphyRoyal',
-    nameKey: 'styleCalligraphyRoyal',
-    category: 'calligraphy',
-    isPopular21: true,
-    badge: '♕',
-    transform: (t) =>
-      `♕ ${transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d4d0 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d4ea + code - 97);
-        return c;
-      })} ♕`,
-  },
-  {
-    id: 'calligraphyWings',
-    nameKey: 'styleCalligraphyWings',
-    category: 'calligraphy',
-    isPopular21: true,
-    badge: '🦋ྀ‍',
-    transform: (t) =>
-      `🦋ྀ‍ ${transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d4d0 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d4ea + code - 97);
-        return c;
-      })} ྀ‍🦋`,
-  },
-  {
-    id: 'fraktur',
-    nameKey: 'styleFraktur',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        if (FRAKTUR_MAP[c]) return FRAKTUR_MAP[c];
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d504 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d51e + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'boldFraktur',
-    nameKey: 'styleBoldFraktur',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d56c + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d586 + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'doubleStruck',
-    nameKey: 'styleDoubleStruck',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        if (DOUBLE_STRUCK_MAP[c]) return DOUBLE_STRUCK_MAP[c];
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d538 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d552 + code - 97);
-        if (code >= 48 && code <= 57) return String.fromCodePoint(0x1d7d8 + code - 48);
-        return c;
-      }),
-  },
-  {
-    id: 'sans',
-    nameKey: 'styleSans',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d5a0 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d5ba + code - 97);
-        return c;
-      }),
-  },
-  {
-    id: 'monospace',
-    nameKey: 'styleMonospace',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d670 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d68a + code - 97);
-        if (code >= 48 && code <= 57) return String.fromCodePoint(0x1d7f6 + code - 48);
-        return c;
-      }),
-  },
-  {
-    id: 'circled',
-    nameKey: 'styleCircled',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x24b6 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x24d0 + code - 97);
-        if (code >= 49 && code <= 57) return String.fromCodePoint(0x2460 + code - 49);
-        if (code === 48) return '\u24EA';
-        return c;
-      }),
-  },
-  {
-    id: 'smallCaps',
-    nameKey: 'styleSmallCaps',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) => transformText(t, (c) => SMALL_CAPS_MAP[c.toLowerCase()] || c),
-  },
-  {
-    id: 'strikethrough',
-    nameKey: 'styleStrikethrough',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      t
-        .split('')
-        .map((c) => c + '\u0336')
-        .join(''),
-  },
-  {
-    id: 'underline',
-    nameKey: 'styleUnderline',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      t
-        .split('')
-        .map((c) => c + '\u0332')
-        .join(''),
-  },
-  {
-    id: 'inverted',
-    nameKey: 'styleInverted',
-    category: 'trending',
-    isPopular21: true,
-    transform: (t) =>
-      t
-        .split('')
-        .reverse()
-        .map((c) => INVERT_MAP[c] || c)
-        .join(''),
-  },
-  {
-    id: 'fullwidth',
-    nameKey: 'styleFullwidth',
-    category: 'trending',
-    transform: (t) =>
-      transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 33 && code <= 126) return String.fromCharCode(code + 0xfee0);
-        if (code === 32) return '\u3000';
-        return c;
-      }),
-  },
-  {
-    id: 'squared',
-    nameKey: 'styleSquared',
-    category: 'trending',
-    transform: (t) =>
-      transformText(t.toUpperCase(), (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1f130 + code - 65);
-        return c;
-      }),
-  },
-  {
-    id: 'glitchZalgo',
-    nameKey: 'styleGlitchZalgo',
-    category: 'trending',
-    transform: (t) =>
-      t
-        .split('')
-        .map((c, i) => (i % 2 === 0 ? c + '\u0337\u0338' : c + '\u0335\u0334'))
-        .join(''),
-  },
-
-  // Blue & Color Category (Addresses 'Fancy text generator Blue colour')
-  {
-    id: 'blueText',
-    nameKey: 'styleBlueText',
-    category: 'blue',
-    isPopular21: true,
-    badge: '🔵 Regional',
-    transform: (t) =>
-      transformText(t.toUpperCase(), (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1f1e6 + code - 65) + ' ';
-        return c;
-      }).trim(),
-  },
-  {
-    id: 'blueButterfly',
-    nameKey: 'styleBlueButterfly',
-    category: 'blue',
-    isPopular21: true,
-    badge: '🦋 Emoji',
-    transform: (t) =>
-      `🦋 ${transformText(t, (c) => {
-        const code = c.charCodeAt(0);
-        if (code >= 65 && code <= 90) return String.fromCodePoint(0x1d4d0 + code - 65);
-        if (code >= 97 && code <= 122) return String.fromCodePoint(0x1d4ea + code - 97);
-        return c;
-      })} 🦋`,
-  },
-  {
-    id: 'blueOcean',
-    nameKey: 'styleBlueOcean',
-    category: 'blue',
-    badge: '🌊 Wave',
-    transform: (t) => `🌊 𓆝 𓆟 ${transformText(t, (c) => SCRIPT_MAP[c] || c)} 𓆞 🌊`,
-  },
-  {
-    id: 'blueSquared',
-    nameKey: 'styleBlueSquared',
-    category: 'blue',
-    badge: '💙 Heart',
-    transform: (t) => `💙 ${t} 💙`,
-  },
-  {
-    id: 'blueDiamond',
-    nameKey: 'styleBlueDiamond',
-    category: 'blue',
-    badge: '💎 Diamond',
-    transform: (t) => `💎 ${t} 💎`,
-  },
-  {
-    id: 'blueIce',
-    nameKey: 'styleBlueIce',
-    category: 'blue',
-    badge: '❄️ Frost',
-    transform: (t) => `❄️ 🧊 ${t} 🧊 ❄️`,
-  },
-  {
-    id: 'blueEvilEye',
-    nameKey: 'styleBlueEvilEye',
-    category: 'blue',
-    badge: '🧿 Nazar',
-    transform: (t) => `🧿 ${t} 🧿`,
-  },
-  {
-    id: 'blueBubble',
-    nameKey: 'styleBlueSquared',
-    category: 'blue',
-    badge: '🫧 Bubble',
-    transform: (t) => `🫧 💙 ${t} 💙 🫧`,
-  },
-  {
-    id: 'blueSparkleEmoji',
-    nameKey: 'styleBlueDiamond',
-    category: 'blue',
-    badge: '🔹 Sparkle',
-    transform: (t) => `🔹✨ ${t} ✨🔹`,
-  },
-
-  // Blue Tick & Badges (Addresses 'Fancy text generator blue tick')
-  {
-    id: 'blueTickCheck',
-    nameKey: 'styleBlueTick',
-    category: 'badges',
-    badge: '✔️ Tick',
-    transform: (t) => `${t} ✔️`,
-  },
-  {
-    id: 'blueTickSuper',
-    nameKey: 'styleBlueTickSuper',
-    category: 'badges',
-    isPopular21: true,
-    badge: 'ᵛᵉʳᶦᶠᶦᵉᵈ',
-    transform: (t) => `${t} ᵛᵉʳᶦᶠᶦᵉᵈ 💙`,
-  },
-  {
-    id: 'blueTickVerified',
-    nameKey: 'styleBlueTick',
-    category: 'badges',
-    badge: '𓆩✓𓆪',
-    transform: (t) => `𓆩 ${t} 𓆪 ✓`,
-  },
-  {
-    id: 'blueTickOfficial',
-    nameKey: 'styleBlueTickSuper',
-    category: 'badges',
-    badge: '👑 Official',
-    transform: (t) => `👑 ${t} ✓`,
-  },
-  {
-    id: 'blueTickCute',
-    nameKey: 'styleBlueTick',
-    category: 'badges',
-    badge: 'ᡣ𐭩 Cute',
-    transform: (t) => `${t} ᡣ𐭩 ✓`,
-  },
-
-  // WhatsApp Category (Addresses 'Fancy text generator for WhatsApp')
-  {
-    id: 'whatsAppBold',
-    nameKey: 'styleWhatsAppBold',
-    category: 'whatsapp',
-    badge: '*bold*',
-    transform: (t) => `*${t}*`,
-  },
-  {
-    id: 'whatsAppItalic',
-    nameKey: 'styleWhatsAppBold',
-    category: 'whatsapp',
-    badge: '_italic_',
-    transform: (t) => `_${t}_`,
-  },
-  {
-    id: 'whatsAppStrike',
-    nameKey: 'styleWhatsAppBold',
-    category: 'whatsapp',
-    badge: '~strike~',
-    transform: (t) => `~${t}~`,
-  },
-  {
-    id: 'whatsAppMono',
-    nameKey: 'styleWhatsAppMono',
-    category: 'whatsapp',
-    badge: '```code```',
-    transform: (t) => `\`\`\`${t}\`\`\``,
-  },
-
-  // Gaming Nicknames Category
-  {
-    id: 'gamingWings',
-    nameKey: 'styleGamingWings',
-    category: 'gaming',
-    badge: '꧁༺༻꧂',
-    transform: (t) => `꧁༺ ${t} ༻꧂`,
-  },
-  {
-    id: 'gamingStars',
-    nameKey: 'styleGamingStars',
-    category: 'gaming',
-    badge: '★彡彡★',
-    transform: (t) => `★彡 ${t} 彡★`,
-  },
-  {
-    id: 'gamingCrown',
-    nameKey: 'styleGamingWings',
-    category: 'gaming',
-    badge: '👑 Crown',
-    transform: (t) => `👑 ${t} 👑`,
-  },
-  {
-    id: 'gamingVip',
-    nameKey: 'styleGamingWings',
-    category: 'gaming',
-    badge: '亗 VIP',
-    transform: (t) => `亗 ${t} 亗`,
-  },
-  {
-    id: 'gamingLightning',
-    nameKey: 'styleGamingStars',
-    category: 'gaming',
-    badge: '⚡ Electric',
-    transform: (t) => `⚡ ${t} ⚡`,
-  },
-
-  // Aesthetic & Decorative Category
-  {
-    id: 'aestheticHearts',
-    nameKey: 'styleAestheticHearts',
-    category: 'aesthetic',
-    badge: '｡ﾟ•┈୨୧┈•ﾟ｡',
-    transform: (t) => `｡ﾟ•┈୨ ${t} ୧┈•ﾟ｡`,
-  },
-  {
-    id: 'aestheticSparkles',
-    nameKey: 'styleAestheticSparkles',
-    category: 'aesthetic',
-    badge: '✧✦',
-    transform: (t) => `✧･ﾟ: *✧ ${t} ✧*:･ﾟ✧`,
-  },
-  {
-    id: 'aestheticJapanese',
-    nameKey: 'styleAestheticHearts',
-    category: 'aesthetic',
-    badge: '『 』',
-    transform: (t) => `『 ${t} 』`,
-  },
-  {
-    id: 'aestheticKaomoji',
-    nameKey: 'styleAestheticSparkles',
-    category: 'aesthetic',
-    badge: '(◕‿◕✿)',
-    transform: (t) => `(◕‿◕✿) ${t}`,
-  },
-  {
-    id: 'aestheticBlossom',
-    nameKey: 'styleAestheticHearts',
-    category: 'aesthetic',
-    badge: '🌸 Sakura',
-    transform: (t) => `🌸・゜${t} ゜・🌸`,
-  },
-  {
-    id: 'aestheticCloud',
-    nameKey: 'styleAestheticSparkles',
-    category: 'aesthetic',
-    badge: '☁️ Dream',
-    transform: (t) => `☁️ ⋆⁺₊⋆ ${t} ⋆⁺₊⋆ ☁️`,
-  },
-  {
-    id: 'aestheticMusic',
-    nameKey: 'styleAestheticSparkles',
-    category: 'aesthetic',
-    badge: '♬ Music',
-    transform: (t) => `♬ ♩ ${t} ♩ ♬`,
-  },
-];
-
-// Interactive Click-to-Insert Symbols Palette
-const SYMBOL_CATEGORIES = [
-  {
-    titleKey: 'symbolGroupStars',
-    symbols: ['★', '✦', '✧', '✪', '✯', '✰', '✨', '⚡', '👑', '♛', '༊*·˚'],
-  },
-  {
-    titleKey: 'symbolGroupBlue',
-    symbols: ['✔️', '✓', '☑️', '💙', '💎', '🧊', '🧿', '💠', '🦋', '🫧', '🔹', 'ᵛᵉʳᶦᶠᶦᵉᵈ'],
-  },
-  {
-    titleKey: 'symbolGroupHearts',
-    symbols: ['♡', '♥', '❥', '❣', '❦', '❧', '💖', 'ᡣ𐭩', '🌸', '☁️', '♬'],
-  },
-  {
-    titleKey: 'symbolGroupGaming',
-    symbols: ['亗', '☬', '࿐', '༒', '⚔', '✞', '𓆩', '𓆪', '彡', '★彡'],
-  },
-  {
-    titleKey: 'symbolGroupBrackets',
-    symbols: ['『 』', '【 】', '〖 〗', '꧁ ꧂', '༺ ༻', '« »', '░ ░'],
-  },
-];
+const EXAMPLE_SLOTS = ['bio', 'name', 'caption', 'profile'] as const;
 
 export default function FancyTextGeneratorPage() {
   const t = useTranslations('ToolUI.fancyTextGenerator');
+  const locale = useLocale();
+  const topAnchorRef = useRef<HTMLDivElement>(null);
 
-  const [input, setInput] = useState('VelnoxLabs Fancy Text');
+  const [input, setInput] = useState(() => t('sampleText'));
+  const [activePlatform, setActivePlatform] = useState<PlatformId>('all');
+  const [recommendedOnly, setRecommendedOnly] = useState<boolean>(true);
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
+  const [showOriginal, setShowOriginal] = useState<boolean>(true);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [allCopied, setAllCopied] = useState<boolean>(false);
 
-  // Character and word stats
-  const charCount = useMemo(() => input.length, [input]);
+  const charCount = useMemo(() => Array.from(input).length, [input]);
   const wordCount = useMemo(() => {
     const trimmed = input.trim();
     return trimmed ? trimmed.split(/\s+/).length : 0;
   }, [input]);
 
-  // Insert symbol helper
-  const handleInsertSymbol = (sym: string) => {
-    setInput((prev) => (prev ? `${prev} ${sym}` : sym));
-  };
+  const activePlatformConfig = useMemo(
+    () =>
+      activePlatform === 'all'
+        ? null
+        : PLATFORM_CONFIGS.find((p) => p.id === activePlatform) || null,
+    [activePlatform]
+  );
 
-  // Filter styles according to active category and search query
   const filteredStyles = useMemo(() => {
     let styles = STYLES_CONFIG;
 
-    if (activeCategory === 'popular21') {
-      styles = styles.filter((s) => s.isPopular21);
-    } else if (activeCategory === 'calligraphy') {
-      styles = styles.filter((s) => s.category === 'calligraphy');
-    } else if (activeCategory === 'blue') {
-      styles = styles.filter((s) => s.category === 'blue');
-    } else if (activeCategory === 'badges') {
-      styles = styles.filter((s) => s.category === 'badges');
-    } else if (activeCategory === 'whatsapp') {
-      styles = styles.filter((s) => s.category === 'whatsapp');
-    } else if (activeCategory === 'gaming') {
-      styles = styles.filter((s) => s.category === 'gaming');
-    } else if (activeCategory === 'aesthetic') {
-      styles = styles.filter((s) => s.category === 'aesthetic');
+    // Platform ordering / recommendation filter
+    if (activePlatformConfig) {
+      const recSet = new Set(activePlatformConfig.recommendedStyleIds);
+      const recommended = activePlatformConfig.recommendedStyleIds
+        .map((id) => STYLES_BY_ID.get(id))
+        .filter((s): s is NonNullable<typeof s> => Boolean(s));
+
+      if (recommendedOnly && activeCategory === 'all' && !searchQuery.trim()) {
+        styles = recommended;
+      } else {
+        const rest = STYLES_CONFIG.filter((s) => !recSet.has(s.id));
+        styles = [...recommended, ...rest];
+      }
     }
 
-    if (searchQuery.trim()) {
-      const q = searchQuery.toLowerCase();
+    if (activeCategory === 'popular21') {
+      styles = styles.filter((s) => s.isPopular21);
+    } else if (activeCategory !== 'all') {
+      styles = styles.filter((s) => s.category === activeCategory);
+    }
+
+    const q = searchQuery.trim().toLowerCase();
+    if (q) {
       styles = styles.filter(
         (s) =>
           s.id.toLowerCase().includes(q) ||
@@ -821,54 +126,293 @@ export default function FancyTextGeneratorPage() {
     }
 
     return styles;
-  }, [activeCategory, searchQuery, t]);
+  }, [activePlatformConfig, recommendedOnly, activeCategory, searchQuery, t]);
 
-  // One-click copy for an individual style
-  const handleCopy = useCallback((id: string, text: string) => {
+  const handleCopy = useCallback(async (id: string, text: string) => {
     if (!text) return;
-    navigator.clipboard.writeText(text);
+    const ok = await safeCopyToClipboard(text);
+    if (!ok) return;
     setCopiedId(id);
-    setTimeout(() => {
-      setCopiedId(null);
-    }, 2000);
+    window.setTimeout(() => {
+      setCopiedId((prev) => (prev === id ? null : prev));
+    }, 1800);
   }, []);
 
-  // WhatsApp Direct Share
-  const handleShareWhatsApp = (text: string) => {
+  const handleShareWhatsApp = useCallback((text: string) => {
     if (!text) return;
     const url = `https://api.whatsapp.com/send?text=${encodeURIComponent(text)}`;
-    window.open(url, '_blank');
-  };
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }, []);
 
-  // Copy all rendered styles into clipboard
-  const handleCopyAll = useCallback(() => {
+  const handleCopyAll = useCallback(async () => {
     if (!input) return;
-    const allText = filteredStyles
-      .map((s) => {
-        const title = t(s.nameKey);
-        const transformed = s.transform(input);
-        return `${title}:\n${transformed}\n`;
-      })
-      .join('\n');
-
-    navigator.clipboard.writeText(allText);
+    const parts: string[] = [];
+    if (showOriginal) {
+      parts.push(`${t('originalTextLabel')}:\n${input}`);
+    }
+    for (const style of filteredStyles) {
+      parts.push(`${t(style.nameKey)}:\n${style.transform(input)}`);
+    }
+    const ok = await safeCopyToClipboard(parts.join('\n\n'));
+    if (!ok) return;
     setAllCopied(true);
-    setTimeout(() => setAllCopied(false), 2000);
-  }, [filteredStyles, input, t]);
+    window.setTimeout(() => setAllCopied(false), 2000);
+  }, [filteredStyles, input, showOriginal, t]);
 
   const handleClear = useCallback(() => {
     setInput('');
   }, []);
 
-  const handleSample = useCallback(() => {
+  const handleReset = useCallback(() => {
     setInput(t('sampleText'));
+    setActivePlatform('all');
+    setActiveCategory('all');
+    setRecommendedOnly(true);
+    setSearchQuery('');
+    setShowOriginal(true);
   }, [t]);
+
+  const handleInsertSymbol = useCallback((sym: string) => {
+    setInput((prev) => (prev ? `${prev} ${sym}` : sym));
+  }, []);
+
+  const handleSelectPlatformFromGuide = useCallback((id: PlatformId) => {
+    setActivePlatform(id);
+    setActiveCategory('all');
+    setRecommendedOnly(true);
+    topAnchorRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
+
+  const handleTabKeyDown = useCallback((e: React.KeyboardEvent<HTMLButtonElement>, idx: number) => {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    e.preventDefault();
+    const nextIdx =
+      e.key === 'ArrowRight'
+        ? (idx + 1) % PLATFORM_IDS.length
+        : (idx - 1 + PLATFORM_IDS.length) % PLATFORM_IDS.length;
+    const nextId = PLATFORM_IDS[nextIdx];
+    setActivePlatform(nextId);
+    setActiveCategory('all');
+    const el = document.getElementById(`platform-tab-${nextId}`);
+    el?.focus();
+  }, []);
+
+  // BreadcrumbList structured data (matches siteConfig.url & locale; no fake ratings)
+  const baseOrigin = siteConfig.url.replace(/\/$/, '');
+  const localePrefix = locale === 'en' ? '' : `/${locale}`;
+  const breadcrumbJsonLd = useMemo(
+    () => ({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: siteConfig.name,
+          item: `${baseOrigin}${localePrefix || '/'}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: t('breadcrumbTools'),
+          item: `${baseOrigin}${localePrefix}/tools`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: t('title'),
+          item: `${baseOrigin}${localePrefix}/tools/fancy-text-generator`,
+        },
+      ],
+    }),
+    [baseOrigin, localePrefix, t]
+  );
+
+  const platformExamples = useMemo(() => {
+    if (!activePlatformConfig) return [];
+    return EXAMPLE_SLOTS.map((slot, i) => {
+      const styleId = activePlatformConfig.exampleStyleIds[i];
+      const style = STYLES_BY_ID.get(styleId);
+      const raw = t(`ex_${activePlatformConfig.id}_${slot}`);
+      return {
+        slot,
+        label: t(`exampleSlot_${slot}`),
+        raw,
+        styled: style ? style.transform(raw) : raw,
+        styleName: style ? t(style.nameKey) : '',
+      };
+    });
+  }, [activePlatformConfig, t]);
+
+  const categoryButtons = [
+    { id: 'all', label: t('categoryAll'), icon: Layers, color: '#3b82f6' },
+    { id: 'popular21', label: t('categoryPopular21'), icon: Star, color: '#f59e0b' },
+    { id: 'calligraphy', label: t('categoryCalligraphy'), icon: PenTool, color: '#a855f7' },
+    { id: 'blue', label: t('categoryBlue'), icon: Palette, color: '#0284c7' },
+    { id: 'badges', label: t('categoryBlueTick'), icon: CheckCircle2, color: '#0ea5e9' },
+    { id: 'whatsapp', label: t('categoryWhatsApp'), icon: MessageSquare, color: '#10b981' },
+    { id: 'gaming', label: t('categoryGaming'), icon: Gamepad2, color: '#8b5cf6' },
+    { id: 'aesthetic', label: t('categoryAesthetic'), icon: Heart, color: '#ec4899' },
+  ];
+
+  const faqs = useMemo(
+    () => [
+      { q: t('faq1Q'), a: t('faq1A') },
+      { q: t('faq2Q'), a: t('faq2A') },
+      { q: t('faq3Q'), a: t('faq3A') },
+      { q: t('faq4Q'), a: t('faq4A') },
+      { q: t('faq5Q'), a: t('faq5A') },
+      { q: t('faq6Q'), a: t('faq6A') },
+      { q: t('faq7Q'), a: t('faq7A') },
+      { q: t('faq8Q'), a: t('faq8A') },
+      { q: t('faq9Q'), a: t('faq9A') },
+      { q: t('faq10Q'), a: t('faq10A') },
+    ],
+    [t]
+  );
 
   return (
     <GlobalContainer maxWidth="2xl">
-      <div style={{ paddingTop: 'var(--space-8)', paddingBottom: 'var(--space-16)' }}>
-        {/* HERO SECTION */}
-        <SectionHeading title={t('title')} subtitle={t('subtitle')} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
+      <div
+        ref={topAnchorRef}
+        style={{ paddingTop: 'var(--space-8)', paddingBottom: 'var(--space-16)' }}
+      >
+        {/* HERO SECTION (semantic H1 matching VelnoxLabs SectionHeading tokens) */}
+        <header
+          style={{
+            textAlign: 'center',
+            marginBottom: 'var(--space-8)',
+            maxWidth: '46rem',
+            marginLeft: 'auto',
+            marginRight: 'auto',
+          }}
+        >
+          <h1
+            style={{
+              margin: 0,
+              fontSize: 'var(--font-size-3xl)',
+              fontWeight: 'var(--font-weight-bold)',
+              lineHeight: 'var(--line-height-tight)',
+              letterSpacing: 'var(--letter-spacing-tight)',
+              color: 'var(--text-main)',
+            }}
+          >
+            {t('title')}
+          </h1>
+          <p
+            style={{
+              marginTop: 'var(--space-3)',
+              marginBottom: 0,
+              fontSize: 'var(--font-size-lg)',
+              lineHeight: 'var(--line-height-relaxed)',
+              color: 'var(--text-muted)',
+            }}
+          >
+            {t('subtitle')}
+          </p>
+        </header>
+
+        {/* Privacy & Browser-Local Trust Pills */}
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            gap: '8px',
+            marginTop: '14px',
+          }}
+        >
+          <span
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '5px 12px',
+              borderRadius: '999px',
+              fontSize: '0.78rem',
+              fontWeight: 600,
+              backgroundColor: 'rgba(16, 185, 129, 0.12)',
+              border: '1px solid rgba(16, 185, 129, 0.35)',
+              color: '#34d399',
+            }}
+          >
+            <ShieldCheck size={14} />
+            {t('privacyBadge')}
+          </span>
+          <span
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '5px 12px',
+              borderRadius: '999px',
+              fontSize: '0.78rem',
+              fontWeight: 600,
+              backgroundColor: 'rgba(56, 189, 248, 0.12)',
+              border: '1px solid rgba(56, 189, 248, 0.35)',
+              color: '#38bdf8',
+            }}
+          >
+            <Globe size={14} />
+            {t('platformsCountBadge')}
+          </span>
+        </div>
+
+        {/* 12 PLATFORM TABS */}
+        <div style={{ marginTop: '20px' }}>
+          <div
+            role="tablist"
+            aria-label={t('platformTabsAriaLabel')}
+            style={{
+              display: 'flex',
+              gap: '8px',
+              overflowX: 'auto',
+              paddingBottom: '6px',
+              WebkitOverflowScrolling: 'touch',
+            }}
+          >
+            {PLATFORM_IDS.map((pid, idx) => {
+              const selected = activePlatform === pid;
+              const cfg = pid === 'all' ? null : PLATFORM_CONFIGS.find((p) => p.id === pid);
+              const accent = cfg?.accent || '#3b82f6';
+              return (
+                <button
+                  key={pid}
+                  id={`platform-tab-${pid}`}
+                  role="tab"
+                  type="button"
+                  aria-selected={selected}
+                  tabIndex={selected ? 0 : -1}
+                  onKeyDown={(e) => handleTabKeyDown(e, idx)}
+                  onClick={() => {
+                    setActivePlatform(pid);
+                    setActiveCategory('all');
+                    setRecommendedOnly(true);
+                  }}
+                  style={{
+                    flexShrink: 0,
+                    padding: '8px 14px',
+                    borderRadius: '999px',
+                    fontSize: '0.83rem',
+                    fontWeight: selected ? 700 : 600,
+                    cursor: 'pointer',
+                    whiteSpace: 'nowrap',
+                    border: selected ? `1px solid ${accent}` : '1px solid var(--border-color)',
+                    backgroundColor: selected ? `${accent}22` : 'var(--bg-card)',
+                    color: selected ? 'var(--text-main)' : 'var(--text-muted)',
+                    transition: 'border-color 0.15s ease, background-color 0.15s ease',
+                  }}
+                >
+                  {t(`platformTab_${pid}`)}
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
         {/* INPUT & CONTROL PANEL */}
         <div
@@ -876,20 +420,19 @@ export default function FancyTextGeneratorPage() {
             backgroundColor: 'var(--bg-card)',
             border: '1px solid var(--border-color)',
             borderRadius: '16px',
-            padding: '24px',
-            marginTop: 'var(--space-6)',
+            padding: '20px',
+            marginTop: '14px',
             boxShadow: '0 4px 20px rgba(0, 0, 0, 0.04)',
           }}
         >
-          {/* Header with Counters */}
           <div
             style={{
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'center',
               flexWrap: 'wrap',
-              gap: '12px',
-              marginBottom: '12px',
+              gap: '10px',
+              marginBottom: '10px',
             }}
           >
             <label
@@ -907,8 +450,7 @@ export default function FancyTextGeneratorPage() {
               {t('inputLabel')}
             </label>
 
-            {/* Character & Word Badges */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
               <span
                 style={{
                   backgroundColor: 'var(--bg-page)',
@@ -938,13 +480,13 @@ export default function FancyTextGeneratorPage() {
             </div>
           </div>
 
-          {/* Text Input Area */}
           <textarea
             id="fancy-text-input"
             value={input}
             onChange={(e) => setInput(e.target.value)}
             rows={3}
             placeholder={t('inputPlaceholder')}
+            aria-describedby="unicode-compat-note"
             style={{
               width: '100%',
               backgroundColor: 'var(--bg-page)',
@@ -957,15 +499,14 @@ export default function FancyTextGeneratorPage() {
               outline: 'none',
               resize: 'vertical',
               boxSizing: 'border-box',
-              transition: 'border-color 0.15s ease',
             }}
           />
 
-          {/* INTERACTIVE SYMBOL PALETTE (Click-to-Insert) */}
+          {/* Compact Symbol Palette */}
           <div
             style={{
-              marginTop: '16px',
-              paddingTop: '14px',
+              marginTop: '14px',
+              paddingTop: '12px',
               borderTop: '1px dashed var(--border-color)',
             }}
           >
@@ -975,37 +516,26 @@ export default function FancyTextGeneratorPage() {
                 color: 'var(--text-muted)',
                 fontWeight: 600,
                 marginBottom: '8px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
               }}
             >
-              <span>{t('symbolsTitle')}</span>
+              {t('symbolsTitle')}
             </div>
-            <div
-              style={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                gap: '6px',
-                alignItems: 'center',
-              }}
-            >
-              {SYMBOL_CATEGORIES.flatMap((c) => c.symbols).map((sym, idx) => (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+              {SYMBOL_CATEGORIES.flatMap((group) => group.symbols).map((sym, idx) => (
                 <button
-                  key={idx}
+                  key={`${sym}-${idx}`}
                   type="button"
                   onClick={() => handleInsertSymbol(sym)}
+                  aria-label={`${t('insertSymbolAria')}: ${sym}`}
                   style={{
                     backgroundColor: 'var(--bg-page)',
                     border: '1px solid var(--border-color)',
                     borderRadius: '6px',
-                    padding: '3px 8px',
+                    padding: '4px 8px',
                     fontSize: '0.85rem',
                     color: 'var(--text-main)',
                     cursor: 'pointer',
-                    transition: 'all 0.15s ease',
                   }}
-                  title={`Insert ${sym}`}
                 >
                   {sym}
                 </button>
@@ -1021,37 +551,15 @@ export default function FancyTextGeneratorPage() {
               alignItems: 'center',
               flexWrap: 'wrap',
               gap: '10px',
-              marginTop: '16px',
+              marginTop: '14px',
             }}
           >
-            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-              <button
-                type="button"
-                onClick={handleSample}
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  backgroundColor: 'var(--bg-page)',
-                  color: 'var(--text-main)',
-                  border: '1px solid var(--border-color)',
-                  borderRadius: '8px',
-                  padding: '8px 14px',
-                  fontSize: '0.85rem',
-                  fontWeight: 500,
-                  cursor: 'pointer',
-                  transition: 'background-color 0.15s ease',
-                }}
-              >
-                <RotateCcw size={14} />
-                {t('sampleText')}
-              </button>
-
+            <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
               <button
                 type="button"
                 onClick={handleClear}
                 style={{
-                  display: 'flex',
+                  display: 'inline-flex',
                   alignItems: 'center',
                   gap: '6px',
                   backgroundColor: 'var(--bg-page)',
@@ -1059,32 +567,73 @@ export default function FancyTextGeneratorPage() {
                   border: '1px solid var(--border-color)',
                   borderRadius: '8px',
                   padding: '8px 14px',
-                  fontSize: '0.85rem',
+                  fontSize: '0.84rem',
                   fontWeight: 500,
                   cursor: 'pointer',
-                  transition: 'background-color 0.15s ease',
                 }}
               >
+                <Trash2 size={14} />
                 {t('clear')}
               </button>
+
+              <button
+                type="button"
+                onClick={handleReset}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  backgroundColor: 'var(--bg-page)',
+                  color: 'var(--text-main)',
+                  border: '1px solid var(--border-color)',
+                  borderRadius: '8px',
+                  padding: '8px 14px',
+                  fontSize: '0.84rem',
+                  fontWeight: 500,
+                  cursor: 'pointer',
+                }}
+              >
+                <RotateCcw size={14} />
+                {t('resetBtn')}
+              </button>
+
+              <label
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.82rem',
+                  color: 'var(--text-muted)',
+                  cursor: 'pointer',
+                  paddingLeft: '4px',
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={showOriginal}
+                  onChange={(e) => setShowOriginal(e.target.checked)}
+                  style={{ accentColor: '#3b82f6' }}
+                />
+                {t('showOriginalToggle')}
+              </label>
             </div>
 
             <button
               type="button"
-              onClick={handleCopyAll}
+              onClick={() => void handleCopyAll()}
+              disabled={!input}
               style={{
-                display: 'flex',
+                display: 'inline-flex',
                 alignItems: 'center',
                 gap: '6px',
-                backgroundColor: allCopied ? '#059669' : '#2563eb',
+                backgroundColor: !input ? '#334155' : allCopied ? '#059669' : '#2563eb',
                 color: '#ffffff',
                 border: 'none',
                 borderRadius: '8px',
-                padding: '8px 18px',
+                padding: '9px 18px',
                 fontSize: '0.85rem',
                 fontWeight: 600,
-                cursor: 'pointer',
-                transition: 'background-color 0.2s ease',
+                cursor: input ? 'pointer' : 'not-allowed',
               }}
             >
               {allCopied ? <Check size={16} /> : <Copy size={16} />}
@@ -1093,230 +642,248 @@ export default function FancyTextGeneratorPage() {
           </div>
         </div>
 
-        {/* CATEGORY FILTER PILLS & SEARCH BAR */}
-        <div style={{ marginTop: '24px', marginBottom: '16px' }}>
-          {/* Category Filter Pills */}
+        {/* Unicode Compatibility & Accessibility Warning */}
+        <div
+          id="unicode-compat-note"
+          role="note"
+          style={{
+            marginTop: '14px',
+            padding: '12px 16px',
+            borderRadius: '12px',
+            backgroundColor: 'rgba(245, 158, 11, 0.08)',
+            border: '1px solid rgba(245, 158, 11, 0.3)',
+            display: 'flex',
+            gap: '10px',
+            alignItems: 'flex-start',
+            fontSize: '0.83rem',
+            lineHeight: 1.55,
+            color: 'var(--text-main)',
+          }}
+        >
+          <AlertTriangle size={17} style={{ color: '#f59e0b', flexShrink: 0, marginTop: '2px' }} />
+          <div>
+            <strong>{t('unicodeNoticeTitle')}:</strong> {t('unicodeNoticeBody')}
+          </div>
+        </div>
+
+        {/* Active Platform Context Panel & Ready-Made Examples */}
+        {activePlatformConfig && (
           <div
+            role="tabpanel"
+            aria-labelledby={`platform-tab-${activePlatformConfig.id}`}
             style={{
-              display: 'flex',
-              gap: '8px',
-              flexWrap: 'wrap',
-              marginBottom: '12px',
+              marginTop: '16px',
+              padding: '18px 20px',
+              borderRadius: '14px',
+              backgroundColor: 'var(--bg-card)',
+              border: `1px solid ${activePlatformConfig.accent}55`,
+              display: 'grid',
+              gap: '14px',
             }}
           >
-            <button
-              type="button"
-              onClick={() => setActiveCategory('all')}
+            <div
               style={{
                 display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'all' ? '1px solid #3b82f6' : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'all' ? 'rgba(59, 130, 246, 0.12)' : 'var(--bg-card)',
-                color: activeCategory === 'all' ? '#3b82f6' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
+                justifyContent: 'space-between',
+                alignItems: 'flex-start',
+                flexWrap: 'wrap',
+                gap: '10px',
               }}
             >
-              <Layers size={14} />
-              {t('categoryAll')}
-            </button>
+              <div style={{ flex: 1, minWidth: '220px' }}>
+                <h2
+                  style={{
+                    fontSize: '1.18rem',
+                    fontWeight: 700,
+                    color: 'var(--text-main)',
+                    marginBottom: '6px',
+                  }}
+                >
+                  {t(`p_${activePlatformConfig.id}_title`)}
+                </h2>
+                <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                  {t(`p_${activePlatformConfig.id}_desc`)}
+                </p>
+              </div>
 
-            {/* Top 21 Styles (Addresses '21 font style copy paste') */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('popular21')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'popular21'
-                    ? '1px solid #f59e0b'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'popular21' ? 'rgba(245, 158, 11, 0.15)' : 'var(--bg-card)',
-                color: activeCategory === 'popular21' ? '#f59e0b' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <Star size={14} />
-              {t('categoryPopular21')}
-            </button>
+              <label
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.8rem',
+                  color: 'var(--text-muted)',
+                  cursor: 'pointer',
+                  padding: '6px 10px',
+                  borderRadius: '8px',
+                  backgroundColor: 'var(--bg-page)',
+                  border: '1px solid var(--border-color)',
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={recommendedOnly}
+                  onChange={(e) => setRecommendedOnly(e.target.checked)}
+                  style={{ accentColor: activePlatformConfig.accent }}
+                />
+                {t('recommendedOnlyLabel')}
+              </label>
+            </div>
 
-            {/* Calligraphy Category (Addresses 'Calligraphy font generator') */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('calligraphy')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'calligraphy'
-                    ? '1px solid #a855f7'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'calligraphy' ? 'rgba(168, 85, 247, 0.15)' : 'var(--bg-card)',
-                color: activeCategory === 'calligraphy' ? '#c084fc' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <PenTool size={14} />
-              {t('categoryCalligraphy')}
-            </button>
+            {activePlatformConfig.hasStrictUsernameNote && (
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  gap: '8px',
+                  padding: '9px 12px',
+                  borderRadius: '9px',
+                  backgroundColor: 'rgba(56, 189, 248, 0.08)',
+                  border: '1px solid rgba(56, 189, 248, 0.25)',
+                  fontSize: '0.81rem',
+                  color: 'var(--text-main)',
+                }}
+              >
+                <Info size={15} style={{ color: '#38bdf8', flexShrink: 0, marginTop: '2px' }} />
+                <span>{t(`p_${activePlatformConfig.id}_note`)}</span>
+              </div>
+            )}
 
-            {/* Blue & Color Category (Addresses 'Fancy text generator Blue colour') */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('blue')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'blue' ? '1px solid #0284c7' : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'blue' ? 'rgba(2, 132, 199, 0.15)' : 'var(--bg-card)',
-                color: activeCategory === 'blue' ? '#0284c7' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <Palette size={14} />
-              {t('categoryBlue')}
-            </button>
+            {/* 4 Ready-Made Platform Examples */}
+            <div>
+              <div
+                style={{
+                  fontSize: '0.8rem',
+                  fontWeight: 700,
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
+                {t('examplesTitle')}
+              </div>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+                  gap: '10px',
+                }}
+              >
+                {platformExamples.map((ex) => {
+                  const exKey = `ex-${activePlatformConfig.id}-${ex.slot}`;
+                  const isCopied = copiedId === exKey;
+                  return (
+                    <div
+                      key={ex.slot}
+                      style={{
+                        padding: '10px 12px',
+                        borderRadius: '10px',
+                        backgroundColor: 'var(--bg-page)',
+                        border: '1px solid var(--border-color)',
+                        display: 'grid',
+                        gap: '6px',
+                      }}
+                    >
+                      <div
+                        style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'center',
+                          gap: '6px',
+                        }}
+                      >
+                        <span
+                          style={{
+                            fontSize: '0.73rem',
+                            fontWeight: 700,
+                            color: 'var(--text-muted)',
+                          }}
+                        >
+                          {ex.label}
+                        </span>
+                        <div style={{ display: 'flex', gap: '4px' }}>
+                          <button
+                            type="button"
+                            onClick={() => setInput(ex.raw)}
+                            style={{
+                              fontSize: '0.7rem',
+                              padding: '2px 7px',
+                              borderRadius: '6px',
+                              backgroundColor: 'var(--bg-card)',
+                              border: '1px solid var(--border-color)',
+                              color: 'var(--text-main)',
+                              cursor: 'pointer',
+                            }}
+                          >
+                            {t('useExampleBtn')}
+                          </button>
+                          <button
+                            type="button"
+                            aria-label={`${t('copy')} ${ex.label}`}
+                            onClick={() => void handleCopy(exKey, ex.styled)}
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              padding: '3px 6px',
+                              borderRadius: '6px',
+                              backgroundColor: isCopied ? '#059669' : '#2563eb',
+                              border: isCopied ? '1px solid #059669' : '1px solid #2563eb',
+                              color: '#ffffff',
+                              cursor: 'pointer',
+                            }}
+                          >
+                            {isCopied ? <Check size={12} /> : <Copy size={12} />}
+                          </button>
+                        </div>
+                      </div>
+                      <div
+                        style={{
+                          fontSize: '0.94rem',
+                          color: 'var(--text-main)',
+                          wordBreak: 'break-word',
+                        }}
+                      >
+                        {ex.styled}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        )}
 
-            {/* Badges / Blue Tick (Addresses 'Fancy text generator blue tick') */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('badges')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'badges'
-                    ? '1px solid #0ea5e9'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'badges' ? 'rgba(14, 165, 233, 0.12)' : 'var(--bg-card)',
-                color: activeCategory === 'badges' ? '#0ea5e9' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <CheckCircle2 size={14} />
-              {t('categoryBlueTick')}
-            </button>
-
-            {/* WhatsApp */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('whatsapp')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'whatsapp'
-                    ? '1px solid #10b981'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'whatsapp' ? 'rgba(16, 185, 129, 0.12)' : 'var(--bg-card)',
-                color: activeCategory === 'whatsapp' ? '#10b981' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <MessageSquare size={14} />
-              {t('categoryWhatsApp')}
-            </button>
-
-            {/* Gaming */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('gaming')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'gaming'
-                    ? '1px solid #8b5cf6'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'gaming' ? 'rgba(139, 92, 246, 0.12)' : 'var(--bg-card)',
-                color: activeCategory === 'gaming' ? '#8b5cf6' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <Gamepad2 size={14} />
-              {t('categoryGaming')}
-            </button>
-
-            {/* Aesthetic */}
-            <button
-              type="button"
-              onClick={() => setActiveCategory('aesthetic')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                padding: '8px 14px',
-                borderRadius: '24px',
-                fontSize: '0.825rem',
-                fontWeight: 600,
-                cursor: 'pointer',
-                border:
-                  activeCategory === 'aesthetic'
-                    ? '1px solid #ec4899'
-                    : '1px solid var(--border-color)',
-                backgroundColor:
-                  activeCategory === 'aesthetic' ? 'rgba(236, 72, 153, 0.12)' : 'var(--bg-card)',
-                color: activeCategory === 'aesthetic' ? '#ec4899' : 'var(--text-main)',
-                transition: 'all 0.15s ease',
-              }}
-            >
-              <Heart size={14} />
-              {t('categoryAesthetic')}
-            </button>
+        {/* CATEGORY FILTER PILLS & SEARCH BAR */}
+        <div style={{ marginTop: '20px', marginBottom: '14px' }}>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '10px' }}>
+            {categoryButtons.map((cat) => {
+              const Icon = cat.icon;
+              const isSelected = activeCategory === cat.id;
+              return (
+                <button
+                  key={cat.id}
+                  type="button"
+                  onClick={() => setActiveCategory(cat.id)}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                    padding: '7px 13px',
+                    borderRadius: '24px',
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    cursor: 'pointer',
+                    border: isSelected ? `1px solid ${cat.color}` : '1px solid var(--border-color)',
+                    backgroundColor: isSelected ? `${cat.color}22` : 'var(--bg-card)',
+                    color: isSelected ? cat.color : 'var(--text-main)',
+                  }}
+                >
+                  <Icon size={14} />
+                  {cat.label}
+                </button>
+              );
+            })}
           </div>
 
-          {/* Real-time Style Search Bar */}
           <div style={{ position: 'relative' }}>
             <Search
               size={15}
@@ -1333,6 +900,7 @@ export default function FancyTextGeneratorPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('searchStyles')}
+              aria-label={t('searchStyles')}
               style={{
                 width: '100%',
                 backgroundColor: 'var(--bg-card)',
@@ -1342,13 +910,101 @@ export default function FancyTextGeneratorPage() {
                 padding: '9px 12px 9px 34px',
                 fontSize: '0.85rem',
                 outline: 'none',
+                boxSizing: 'border-box',
               }}
             />
           </div>
         </div>
 
+        {/* RESULTS COUNT */}
+        <div
+          style={{
+            fontSize: '0.8rem',
+            color: 'var(--text-muted)',
+            marginBottom: '10px',
+          }}
+        >
+          {t('resultsCount', { count: filteredStyles.length })}
+        </div>
+
         {/* FONT STYLES LIST */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+          {/* Optional Original Text Card */}
+          {showOriginal && (
+            <div
+              style={{
+                backgroundColor: 'var(--bg-card)',
+                border:
+                  copiedId === '__original__'
+                    ? '1px solid #10b981'
+                    : '1px dashed var(--border-color)',
+                borderRadius: '12px',
+                padding: '14px 18px',
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '12px',
+              }}
+            >
+              <div style={{ flex: '1 1 220px', minWidth: 0 }}>
+                <div
+                  style={{
+                    fontSize: '0.78rem',
+                    fontWeight: 700,
+                    color: 'var(--text-muted)',
+                    marginBottom: '4px',
+                  }}
+                >
+                  {t('originalTextLabel')}
+                </div>
+                <div
+                  style={{
+                    color: 'var(--text-main)',
+                    fontSize: '1.08rem',
+                    wordBreak: 'break-word',
+                    userSelect: 'all',
+                  }}
+                >
+                  {input || (
+                    <span style={{ color: 'var(--text-muted)', fontStyle: 'italic' }}>
+                      {t('inputPlaceholder')}
+                    </span>
+                  )}
+                </div>
+              </div>
+              <button
+                type="button"
+                disabled={!input}
+                onClick={() => void handleCopy('__original__', input)}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  backgroundColor: !input
+                    ? '#475569'
+                    : copiedId === '__original__'
+                      ? '#059669'
+                      : '#2563eb',
+                  color: '#ffffff',
+                  border: !input
+                    ? '1px solid #475569'
+                    : copiedId === '__original__'
+                      ? '1px solid #059669'
+                      : '1px solid #2563eb',
+                  borderRadius: '8px',
+                  padding: '8px 14px',
+                  fontSize: '0.84rem',
+                  fontWeight: 600,
+                  cursor: input ? 'pointer' : 'not-allowed',
+                }}
+              >
+                {copiedId === '__original__' ? <Check size={15} /> : <Copy size={15} />}
+                {copiedId === '__original__' ? t('copied') : t('copy')}
+              </button>
+            </div>
+          )}
+
           {filteredStyles.map((style) => {
             const transformed = input ? style.transform(input) : '';
             const isCopied = copiedId === style.id;
@@ -1361,31 +1017,29 @@ export default function FancyTextGeneratorPage() {
                   backgroundColor: 'var(--bg-card)',
                   border: isCopied ? '1px solid #10b981' : '1px solid var(--border-color)',
                   borderRadius: '12px',
-                  padding: '16px 20px',
+                  padding: '14px 18px',
                   display: 'flex',
+                  flexWrap: 'wrap',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: '16px',
-                  boxShadow: '0 2px 8px rgba(0, 0, 0, 0.02)',
-                  transition: 'border-color 0.2s ease, transform 0.15s ease',
+                  gap: '12px',
                 }}
               >
-                {/* Left: Style Name & Transformed Output */}
-                <div style={{ flex: 1, minWidth: 0 }}>
+                <div style={{ flex: '1 1 220px', minWidth: 0 }}>
                   <div
                     style={{
                       display: 'flex',
                       alignItems: 'center',
                       gap: '8px',
-                      marginBottom: '6px',
+                      flexWrap: 'wrap',
+                      marginBottom: '5px',
                     }}
                   >
                     <span
                       style={{
-                        fontSize: '0.8rem',
+                        fontSize: '0.79rem',
                         fontWeight: 600,
                         color: 'var(--text-muted)',
-                        letterSpacing: '0.02em',
                       }}
                     >
                       {styleTitle}
@@ -1393,7 +1047,7 @@ export default function FancyTextGeneratorPage() {
                     {style.badge && (
                       <span
                         style={{
-                          fontSize: '0.72rem',
+                          fontSize: '0.71rem',
                           backgroundColor: 'var(--bg-page)',
                           border: '1px solid var(--border-color)',
                           borderRadius: '10px',
@@ -1409,8 +1063,8 @@ export default function FancyTextGeneratorPage() {
                   <div
                     style={{
                       color: 'var(--text-main)',
-                      fontSize: '1.15rem',
-                      lineHeight: 1.4,
+                      fontSize: '1.12rem',
+                      lineHeight: 1.45,
                       wordBreak: 'break-word',
                       userSelect: 'all',
                     }}
@@ -1420,7 +1074,7 @@ export default function FancyTextGeneratorPage() {
                         style={{
                           color: 'var(--text-muted)',
                           fontStyle: 'italic',
-                          fontSize: '0.95rem',
+                          fontSize: '0.94rem',
                         }}
                       >
                         {t('inputPlaceholder')}
@@ -1429,60 +1083,177 @@ export default function FancyTextGeneratorPage() {
                   </div>
                 </div>
 
-                {/* Right: Actions (Copy + WhatsApp Direct Share) */}
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px', flexShrink: 0 }}>
-                  {/* WhatsApp Direct Share Button */}
                   <button
                     type="button"
                     onClick={() => handleShareWhatsApp(transformed)}
                     disabled={!transformed}
                     title={t('shareWhatsApp')}
+                    aria-label={`${t('shareWhatsApp')} (${styleTitle})`}
                     style={{
-                      display: 'flex',
+                      display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'center',
                       backgroundColor: 'rgba(16, 185, 129, 0.12)',
                       color: '#34d399',
                       border: '1px solid rgba(16, 185, 129, 0.3)',
                       borderRadius: '8px',
-                      padding: '8px 12px',
+                      padding: '8px 11px',
                       cursor: transformed ? 'pointer' : 'not-allowed',
-                      transition: 'all 0.15s ease',
                     }}
                   >
                     <Share2 size={15} />
                   </button>
 
-                  {/* Copy Button */}
                   <button
                     type="button"
-                    onClick={() => handleCopy(style.id, transformed)}
+                    onClick={() => void handleCopy(style.id, transformed)}
                     disabled={!transformed}
+                    aria-label={`${t('copy')} ${styleTitle}`}
                     style={{
-                      display: 'flex',
+                      display: 'inline-flex',
                       alignItems: 'center',
                       gap: '6px',
-                      backgroundColor: isCopied ? '#059669' : 'rgba(37, 99, 235, 0.1)',
-                      color: isCopied ? '#ffffff' : '#2563eb',
-                      border: isCopied ? '1px solid #059669' : '1px solid rgba(37, 99, 235, 0.25)',
+                      backgroundColor: !transformed ? '#475569' : isCopied ? '#059669' : '#2563eb',
+                      color: '#ffffff',
+                      border: !transformed
+                        ? '1px solid #475569'
+                        : isCopied
+                          ? '1px solid #059669'
+                          : '1px solid #2563eb',
                       borderRadius: '8px',
-                      padding: '8px 16px',
-                      fontSize: '0.85rem',
+                      padding: '8px 15px',
+                      fontSize: '0.84rem',
                       fontWeight: 600,
                       cursor: transformed ? 'pointer' : 'not-allowed',
-                      transition: 'all 0.15s ease',
                     }}
                   >
-                    {isCopied ? <Check size={16} /> : <Copy size={16} />}
+                    {isCopied ? <Check size={15} /> : <Copy size={15} />}
                     {isCopied ? t('copied') : t('copy')}
                   </button>
                 </div>
               </div>
             );
           })}
+
+          {filteredStyles.length === 0 && (
+            <div
+              style={{
+                padding: '24px',
+                borderRadius: '12px',
+                textAlign: 'center',
+                backgroundColor: 'var(--bg-card)',
+                border: '1px solid var(--border-color)',
+                color: 'var(--text-muted)',
+                fontSize: '0.9rem',
+              }}
+            >
+              {t('noResultsText')}
+            </div>
+          )}
         </div>
 
-        {/* TECHNICAL SEO SECTION */}
+        {/* ALL 12 SOCIAL PLATFORMS SEO & COMPATIBILITY GUIDE (visible in DOM for users & crawlers) */}
+        <section
+          aria-labelledby="platform-guide-heading"
+          style={{
+            marginTop: '40px',
+            padding: '24px',
+            borderRadius: '16px',
+            backgroundColor: 'var(--bg-card)',
+            border: '1px solid var(--border-color)',
+          }}
+        >
+          <h2
+            id="platform-guide-heading"
+            style={{
+              fontSize: '1.35rem',
+              fontWeight: 700,
+              color: 'var(--text-main)',
+              marginBottom: '8px',
+            }}
+          >
+            {t('platformGuideTitle')}
+          </h2>
+          <p
+            style={{
+              fontSize: '0.9rem',
+              color: 'var(--text-muted)',
+              lineHeight: 1.6,
+              marginBottom: '18px',
+            }}
+          >
+            {t('platformGuideSubtitle')}
+          </p>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gap: '12px',
+            }}
+          >
+            {PLATFORM_CONFIGS.map((p) => (
+              <div
+                key={p.id}
+                style={{
+                  padding: '14px 16px',
+                  borderRadius: '12px',
+                  backgroundColor: 'var(--bg-page)',
+                  border: '1px solid var(--border-color)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '6px',
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    alignItems: 'center',
+                    gap: '8px',
+                  }}
+                >
+                  <h3 style={{ fontSize: '0.98rem', fontWeight: 700, color: 'var(--text-main)' }}>
+                    {t(`p_${p.id}_title`)}
+                  </h3>
+                  <span
+                    style={{
+                      width: '10px',
+                      height: '10px',
+                      borderRadius: '50%',
+                      backgroundColor: p.accent,
+                      flexShrink: 0,
+                    }}
+                  />
+                </div>
+                <p style={{ fontSize: '0.82rem', color: 'var(--text-muted)', lineHeight: 1.55 }}>
+                  {t(`p_${p.id}_desc`)}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => handleSelectPlatformFromGuide(p.id)}
+                  style={{
+                    marginTop: 'auto',
+                    alignSelf: 'flex-start',
+                    padding: '4px 10px',
+                    borderRadius: '7px',
+                    backgroundColor: `${p.accent}1a`,
+                    border: `1px solid ${p.accent}55`,
+                    color: 'var(--text-main)',
+                    fontSize: '0.76rem',
+                    fontWeight: 600,
+                    cursor: 'pointer',
+                  }}
+                >
+                  {t('tryPlatformBtn', { platform: t(`platformTab_${p.id}`) })}
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* TECHNICAL SEO CONTENT + 10 FAQs + WebApplication/FAQPage JSON-LD */}
         <ToolSeoContent
           toolSlug="fancy-text-generator"
           toolName={t('title')}
@@ -1494,12 +1265,7 @@ export default function FancyTextGeneratorPage() {
             { title: t('step2Title'), body: t('step2Body') },
             { title: t('step3Title'), body: t('step3Body') },
           ]}
-          customFaqs={[
-            { q: t('faq1Q'), a: t('faq1A') },
-            { q: t('faq2Q'), a: t('faq2A') },
-            { q: t('faq3Q'), a: t('faq3A') },
-            { q: t('faq4Q'), a: t('faq4A') },
-          ]}
+          customFaqs={faqs}
         />
       </div>
     </GlobalContainer>
