@@ -3628,6 +3628,36 @@ export const tools: Tool[] = [
     createdAt: '2026-12-26T00:00:00.000Z',
     updatedAt: '2026-12-26T00:00:00.000Z',
   },
+  {
+    id: 'tool-gpa-calculator',
+    slug: 'gpa-calculator',
+    name: 'GPA Calculator (4.0 Scale) – College, High School & Cumulative',
+    description:
+      'Free GPA Calculator on the 4.0 scale for college, high school, and middle school. Supports cumulative GPA, weighted AP/Honors 5.0, no-credits mode, what-if target solver, and scale converter.',
+    categoryId: 'cat-education',
+    tags: [
+      'gpa calculator',
+      'gpa calculator 4.0 scale',
+      'college gpa calculator',
+      'high school gpa calculator',
+      'cumulative gpa calculator',
+      'weighted gpa calculator',
+      'unweighted gpa calculator',
+      'semester gpa calculator',
+      'middle school gpa calculator',
+      'what if gpa calculator',
+      'percentage to gpa calculator',
+      'gpa calculator no credits',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 38400,
+    createdAt: '2026-12-26T00:00:00.000Z',
+    updatedAt: '2026-12-26T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
