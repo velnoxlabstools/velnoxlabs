@@ -3723,6 +3723,37 @@ export const tools: Tool[] = [
     createdAt: '2026-12-27T00:00:00.000Z',
     updatedAt: '2026-12-27T00:00:00.000Z',
   },
+  {
+    id: 'tool-study-timetable-planner',
+    slug: 'study-timetable-planner',
+    name: 'Study Timetable Planner – Automatic Weekly Schedule & Study Time Calculator',
+    description:
+      'Free automatic study timetable generator and study time calculator for students. Plan weekly exam schedules from credit hours and difficulty, edit time blocks, print templates, and export .ics or CSV.',
+    categoryId: 'cat-education',
+    tags: [
+      'study timetable planner',
+      'study timetable planner free',
+      'automatic study timetable generator',
+      'study timetable planner template',
+      'study timetable planner printable',
+      'exam study timetable planner',
+      'student study timetable planner',
+      'timetable maker',
+      'study planner',
+      'study time calculator',
+      'study time calculator for students',
+      'study time calculator for college students',
+      'daily time management calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 37800,
+    createdAt: '2026-12-27T00:00:00.000Z',
+    updatedAt: '2026-12-27T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
