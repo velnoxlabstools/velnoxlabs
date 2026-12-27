@@ -3692,6 +3692,37 @@ export const tools: Tool[] = [
     createdAt: '2026-12-26T00:00:00.000Z',
     updatedAt: '2026-12-26T00:00:00.000Z',
   },
+  {
+    id: 'tool-attendance-calculator',
+    slug: 'attendance-calculator',
+    name: 'Attendance Calculator – Student Percentage, Target & Miss Tracker',
+    description:
+      'Free student attendance calculator to check your class attendance percentage, see how many classes you can safely miss or must attend for 75%, 80%, 85%, 90%, or 100% targets, plus subject-wise and monthly tracking.',
+    categoryId: 'cat-education',
+    tags: [
+      'attendance calculator',
+      'student attendance calculator',
+      'percentage attendance calculator',
+      'school attendance calculator',
+      'attendance calculator school',
+      'attendance calculator college',
+      'attendance calculator 75',
+      'attendance calculator 80',
+      'attendance calculator 100 percent',
+      'monthly attendance calculator',
+      'attendance calculator formula',
+      'how is attendance percentage calculated',
+      'class attendance tracker',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 39200,
+    createdAt: '2026-12-27T00:00:00.000Z',
+    updatedAt: '2026-12-27T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
