@@ -3783,6 +3783,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-27T00:00:00.000Z',
     updatedAt: '2026-12-27T00:00:00.000Z',
   },
+  {
+    id: 'tool-profit-margin-markup-calculator',
+    slug: 'profit-margin-markup-calculator',
+    name: 'Profit Margin & Markup Calculator – Gross Margin, Tax & Chart',
+    description:
+      'Free Profit Margin & Markup Calculator for products and retail. Calculate gross margin %, markup %, net profit, target selling price with VAT/GST/sales tax, margin-to-markup chart, bulk CSV export & PDF print.',
+    categoryId: 'cat-business',
+    tags: [
+      'profit margin calculator',
+      'profit margin and markup calculator',
+      'margin markup calculator',
+      'gross margin and markup calculator',
+      'margin percentage calculator',
+      'margin to markup chart',
+      'profit margin formula',
+      'how to calculate profit margin for a product',
+      'margin calculator formula',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 43100,
+    createdAt: '2026-12-27T00:00:00.000Z',
+    updatedAt: '2026-12-27T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
