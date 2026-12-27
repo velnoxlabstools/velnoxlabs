@@ -3754,6 +3754,35 @@ export const tools: Tool[] = [
     createdAt: '2026-12-27T00:00:00.000Z',
     updatedAt: '2026-12-27T00:00:00.000Z',
   },
+  {
+    id: 'tool-purchase-order-generator',
+    slug: 'purchase-order-generator',
+    name: 'Free Purchase Order Generator – Online PO Maker, PDF & Excel CSV',
+    description:
+      'Create professional purchase orders online for free with no watermark. Multi-currency PO generator with vendor details, ship-to address, SKU line items, custom tax/VAT/GST, payment terms, PDF print, and CSV export.',
+    categoryId: 'cat-business',
+    tags: [
+      'purchase order generator',
+      'free purchase order generator',
+      'purchase order generator free',
+      'online purchase order generator',
+      'free online purchase order generator',
+      'purchase order generator excel',
+      'purchase order generator pdf',
+      'simple purchase order generator',
+      'po generator free',
+      'purchase order template',
+      'purchase order maker',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 40500,
+    createdAt: '2026-12-27T00:00:00.000Z',
+    updatedAt: '2026-12-27T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
