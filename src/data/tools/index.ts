@@ -567,7 +567,7 @@ export const tools: Tool[] = [
     slug: 'invoice-generator',
     name: 'AI Free Invoice Generator – No Watermark PDF, India GST & Templates',
     description:
-      'Free AI invoice generator online with no watermark. Create professional PDF invoices, India GST tax bills, freelance invoices, and estimate receipts in USD, EUR, INR, and global currencies with instant download.',
+      'Free AI invoice generator online with no watermark. Create professional PDF invoices, GST/VAT tax bills, freelance invoices, and billing receipts in USD, EUR, INR, and global currencies with instant download.',
     categoryId: 'cat-business',
     tags: [
       'free invoice generator ai',

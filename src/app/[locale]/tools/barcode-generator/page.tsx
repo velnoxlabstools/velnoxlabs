@@ -1,10 +1,11 @@
 'use client';
 
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { siteConfig } from '@/config';
 import JsBarcode from 'jsbarcode';
 import JSZip from 'jszip';
 import {
@@ -287,27 +288,42 @@ export default function BarcodeGeneratorPage() {
     }
   };
 
-  // Print Single or Bulk Labels cleanly
+  // Print Single or Bulk Labels cleanly (HTML-escaped & PNG data URL validated)
   const handlePrintLabels = (items: { title?: string; price?: string; dataUrl: string }[]) => {
     if (items.length === 0) return;
     const printWin = window.open('', '_blank', 'width=800,height=600');
     if (!printWin) return;
 
+    const escapeHtml = (value: string) =>
+      value
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+
+    const safeDataUrl = (url: string) =>
+      /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(url) ? url : '';
+
     const cardsHtml = items
-      .map(
-        (it) => `
+      .map((it) => {
+        const src = safeDataUrl(it.dataUrl);
+        if (!src) return '';
+        const safeTitle = escapeHtml(it.title || '');
+        const safePrice = escapeHtml(it.price || '');
+        return `
       <div style="border: 1px dashed #cbd5e1; padding: 12px; display: inline-flex; flex-direction: column; align-items: center; margin: 8px; page-break-inside: avoid; background: #fff;">
         ${
-          it.title || it.price
+          safeTitle || safePrice
             ? `<div style="width:100%; display:flex; justify-content:space-between; font-family:sans-serif; font-size:12px; font-weight:700; margin-bottom:4px; color:#000;">
-                <span>${it.title || ''}</span><span>${it.price || ''}</span>
+                <span>${safeTitle}</span><span>${safePrice}</span>
                </div>`
             : ''
         }
-        <img src="${it.dataUrl}" style="max-width: 240px; height: auto;" />
+        <img src="${src}" style="max-width: 240px; height: auto;" />
       </div>
-    `
-      )
+    `;
+      })
       .join('');
 
     printWin.document.write(`
@@ -448,8 +464,43 @@ export default function BarcodeGeneratorPage() {
     }
   }, [format, tUI]);
 
+  const locale = useLocale();
+  const baseOrigin = siteConfig.url.replace(/\/$/, '');
+  const localePrefix = locale === 'en' ? '' : `/${locale}`;
+  const breadcrumbJsonLd = useMemo(
+    () => ({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: siteConfig.name,
+          item: `${baseOrigin}${localePrefix || '/'}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Tools',
+          item: `${baseOrigin}${localePrefix}/tools`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: tUI('title'),
+          item: `${baseOrigin}${localePrefix}/tools/barcode-generator`,
+        },
+      ],
+    }),
+    [baseOrigin, localePrefix, tUI]
+  );
+
   return (
     <GlobalContainer maxWidth="2xl">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <div style={{ paddingTop: 'var(--space-8)', paddingBottom: 'var(--space-16)' }}>
         <SectionHeading
           toolSlug="barcode-generator"

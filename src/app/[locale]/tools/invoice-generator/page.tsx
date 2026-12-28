@@ -6,6 +6,7 @@ import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { getCurrencyCode } from '@/lib/format';
+import { siteConfig } from '@/config';
 import {
   FileText,
   Download,
@@ -99,6 +100,13 @@ export default function InvoiceGeneratorPage() {
   const [invoiceDate, setInvoiceDate] = useState(todayISO());
   const [dueDate, setDueDate] = useState(addDays(todayISO(), 14));
   const [currency, setCurrency] = useState(() => getCurrencyCode(locale) || 'USD');
+  const prevLocaleRef = useRef(locale);
+  useEffect(() => {
+    if (prevLocaleRef.current !== locale) {
+      prevLocaleRef.current = locale;
+      setCurrency(getCurrencyCode(locale) || 'USD');
+    }
+  }, [locale]);
 
   // Line Items
   const [items, setItems] = useState<LineItem[]>([
@@ -215,18 +223,23 @@ export default function InvoiceGeneratorPage() {
   const formatCurrency = (amount: number, code: string) =>
     formatCurrencyWithLocale(amount, code, locale);
 
-  // Logo uploader
+  // Logo uploader (PNG/JPEG/WebP only — blocks SVG XSS)
   const handleLogoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
+    if (!['image/png', 'image/jpeg', 'image/webp'].includes(file.type)) {
+      alert('Please upload a PNG, JPEG, or WebP logo image.');
+      return;
+    }
     if (file.size > 2 * 1024 * 1024) {
       alert('Logo image should be under 2MB.');
       return;
     }
     const reader = new FileReader();
     reader.onload = (event) => {
-      if (typeof event.target?.result === 'string') {
-        setBusinessLogo(event.target.result);
+      const result = typeof event.target?.result === 'string' ? event.target.result : '';
+      if (/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(result)) {
+        setBusinessLogo(result);
       }
     };
     reader.readAsDataURL(file);
@@ -575,24 +588,40 @@ export default function InvoiceGeneratorPage() {
       </div>
 
       {/* Line Items Table */}
-      <table style={{ width: '100%', borderCollapse: 'collapse', marginBottom: '24px' }}>
-        <thead>
-          <tr style={{ backgroundColor: templateConfig.tableHeadBg }}>
-            <th
-              style={{
-                textAlign: 'left',
-                padding: '12px 14px',
-                fontSize: '0.75rem',
-                fontWeight: 800,
-                color: templateConfig.primary,
-                textTransform: 'uppercase',
-                letterSpacing: '0.06em',
-                borderBottom: `2px solid ${templateConfig.accentBorder}`,
-              }}
-            >
-              {tUI('description')}
-            </th>
-            {template === 'gst' && (
+      <div style={{ overflowX: 'auto', marginBottom: '24px' }}>
+        <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+          <thead>
+            <tr style={{ backgroundColor: templateConfig.tableHeadBg }}>
+              <th
+                style={{
+                  textAlign: 'left',
+                  padding: '12px 14px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: templateConfig.primary,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.06em',
+                  borderBottom: `2px solid ${templateConfig.accentBorder}`,
+                }}
+              >
+                {tUI('description')}
+              </th>
+              {template === 'gst' && (
+                <th
+                  style={{
+                    textAlign: 'center',
+                    padding: '12px',
+                    fontSize: '0.75rem',
+                    fontWeight: 800,
+                    color: templateConfig.primary,
+                    textTransform: 'uppercase',
+                    borderBottom: `2px solid ${templateConfig.accentBorder}`,
+                    width: '90px',
+                  }}
+                >
+                  HSN/SAC
+                </th>
+              )}
               <th
                 style={{
                   textAlign: 'center',
@@ -602,117 +631,103 @@ export default function InvoiceGeneratorPage() {
                   color: templateConfig.primary,
                   textTransform: 'uppercase',
                   borderBottom: `2px solid ${templateConfig.accentBorder}`,
-                  width: '90px',
+                  width: '70px',
                 }}
               >
-                HSN/SAC
+                {tUI('qty')}
               </th>
-            )}
-            <th
-              style={{
-                textAlign: 'center',
-                padding: '12px',
-                fontSize: '0.75rem',
-                fontWeight: 800,
-                color: templateConfig.primary,
-                textTransform: 'uppercase',
-                borderBottom: `2px solid ${templateConfig.accentBorder}`,
-                width: '70px',
-              }}
-            >
-              {tUI('qty')}
-            </th>
-            <th
-              style={{
-                textAlign: 'right',
-                padding: '12px',
-                fontSize: '0.75rem',
-                fontWeight: 800,
-                color: templateConfig.primary,
-                textTransform: 'uppercase',
-                borderBottom: `2px solid ${templateConfig.accentBorder}`,
-                width: '120px',
-              }}
-            >
-              {tUI('rate')}
-            </th>
-            <th
-              style={{
-                textAlign: 'right',
-                padding: '12px 14px',
-                fontSize: '0.75rem',
-                fontWeight: 800,
-                color: templateConfig.primary,
-                textTransform: 'uppercase',
-                borderBottom: `2px solid ${templateConfig.accentBorder}`,
-                width: '130px',
-              }}
-            >
-              {tUI('amount')}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {items.map((it, idx) => (
-            <tr
-              key={it.id}
-              style={{
-                backgroundColor: idx % 2 === 0 ? '#ffffff' : '#fafafa',
-                borderBottom: '1px solid #e2e8f0',
-              }}
-            >
-              <td style={{ padding: '12px 14px', fontSize: '0.85rem', color: '#1e293b' }}>
-                <div style={{ fontWeight: 600 }}>{it.description || '—'}</div>
-              </td>
-              {template === 'gst' && (
+              <th
+                style={{
+                  textAlign: 'right',
+                  padding: '12px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: templateConfig.primary,
+                  textTransform: 'uppercase',
+                  borderBottom: `2px solid ${templateConfig.accentBorder}`,
+                  width: '120px',
+                }}
+              >
+                {tUI('rate')}
+              </th>
+              <th
+                style={{
+                  textAlign: 'right',
+                  padding: '12px 14px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: templateConfig.primary,
+                  textTransform: 'uppercase',
+                  borderBottom: `2px solid ${templateConfig.accentBorder}`,
+                  width: '130px',
+                }}
+              >
+                {tUI('amount')}
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {items.map((it, idx) => (
+              <tr
+                key={it.id}
+                style={{
+                  backgroundColor: idx % 2 === 0 ? '#ffffff' : '#fafafa',
+                  borderBottom: '1px solid #e2e8f0',
+                }}
+              >
+                <td style={{ padding: '12px 14px', fontSize: '0.85rem', color: '#1e293b' }}>
+                  <div style={{ fontWeight: 600 }}>{it.description || '—'}</div>
+                </td>
+                {template === 'gst' && (
+                  <td
+                    style={{
+                      padding: '12px',
+                      fontSize: '0.8rem',
+                      color: '#64748b',
+                      textAlign: 'center',
+                    }}
+                  >
+                    {it.hsnCode || '—'}
+                  </td>
+                )}
                 <td
                   style={{
                     padding: '12px',
-                    fontSize: '0.8rem',
-                    color: '#64748b',
+                    fontSize: '0.85rem',
+                    color: '#1e293b',
                     textAlign: 'center',
                   }}
                 >
-                  {it.hsnCode || '—'}
+                  {it.quantity}
                 </td>
-              )}
-              <td
-                style={{
-                  padding: '12px',
-                  fontSize: '0.85rem',
-                  color: '#1e293b',
-                  textAlign: 'center',
-                }}
-              >
-                {it.quantity}
-              </td>
-              <td
-                style={{
-                  padding: '12px',
-                  fontSize: '0.85rem',
-                  color: '#1e293b',
-                  textAlign: 'right',
-                  fontFamily: 'monospace',
-                }}
-              >
-                {formatCurrency(Number(it.rate) || 0, currency)}
-              </td>
-              <td
-                style={{
-                  padding: '12px 14px',
-                  fontSize: '0.85rem',
-                  fontWeight: 700,
-                  color: '#0f172a',
-                  textAlign: 'right',
-                  fontFamily: 'monospace',
-                }}
-              >
-                {formatCurrency((Number(it.quantity) || 0) * (Number(it.rate) || 0), currency)}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+                <td
+                  style={{
+                    padding: '12px',
+                    fontSize: '0.85rem',
+                    color: '#1e293b',
+                    textAlign: 'right',
+                    fontFamily: 'monospace',
+                  }}
+                >
+                  {formatCurrency(Number(it.rate) || 0, currency)}
+                </td>
+                <td
+                  style={{
+                    padding: '12px 14px',
+                    fontSize: '0.85rem',
+                    fontWeight: 700,
+                    color: '#0f172a',
+                    textAlign: 'right',
+                    fontFamily: 'monospace',
+                  }}
+                >
+                  {formatCurrency((Number(it.quantity) || 0) * (Number(it.rate) || 0), currency)}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       {/* Bottom Grid: Payment Info + Totals */}
       <div
@@ -994,6 +1009,35 @@ export default function InvoiceGeneratorPage() {
       `}</style>
 
       <GlobalContainer maxWidth="2xl">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                {
+                  '@type': 'ListItem',
+                  position: 1,
+                  name: siteConfig.name,
+                  item: `${siteConfig.url.replace(/\/$/, '')}${locale === 'en' ? '/' : `/${locale}`}`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 2,
+                  name: 'Tools',
+                  item: `${siteConfig.url.replace(/\/$/, '')}${locale === 'en' ? '' : `/${locale}`}/tools`,
+                },
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: tUI('title'),
+                  item: `${siteConfig.url.replace(/\/$/, '')}${locale === 'en' ? '' : `/${locale}`}/tools/invoice-generator`,
+                },
+              ],
+            }),
+          }}
+        />
         <div style={{ paddingTop: 'var(--space-8)', paddingBottom: 'var(--space-16)' }}>
           {/* Section Heading */}
           <SectionHeading
