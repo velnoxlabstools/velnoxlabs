@@ -3864,6 +3864,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-ecommerce-profit-calculator',
+    slug: 'ecommerce-profit-calculator',
+    name: 'E-commerce Seller Profit Calculator – Fees, ROAS, Returns & CSV',
+    description:
+      'Free global e-commerce profit calculator for marketplace and DTC sellers. Calculate net profit, margin, ROI, break-even ROAS, return/RTO losses, VAT/GST/sales tax, target selling price, SKU comparison, PDF & Excel CSV.',
+    categoryId: 'cat-business',
+    tags: [
+      'ecommerce profit calculator',
+      'e-commerce seller profit calculator',
+      'marketplace fee calculator',
+      'break-even roas calculator',
+      'online seller profit calculator',
+      'ecommerce profit margin calculator',
+      'ecommerce seller calculator excel',
+      'return rate profit calculator',
+      'dtc profit calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 39200,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
