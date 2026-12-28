@@ -20,7 +20,24 @@ export const CURRENCIES: CurrencyMeta[] = [
   { code: 'BRL', symbol: 'R$', decimals: 2, label: 'BRL (R$)' },
   { code: 'MXN', symbol: 'MX$', decimals: 2, label: 'MXN (MX$)' },
   { code: 'SGD', symbol: 'S$', decimals: 2, label: 'SGD (S$)' },
+  { code: 'RUB', symbol: '₽', decimals: 2, label: 'RUB (₽)' },
 ];
+
+export function getDefaultCurrencyForLocale(locale: string): string {
+  const map: Record<string, string> = {
+    en: 'USD',
+    es: 'EUR',
+    de: 'EUR',
+    fr: 'EUR',
+    it: 'EUR',
+    pt: 'BRL',
+    ru: 'RUB',
+    ja: 'JPY',
+    ko: 'KRW',
+    zh: 'CNY',
+  };
+  return map[locale] ?? 'USD';
+}
 
 export interface ProductInput {
   cost: string | number;

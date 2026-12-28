@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, useCallback, useRef } from 'react';
+import React, { useState, useMemo, useCallback, useRef, useEffect } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
@@ -8,6 +8,7 @@ import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { siteConfig } from '@/config';
 import {
   CURRENCIES,
+  getDefaultCurrencyForLocale,
   MARGIN_MARKUP_CHART,
   calculateProductMargin,
   marginToMarkup,
@@ -101,7 +102,14 @@ export default function ProfitMarginMarkupPage() {
   }, []);
 
   const [activeTab, setActiveTab] = useState<ActiveTab>('product');
-  const [currency, setCurrency] = useState('USD');
+  const [currency, setCurrency] = useState(() => getDefaultCurrencyForLocale(locale));
+  const prevLocaleRef = useRef(locale);
+  useEffect(() => {
+    if (prevLocaleRef.current !== locale) {
+      prevLocaleRef.current = locale;
+      setCurrency(getDefaultCurrencyForLocale(locale));
+    }
+  }, [locale]);
   const [taxRate, setTaxRate] = useState('10');
   const [taxIncluded, setTaxIncluded] = useState(false);
 

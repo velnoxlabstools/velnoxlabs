@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, useCallback, useRef } from 'react';
+import React, { useState, useMemo, useCallback, useRef, useEffect } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
@@ -8,6 +8,7 @@ import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { siteConfig } from '@/config';
 import {
   CURRENCIES,
+  getDefaultCurrencyForLocale,
   TAX_LABELS,
   calculatePoTotals,
   formatMoney,
@@ -104,7 +105,16 @@ export default function PurchaseOrderGeneratorPage() {
   }, []);
 
   const [activeTab, setActiveTab] = useState<ActiveTab>('edit');
-  const [doc, setDoc] = useState<PoDocument>(makeSamplePo);
+  const [doc, setDoc] = useState<PoDocument>(() =>
+    makeSamplePo(getDefaultCurrencyForLocale(locale))
+  );
+  const prevLocaleRef = useRef(locale);
+  useEffect(() => {
+    if (prevLocaleRef.current !== locale) {
+      prevLocaleRef.current = locale;
+      setDoc((prev) => ({ ...prev, currency: getDefaultCurrencyForLocale(locale) }));
+    }
+  }, [locale]);
   const [logoDataUrl, setLogoDataUrl] = useState<string>('');
   const [logoError, setLogoError] = useState<string>('');
   const [bulkTaxRate, setBulkTaxRate] = useState('8');
@@ -804,7 +814,7 @@ export default function PurchaseOrderGeneratorPage() {
             </button>
             <button
               type="button"
-              onClick={() => setDoc(makeSamplePo())}
+              onClick={() => setDoc(makeSamplePo(getDefaultCurrencyForLocale(locale)))}
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -825,7 +835,7 @@ export default function PurchaseOrderGeneratorPage() {
             <button
               type="button"
               onClick={() => {
-                setDoc(makeEmptyPo());
+                setDoc(makeEmptyPo(getDefaultCurrencyForLocale(locale)));
                 setLogoDataUrl('');
               }}
               style={{

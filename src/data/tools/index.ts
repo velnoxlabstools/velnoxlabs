@@ -3810,6 +3810,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-27T00:00:00.000Z',
     updatedAt: '2026-12-27T00:00:00.000Z',
   },
+  {
+    id: 'tool-break-even-point-calculator',
+    slug: 'break-even-point-calculator',
+    name: 'Break-Even Point Calculator – Units, Revenue, Chart & Multi-Product',
+    description:
+      'Free business Break-Even Point Calculator with contribution margin, visual revenue vs. cost chart, cash break-even, target profit solver, multi-product sales mix, margin of safety, PDF print & Excel CSV export.',
+    categoryId: 'cat-business',
+    tags: [
+      'break-even point calculator',
+      'break even point calculator',
+      'break-even point calculator excel',
+      'multi-product break-even point calculator',
+      'sales mix break-even point calculator',
+      'break-even point calculator contribution margin',
+      'cash break-even point calculator',
+      'break-even point calculator with cost and revenue',
+      'break-even point calculator in dollars',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 38900,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

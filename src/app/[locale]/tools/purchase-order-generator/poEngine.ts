@@ -24,7 +24,24 @@ export const CURRENCIES: CurrencyMeta[] = [
   { code: 'BRL', symbol: 'R$', decimals: 2, label: 'BRL (R$)' },
   { code: 'MXN', symbol: 'MX$', decimals: 2, label: 'MXN (MX$)' },
   { code: 'SGD', symbol: 'S$', decimals: 2, label: 'SGD (S$)' },
+  { code: 'RUB', symbol: '₽', decimals: 2, label: 'RUB (₽)' },
 ];
+
+export function getDefaultCurrencyForLocale(locale: string): string {
+  const map: Record<string, string> = {
+    en: 'USD',
+    es: 'EUR',
+    de: 'EUR',
+    fr: 'EUR',
+    it: 'EUR',
+    pt: 'BRL',
+    ru: 'RUB',
+    ja: 'JPY',
+    ko: 'KRW',
+    zh: 'CNY',
+  };
+  return map[locale] ?? 'USD';
+}
 
 export const TAX_LABELS = ['Tax', 'VAT', 'GST', 'Sales Tax', 'HST'] as const;
 
@@ -279,7 +296,7 @@ export function buildPoCsv(doc: PoDocument, totals: PoTotals, labels: PoCsvLabel
   return `\uFEFF${metaRows.map((r) => r.map(escapeCsvCell).join(',')).join('\r\n')}\r\n`;
 }
 
-export function makeSamplePo(): PoDocument {
+export function makeSamplePo(defaultCurrency = 'USD'): PoDocument {
   const today = new Date();
   const isoToday = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const due = new Date(today.getTime() + 14 * 86400_000);
@@ -293,7 +310,7 @@ export function makeSamplePo(): PoDocument {
     paymentTerms: 'net_30',
     customTerms: '',
     shippingMethod: 'Ground Freight',
-    currency: 'USD',
+    currency: defaultCurrency,
     taxLabel: 'Tax',
     buyer: {
       name: 'Northwind Retail Group',
@@ -354,7 +371,7 @@ export function makeSamplePo(): PoDocument {
   };
 }
 
-export function makeEmptyPo(): PoDocument {
+export function makeEmptyPo(defaultCurrency = 'USD'): PoDocument {
   const today = new Date();
   const isoToday = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   return {
@@ -365,7 +382,7 @@ export function makeEmptyPo(): PoDocument {
     paymentTerms: 'net_30',
     customTerms: '',
     shippingMethod: '',
-    currency: 'USD',
+    currency: defaultCurrency,
     taxLabel: 'Tax',
     buyer: { name: '', contact: '', address: '', email: '', phone: '', taxId: '' },
     vendor: { name: '', contact: '', address: '', email: '', phone: '', taxId: '' },
