@@ -3837,6 +3837,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-quotation-estimate-generator',
+    slug: 'quotation-estimate-generator',
+    name: 'Free Quotation & Estimate Generator – Quote Maker, PDF & Excel CSV',
+    description:
+      'Create pre-sale quotations, project estimates, and proposals online for free with no watermark. 15 currencies with locale defaults, VAT/GST/sales tax, deposit & balance due, client signature block, PDF print, and Excel CSV export.',
+    categoryId: 'cat-business',
+    tags: [
+      'quotation generator',
+      'estimate generator',
+      'quote generator',
+      'free online quotation generator',
+      'quotation maker online free',
+      'estimate maker online free',
+      'quotation and estimate generator pdf',
+      'quotation and estimate generator online free',
+      'project proposal quote template',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 36400,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
