@@ -3891,6 +3891,32 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-cash-flow-forecast-calculator',
+    slug: 'cash-flow-forecast-calculator',
+    name: 'Cash Flow Forecast Calculator – 12-Month & 13-Week Excel CSV',
+    description:
+      'Free Cash Flow Forecast Calculator for small businesses and startups. Build 12-month or 13-week cash projections with opening balance, inflows, fixed/variable outflows, runway alerts, chart, PDF print & Excel CSV template.',
+    categoryId: 'cat-business',
+    tags: [
+      'cash flow forecast calculator',
+      'cash flow forecast calculator excel',
+      'cash flow forecast template excel',
+      '12 month cash flow forecast',
+      '13 week cash flow forecast',
+      'cash flow projection calculator',
+      'cash runway calculator',
+      'cash flow calculation',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 35600,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
