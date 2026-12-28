@@ -3944,6 +3944,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-inventory-reorder-point-calculator',
+    slug: 'inventory-reorder-point-calculator',
+    name: 'Inventory Reorder Point & Safety Stock Calculator – EOQ & CSV',
+    description:
+      'Free Reorder Point & Safety Stock Calculator with Max-Avg & Z-score methods, buffer/min/max stock levels, EOQ cost curve calculator, multi-SKU reorder alert sheet, PDF print & Excel CSV export.',
+    categoryId: 'cat-business',
+    tags: [
+      'inventory reorder point calculator',
+      'reorder point calculator',
+      'safety stock calculator',
+      'safety stock formula',
+      'eoq calculator',
+      'reorder level formula in eoq',
+      'minimum stock level formula',
+      'maximum stock level formula',
+      'buffer stock formula',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 37200,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
