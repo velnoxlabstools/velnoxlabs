@@ -3917,6 +3917,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-roas-calculator',
+    slug: 'roas-calculator',
+    name: 'ROAS & Advertising Profit Calculator – Meta, Google, POAS & Funnel',
+    description:
+      'Free ROAS Calculator for Meta/Facebook Ads, Google Ads, TikTok Ads & dropshipping. Calculate campaign ROAS, POAS, MER (blended ROAS), CPA, AOV, CPM/CTR/CVR ad funnel simulator, comparison table & Excel CSV.',
+    categoryId: 'cat-business',
+    tags: [
+      'roas calculator',
+      'roas calculator free',
+      'meta ads roas calculator',
+      'facebook ads roas calculator',
+      'roas calculator dropshipping',
+      'poas calculator',
+      'mer calculator',
+      'what is a good roas',
+      'ad funnel calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 41800,
+    createdAt: '2026-12-28T00:00:00.000Z',
+    updatedAt: '2026-12-28T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
