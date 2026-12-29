@@ -2363,6 +2363,31 @@ export const tools: Tool[] = [
     createdAt: '2026-12-29T00:00:00.000Z',
     updatedAt: '2026-12-29T00:00:00.000Z',
   },
+  {
+    id: 'tool-us-state-sales-tax-calculator',
+    slug: 'us-state-sales-tax-calculator',
+    name: 'US State Sales Tax Calculator – Add, Reverse Tax & 2026 Rates Table',
+    description:
+      'Calculate US sales tax forward or reverse tax from total receipts using 2026 Tax Foundation state and average local rates for all 50 states + DC. Includes effective tax rate finder, custom local override, searchable table & CSV export.',
+    categoryId: 'cat-finance',
+    tags: [
+      'us state sales tax calculator',
+      'us reverse sales tax calculator',
+      'how to calculate sales tax backwards from total',
+      'how to calculate tax from total amount',
+      'remove tax from total calculator',
+      'sales tax calculator 2026',
+      'state sales tax rates table',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: false,
+    isNew: true,
+    usageCount: 110,
+    createdAt: '2026-12-29T00:00:00.000Z',
+    updatedAt: '2026-12-29T00:00:00.000Z',
+  },
 
   // ============ EDUCATION ============
   {
