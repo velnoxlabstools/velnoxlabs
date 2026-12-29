@@ -2388,6 +2388,30 @@ export const tools: Tool[] = [
     createdAt: '2026-12-29T00:00:00.000Z',
     updatedAt: '2026-12-29T00:00:00.000Z',
   },
+  {
+    id: 'tool-monthly-budget-planner',
+    slug: 'monthly-budget-planner',
+    name: 'Monthly Budget Planner & Calculator – 50/30/20 Rule, Goals & CSV',
+    description:
+      'Free browser-local monthly budget planner and calculator. Track income, categorize expenses into Needs, Wants, and Savings, check the 50/30/20 rule, estimate savings goal dates, print to PDF & export Excel CSV.',
+    categoryId: 'cat-finance',
+    tags: [
+      'monthly budget planner calculator',
+      'monthly budget calculator free',
+      '50 30 20 budget calculator',
+      'personal budget planner excel csv',
+      'monthly expense calculator',
+      'savings goal calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: false,
+    isNew: true,
+    usageCount: 105,
+    createdAt: '2026-12-29T00:00:00.000Z',
+    updatedAt: '2026-12-29T00:00:00.000Z',
+  },
 
   // ============ EDUCATION ============
   {
