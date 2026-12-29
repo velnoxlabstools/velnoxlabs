@@ -2337,6 +2337,32 @@ export const tools: Tool[] = [
     createdAt: '2025-08-10T00:00:00.000Z',
     updatedAt: '2026-11-24T00:00:00.000Z',
   },
+  {
+    id: 'tool-overtime-pay-tax-calculator',
+    slug: 'overtime-pay-tax-calculator',
+    name: 'Overtime Pay & Tax Calculator – Hourly Wage, 1.5x/2x & Take-Home Pay',
+    description:
+      'Estimate hourly wages, 1.5x/2x overtime pay, tax withholding, and net take-home pay per week, bi-weekly, semi-monthly, or monthly paycheck. Includes 2026 US, UK, Canada/Ontario & custom tax presets, scenario comparison, and Excel CSV export.',
+    categoryId: 'cat-finance',
+    tags: [
+      'overtime pay tax calculator',
+      'hourly wage tax calculator',
+      'overtime tax deductions',
+      'overtime pay calculator ontario',
+      'hourly wage tax calculator uk',
+      'paycheck tax calculator',
+      'weekly paycheck calculator',
+      'time and a half tax calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: false,
+    isNew: true,
+    usageCount: 120,
+    createdAt: '2026-12-29T00:00:00.000Z',
+    updatedAt: '2026-12-29T00:00:00.000Z',
+  },
 
   // ============ EDUCATION ============
   {
