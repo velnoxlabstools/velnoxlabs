@@ -2059,6 +2059,31 @@ export const tools: Tool[] = [
     createdAt: '2025-07-01T00:00:00.000Z',
     updatedAt: '2026-11-24T00:00:00.000Z',
   },
+  {
+    id: 'tool-fence-installation-cost-calculator',
+    slug: 'fence-installation-cost-calculator',
+    name: 'Fence Installation Cost Calculator – Wood, Vinyl, Chain Link & DIY',
+    description:
+      'Estimate fence installation cost by length, height, gates, labor, removal, and slope. Compare Wood Privacy, Vinyl, Chain Link, Wrought Iron & Aluminum fences side by side with posts, concrete bags, PDF print & CSV export.',
+    categoryId: 'cat-utility',
+    tags: [
+      'fence installation cost calculator',
+      'vinyl fence installation cost calculator',
+      'wood fence installation cost calculator',
+      'chain link fence installation cost calculator',
+      'wrought iron fence installation cost calculator',
+      'privacy fence installation cost calculator',
+      'fence material calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: false,
+    isNew: true,
+    usageCount: 95,
+    createdAt: '2026-12-29T00:00:00.000Z',
+    updatedAt: '2026-12-29T00:00:00.000Z',
+  },
 
   // ============ HEALTH / SHOPPING ============
   {
