@@ -322,7 +322,7 @@ ${tUI('basedOnCalculation', {
               { id: 'compare', label: tUI('tabCompare'), icon: Scale },
               {
                 id: 'freelance',
-                label: tUI('tabFreelance') || 'AI Freelance Rate',
+                label: tUI('tabFreelance') || 'Freelance Rate',
                 icon: Briefcase,
               },
             ].map((tab) => {

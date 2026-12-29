@@ -6,12 +6,12 @@
     "statsTools": "TOOLS",
     "statsCategories": "CATEGORIES",
     "statsPrivacy": "PRIVACY",
-    "popularTitle": "🔥 Popular Tools",
+    "popularTitle": "Popular Tools",
     "popularSubtitle": "Most-used tools by our community.",
-    "latestTitle": "🆕 Latest Tools",
-    "latestSubtitle": "Freshly added tools — try them out!",
+    "latestTitle": "Recently Added",
+    "latestSubtitle": "New tools we just shipped.",
     "allToolsTitle": "All Tools",
-    "allToolsSubtitle": "Explore all fully implemented developer tools ready for immediate use.",
+    "allToolsSubtitle": "Browse utilities across business, finance, PDF, image, developer, education, and everyday categories.",
     "openTool": "Open tool →"
   },
   "Header": {
@@ -24,7 +24,7 @@
     "navBrowse": "BROWSE",
     "allTools": "All Tools",
     "allCategories": "All Categories",
-    "allToolsDesc": "Browse all 51+ tools",
+    "allToolsDesc": "Browse all 130+ tools",
     "allCategoriesDesc": "Browse tools by category",
     "noToolsFound": "No tools found for",
     "pricing": "Pricing",
@@ -42,7 +42,7 @@
       },
       "security": {
         "name": "Security & Privacy",
-        "description": "Hashing, encoding, and privacy-first tools."
+        "description": "Hashing, encoding, and browser-local privacy utilities."
       },
       "text": {
         "name": "Text & Content",
@@ -111,32 +111,32 @@
     }
   },
   "AboutPage": {
-    "metaTitle": "About VelnoxLabs - 51+ Free Browser-Based Tools",
-    "metaDescription": "Learn more about VelnoxLabs. 51+ free, fast, and private browser-based tools for developers and everyday work. No sign-up. 100% privacy.",
+    "metaTitle": "About VelnoxLabs - 130+ Free Browser Tools",
+    "metaDescription": "Learn why VelnoxLabs exists. Over 130 free browser-based tools for developers, small businesses, students, and everyday work. No sign-up required.",
     "title": "About VelnoxLabs",
-    "heroText": "VelnoxLabs is a collection of 51+ free, browser-based tools designed for developers and everyday work. No sign-up. No tracking. No hidden charges. Just fast, private utilities that run 100% in your browser.",
+    "heroText": "VelnoxLabs brings together 130+ free browser-based tools for everyday work — from developer formatters and PDF/image utilities to business calculators, student tools, and quick games. No accounts, no paywalls, and no unnecessary uploads.",
     "features": {
-      "privateTitle": "🔒 Private by Default",
-      "privateDesc": "All tools execute purely client-side. Your data never leaves your device, and we never upload or store your payloads on any server.",
-      "frictionTitle": "⚡ Zero Friction",
-      "frictionDesc": "No account creation, sign-up forms, or paywalls. Open the tool you need and complete your task instantly.",
-      "devTitle": "🛠️ Built for Developers",
-      "devDesc": "From JSON formatting to cURL conversion and Cron generation, our tools streamline your daily workflow.",
-      "freeTitle": "🌍 Free Forever",
-      "freeDesc": "We believe essential utilities should be accessible to everyone. All 51+ tools are 100% free to use."
+      "privateTitle": "Runs in Your Browser",
+      "privateDesc": "Most tools process everything locally on your device. Your files, numbers, and text stay in your tab instead of being sent to a remote server.",
+      "frictionTitle": "No Account Needed",
+      "frictionDesc": "Skip login walls and trial prompts. Open the tool you need, get the job done, and move on.",
+      "devTitle": "Built for Real Tasks",
+      "devDesc": "From JSON formatting and cURL conversion to invoices, quotes, PDF edits, and unit calculators, every tool focuses on doing one job well.",
+      "freeTitle": "Free to Use",
+      "freeDesc": "Core utilities should not be locked behind monthly subscriptions. All 130+ tools on VelnoxLabs are free to open and use."
     },
     "storyTitle": "Why I Built VelnoxLabs",
-    "storyText": "I was tired of slow, ad-filled tool websites that upload your data to their servers just to format a simple JSON file or resize an image. So I built VelnoxLabs — a place where you can use everyday developer and utility tools without any friction. Everything runs in your browser, so your privacy is always protected.",
+    "storyText": "I got tired of slow, ad-heavy tool sites that forced an account or uploaded private files just to format JSON, resize a photo, or print an invoice. VelnoxLabs started as a small set of clean browser utilities and grew into a full toolbox for developers, freelancers, shop owners, and students.",
     "contactTitle": "Get in Touch",
-    "contactText": "Have feedback, a tool suggestion, or just want to say hi? Feel free to reach out.",
-    "ctaButton": "Browse All 51+ Tools"
+    "contactText": "Spotted a bug or have a tool idea? Send a note anytime.",
+    "ctaButton": "Browse All 130+ Tools"
   },
   "ContactPage": {
     "metaTitle": "Contact VelnoxLabs - Get in Touch",
     "metaDescription": "Have a question, feedback, or a tool suggestion? Contact the VelnoxLabs team. We reply within 24 hours.",
     "title": "Contact Us",
     "subtitle": "Have a question, feedback, or a tool suggestion? We'd love to hear from you.",
-    "emailTitle": "📧 Email Us",
+    "emailTitle": "Email Us",
     "replyTime": "We typically reply within 24 hours.",
     "suggestionNote": "For tool suggestions, please mention the tool name and what it should do."
   },
@@ -154,7 +154,7 @@
     "title": "Pricing",
     "subtitle": "All VelnoxLabs tools are 100% free. No sign-up, no hidden charges, no paywalls.",
     "freeForever": "✨ Free Forever",
-    "freeForeverText": "Enjoy unlimited access to all 51+ tools, forever.",
+    "freeForeverText": "Enjoy unlimited access to all 130+ tools, forever.",
     "belief": "We believe essential utilities should be accessible to everyone."
   },
   "PrivacyPage": {
@@ -218,26 +218,26 @@
   },
   "Tools": {
     "user-agent-parser": {
-      "name": "AI User-Agent Parser Online (Advanced) – ua-parser-js, Python, Java & PHP",
+      "name": "User-Agent Parser Online (Advanced) – ua-parser-js, Python, Java & PHP",
       "description": "Free AI User-Agent parser online. Decode browser, engine, OS, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with Vanilla JS, ua-parser-js (npm), Python, Java & PHP snippets."
     },
     "ulid-generator-and-parser": {
-      "name": "AI ULID Generator, Decoder & Validator – ULID to UUID Converter",
-      "description": "Free AI ULID generator, decoder, and validator online. Generate monotonic sortable ULIDs, convert ULID to timestamp or UUID, compare ULID vs UUID, and copy Java, npm, and Python snippets."
+      "name": "ULID Generator, Decoder & Validator – ULID to UUID Converter",
+      "description": "Free ULID generator, decoder, and validator online. Generate monotonic sortable ULIDs, convert ULID to timestamp or UUID, compare ULID vs UUID, and copy Java, npm, and Python snippets."
     },
     "nanoid-generator": {
-      "name": "AI NanoID Generator Online – Custom Alphabet & Collision Calculator",
-      "description": "Free online AI NanoID Generator with collision calculator, custom alphabet presets, Stripe-style prefixes, batch export (JSON/CSV/TXT), and code snippets for Node.js, Python, Rust, Go & C#."
+      "name": "NanoID Generator Online – Custom Alphabet & Collision Calculator",
+      "description": "Free online NanoID Generator with collision calculator, custom alphabet presets, Stripe-style prefixes, batch export (JSON/CSV/TXT), and code snippets for Node.js, Python, Rust, Go & C#."
     },
     "csp-header-builder-and-validator": {
-      "name": "AI CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator",
-      "description": "Free online AI CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export."
+      "name": "CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator",
+      "description": "Free online CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export."
     },
     "json-formatter": {
-      "name": "AI JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online",
-      "description": "Free online AI JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.",
-      "title": "AI JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online",
-      "subtitle": "Free online AI JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.",
+      "name": "JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online",
+      "description": "Free online JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.",
+      "title": "JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online",
+      "subtitle": "Free online JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.",
       "inputLabel": "JSON Input:",
       "outputLabel": "Formatted Output:",
       "formatBtn": "Format / Beautify",
@@ -260,111 +260,111 @@
       "faq3A": "Yes, this tool is fully responsive and works on desktop, tablet, and mobile browsers."
     },
     "image-resizer": {
-      "name": "AI Image Resizer in KB, MB & CM – Resize to 20KB, 50KB, 100KB Without Cropping",
-      "description": "Free AI online image resizer in KB, MB & CM. Resize photos to 20KB, 50KB, 100KB, or 200KB, convert cm at 300 DPI for passports, and resize for Instagram without cropping using AI Ambient Blur Fill."
+      "name": "Image Resizer in KB, MB & CM – Resize to 20KB, 50KB, 100KB Without Cropping",
+      "description": "Free online image resizer in KB, MB & CM. Resize photos to 20KB, 50KB, 100KB, or 200KB, convert cm at 300 DPI for passports, and resize for Instagram without cropping Ambient Blur Fill."
     },
     "invoice-generator": {
-      "name": "AI Free Invoice Generator – No Watermark PDF, India GST & Templates",
+      "name": "Free Invoice Generator – PDF Invoices, Tax & Templates",
       "description": "Create professional PDF invoices in INR, Euro, and USD. A free, no-login alternative to Zoho and Invoice-Generator.com."
     },
     "base64-encoder": {
-      "name": "AI Base64 Encoder & Decoder Online – File to Base64 & Base64 to PDF",
-      "description": "Free AI Base64 encoder & decoder online. Convert image/file to Base64, decode Base64 to PDF, audio, video & images with AI auto-repair, 76-char MIME wrap, Base64URL, and HTML/CSS snippets."
+      "name": "Base64 Encoder & Decoder Online – File to Base64 & Base64 to PDF",
+      "description": "Free Base64 encoder & decoder online. Convert image/file to Base64, decode Base64 to PDF, audio, video & images auto-repair, 76-char MIME wrap, Base64URL, and HTML/CSS snippets."
     },
     "cron-expression-generator": {
-      "name": "AI Cron Expression Generator & Validator Online Free – Cron Formatter",
-      "description": "The Best Free AI Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language AI, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export."
+      "name": "Cron Expression Generator & Validator Online Free – Cron Formatter",
+      "description": "The Best Free Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export."
     },
     "word-counter": {
-      "name": "AI Word Counter & Online Word Count Tool – Free Essay, PDF & A to Z Analyzer",
-      "description": "Free AI word counter and online word count tool. Real-time words, characters, pages, readability score, A-Z keyword density, essay targets, and MS Word & Google Docs shortcuts."
+      "name": "Word Counter & Online Word Count Tool – Free Essay, PDF & A to Z Analyzer",
+      "description": "Free word counter and online word count tool. Real-time words, characters, pages, readability score, A-Z keyword density, essay targets, and MS Word & Google Docs shortcuts."
     },
     "csv-to-json": {
-      "name": "AI Large CSV to JSON & JSON to CSV Converter – Smart Type Inference, Auto-Delimiter & Nested Schema",
-      "description": "Free online AI Large CSV to JSON and JSON to CSV converter. Features smart type inference, auto-delimiter detection, dot-notation nested objects, 2D arrays, NDJSON, and drag-and-drop file upload."
+      "name": "Large CSV to JSON & JSON to CSV Converter – Smart Type Inference, Auto-Delimiter & Nested Schema",
+      "description": "Free online Large CSV to JSON and JSON to CSV converter. Features smart type inference, auto-delimiter detection, dot-notation nested objects, 2D arrays, NDJSON, and drag-and-drop file upload."
     },
     "curl-to-python-requests-converter": {
-      "name": "AI cURL to Python Requests Converter Online – cURL to Postman, Python to cURL & HTTP",
-      "description": "Free online AI cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into Python (Requests & HTTPX), Postman Collection v2.1, Java, and convert Python/Raw HTTP back into cURL."
+      "name": "cURL to Python Requests Converter Online – cURL to Postman, Python to cURL & HTTP",
+      "description": "Free online cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into Python (Requests & HTTPX), Postman Collection v2.1, Java, and convert Python/Raw HTTP back into cURL."
     },
     "curl-to-fetch-and-axios-converter": {
-      "name": "AI cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON",
-      "description": "Free online AI cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets."
+      "name": "cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON",
+      "description": "Free online cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets."
     },
     "json-to-go-struct-generator": {
-      "name": "AI JSON to Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal",
+      "name": "JSON to Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal",
       "description": "Convert JSON, Python dicts, and JS objects into idiomatic Go structs online. Supports Go 1.18+ any, time.Time, pointer types for nullables, omitempty tags, and json.Unmarshal snippets."
     },
     "json-to-pydantic-&-python-dataclass-generator": {
-      "name": "AI JSON to Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue",
+      "name": "JSON to Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue",
       "description": "Convert JSON, Python dicts, and JS objects into Pydantic V2 BaseModels and Python dataclasses online. Features model_validate_json snippets, JsonValue, snake_case Field aliases, and PEP 604 type unions."
     },
     "json-to-typescript-interface-generator": {
-      "name": "AI JSON to TypeScript Interface Online – Python Dict, JS Object & JSON Schema to TS (VS Code Alternative)",
+      "name": "JSON to TypeScript Interface Online – Python Dict, JS Object & JSON Schema to TS (VS Code Alternative)",
       "description": "Convert JSON, Python dicts, JS objects, and JSON Schema to TypeScript interfaces or type aliases online. Multi-sample array merging (optional fields ?), JSDoc examples, and 100% client-side privacy."
     },
     "json-to-zod-schema-generator": {
-      "name": "AI JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
-      "description": "The Best Free AI JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side."
+      "name": "JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
+      "description": "The Best Free JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side."
     },
     "json-yaml-converter": {
-      "name": "AI JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose",
-      "description": "Free AI JSON to YAML and YAML to JSON converter online. Supports Python dicts (True/False/None), JS objects, Kubernetes multi-document manifests (---), Swagger/OpenAPI schemas, and Docker Compose port quoting 100% client-side."
+      "name": "JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose",
+      "description": "Free JSON to YAML and YAML to JSON converter online. Supports Python dicts (True/False/None), JS objects, Kubernetes multi-document manifests (---), Swagger/OpenAPI schemas, and Docker Compose port quoting 100% client-side."
     },
     "url-parser-and-query-string-extractor": {
-      "name": "AI URL Parser & Query String Extractor – Clean UTM, Edit Params & Security Check",
-      "description": "Free AI URL parser, UTM cleaner, and query string extractor online. Inspect URL components, strip tracking parameters, detect security risks, edit params, and copy JS, Python, .NET, PHP & Go snippets."
+      "name": "URL Parser & Query String Extractor – Clean UTM, Edit Params & Security Check",
+      "description": "Free URL parser, UTM cleaner, and query string extractor online. Inspect URL components, strip tracking parameters, detect security risks, edit params, and copy JS, Python, .NET, PHP & Go snippets."
     },
     "mime-type-lookup-and-extension-finder": {
-      "name": "AI MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker",
-      "description": "Free online AI MIME type lookup, extension finder, and client-side binary magic bytes checker. Inspect 120+ IANA media types, verify genuine file signatures, detect MIME spoofing, and generate Nginx, Apache, and S3 configs."
+      "name": "MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker",
+      "description": "Free online MIME type lookup, extension finder, and client-side binary magic bytes checker. Inspect 120+ IANA media types, verify genuine file signatures, detect MIME spoofing, and generate Nginx, Apache, and S3 configs."
     },
     "systemd-service-file-generator": {
-      "name": "AI Systemd Service File Generator Free – Ubuntu & Debian Unit Maker",
-      "description": "Free AI systemd service file generator for Ubuntu, Debian & Linux. Build hardened .service unit files visually or via command line, explore systemd examples, and copy systemctl start commands instantly."
+      "name": "Systemd Service File Generator Free – Ubuntu & Debian Unit Maker",
+      "description": "Free systemd service file generator for Ubuntu, Debian & Linux. Build hardened .service unit files visually or via command line, explore systemd examples, and copy systemctl start commands instantly."
     },
     "regex-tester": {
-      "name": "AI RegEx Tester Online – Python, Java, C# & JS",
-      "description": "Test, debug, and generate regular expressions with AI generator, multi-language code snippets (Python, Java, C#), capture groups, and replacement."
+      "name": "RegEx Tester Online – Python, Java, C# & JS",
+      "description": "Test, debug, and generate regular expressions generator, multi-language code snippets (Python, Java, C#), capture groups, and replacement."
     },
     "qr-code-generator": {
-      "name": "AI QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker",
+      "name": "QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker",
       "description": "Create custom QR codes with logo, UPI payment QR codes, bulk QR generation, WiFi, vCard, scanner, and high-res PNG/SVG download."
     },
     "user-agent": {
-      "name": "AI User-Agent Parser, Bot Detector & Generator – JS, Python, Java & PHP",
+      "name": "User-Agent Parser, Bot Detector & Generator – JS, Python, Java & PHP",
       "description": "Free AI User-Agent parser, generator, and bot identifier online. Decode browser, engine, OS, CPU architecture, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with JS, Python, Java & PHP snippets."
     },
     "unix-timestamp-converter": {
-      "name": "AI Unix Timestamp Converter & Epoch Date Calculator – Python, Excel & Windows",
-      "description": "Free AI Unix timestamp converter and epoch date calculator online. Convert epoch seconds, milliseconds, 17-digit Chrome, and Windows FILETIME timestamps to UTC/local date with Python and Excel formulas."
+      "name": "Unix Timestamp Converter & Epoch Date Calculator – Python, Excel & Windows",
+      "description": "Free Unix timestamp converter and epoch date calculator online. Convert epoch seconds, milliseconds, 17-digit Chrome, and Windows FILETIME timestamps to UTC/local date with Python and Excel formulas."
     },
     "markdown-to-html-live-converter": {
-      "name": "AI Markdown to HTML Live Converter & HTML to Markdown – Visual Preview & GFM Tables (Pandoc Alternative)",
-      "description": "Free online AI Markdown to HTML live converter and reverse HTML to Markdown tool. Full GFM tables support, live visual preview, one-click rich text copy for Google Docs/Gmail, task lists, and standalone HTML download."
+      "name": "Markdown to HTML Live Converter & HTML to Markdown – Visual Preview & GFM Tables (Pandoc Alternative)",
+      "description": "Free online Markdown to HTML live converter and reverse HTML to Markdown tool. Full GFM tables support, live visual preview, one-click rich text copy for Google Docs/Gmail, task lists, and standalone HTML download."
     },
     "url-encoder-decoder": {
-      "name": "AI URL Encoder & Decoder Online Free – Python, Java, C# & JS",
-      "description": "Free AI URL encoder & decoder online. Percent-encode with encodeURIComponent or encodeURI (%20 vs +), decode URLs, inspect query params, and copy C#, Python, Java, JS & HTML snippets."
+      "name": "URL Encoder & Decoder Online Free – Python, Java, C# & JS",
+      "description": "Free URL encoder & decoder online. Percent-encode with encodeURIComponent or encodeURI (%20 vs +), decode URLs, inspect query params, and copy C#, Python, Java, JS & HTML snippets."
     },
     "uuid-generator": {
-      "name": "AI UUID v4 & v7 Generator Online Free – Validator & Short UUID",
-      "description": "Free AI UUID v4 & v7 generator online. Generate up to 1,000 RFC 4122/9562 UUIDs, create 22-char Short UUIDs, validate UUID v4 format & v7 timestamps, compare v4 vs v7, and export TXT/JSON."
+      "name": "UUID v4 & v7 Generator Online Free – Validator & Short UUID",
+      "description": "Free UUID v4 & v7 generator online. Generate up to 1,000 RFC 4122/9562 UUIDs, create 22-char Short UUIDs, validate UUID v4 format & v7 timestamps, compare v4 vs v7, and export TXT/JSON."
     },
     "hash-generator": {
-      "name": "AI Hash Generator Online (MD5, SHA256, Bcrypt & File)",
+      "name": "Hash Generator Online (MD5, SHA256, Bcrypt & File)",
       "description": "Free Hash Generator Online (MD5, SHA256, Bcrypt & File). Generate SHA-256, MD5, and SHA-512 cryptographic hashes instantly with client-side security."
     },
     "secure-password-generator": {
-      "name": "AI Secure Password Generator – Very Strong Password Maker & Free Vault",
-      "description": "Free AI secure password generator online. Generate very strong passwords (12, 14, 16, 18 characters), memorable passphrases with name, PINs, and bulk lists with 100% private client-side encryption."
+      "name": "Secure Password Generator – Very Strong Password Maker & Free Vault",
+      "description": "Free secure password generator online. Generate very strong passwords (12, 14, 16, 18 characters), memorable passphrases with name, PINs, and bulk lists with 100% private client-side encryption."
     },
     "checksum-calculator": {
-      "name": "AI Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)",
-      "description": "Free AI checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Compute and verify text, hex bytes, binary, or files in your browser."
+      "name": "Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)",
+      "description": "Free checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Compute and verify text, hex bytes, binary, or files in your browser."
     },
     "hmac-generator": {
-      "name": "AI HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier",
+      "name": "HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier",
       "description": "Free HMAC-SHA256 Generator Online and HMAC Secret Key Generator. Compute secure SHA256, SHA512, and MD5 message signatures with hexadecimal and Base64 output."
     },
     "jwt-decoder-&-inspector": {
@@ -372,36 +372,36 @@
       "description": "Free online JWT decoder and security inspector to decode tokens, verify HMAC signatures with Web Crypto, audit CVE vulnerabilities, and inspect expiration claims client-side with zero tracking."
     },
     "html-encoder-decoder": {
-      "name": "AI HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code",
+      "name": "HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code",
       "description": "Free HTML Encoder & Decoder Online to decode HTML entities, escape reserved characters, and format HTML entities in your browser with zero latency."
     },
     "color-converter": {
-      "name": "AI Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "description": "Free AI Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate AI harmonies."
+      "name": "Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "description": "Free Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate harmonies."
     },
     "case-converter": {
-      "name": "AI Sentence Case Converter & Title Case – Free Text Case Converter Online",
-      "description": "Free AI sentence case converter and title case text tool online. Convert small letter to capital in Excel, change uppercase to lowercase in Word, and transform text across 12+ case formats instantly."
+      "name": "Sentence Case Converter & Title Case – Free Text Case Converter Online",
+      "description": "Free sentence case converter and title case text tool online. Convert small letter to capital in Excel, change uppercase to lowercase in Word, and transform text across 12+ case formats instantly."
     },
     "lorem-ipsum": {
-      "name": "AI Lorem Ipsum Generator (1000 Characters & Word) – Contextual Dummy Text & HTML Tags",
-      "description": "Free AI Lorem Ipsum generator (1000 characters & word count). Generate custom Latin dummy text, modern tech/business placeholder copy, HTML tags, and markdown for mockups."
+      "name": "Lorem Ipsum Generator (1000 Characters & Word) – Contextual Dummy Text & HTML Tags",
+      "description": "Free Lorem Ipsum generator (1000 characters & word count). Generate custom Latin dummy text, modern tech/business placeholder copy, HTML tags, and markdown for mockups."
     },
     "text-diff-checker": {
-      "name": "AI Text Difference Checker Online Free – Diff Checker & Text Compare",
-      "description": "Free AI text difference checker online & diff checker tool. Compare code, check text similarity percentage, and upload text files for side-by-side comparison on Windows, Mac, or browser with 100% privacy."
+      "name": "Text Difference Checker Online Free – Diff Checker & Text Compare",
+      "description": "Free text difference checker online & diff checker tool. Compare code, check text similarity percentage, and upload text files for side-by-side comparison on Windows, Mac, or browser with 100% privacy."
     },
     "name-combiner": {
-      "name": "AI Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)",
-      "description": "Free online AI Name Combiner for couples, baby names (boy/girl/unisex), house & villa, marriage, and squad nicknames. Blend 2, 3, or 4 names into aesthetic portmanteau mashups, wedding hashtags, and Instagram handles."
+      "name": "Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)",
+      "description": "Free online Name Combiner for couples, baby names (boy/girl/unisex), house & villa, marriage, and squad nicknames. Blend 2, 3, or 4 names into aesthetic portmanteau mashups, wedding hashtags, and Instagram handles."
     },
     "slug-generator": {
-      "name": "AI Slug Generator Free – URL Slugify, Bulk & Random Slug Maker",
-      "description": "Free AI slug generator online to convert text to slug instantly. Generate clean SEO URL slugs, bulk slug lists, and random unique slugs with stop-word removal, Unicode transliteration, and slugify code examples."
+      "name": "Slug Generator Free – URL Slugify, Bulk & Random Slug Maker",
+      "description": "Free slug generator online to convert text to slug instantly. Generate clean SEO URL slugs, bulk slug lists, and random unique slugs with stop-word removal, Unicode transliteration, and slugify code examples."
     },
     "age-calculator": {
       "name": "Age Calculator by Date of Birth – Year, Month & Day Calculator",
-      "description": "Free online AI age calculator by date of birth for India & worldwide. Calculate exact age in years, months, days, decimal age, target cutoff date eligibility, life milestones, planetary age, and compare two ages.",
+      "description": "Free online age calculator by date of birth for India & worldwide. Calculate exact age in years, months, days, decimal age, target cutoff date eligibility, life milestones, planetary age, and compare two ages.",
       "pageSubtitle": "Calculate your exact age in years, months, days, hours, and minutes — plus your next birthday countdown and zodiac sign.",
       "seoHeading": "What is an Age Calculator?",
       "seoDescription": "An Age Calculator is a free online tool that calculates your exact age from your date of birth. Unlike a simple year difference, it provides a precise breakdown in years, months, days, hours, minutes, and total weeks. It also shows the day of the week you were born, your zodiac sign, and the number of days until your next birthday. It is useful for forms, legal documents, visa applications, or satisfying your curiosity.",
@@ -471,36 +471,36 @@
       "suggestedToolsDescription": "Explore more free tools that may be useful for everyday tasks."
     },
     "tip-calculator": {
-      "name": "AI Tip Calculator Free – Restaurant, Hair Salon & Bill Split Studio",
-      "description": "Free AI tip calculator & restaurant bill splitter online. Calculate pre-tax or post-tax tips for dining, hair salons, and delivery with flat tip amounts, smart rounding, country etiquette, and formula breakdown."
+      "name": "Tip Calculator Free – Restaurant, Hair Salon & Bill Split Studio",
+      "description": "Free tip calculator & restaurant bill splitter online. Calculate pre-tax or post-tax tips for dining, hair salons, and delivery with flat tip amounts, smart rounding, country etiquette, and formula breakdown."
     },
     "percentage-calculator": {
-      "name": "Percentage Calculator of Marks & Money – AI Percentage Calculator Online",
-      "description": "Calculate percentage of marks, SSLC exams, money, percentage increase, differences, and Excel formulas with AI."
+      "name": "Percentage Calculator – Marks, Money, Discounts & Change",
+      "description": "Calculate percentage of marks, exams, money, percentage increase, differences, and Excel formulas."
     },
     "random-number-generator": {
-      "name": "Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & AI Picker",
+      "name": "Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & Picker",
       "description": "Free Random Number Generator online with spinning wheel (with sound & confetti), 1-100 no repeats, visual coin flip, 3D dice roller, name picker, lottery numbers, decimals, TXT/CSV export, and CSPRNG hardware entropy."
     },
     "bmi-calculator": {
-      "name": "AI BMI Calculator & Body Visualizer – Male, Female, kg, Feet & Age (WHO & Asian Scale)",
-      "description": "Free AI BMI Calculator & 3D Body Visualizer for Male, Female, and all ages. Calculate Body Mass Index in kg and feet, body fat %, ideal weight, BMR calories, and WHO/Asian scales."
+      "name": "BMI Calculator & Body Visualizer – Male, Female, kg, Feet & Age (WHO & Asian Scale)",
+      "description": "Free BMI Calculator & 3D Body Visualizer for Male, Female, and all ages. Calculate Body Mass Index in kg and feet, body fat %, ideal weight, BMR calories, and WHO/Asian scales."
     },
     "discount-calculator": {
-      "name": "AI Discount Calculator with GST & Tax – Percentage & Sale Price Calculator",
-      "description": "Free AI-powered Discount Calculator with Indian GST slabs (5%, 12%, 18%, 28%) and global sales tax. Calculate retail MRP discounts, wholesale tax, stacked coupons, BOGO deals, and net savings in Rupees (₹) and global currencies."
+      "name": "Discount Calculator with GST & Tax – Percentage & Sale Price Calculator",
+      "description": "Free Discount Calculator with Indian GST slabs (5%, 12%, 18%, 28%) and global sales tax. Calculate retail MRP discounts, wholesale tax, stacked coupons, BOGO deals, and net savings in Rupees (₹) and global currencies."
     },
     "compound-interest-calculator": {
       "name": "Compound Interest Calculator – Daily, Monthly & Yearly Investment Growth",
       "description": "Free Compound Interest Calculator with daily, monthly, quarterly, and yearly compounding. Calculate investment returns, recurring contributions, inflation-adjusted growth, and Rule of 72 charts."
     },
     "loan-emi-calculator": {
-      "name": "AI Loan EMI Calculator & Prepayment Optimizer – Home, Car & Personal Loan (Monthly Schedule & Interest Saver)",
-      "description": "Free online AI Loan EMI Calculator & Prepayment Optimizer for Home Loan, Car Loan, Personal Loan & SBI. Simulate extra monthly EMI, lump sum payoff, annual step-up savings, and full amortization schedule."
+      "name": "Loan EMI Calculator & Prepayment Optimizer – Home, Car & Personal Loan (Monthly Schedule & Interest Saver)",
+      "description": "Free online Loan EMI Calculator & Prepayment Optimizer for Home Loan, Car Loan, Personal Loan & SBI. Simulate extra monthly EMI, lump sum payoff, annual step-up savings, and full amortization schedule."
     },
     "salary-to-hourly-calculator": {
-      "name": "AI Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)",
-      "description": "Free AI Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, AI freelance rate advisor, after-tax take-home estimates, and 1.5x overtime."
+      "name": "Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)",
+      "description": "Free Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, freelance rate advisor, after-tax take-home estimates, and 1.5x overtime."
     },
     "grade-calculator": {
       "name": "Exam & Final Grade Calculator – Percentage, Weighted GPA & What-If Grader",
@@ -511,20 +511,20 @@
       "description": "Free online Speaker Cleaner with Water Eject, 10000 Hz Dust Cleaning Sound, custom frequency sweep (100–12000 Hz), and Left/Right stereo speaker test for Android, iPhone, and call speakers."
     },
     "image-compressor": {
-      "name": "AI Image Compressor to 20KB, 50KB, 100KB & 1MB – Smart Online Photo Reducer",
-      "description": "Free AI online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Smart browser-based photo reducer for passport, UPSC/SSC forms, JPG, PNG & WebP with zero quality loss."
+      "name": "Image Compressor to 20KB, 50KB, 100KB & 1MB – Smart Online Photo Reducer",
+      "description": "Free online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Smart browser-based photo reducer for passport, UPSC/SSC forms, JPG, PNG & WebP with zero quality loss."
     },
     "image-format-converter": {
-      "name": "AI Image Converter to JPG & Word (.docx) – Free Online Converter (50KB, 20KB & PDF)",
-      "description": "Free online AI image converter to JPG, Word (.docx), PDF, PNG & WebP. Convert photos to Word documents, JPG under 50KB/20KB for govt portals, and ChatGPT/AI images with 100% browser privacy."
+      "name": "Image Converter to JPG & Word (.docx) – Free Online Converter (50KB, 20KB & PDF)",
+      "description": "Free online image converter to JPG, Word (.docx), PDF, PNG & WebP. Convert photos to Word documents, JPG under 50KB/20KB for govt portals, and ChatGPT/AI images with 100% browser privacy."
     },
     "image-cropper": {
-      "name": "AI Image Cropper Online (By Pixel, CM & Shape) – Auto Crop & Photo Editor",
-      "description": "Free AI online image cropper by pixel, cm, and 300 DPI. Features AI auto-trim, subject focus, circular & irregular shape masks, passport photo presets, and Flutter/Angular code export."
+      "name": "Image Cropper Online (By Pixel, CM & Shape) – Auto Crop & Photo Editor",
+      "description": "Free online image cropper by pixel, cm, and 300 DPI. Features auto-trim, subject focus, circular & irregular shape masks, passport photo presets, and Flutter/Angular code export."
     },
     "image-to-pdf": {
-      "name": "AI Image to PDF Converter Online – JPG, PNG to PDF (100KB & 200KB)",
-      "description": "Free AI online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser with zero uploads."
+      "name": "Image to PDF Converter Online – JPG, PNG to PDF (100KB & 200KB)",
+      "description": "Free online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser with zero uploads."
     },
     "fancy-text-generator": {
       "name": "Social Media Font Generator – Instagram, Facebook & TikTok Fonts",
@@ -535,16 +535,16 @@
       "description": "Free Cute Emoji Copy & Keyboard with 10000 Emojis Copy and Paste repeater, 280+ world country flags, viral 𓆉 symbols, Japanese kaomoji, and aesthetic combos with one-click copy and paste for iPhone, Android, Discord, and Instagram."
     },
     "barcode-generator": {
-      "name": "AI Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker",
-      "description": "Free AI online barcode generator & text to barcode generator. Create Code 128, EAN-13, UPC-A barcodes with auto check-digit fix, product price labels, transparent PNG/SVG download, and bulk ZIP export."
+      "name": "Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker",
+      "description": "Free online barcode generator & text to barcode generator. Create Code 128, EAN-13, UPC-A barcodes with auto check-digit fix, product price labels, transparent PNG/SVG download, and bulk ZIP export."
     },
     "http-header-inspector-parser": {
-      "name": "AI HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check",
+      "name": "HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check",
       "description": "Inspect, parse, and analyze HTTP request and response headers with our online HTTP header analyzer & Security headers check. Format headers into JSON and inspect security configurations instantly."
     },
     "grams-to-cups-converter": {
-      "name": "AI Grams to Cups Converter & Kitchen Calculator – Flour, Sugar, Butter",
-      "description": "The Best Free AI Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 150+ baking ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing."
+      "name": "Grams to Cups Converter & Kitchen Calculator – Flour, Sugar, Butter",
+      "description": "The Best Free Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 150+ baking ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing."
     },
     "size-it-up-game": {
       "name": "Size It Up Unlimited & Daily – Visual Size Estimation Game",
@@ -583,8 +583,8 @@
       "description": "Play History Timeline Guessr free online! Guess the exact year of famous inventions, space milestones, and historical events."
     },
     "wordle-unlimited-game": {
-      "name": "AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
-      "description": "Play AI Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter words with Today Daily mode, Unlimited mode, Smart AI Hints, Hard Mode, and Custom Word links."
+      "name": "Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
+      "description": "Play Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter words with Today Daily mode, Unlimited mode, Hints, Hard Mode, and Custom Word links."
     },
     "brain-games-online": {
       "name": "Brain Games Online Free – Daily Brain Quiz & Memory Training",
@@ -866,10 +866,10 @@
   },
   "ToolUI": {
     "curlToFetch": {
-      "title": "AI cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON",
-      "subtitle": "Free online AI cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets.",
-      "aboutText": "Our online cURL to Fetch & Axios Converter is an intuitive, browser-based Curl converter engineered to simplify modern web development. As a dedicated Curl to fetch and axios converter javascript utility, it accurately translates terminal commands, custom headers, auth tokens, and Curl to fetch and axios converter json data payloads into production-ready code. Developers frequently import snippets found in developer documentation or open-source Curl to fetch and axios converter github repositories to convert cURL to Axios and native window.fetch syntax. Whether you need an Axios get curl converter with URL query parameters or an Ai curl to fetch and axios converter example for complex nested requests, this tool delivers the fastest, zero-latency conversion. In addition to JavaScript, our Ai curl to fetch and axios converter python and Ai curl to fetch and axios converter java modes provide seamless cross-language interoperability with complete client-side security.",
-      "feature1": "Comprehensive cURL Syntax Parsing: Accurately handles headers, query params, cookies, basic auth, and multipart form-data",
+      "title": "cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON",
+      "subtitle": "Free online cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets.",
+      "aboutText": "Our online cURL to Fetch & Axios Converter is an intuitive, browser-based Curl converter engineered to simplify modern web development. As a dedicated Curl to fetch and axios converter javascript utility, it accurately translates terminal commands, custom headers, auth tokens, and Curl to fetch and axios converter json data payloads into production-ready code. Developers frequently import snippets found in developer documentation or open-source Curl to fetch and axios converter github repositories to convert cURL to Axios and native window.fetch syntax. Whether you need an Axios get curl converter with URL query parameters or an Ai curl to fetch and axios converter example for complex nested requests, this tool delivers the fastest, zero-latency conversion. In addition to JavaScript, our Ai curl to fetch and axios converter python and Ai curl to fetch and axios converter java modes provide smooth cross-language interoperability with complete client-side security.",
+      "feature1": "Complete cURL Syntax Parsing: Accurately handles headers, query params, cookies, basic auth, and multipart form-data",
       "feature2": "Multi-Language Output Generation: Instantly convert to native Fetch API, Axios client syntax, Python requests, Java HttpClient, and JSON",
       "feature3": "Zero Server Transmission: Command parsing and code generation execute entirely in browser memory for complete credential safety",
       "feature4": "Production-Ready Formatting: Generates clean, properly indented, error-handled snippets with 1-click presets including Axios GET with params",
@@ -883,10 +883,10 @@
       "faq1A": "To convert a cURL command to Axios or Fetch, paste your cURL string into our editor. For example, a command like `curl -X POST https://api.example.com/data -H 'Content-Type: application/json' -d '{\"key\":\"value\"}'` is instantly converted to Axios: `axios.post('https://api.example.com/data', { key: 'value' })` or Fetch: `fetch('https://api.example.com/data', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: 'value' }) })`.",
       "faq2Q": "How to convert a cURL GET command to Axios (Axios get curl)?",
       "faq2A": "Converting a cURL GET request with query parameters and headers into Axios is instantaneous. For example, `curl -X GET \"https://api.velnoxlabs.com/items?category=tools&limit=25\" -H \"Authorization: Bearer token\"` translates into clean Axios code using `axios.get(url, { headers })` or Axios config format `axios({ url, method: 'get', headers })`. Our interactive request inspector extracts and highlights all query parameters and authentication headers automatically.",
-      "faq3Q": "How to use this AI cURL converter for Python and Java?",
+      "faq3Q": "How to use this cURL converter for Python and Java?",
       "faq3A": "Beyond JavaScript Fetch and Axios, our tool generates production-ready Python (`requests`) and modern Java 11+ (`HttpClient`) code with one click. Switch to the Python or Java tabs to see your cURL request converted into idiomatic syntax with session management, error handling, and payload serialization.",
       "faq4Q": "Does this cURL converter support complex JSON payloads and GitHub APIs?",
-      "faq4A": "Yes. Our AI cURL converter parses raw JSON payloads (--data, -d, --data-raw), nested query parameters, Bearer tokens, and Basic Authentication (-u). It handles real-world API requests from GitHub, Stripe, and Twilio while executing 100% locally in your browser memory for total credential privacy.",
+      "faq4A": "Yes. Our cURL converter parses raw JSON payloads (--data, -d, --data-raw), nested query parameters, Bearer tokens, and Basic Authentication (-u). It handles real-world API requests from GitHub, Stripe, and Twilio while executing 100% locally in your browser memory for total credential privacy.",
       "curlCommand": "cURL Command:",
       "curlPlaceholder": "Paste cURL command...",
       "jsCode": "Generated Code:",
@@ -901,9 +901,9 @@
       "headersCount": "Headers ({count})"
     },
     "curlToPython": {
-      "title": "AI cURL to Python Requests Converter Online – cURL to Postman & Python to cURL",
-      "subtitle": "Free online AI cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into clean Python code instantly.",
-      "aboutText": "Our cURL to Python Requests Converter (Online) is a high-speed, browser-based Curl converter built for developers, data engineers, and API integrators. If you need a reliable Curl to python converter online to transform command-line instructions, this tool serves as a modern, private alternative to legacy services like Curl trillworks. It seamlessly translates cURL to Python requests code with idiomatic dictionary formatting. Beyond generating Python scripts, it functions as an essential cURL (bash converter) to translate complex Bash cURL one-liners into maintainable code. Developers frequently use it alongside Curl to Postman workflows and as a direct Curl to HTTP protocol inspector to debug raw headers and query parameters. With dedicated parsing for nested dictionaries, it excels as a specialized Curl to python converter json tool, instantly transforming -d and --data payloads into native Python data structures while guaranteeing 100% client-side privacy.",
+      "title": "cURL to Python Requests Converter Online – cURL to Postman & Python to cURL",
+      "subtitle": "Free online cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into clean Python code instantly.",
+      "aboutText": "Our cURL to Python Requests Converter (Online) is a high-speed, browser-based Curl converter built for developers, data engineers, and API integrators. If you need a reliable Curl to python converter online to transform command-line instructions, this tool serves as a modern, private alternative to legacy services like Curl trillworks. It smoothly translates cURL to Python requests code with idiomatic dictionary formatting. Beyond generating Python scripts, it functions as an essential cURL (bash converter) to translate complex Bash cURL one-liners into maintainable code. Developers frequently use it alongside Curl to Postman workflows and as a direct Curl to HTTP protocol inspector to debug raw headers and query parameters. With dedicated parsing for nested dictionaries, it excels as a specialized Curl to python converter json tool, instantly transforming -d and --data payloads into native Python data structures while guaranteeing 100% client-side privacy.",
       "feature1": "Idiomatic Python Output: Formats payloads as Python dictionaries, preserving types, nested keys, and custom headers",
       "feature2": "Smart Auth & Payload Detection: Automatically maps -u flags to requests.auth.HTTPBasicAuth and JSON payloads to json=",
       "feature3": "100% In-Browser Privacy: API keys, bearer tokens, and confidential request bodies never leave your local browser environment",
@@ -919,7 +919,7 @@
       "faq2Q": "How to convert cURL to Postman or HTTP raw requests?",
       "faq2A": "To convert a command in a Curl to Postman workflow, open Postman, click the 'Import' button in the top-left navigation bar, paste your raw cURL command into the input box, and Postman will automatically create a pre-configured request with all headers, query parameters, and body payloads. If you need raw Curl to HTTP format for RFC-compliant HTTP inspectors or server logs, our tool deconstructs the HTTP method, request path, host, and headers into clear standard components.",
       "faq3Q": "What is a cURL (bash converter) and how does it help developers?",
-      "faq3A": "A cURL (bash converter) is a developer utility that takes shell/Bash terminal cURL commands—often filled with escape slashes (\\), quoted strings, and environment variables—and transforms them into structured programming code. Instead of manually parsing flags like -H, -X, -d, and -u, this tool automates the extraction, saving time when migrating shell automation scripts into robust Python backend services or automation pipelines.",
+      "faq3A": "A cURL (bash converter) is a developer utility that takes shell/Bash terminal cURL commands—often filled with escape slashes (\\), quoted strings, and environment variables—and transforms them into structured programming code. Instead of manually parsing flags like -H, -X, -d, and -u, this tool automates the extraction, saving time when migrating shell automation scripts into reliable Python backend services or automation pipelines.",
       "faq4Q": "Does this Curl to python converter json utility handle complex nested payloads?",
       "faq4A": "Yes. Our Curl to python converter json parser accurately processes deeply nested JSON objects, arrays, booleans (converted to Python True/False), nulls (converted to Python None), and escaped quotes. It automatically formats the data into a native Python dictionary passed cleanly to the json= parameter in requests.",
       "curlCommand": "cURL Command:",
@@ -958,7 +958,7 @@
       "presetPythonPost": "POST with JSON & Params"
     },
     "discountCalculator": {
-      "title": "AI Discount Calculator with GST & Tax",
+      "title": "Discount Calculator with GST & Tax",
       "subtitle": "Calculate retail markdowns, wholesale tax, stacked coupons, BOGO savings, and net savings instantly.",
       "modeDiscountGst": "Discount + Tax (GST)",
       "modeFindPercent": "Find Discount %",
@@ -996,7 +996,7 @@
       "taxableAmount": "Net Taxable Value",
       "cgst": "Central GST (CGST)",
       "sgst": "State GST (SGST)",
-      "aiInsightTitle": "Smart AI Deal Assessment",
+      "aiInsightTitle": "Deal Assessment",
       "aiStealDeal": "Clearance Steal Deal",
       "aiStealDealDesc": "Outstanding bargain! You are saving {savings} ({percent}% off), which is significantly higher than average retail promotions.",
       "aiGreatDeal": "Deep Promotional Value",
@@ -1033,11 +1033,11 @@
       "compareRow4Velnox": "100% Client-side, No sign-up required",
       "compareRow4Phone": "Installed locally, no tax slabs",
       "compareRow4Cart": "Requires login and tracking cookies",
-      "aboutText": "The VelnoxLabs AI Discount Calculator with GST & Tax is a high-precision shopping companion engineered for retail shoppers, commercial merchants, and smart consumers. It computes standard retail markdowns, wholesale billing, stacked coupons, BOGO deals, and net savings in Rupees (₹) and international currencies. Equipped with full Indian GST slabs (5%, 12%, 18%, 28%) and international sales tax handling, it prevents negative savings errors and exposes compound coupon illusions.",
+      "aboutText": "The VelnoxLabs Discount Calculator with GST & Tax is a high-precision shopping companion engineered for retail shoppers, commercial merchants, and smart consumers. It computes standard retail markdowns, wholesale billing, stacked coupons, BOGO deals, and net savings in Rupees (₹) and international currencies. Equipped with full Indian GST slabs (5%, 12%, 18%, 28%) and international sales tax handling, it prevents negative savings errors and exposes compound coupon illusions.",
       "feature1": "Inclusive vs Exclusive Tax Switch: Toggle between retail MRP (tax-included) and wholesale base prices (tax added on discounted value).",
       "feature2": "Stacked Coupon Truth Check: Exposes the true compounded savings of multi-tier sales promotions so you never fall for false addition claims.",
-      "feature3": "Quantity & Multi-Currency Support: Adjust item quantities seamlessly across Indian Rupees, US Dollars, Euros, British Pounds, and more.",
-      "feature4": "Smart AI Deal Insights: Evaluates real markdown depth, BOGO unit savings, and tax exemptions under statutory billing standards.",
+      "feature3": "Quantity & Multi-Currency Support: Adjust item quantities smoothly across Indian Rupees, US Dollars, Euros, British Pounds, and more.",
+      "feature4": "Deal Insights: Evaluates real markdown depth, BOGO unit savings, and tax exemptions under statutory billing standards.",
       "step1Title": "Enter Sticker Price & Quantity",
       "step1Body": "Input the original retail price or wholesale amount along with the purchase quantity, choosing your currency.",
       "step2Title": "Configure Discount & Tax",
@@ -1054,9 +1054,9 @@
       "faq4A": "A standard Buy 1 Get 1 Free deal across two equally priced items equals exactly 50% off the total order. A Buy 2 Get 1 Free promotion across three equally priced items yields an effective 33.33% total discount. Use our 1-click Quick Deals buttons to apply these scenarios automatically."
     },
     "gradeCalculator": {
-      "title": "AI Final Grade Calculator – What If Grade Calculator & Test Grader",
-      "subtitle": "Free online AI Final Grade Calculator and What If Grade Calculator. Calculate weighted college GPA, high school semester grades, test scores with interactive target matrix, and paste Canvas/syllabus text for instant auto-calculation.",
-      "aboutText": "Our Final grade calculator and What if grade calculator is an all-in-one academic tool designed for high school and college students, educators, and parents. Whether you need a versatile teacher grade calculator to grade assignments or a precise test grade calculator for exams, this platform simplifies academic tracking. Students can use this tool as a grade calculator semester tracker or quarter grade calculator to monitor cumulative performance across every grading term. It functions seamlessly as a grade calculator high school students rely on for GPA calculations, as well as a flexible grade calculator points tool for syllabi structured around total points or weighted percentages. Built with an interactive what-if grade projection engine, it empowers you to calculate exact test scores required on upcoming finals to lock in your desired target letter grade.",
+      "title": "Final Grade Calculator – What If Grade Calculator & Test Grader",
+      "subtitle": "Free online Final Grade Calculator and What If Grade Calculator. Calculate weighted college GPA, high school semester grades, test scores with interactive target matrix, and paste Canvas/syllabus text for instant auto-calculation.",
+      "aboutText": "Our Final grade calculator and What if grade calculator is an combined academic tool designed for high school and college students, educators, and parents. Whether you need a versatile teacher grade calculator to grade assignments or a precise test grade calculator for exams, this platform simplifies academic tracking. Students can use this tool as a grade calculator semester tracker or quarter grade calculator to monitor cumulative performance across every grading term. It functions smoothly as a grade calculator high school students rely on for GPA calculations, as well as a flexible grade calculator points tool for syllabi structured around total points or weighted percentages. Built with an interactive what-if grade projection engine, it helps you to calculate exact test scores required on upcoming finals to lock in your desired target letter grade.",
       "feature1": "Flexible Weighted Categories: Add unlimited assignments, homework, labs, and exams with individual percentage weights",
       "feature2": "What-If Final Exam Projection: Automatically calculates the exact exam grade required to earn an A, B, or custom target percentage",
       "feature3": "Letter Grade & GPA Mapping: Automatically converts numerical averages into standard academic letter grades and 4.0 scale GPA",
@@ -1075,7 +1075,7 @@
       "faq3A": "Yes! Educators frequently use this platform as a teacher grade calculator to calculate semester and quarter grades for classes and individual students. Teachers can input assignment categories for each grading period, verify whether overall syllabus weights total 100%, and generate clear grade summaries for report cards and parent conferences.",
       "faq4Q": "Does this grade calculator support both weighted categories and total points?",
       "faq4A": "Yes! You can use this tool as a grade calculator points system or a weighted percentage model. For weighted courses, enter syllabus percentages directly (e.g., Homework 20%, Exams 50%). For total points grading, convert earned points into percentage scores (e.g., 90/100 = 90%) or assign category weights proportional to each assignment's point value.",
-      "aiImportBtn": "✨ Smart AI Syllabus / Canvas Import",
+      "aiImportBtn": "Import from Syllabus / Canvas",
       "aiImportModalTitle": "Paste Syllabus Breakdown or Canvas Grade Summary",
       "aiImportSubtitle": "Paste raw text from ChatGPT, your syllabus, or Canvas course grades. We will automatically detect assignments, grades, and percentage weights.",
       "aiImportPlaceholder": "e.g.\nHomework: 90% (20% weight)\nMidterm Exam: 85 (30%)\nLabs & Term Project: 88 (25%)\nFinal Exam: 25%",
@@ -1087,7 +1087,7 @@
       "testQuickPreset": "Quick Question Presets"
     },
     "hashGenerator": {
-      "title": "AI Hash Generator Online (MD5, SHA256, Bcrypt & File)",
+      "title": "Hash Generator Online (MD5, SHA256, Bcrypt & File)",
       "subtitle": "Free Hash Generator Online (MD5, SHA256, Bcrypt & File). Generate SHA-256, MD5, and SHA-512 cryptographic hashes instantly with client-side security.",
       "aboutText": "Our Hash generator online is a powerful, browser-based cryptographic utility engineered for developers, security professionals, and sysadmins. Serving as a fast, client-side alternative to a desktop Hash Generator download, it eliminates the need to install third-party software to verify data integrity. Whether you need a high-speed Hash generator MD5 utility for legacy checksums, a secure Hash generator SHA-256 calculator, or a reliable Hash Generator online SHA256 engine for digital signatures, this platform delivers instant digests directly in memory. While tools like a Bcrypt hash Generator utilize salted key-stretching designed for server-side auth, our engine serves as an essential Hash generator password auditing reference and a convenient Hash Generator for file checksums and raw strings without uploading bytes to external servers.",
       "feature1": "Multi-Algorithm Simultaneous Hashing: Computes SHA-256, SHA-512, and MD5 digests concurrently in real time as you type",
@@ -1116,7 +1116,7 @@
       "tabBcrypt": "Bcrypt & Password",
       "tabMatcher": "Hash Matcher & Checksum",
       "tabCode": "Code Snippets",
-      "tabHashtags": "AI Social Hashtags",
+      "tabHashtags": "Social Hashtags",
       "uppercaseActive": "UPPERCASE",
       "lowercaseActive": "lowercase",
       "hmacMode": "HMAC Mode (Secret Key)",
@@ -1147,14 +1147,14 @@
       "matchFailedTitle": "Checksum Mismatch!",
       "matchFailedDesc": "The two hashes differ. The file or string may be corrupted, modified, or using a different algorithm.",
       "codeSnippetsTitle": "Multi-Language Cryptographic Code Snippets (PHP, Java, Python, Node.js & Go)",
-      "hashtagGeneratorTitle": "AI Social Hashtag Generator (Instagram, TikTok & X)",
+      "hashtagGeneratorTitle": "Social Hashtag Generator (Instagram, TikTok & X)",
       "quickTopics": "Quick Categories",
-      "generateHashtagsBtn": "Generate AI Hashtags",
+      "generateHashtagsBtn": "Generate Hashtags",
       "tagsGenerated": "hashtags generated",
       "copyAllHashtags": "Copy All Hashtags"
     },
     "hmacGenerator": {
-      "title": "AI HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier",
+      "title": "HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier",
       "subtitle": "Free HMAC-SHA256 Generator Online and HMAC Secret Key Generator. Compute secure SHA256, SHA512, and MD5 message signatures with hexadecimal and Base64 output.",
       "aboutText": "Our HMAC-SHA256 Generator online is a specialized cryptographic utility designed for backend engineers, cloud architects, and security auditors. Operating as a fast, client-side HMAC generator free of server latency, it computes Hash-based Message Authentication Codes compliant with RFC 2104 and FIPS PUB 198. Whether you need a high-performance HMAC SHA256 generator for webhook authentication or an HMAC generator Base64 encoder for AWS, Stripe, and GitHub API signatures, this HMAC generator online handles arbitrary payloads in local memory. Serving as an intuitive companion to an HMAC secret key Generator, the tool allows developers to verify authorization headers against code. It is an indispensable testing tool for an HMAC generator Python script using `hmac.new()` or an HMAC generator Java implementation utilizing `Mac.getInstance(\"HmacSHA256\")`, allowing you to compare message authentication digests with 100% mathematical precision.",
       "feature1": "Standard Algorithm Selection: Supports HMAC-SHA256, HMAC-SHA512, and HMAC-MD5 with exact cryptographic adherence",
@@ -1223,11 +1223,11 @@
       "codeSnippetsSubtitle": "Production-ready, battle-tested cryptographic snippets for verifying and signing webhook requests."
     },
     "htmlEncoderDecoder": {
-      "title": "AI HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code",
+      "title": "HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code",
       "subtitle": "Free HTML Encoder & Decoder Online to decode HTML entities, escape reserved characters, and format HTML entities in your browser with zero latency.",
       "aboutText": "Our Html decoder & entity encoder online is a versatile, browser-based developer utility engineered to escape special symbols and unescape encoded markup. Functioning as a fast Html decoder & entity encoder online free tool, it converts reserved characters (&lt;, &gt;, &amp;, &quot;, &#39;) into safe character references and restores raw text with 100% fidelity. Many developers use it as a Free html decoder & entity encoder alternative to traditional Html decoder & entity encoder W3Schools reference tables and static Html decoder & entity encoder PDF cheat sheets. Whether you need a dedicated HTML encoder to sanitize user inputs against Cross-Site Scripting (XSS), want to HTML encode online for documentation, or need to decode HTML entities JavaScript developers encounter when parsing DOM payloads, this platform processes everything instantly in local memory.",
-      "feature1": "Bi-Directional Conversion: Seamlessly toggle between Encode (Text to HTML Entities) and Decode (Entities to Plaintext)",
-      "feature2": "Comprehensive Character Mapping: Safely encodes reserved characters (<, >, &, \", ') as well as high-order Unicode symbols",
+      "feature1": "Bi-Directional Conversion: Smoothly toggle between Encode (Text to HTML Entities) and Decode (Entities to Plaintext)",
+      "feature2": "Complete Character Mapping: Safely encodes reserved characters (<, >, &, \", ') as well as high-order Unicode symbols",
       "feature3": "XSS Mitigation Support: Prepares user input strings for safe inclusion within HTML markup and templates",
       "feature4": "Zero Server Processing: All string parsing and entity conversions execute client-side for maximum speed and data privacy",
       "step1Title": "Select Mode",
@@ -1275,7 +1275,7 @@
       "searchEntitiesPlaceholder": "Search symbol, name, entity or code..."
     },
     "httpHeaderInspector": {
-      "title": "AI HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check",
+      "title": "HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check",
       "subtitle": "Inspect, parse, and analyze HTTP request and response headers with our online HTTP header analyzer & Security headers check. Format headers into JSON and inspect security configurations instantly.",
       "aboutText": "Our HTTP header analyzer is a powerful, client-side HTTP header Viewer and diagnostic suite engineered for web developers, DevSecOps engineers, and sysadmins. Whether you need an automated Security headers check against best practices or want to inspect headers in JavaScript workflows, this tool parses raw multiline headers into structured key-value maps. Developers frequently need to Check HTTP headers Chrome captures during network debugging sessions or run a Security headers check to audit server configurations against industry benchmarks like Security headers by Snyk. Whether evaluating an HTTP header example from API responses, verifying caching directives, or testing an Http header inspector & parser example with custom metadata, our Http header inspector & parser javascript utility analyzes response headers locally with total privacy and zero server-side latency.",
       "feature1": "Instant Raw Header Parsing: Automatically strips status lines and tokenizes multiline headers into structured key-value pairs",
@@ -1295,7 +1295,7 @@
       "faq3Q": "Can you provide an HTTP header example for requests and responses?",
       "faq3A": "Yes! Here is a standard HTTP header example from a production API response:\nHTTP/2 200 OK\ncontent-type: application/json; charset=utf-8\ncache-control: no-cache, no-store, must-revalidate\nstrict-transport-security: max-age=63072000; includeSubDomains\ncontent-security-policy: default-src 'self'\nx-content-type-options: nosniff\nx-frame-options: DENY\nThis Http header inspector & parser example demonstrates standard protocol, caching, and hardening headers that our tool automatically deconstructs into searchable key-value rows.",
       "faq4Q": "How does this tool help with JavaScript parsing and API integration?",
-      "faq4A": "When working with raw HTTP headers in Node.js, Fetch responses, or XMLHttpRequest (such as xhr.getAllResponseHeaders()), headers arrive as a single multiline string delimited by CRLF (\\r\\n). Our Http header inspector & parser javascript workflow splits headers on the first colon (:), trims whitespace, preserves duplicate headers like Set-Cookie, and converts the raw string into an organized JSON dictionary. This makes it effortless to validate mock API responses, debug endpoints, and export structured JSON directly into your JavaScript codebase.",
+      "faq4A": "When working with raw HTTP headers in Node.js, Fetch responses, or XMLHttpRequest (such as xhr.getAllResponseHeaders()), headers arrive as a single multiline string delimited by CRLF (\\r\\n). Our Http header inspector & parser javascript workflow splits headers on the first colon (:), trims whitespace, preserves duplicate headers like Set-Cookie, and converts the raw string into an organized JSON dictionary. This makes it simple to validate mock API responses, debug endpoints, and export structured JSON directly into your JavaScript codebase.",
       "clientSideBadge": "100% Client-Side Privacy",
       "clientSideSubtitle": "OWASP Top 10 & RFC 9110 Compliant • In-Memory Parsing • Pasted Headers Never Stored or Sent",
       "zeroServerLog": "Zero Server Logs: All analysis executes locally in browser memory",
@@ -1328,11 +1328,11 @@
       "searchDictPlaceholder": "Search header (e.g. Cache-Control, HSTS, CORS)..."
     },
     "invoiceGenerator": {
-      "title": "AI Free Invoice Generator – No Watermark PDF, India GST & Templates",
-      "subtitle": "Create professional invoices in seconds — download as PDF, multi-currency support, zero limits.",
-      "aboutText": "The Free Invoice Generator is a comprehensive, client-side business billing tool that lets freelancers, contractors, and small businesses create polished, professional invoices directly in their browser. Featuring multi-item line item calculation, customizable tax rates, discount percentages, shipping fees, payment terms, and notes, it compiles invoices instantly with live visual preview and one-click PDF generation. No account registration, subscriptions, or server storage required.",
+      "title": "Free Invoice Generator – PDF Invoices, Tax & Templates",
+      "subtitle": "Free online invoice generator with no watermark. Create professional PDF invoices, GST/VAT tax bills, and freelance invoices in global currencies.",
+      "aboutText": "The Free Invoice Generator is a complete, client-side business billing tool that lets freelancers, contractors, and small businesses create polished, professional invoices directly in their browser. Featuring multi-item line item calculation, customizable tax rates, discount percentages, shipping fees, payment terms, and notes, it compiles invoices instantly with live visual preview and one-click PDF generation. No account registration, subscriptions, or server storage required.",
       "feature1": "Dynamic Line Item Math: Automatically computes row totals, subtotals, tax amounts, applied discounts, and net balance due",
-      "feature2": "Global Currency Support: Customize currency symbols (USD, EUR, GBP, JPY, CAD, INR, etc.) and locale formatting seamlessly",
+      "feature2": "Global Currency Support: Customize currency symbols (USD, EUR, GBP, JPY, CAD, INR, etc.) and locale formatting smoothly",
       "feature3": "Instant PDF Export: Generate clean, print-ready vector PDF invoices directly from browser memory without watermarks",
       "feature4": "Complete Data Privacy: Client names, addresses, item costs, and financial figures are never saved on remote servers",
       "step1Title": "Add Sender & Client Details",
@@ -1351,15 +1351,15 @@
       "faq4A": "Click \"Download PDF\" to save a clean PDF document onto your computer, which you can then print or attach to an email."
     },
     "jsonToGoStruct": {
-      "title": "AI JSON to Go Struct Generator Online",
+      "title": "JSON to Go Struct Generator Online",
       "subtitle": "Convert JSON, Python dicts, and JS objects into idiomatic Go structs online with modern Go 1.18+ any, time.Time, pointer types, omitempty tags, and json.Unmarshal file helpers.",
-      "aboutText": "The AI JSON to Go Struct Generator is a high-performance developer tool that converts raw JSON data, Python dictionaries, and JavaScript object literals into clean, idiomatic Go structs. Supporting modern Go 1.18+ any, pointer types for nullable values (*string, *int64), automatic ISO timestamp inference (time.Time), and custom struct tags (json, bson, yaml, gorm), it automates boilerplate Golang backend modeling with zero network latency.",
+      "aboutText": "The JSON to Go Struct Generator is a high-performance developer tool that converts raw JSON data, Python dictionaries, and JavaScript object literals into clean, idiomatic Go structs. Supporting modern Go 1.18+ any, pointer types for nullable values (*string, *int64), automatic ISO timestamp inference (time.Time), and custom struct tags (json, bson, yaml, gorm), it automates boilerplate Golang backend modeling with zero network latency.",
       "feature1": "Idiomatic Go Initialisms: Automatically formats acronyms such as ID, URL, API, UUID, IP, and HTTP into uppercase Go standards",
       "feature2": "Modern Go 1.18+ Support: Generates modern 'any' instead of deprecated 'interface{}', with pointer types for optional fields",
       "feature3": "Multi-Tag Generation: Configurable tags for JSON, BSON (MongoDB), YAML, XML, GORM, and SQL with optional omitempty",
       "feature4": "Executable File & Unmarshal Helper: Generates ready-to-run os.ReadFile and json.Unmarshal boilerplate code for instant file loading",
       "step1Title": "Paste JSON, Python Dict, or JS Object",
-      "step1Body": "Paste your payload into the editor or upload a file. The relaxed parser seamlessly processes standard JSON, Python dicts, and JS objects.",
+      "step1Body": "Paste your payload into the editor or upload a file. The relaxed parser smoothly processes standard JSON, Python dicts, and JS objects.",
       "step2Title": "Configure Tags & Naming Options",
       "step2Body": "Select desired struct tags (JSON, BSON, YAML, GORM), toggle omitempty, select Go 1.18+ any, and customize root struct and package names.",
       "step3Title": "Copy or Download Idiomatic Go Code",
@@ -1413,10 +1413,10 @@
       "faq5A": "Yes. Our relaxed parser automatically detects and normalizes Python dict literals containing True, False, and None, as well as JavaScript objects with unquoted keys and trailing commas."
     },
     "jsonToPydantic": {
-      "title": "AI JSON to Pydantic & Python Dataclass Generator",
+      "title": "JSON to Pydantic & Python Dataclass Generator",
       "subtitle": "Convert JSON, Python dicts, or JS objects into type-safe Pydantic V2 BaseModels and standard Python dataclasses with model_validate_json and JsonValue support.",
       "aboutText": "The JSON to Pydantic & Python Dataclass Generator converts arbitrary JSON data structures into strongly-typed Python schemas. Supporting both Pydantic V2 (BaseModel) and standard Python 3.10+ dataclasses, it automatically infers primitive types (str, int, float, bool), creates nested model classes, handles Optional fields and List typing, and generates Field(alias=\"...\") definitions for non-Pythonic keys. Ideal for building FastAPI endpoints, data pipelines, and SDKs.",
-      "feature1": "Dual Schema Generation: Seamlessly toggle between Pydantic V2 BaseModel syntax and native standard-library @dataclass",
+      "feature1": "Dual Schema Generation: Smoothly toggle between Pydantic V2 BaseModel syntax and native standard-library @dataclass",
       "feature2": "Pythonic Naming & Aliasing: Converts camelCase keys to snake_case attributes with automated Pydantic Field(alias=...) support",
       "feature3": "Type Hints & Optional Support: Generates modern PEP 484/604 type annotations including List[T] and Optional[T]",
       "feature4": "Zero Server Exposure: Payload parsing and Python code generation run 100% locally in browser memory",
@@ -1461,9 +1461,9 @@
     "jsonToTypescript": {
       "title": "JSON to TypeScript Interface Generator",
       "subtitle": "Convert JSON, Python dictionaries, JS objects, and JSON Schema into strongly-typed TypeScript interfaces or type aliases with multi-sample array consolidation.",
-      "aboutText": "The AI JSON to TypeScript Interface Generator is an essential tool for full-stack developers that converts raw JSON payloads, Python dictionaries, JavaScript object literals, and official JSON Schema specifications into clean, strongly-typed TypeScript interfaces or type aliases. It performs multi-sample array consolidation to accurately detect optional fields (key?: type), handles nullables (string | null), and generates descriptive JSDoc @example annotations.",
-      "feature1": "Multi-Language Input Support: Effortlessly parses strict JSON, relaxed JavaScript objects (unquoted keys, single quotes), and Python dictionaries (True/False/None)",
-      "feature2": "Comprehensive Multi-Sample Array Merging: Scans all elements across array collections to identify missing properties and automatically mark them with optional modifiers (?)",
+      "aboutText": "The JSON to TypeScript Interface Generator is an essential tool for full-stack developers that converts raw JSON payloads, Python dictionaries, JavaScript object literals, and official JSON Schema specifications into clean, strongly-typed TypeScript interfaces or type aliases. It performs multi-sample array consolidation to accurately detect optional fields (key?: type), handles nullables (string | null), and generates descriptive JSDoc @example annotations.",
+      "feature1": "Multi-Language Input Support: Easily parses strict JSON, relaxed JavaScript objects (unquoted keys, single quotes), and Python dictionaries (True/False/None)",
+      "feature2": "Complete Multi-Sample Array Merging: Scans all elements across array collections to identify missing properties and automatically mark them with optional modifiers (?)",
       "feature3": "Dual Engine (Raw Data & JSON Schema): Generates interfaces from sample data or compiles official JSON Schema specifications (draft-07/2020-12/OpenAPI)",
       "feature4": "Customizable Architecture: Toggle between 'interface' and 'type alias', apply 'readonly' attributes, customize root entity naming, and download .ts definition files",
       "step1Title": "Paste Source Payload",
@@ -1520,8 +1520,8 @@
       "faq3A": "While there are several Json to zod schema generator github repositories and npm packages (such as json-to-zod), our browser tool requires zero node_modules installation, works completely offline in memory, and provides an instant visual Zod schema builder interface without terminal setup.",
       "faq4Q": "Can I use this as a Json to zod schema generator java, python, or c++ tool?",
       "faq4A": "Because Zod is a TypeScript-first validation library, there is no native Zod runtime in Python, Java, or C++. However, developers searching for a Json to zod schema generator python, Json to zod schema generator java, or Json to zod schema generator c++ use our generated schemas alongside JSON Schema to bridge data validation across Python (Pydantic), Java (Jackson), and C++ (nlohmann/json).",
-      "title": "AI JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
-      "subtitle": "The Best Free AI JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side.",
+      "title": "JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)",
+      "subtitle": "The Best Free JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side.",
       "clientSideNotice": "100% Client-Side Generator (Zero Server Transmission)",
       "aiInferenceBadge": "Smart Heuristic Type Inference Engine",
       "presets": "Presets",
@@ -1558,7 +1558,7 @@
     },
     "jsonYamlConverter": {
       "aboutText": "The JSON to YAML & YAML to JSON Converter is a high-speed, dual-mode data serialization utility designed for DevOps engineers, cloud architects, and backend developers. It converts complex JSON structures into clean, indentation-sensitive YAML documents and reverses YAML configurations back into standardized RFC 8259 JSON objects. Essential for authoring Kubernetes manifests, Docker Compose files, GitHub Actions workflows, OpenAPI specifications, and AWS CloudFormation templates.",
-      "feature1": "Bi-Directional Transformation: Seamlessly switch between JSON to YAML and YAML to JSON conversion with live validation",
+      "feature1": "Bi-Directional Transformation: Smoothly switch between JSON to YAML and YAML to JSON conversion with live validation",
       "feature2": "Smart Schema & Cloud Manifest Detection: Automatically identifies Kubernetes manifests, Docker Compose stacks, and OpenAPI/Swagger definitions",
       "feature3": "Type Safety & Quoting Safeguards: Protects against silent YAML type coercion (the Norway problem) by safely quoting ambiguous scalars",
       "feature4": "100% Client-Side Processing: Sensitive cloud configs, deployment manifests, and environment variables never leave your browser",
@@ -1576,8 +1576,8 @@
       "faq3A": "Yes. When multiple YAML documents are separated by '---', the converter parses all documents into a clean JSON array representing each resource.",
       "faq4Q": "Is my proprietary cloud infrastructure configuration secure?",
       "faq4A": "Completely secure. All parsing and serialization execute 100% locally in your browser memory without uploading anything to external servers.",
-      "title": "AI JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose",
-      "subtitle": "Smart AI-powered converter supporting Python Dicts (True/None), JavaScript Objects, Kubernetes Multi-Doc (---), Swagger/OpenAPI, and Spring YAML with 100% client-side privacy.",
+      "title": "JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose",
+      "subtitle": "Powered converter supporting Python Dicts (True/None), JavaScript Objects, Kubernetes Multi-Doc (---), Swagger/OpenAPI, and Spring YAML with 100% client-side privacy.",
       "clientSideNotice": "100% Client-Side Engine (Zero Server Logging)",
       "presets": "Presets",
       "presetOpenApi": "Swagger / OpenAPI 3.0",
@@ -1610,7 +1610,7 @@
       "presetSpring": "Spring Boot (Java)"
     },
     "jwtDecoder": {
-      "aboutText": "The JWT Decoder & Security Inspector is an offline, privacy-first developer utility that parses RFC 7519 JSON Web Tokens into readable JSON structures (Header, Payload, and Signature). It provides real-time client-side cryptographic verification via Web Crypto API, relative expiration timers, and heuristic security vulnerability scans (detecting alg:none attacks, missing expiry, weak secrets, and sensitive credential leaks).",
+      "aboutText": "The JWT Decoder & Security Inspector is an offline, local-first developer utility that parses RFC 7519 JSON Web Tokens into readable JSON structures (Header, Payload, and Signature). It provides real-time client-side cryptographic verification via Web Crypto API, relative expiration timers, and heuristic security vulnerability scans (detecting alg:none attacks, missing expiry, weak secrets, and sensitive credential leaks).",
       "feature1": "Tri-Color Syntax Token Decomposition: Separates JOSE Header (Rose), Claims Payload (Purple), and Cryptographic Signature (Cyan)",
       "feature2": "Live Web Crypto Signature Verification: Supports HS256, HS384, and HS512 instant local verification without server exposure",
       "feature3": "Epoch Timestamp & Expiration Inspector: Automatically parses 'exp', 'iat', and 'nbf' claims into localized dates with countdowns",
@@ -1670,11 +1670,11 @@
       "tokenExpired": "EXPIRED",
       "tokenFuture": "NOT YET ACTIVE",
       "tokenImmortal": "NO EXPIRATION (IMMORTAL)",
-      "aiAuditTitle": "AI & Smart Security Risk Assessment",
+      "aiAuditTitle": "Security Risk Assessment",
       "securityScore": "Security Health Score"
     },
     "loanEmiCalculator": {
-      "title": "AI Loan EMI Calculator & Prepayment Optimizer",
+      "title": "Loan EMI Calculator & Prepayment Optimizer",
       "subtitle": "Calculate monthly EMI, model extra prepayments & step-up plans, compare total interest, and explore detailed amortization schedules.",
       "homeLoan": "Home Loan",
       "carLoan": "Car Loan",
@@ -1699,7 +1699,7 @@
       "payoffBy": "Estimated Payoff: {date}",
       "prepaymentSuccessTitle": "Prepayment Savings Activated",
       "prepaymentSavingsNotice": "You save {savedInterest} in interest and pay off your loan {months} months earlier!",
-      "aiInsightsTitle": "AI Financial Insight",
+      "aiInsightsTitle": "Financial Summary",
       "totalPrincipal": "Total Principal",
       "totalInterest": "Total Interest",
       "totalPaid": "Total Amount Paid",
@@ -1713,13 +1713,13 @@
       "year": "Year",
       "month": "Month",
       "balance": "Balance",
-      "compareTitle": "VelnoxLabs AI Suite vs. Legacy Calculators",
+      "compareTitle": "VelnoxLabs vs. Legacy Calculators",
       "compareColFeature": "Feature",
       "compareRow1Feature": "Prepayment & Step-Up Optimization",
       "compareRow1Velnox": "3 Advanced Models (Monthly, Lump Sum, Step-Up)",
       "compareRow1Bank": "Basic or None",
       "compareRow1Excel": "Requires Complex Formulas",
-      "compareRow2Feature": "AI Interest Saver Advice",
+      "compareRow2Feature": "Interest Saver Tips",
       "compareRow2Velnox": "Real-Time Insights & Burden Warning",
       "compareRow2Bank": "Not Available",
       "compareRow2Excel": "Not Available",
@@ -1734,14 +1734,14 @@
       "aboutText": "The AI Loan EMI Calculator & Prepayment Optimizer is an advanced debt planning engine that calculates Equated Monthly Installments (EMI) for home mortgages, auto financing, personal credit, and student loans. Utilizing standard reducing-balance actuarial algorithms, it simulates both standard amortization and aggressive prepayment strategies—including monthly extra payments, lump-sum windfalls, and annual step-up contributions—revealing exact interest savings and shortened payoff dates.",
       "feature1": "Standard Reducing Balance Math: Computes exact monthly payments using precision actuarial compounding formulas.",
       "feature2": "Triple Prepayment Simulator: Model extra monthly payments, single lump-sum payoffs, or annual step-up EMI increases.",
-      "feature3": "AI Interest-Saver Insights: Receive smart recommendations on interest-to-principal burden and optimal prepayment timing.",
+      "feature3": "Interest-Saver Insights: Receive smart recommendations on interest-to-principal burden and optimal prepayment timing.",
       "feature4": "Dual Amortization Schedules: Inspect year-by-year summaries or month-by-month repayment breakdowns with 1-click CSV export.",
       "step1Title": "Select Loan Type & Enter Amount",
       "step1Body": "Choose from Home, Car, Personal, Education, or Business loan presets, or enter your custom principal.",
       "step2Title": "Configure Interest Rate & Tenure",
       "step2Body": "Set your expected annual interest rate and repayment duration in years or months using responsive sliders.",
       "step3Title": "Simulate Prepayments & Export",
-      "step3Body": "Enable the prepayment engine to test extra payments, review AI savings insights, and download your amortization table.",
+      "step3Body": "Enable the prepayment engine to test extra payments, review savings insights, and download your amortization table.",
       "faq1Q": "What is an EMI and how is it calculated?",
       "faq1A": "An Equated Monthly Installment (EMI) is a fixed monthly payment paid to a lender. It is calculated using the formula EMI = [P × r × (1 + r)^n] / [(1 + r)^n - 1], where P is principal, r is the monthly interest rate, and n is the total number of months.",
       "faq2Q": "How does prepaying a home loan reduce total interest?",
@@ -1752,11 +1752,11 @@
       "faq4A": "No. All calculations run strictly in your local browser memory via client-side JavaScript. No loan amounts, income details, or interest rates are sent to our servers."
     },
     "loremIpsum": {
-      "title": "AI Lorem Ipsum Generator (1000 Characters & Word)",
-      "subtitle": "Generate exact character counts (1000 chars), word counts, HTML tags, and contextual AI placeholder text for UI/UX mockups.",
-      "aboutText": "The AI Lorem Ipsum Generator is an advanced typography and layout simulation engine designed for designers, developers, and content strategists. Unlike legacy Latin generators, it supports exact character counts (such as exactly 1000 characters for testing container overflow), custom word limits, and structured markup (HTML, Markdown, JSON). It also features an AI contextual mode that generates realistic dummy copy for tech, e-commerce, corporate finance, and healthcare projects, helping clients visualize production-ready designs without placeholder distraction.",
+      "title": "Lorem Ipsum Generator (1000 Characters & Word)",
+      "subtitle": "Generate exact character counts (1000 chars), word counts, HTML tags, and contextual placeholder text for UI/UX mockups.",
+      "aboutText": "The Lorem Ipsum Generator is an advanced typography and layout simulation engine designed for designers, developers, and content strategists. Unlike legacy Latin generators, it supports exact character counts (such as exactly 1000 characters for testing container overflow), custom word limits, and structured markup (HTML, Markdown, JSON). It also features an contextual mode that generates realistic dummy copy for tech, e-commerce, corporate finance, and healthcare projects, helping clients visualize production-ready designs without placeholder distraction.",
       "feature1": "Exact Character & Word Sizing: Generate exactly 1000 characters, 500 words, or custom lengths with live telemetry stats.",
-      "feature2": "Contextual AI Dummy Content: Switch between Classical Cicero Latin, SaaS Tech, E-Commerce, Finance, Medical, and Creative copy.",
+      "feature2": "Contextual Dummy Content: Switch between Classical Cicero Latin, SaaS Tech, E-Commerce, Finance, Medical, and Creative copy.",
       "feature3": "Clean HTML & Markdown Export: Wrap dummy paragraphs in <p>, <ul><li> bullet lists, or markdown headings with one click.",
       "feature4": "Instant 1-Click Copy & Download: Copy text directly to your clipboard or download standalone .txt, .html, or .json mock files.",
       "step1Title": "Choose Unit & Theme",
@@ -1767,7 +1767,7 @@
       "step3Body": "Check live word and character counters, copy formatted text to your clipboard, or download as a file for your design mockups.",
       "faq1Q": "Can this generator create exactly 1000 characters of dummy text?",
       "faq1A": "Yes! By selecting the 'Characters' unit and entering 1000 (or clicking our fast preset), the tool generates clean placeholder text calculated to fit your exact character limit.",
-      "faq2Q": "What is the benefit of AI contextual themes over standard Latin Lorem Ipsum?",
+      "faq2Q": "What is the benefit of contextual themes over standard Latin Lorem Ipsum?",
       "faq2A": "Standard Latin dummy text often confuses clients during design reviews. Our contextual themes generate realistic, industry-relevant copy (such as SaaS features or product descriptions) that closely simulates production layouts.",
       "faq3Q": "Can I generate Lorem Ipsum wrapped in HTML paragraph tags?",
       "faq3A": "Yes. Selecting the 'HTML' format automatically wraps paragraphs in <p> tags and bullet lists in <ul><li> elements, ready to paste straight into your frontend code.",
@@ -1775,9 +1775,9 @@
       "faq4A": "Yes. All generated text, both classical Latin and contextual placeholder copy, is 100% royalty-free and unrestricted for personal, commercial, and client deliverables."
     },
     "markdownToHtml": {
-      "title": "AI Markdown to HTML Live Converter & HTML to Markdown",
+      "title": "Markdown to HTML Live Converter & HTML to Markdown",
       "subtitle": "Convert GitHub Flavored Markdown (GFM) into clean HTML in real-time, copy formatted rich text for Google Docs & Gmail, and convert HTML back to Markdown.",
-      "aboutText": "The AI Markdown to HTML Live Converter is a real-time parsing engine that translates GitHub Flavored Markdown (GFM) and CommonMark markup into clean, semantic HTML or rich formatted text. It transforms headings (# to h1-h6), typography, blockquotes, ordered and task lists (- [x]), syntax-highlighted code blocks, GFM tables, and hyperlinks into accessible elements. It also features a reverse HTML-to-Markdown converter, making it an indispensable Pandoc alternative for bloggers, technical writers, and document creators.",
+      "aboutText": "The Markdown to HTML Live Converter is a real-time parsing engine that translates GitHub Flavored Markdown (GFM) and CommonMark markup into clean, semantic HTML or rich formatted text. It transforms headings (# to h1-h6), typography, blockquotes, ordered and task lists (- [x]), syntax-highlighted code blocks, GFM tables, and hyperlinks into accessible elements. It also features a reverse HTML-to-Markdown converter, making it an indispensable Pandoc alternative for bloggers, technical writers, and document creators.",
       "feature1": "Real-Time Visual & Code Preview: Instantly inspect rendered rich typography or sanitized raw HTML as you type.",
       "feature2": "1-Click Copy for Google Docs & Gmail: Copies formatted rich text directly to your clipboard using the native Clipboard API.",
       "feature3": "Full GFM Tables & Task Lists: Complete support for aligned Markdown tables (| col |), interactive checkboxes, and TOC generation.",
@@ -1785,7 +1785,7 @@
       "step1Title": "Write or Paste Markdown",
       "step1Body": "Type or paste your Markdown notes, blog draft, or README into the editor, or choose from our quick templates.",
       "step2Title": "Live Visual Preview & Format",
-      "step2Body": "Switch seamlessly between rendered visual layout and semantic HTML source code to inspect styling.",
+      "step2Body": "Switch smoothly between rendered visual layout and semantic HTML source code to inspect styling.",
       "step3Title": "Copy Rich Text or Export",
       "step3Body": "Click 'Copy for Docs/Gmail' for formatted pasting, copy raw HTML code, or download a standalone styled .html file.",
       "faq1Q": "Can I paste converted Markdown directly into Google Docs or Word without HTML tags?",
@@ -1798,7 +1798,7 @@
       "faq4A": "No. 100% of the parsing and conversion logic runs strictly within your local browser memory via JavaScript. Your text and sensitive documents never touch our servers."
     },
     "mimeTypeLookup": {
-      "aboutText": "The AI MIME Type Lookup & File Inspector is a comprehensive networking, web development, and cybersecurity reference utility that maps file extensions to official IANA Media Types (Multipurpose Internet Mail Extensions) and binary magic byte signatures. Covering over 120+ file formats across documents (PDF, DOCX, XLSX), images (PNG, WebP, AVIF, SVG), audio/video streams (MP4, WebM, MP3, HLS), web fonts (WOFF2, TTF), code assets (JS, TS, WASM), and structured data (JSON, XML, CSV). The integrated client-side binary file inspector examines uploaded payloads via browser-native FileReader and Web Crypto to reveal genuine file signatures (magic numbers) without uploading bytes to any external server, detecting extension spoofing attacks and outputting hardened HTTP Content-Type headers.",
+      "aboutText": "The MIME Type Lookup & File Inspector is a complete networking, web development, and cybersecurity reference utility that maps file extensions to official IANA Media Types (Multipurpose Internet Mail Extensions) and binary magic byte signatures. Covering over 120+ file formats across documents (PDF, DOCX, XLSX), images (PNG, WebP, AVIF, SVG), audio/video streams (MP4, WebM, MP3, HLS), web fonts (WOFF2, TTF), code assets (JS, TS, WASM), and structured data (JSON, XML, CSV). The integrated client-side binary file inspector examines uploaded payloads via browser-native FileReader and Web Crypto to reveal genuine file signatures (magic numbers) without uploading bytes to any external server, detecting extension spoofing attacks and outputting hardened HTTP Content-Type headers.",
       "feature1": "Bi-Directional Search & 120+ IANA Formats: Search by file extension (.json, .webp), MIME type string (application/json), or format description with category filters.",
       "feature2": "Binary Magic Bytes & File Signatures: Displays official hexadecimal magic byte signatures (e.g., 89 50 4E 47 for PNG, 25 50 44 46 for PDF) for deep binary identification.",
       "feature3": "Live Client-Side File Inspector & Spoof Detector: Drag-and-drop any file to inspect true binary headers, calculate exact file sizes, and detect extension renaming attacks.",
@@ -1817,12 +1817,12 @@
       "faq3A": "Yes. The database includes modern image formats (image/webp, image/avif), modern font formats (font/woff2), and streaming media formats.",
       "faq4Q": "Is this database updated according to official IANA standards?",
       "faq4A": "Yes. All media type definitions conform to official IANA (Internet Assigned Numbers Authority) and RFC specifications.",
-      "title": "AI MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker",
+      "title": "MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker",
       "subtitle": "Search 120+ IANA media formats, inspect binary magic bytes (hex signatures), detect file extension spoofing, and generate instant server Content-Type headers for Nginx, Apache, Express, and S3."
     },
     "nameCombiner": {
-      "title": "AI Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)",
-      "subtitle": "Free online AI Name Combiner for couples, baby names, house & villa names, and friendship squads. Blend 2, 3, or 4 names with phonetic harmonization, wedding hashtags, and WhatsApp sharing.",
+      "title": "Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)",
+      "subtitle": "Free online Name Combiner for couples, baby names, house & villa names, and friendship squads. Blend 2, 3, or 4 names with phonetic harmonization, wedding hashtags, and WhatsApp sharing.",
       "firstName": "Name 1:",
       "firstNamePlaceholder": "e.g. John",
       "secondName": "Name 2:",
@@ -1850,9 +1850,9 @@
       "noFavorites": "No saved favorite names yet. Click the heart icon to bookmark favorites.",
       "clearFavorites": "Clear Favorites",
       "weddingHashtag": "Wedding Hashtag",
-      "aboutText": "Our free online AI Name Combiner for couples, baby names, marriage, house, and friends is an advanced linguistic portmanteau synthesizer built for relationship milestones, growing families, and creative branding. Whether you need an aesthetic couple name combiner to design romantic ship names or wedding hashtags for invitations, a gentle baby name combiner that harmonizes mother and father syllables into unique boy, girl, or unisex infant names, or a house and villa name combiner (such as Niwas, Bhavan, Sadan, Villa, or Estate), our AI phonetic engine generates dozens of harmonious variations in real time with melodic flow ratings. Unlike legacy generators restricted to two words, our utility features advanced 3-name and 4-name blending capabilities for trios of friends, squads, and four-member families to generate unified handles and group identities. Everything processes securely inside your browser with complete privacy and zero data tracking.",
-      "feature1": "AI Phonetic & Melodic Engine: Breaks names into phonetic syllables and blends them with sonority scoring (82-99% Melodic Flow) to avoid awkward consonant clusters.",
-      "feature2": "Baby Name Gender Filters (Boy / Girl / Unisex): Effortlessly filter combined infant names into melodic boy names, soft girl names, or modern unisex options.",
+      "aboutText": "Our free online Name Combiner for couples, baby names, marriage, house, and friends is an advanced linguistic portmanteau synthesizer built for relationship milestones, growing families, and creative branding. Whether you need an aesthetic couple name combiner to design romantic ship names or wedding hashtags for invitations, a gentle baby name combiner that harmonizes mother and father syllables into unique boy, girl, or unisex infant names, or a house and villa name combiner (such as Niwas, Bhavan, Sadan, Villa, or Estate), our phonetic engine generates dozens of harmonious variations in real time with melodic flow ratings. Unlike legacy generators restricted to two words, our utility features advanced 3-name and 4-name blending capabilities for trios of friends, squads, and four-member families to generate unified handles and group identities. Everything processes securely inside your browser with complete privacy and zero data tracking.",
+      "feature1": "Phonetic & Melodic Engine: Breaks names into phonetic syllables and blends them with sonority scoring (82-99% Melodic Flow) to avoid awkward consonant clusters.",
+      "feature2": "Baby Name Gender Filters (Boy / Girl / Unisex): Easily filter combined infant names into melodic boy names, soft girl names, or modern unisex options.",
       "feature3": "Wedding Hashtags & Instagram Bio Handles: Automatically crafts romantic wedding hashtags and aesthetic couple social media usernames for Instagram and TikTok.",
       "feature4": "WhatsApp Sharing & Multi-Format Export: Shortlist your favorite blends with one click, share formatted name lists directly on WhatsApp, or export to TXT and CSV.",
       "step1Title": "Enter 2, 3, or 4 Source Names",
@@ -1871,8 +1871,8 @@
       "faq4A": "Yes, our Name combiner free tool is 100% free with unlimited name generations, zero required sign-ups, and no paywalls. All algorithmic portmanteau blending and clipboard functions execute locally in your web browser, ensuring complete confidentiality and instant speed on desktop, tablet, and mobile devices."
     },
     "nanoidGenerator": {
-      "title": "AI NanoID Generator Online – Custom Alphabet & Collision Calculator",
-      "subtitle": "Free online AI NanoID Generator with collision probability calculator, custom alphabet presets, Stripe-style prefixes, and batch export. Fast, lightweight UUID alternative for npm, Python, Rust, Go, and C#.",
+      "title": "NanoID Generator Online – Custom Alphabet & Collision Calculator",
+      "subtitle": "Free online NanoID Generator with collision probability calculator, custom alphabet presets, Stripe-style prefixes, and batch export. Fast, lightweight UUID alternative for npm, Python, Rust, Go, and C#.",
       "length": "ID Length:",
       "lengthPlaceholder": "Enter length (default 21)",
       "batchCount": "Batch Quantity:",
@@ -1896,9 +1896,9 @@
       "outputPlaceholder": "Generated NanoIDs will appear here...",
       "comparisonTitle": "NanoID vs UUID v4 Comparison",
       "codeSnippetsTitle": "Developer Integration Snippets",
-      "aboutText": "Our free online AI NanoID Generator is a high-speed cryptographic utility designed for modern developers searching for a versatile Nanoid generator online and robust Yuuniworks alternative. Built as a lightweight, browser-based Nanoid generator app requiring zero installations, it produces secure, compact unique identifiers utilizing the official Nanoid specification with bitmask rejection sampling to eliminate modulo bias. In the ongoing architectural debate of Nanoid vs UUID, NanoID offers a superior advantage: it is 40% shorter (21 characters vs 36 characters) while achieving comparable collision resistance thanks to its 64-symbol URL-safe alphabet (A-Za-z0-9_-). Our utility features an integrated Nanoid collision calculator that computes real-time mathematical collision risks across multiple generation speeds and an AI Database Length Optimizer to recommend the perfect identifier length for your dataset. Whether you are generating tokens for Node.js using the popular Nanoid npm package, integrating with .NET backends via Nanoid C#, or scripting in Python, Rust, Go, or PHP, our utility provides Stripe-style type prefixes, batch generation up to 500 IDs, CSV/JSON/TXT export, and a built-in entropy validator with zero server transmission for 100% confidential cryptographic execution.",
+      "aboutText": "Our free online NanoID Generator is a high-speed cryptographic utility designed for modern developers searching for a versatile Nanoid generator online and reliable Yuuniworks alternative. Built as a lightweight, browser-based Nanoid generator app requiring zero installations, it produces secure, compact unique identifiers utilizing the official Nanoid specification with bitmask rejection sampling to eliminate modulo bias. In the ongoing architectural debate of Nanoid vs UUID, NanoID offers a superior advantage: it is 40% shorter (21 characters vs 36 characters) while achieving comparable collision resistance thanks to its 64-symbol URL-safe alphabet (A-Za-z0-9_-). Our utility features an integrated Nanoid collision calculator that computes real-time mathematical collision risks across multiple generation speeds and an Database Length Optimizer to recommend the perfect identifier length for your dataset. Whether you are generating tokens for Node.js using the popular Nanoid npm package, integrating with .NET backends via Nanoid C#, or scripting in Python, Rust, Go, or PHP, our utility provides Stripe-style type prefixes, batch generation up to 500 IDs, CSV/JSON/TXT export, and a built-in entropy validator with zero server transmission for 100% confidential cryptographic execution.",
       "feature1": "CSPRNG Cryptographic Security: Utilizes browser-native Web Crypto API with Andrey Sitnik bitmask rejection sampling for zero modulo bias.",
-      "feature2": "Real-Time Collision Probability Estimator: Calculates exact mathematical collision timelines at configurable speeds (100/hr to 100K/sec) with AI Database scale recommendations.",
+      "feature2": "Real-Time Collision Probability Estimator: Calculates exact mathematical collision timelines at configurable speeds (100/hr to 100K/sec) Database scale recommendations.",
       "feature3": "Multi-Alphabet & Stripe-Style Prefixes: Select from URL-safe, numeric, voucher-safe, or custom alphabets, plus type-safe prefixes (usr_, ord_, txn_).",
       "feature4": "Batch Generation & Export: Generate up to 500 NanoIDs instantly and export to JSON array, CSV, or plain text with zero server latency.",
       "step1Title": "Select ID Length & Batch Quantity",
@@ -1917,12 +1917,12 @@
       "faq4A": "Yes, our Nanoid generator free tool is 100% free with unlimited batch generations and no paywalls. It runs entirely inside your web browser using the native Web Crypto API (crypto.getRandomValues). Because no data is sent across the network, generated keys remain completely private and confidential."
     },
     "percentageCalculator": {
-      "title": "Percentage Calculator of Marks & Money – AI Percentage Calculator Online",
-      "subtitle": "Calculate percentage of marks, SSLC exams, money, percentage increase, differences, and Excel formulas with AI.",
+      "title": "Percentage Calculator – Marks, Money, Discounts & Change",
+      "subtitle": "Calculate percentage of marks, SSLC exams, money, percentage increase, differences, and Excel formulas.",
       "tabGeneral": "General & Two Numbers",
       "tabMarks": "Marks & SSLC",
       "tabMoney": "Money & Business",
-      "tabAi": "AI Smart Solver",
+      "tabAi": "Solver",
       "modeOf": "X% of Y",
       "modeIsWhatPercent": "X is what % of Y",
       "modeIncrease": "% Increase",
@@ -2004,10 +2004,10 @@
       "profitAmount": "Gross Profit",
       "profitMargin": "Profit Margin (%)",
       "markupPercent": "Markup (%)",
-      "aiTitle": "AI Natural Language Percentage Solver",
+      "aiTitle": "Natural Language Percentage Solver",
       "aiSubtitle": "Type any real-world math or percentage question in natural language.",
       "aiPlaceholder": "e.g., What is 18% GST on 4500? or scored 520 out of 600 in SSLC",
-      "aiSolveButton": "Solve with AI",
+      "aiSolveButton": "Solve",
       "aiDetectedIntent": "Detected Problem Type:",
       "aiPrompt1": "18% GST on 2500",
       "aiPrompt2": "Scored 540 out of 600 in SSLC",
@@ -2015,13 +2015,13 @@
       "aiPrompt4": "Salary increased from 50000 to 65000",
       "aiPrompt5": "Percentage difference between 80 and 120",
       "aiUnrecognized": "Could not detect percentage pattern. Try one of the examples below.",
-      "aboutText": "The All-in-One Percentage Calculator & AI Solver is an advanced mathematical utility engineered for students, educators, financial analysts, and spreadsheet professionals. Whether calculating percentage of marks for 10th SSLC and CBSE board exams, generating Excel percentage formulas, evaluating financial figures like GST, sales tax, discounts, and tips, or analyzing percentage increase and difference between two numbers, this tool provides instant accuracy. Featuring an integrated AI natural language solver, users can simply type real-world math questions to receive verified step-by-step arithmetic explanations and ready-to-use formulas without cloud latency.",
-      "feature1": "Multi-Domain Calculation Engines: Dedicated modes for general percentage math, student marks & SSLC exam tables, financial money calculations, and AI natural language parsing.",
+      "aboutText": "The Combined Percentage Calculator & Solver is an advanced mathematical utility engineered for students, educators, financial analysts, and spreadsheet professionals. Whether calculating percentage of marks for 10th SSLC and CBSE board exams, generating Excel percentage formulas, evaluating financial figures like GST, sales tax, discounts, and tips, or analyzing percentage increase and difference between two numbers, this tool provides instant accuracy. Featuring an integrated natural language solver, users can simply type real-world math questions to receive verified step-by-step arithmetic explanations and ready-to-use formulas without cloud latency.",
+      "feature1": "Multi-Domain Calculation Engines: Dedicated modes for general percentage math, student marks & SSLC exam tables, financial money calculations, and natural language parsing.",
       "feature2": "Instant Step-by-Step Arithmetic: Every calculation displays the exact mathematical formula, substituted variables, and intermediate computation steps for transparent verification.",
       "feature3": "Dynamic Excel & Sheets Formula Generator: Automatically constructs copy-paste Microsoft Excel and Google Sheets formulas tailored to your active mathematical operation.",
       "feature4": "100% Client-Side Privacy: Operates entirely within your local browser sandbox using high-precision JavaScript arithmetic with zero external data transmission.",
       "step1Title": "Select Tool Mode or Type AI Prompt",
-      "step1Body": "Choose between General Math, Marks & SSLC, Money & Business, or type your question directly in the AI Smart Solver.",
+      "step1Body": "Choose between General Math, Marks & SSLC, Money & Business, or type your question directly in the Solver.",
       "step2Title": "Input Numbers or Exam Scores",
       "step2Body": "Enter your values, marks obtained, percentage rates, or baseline comparison numbers into the designated fields.",
       "step3Title": "Review Breakdown & Copy Excel Formula",
@@ -2032,11 +2032,11 @@
       "faq2A": "In Excel, calculate basic percentage using =A1/B1 and format the cell as Percentage (%). For percentage increase or difference between two numbers, use =(B1-A1)/A1. For discounts, use =A1*(1-B1), and for taxes or price hikes, use =A1*(1+B1).",
       "faq3Q": "What is the difference between percentage increase and percentage difference between two numbers?",
       "faq3A": "Percentage increase measures the directional growth from an original baseline to a new value: ((New - Old) / Old) × 100. Percentage difference compares two numbers without a designated baseline relative to their average: (|A - B| / ((A + B) / 2)) × 100.",
-      "faq4Q": "How does the free online AI percentage calculator work?",
-      "faq4A": "Our AI percentage calculator uses an on-device natural language pattern matching engine to parse prompts such as '18% GST on $2500' or '510 out of 600 marks'. It identifies numbers, contexts (tax, discount, marks, difference), and solves the problem instantly with full step-by-step arithmetic without sending data to external servers."
+      "faq4Q": "How does the free online percentage calculator work?",
+      "faq4A": "Our percentage calculator uses an on-device natural language pattern matching engine to parse prompts such as '18% GST on $2500' or '510 out of 600 marks'. It identifies numbers, contexts (tax, discount, marks, difference), and solves the problem instantly with full step-by-step arithmetic without sending data to external servers."
     },
     "qrCodeGenerator": {
-      "title": "AI QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker",
+      "title": "QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker",
       "subtitle": "Create custom QR codes with logo, UPI payment QR codes, bulk QR generation, WiFi, vCard, scanner, and high-res PNG/SVG download.",
       "tabCreate": "Create QR",
       "tabUpi": "UPI & Payment",
@@ -2101,7 +2101,7 @@
       "scannerNoResult": "No QR code detected in this image. Please ensure the QR is clear and well-lit.",
       "openLink": "🔗 Open Link",
       "copyDecoded": "📋 Copy Content",
-      "aiTitle": "AI Natural Language Prompt-to-QR & Art Guide",
+      "aiTitle": "Natural Language Prompt-to-QR & Art Guide",
       "aiSubtitle": "Type plain language instructions or generate prompts for Stable Diffusion ControlNet QR Art.",
       "aiInputPlaceholder": "e.g., UPI payment to shop@okaxis for 450 rupees or connect to CafeWiFi password Coffee2026",
       "aiApplyButton": "Auto-Fill & Generate",
@@ -2119,15 +2119,15 @@
       "resolutionLabel": "Resolution:",
       "emptyPrompt": "Enter content above to generate QR code",
       "charactersCount": "{count} characters encoded",
-      "aboutText": "The AI QR Code Generator with Logo & Scanner is a complete, enterprise-grade ISO/IEC 18004 compliant matrix utility. Built for businesses, developers, marketers, and payment providers, it creates custom QR codes with center logo badges, Indian Unified Payments Interface (UPI) scan-and-pay formats, batch bulk exports to ZIP, WiFi access credentials, vCard digital business cards, and aesthetic AI-styled color palettes. Powered entirely by browser client-side canvas and Web APIs, your links, financial data, and credentials are never stored, tracked, or transmitted to third-party cloud servers.",
+      "aboutText": "The QR Code Generator with Logo & Scanner is a complete, enterprise-grade ISO/IEC 18004 compliant matrix utility. Built for businesses, developers, marketers, and payment providers, it creates custom QR codes with center logo badges, Indian Unified Payments Interface (UPI) scan-and-pay formats, batch bulk exports to ZIP, WiFi access credentials, vCard digital business cards, and aesthetic AI-styled color palettes. Powered entirely by browser client-side canvas and Web APIs, your links, financial data, and credentials are never stored, tracked, or transmitted to third-party cloud servers.",
       "feature1": "Multi-Format & Payment Encoding: Generates standard URLs, UPI payment strings, vCards, WiFi access credentials, SMS, and plain text with zero expiration.",
       "feature2": "Center Logo & Brand Customization: Supports custom SVG/PNG logo overlays and presets with Level H error correction (30% damage recovery) to maintain 100% scan integrity.",
       "feature3": "Bulk Batch Processing with ZIP Export: Generates up to 50 QR codes simultaneously and bundles them into organized vector and raster ZIP archives.",
       "feature4": "Built-In Scanner & 100% Private: Drag-and-drop QR image decoding and zero-server execution ensures complete mathematical privacy for passwords and payment details.",
       "step1Title": "Choose Mode or Content Type",
-      "step1Body": "Select URL, UPI Payment, WiFi, vCard, Bulk Batch, or use the AI Natural Language solver.",
+      "step1Body": "Select URL, UPI Payment, WiFi, vCard, Bulk Batch, or use the Natural Language solver.",
       "step2Title": "Customize Logo, Colors & Error Correction",
-      "step2Body": "Pick your brand colors, upload a custom center logo, and ensure high contrast for seamless mobile scanning.",
+      "step2Body": "Pick your brand colors, upload a custom center logo, and ensure high contrast for smooth mobile scanning.",
       "step3Title": "Export PNG, SVG or ZIP Archive",
       "step3Body": "Download print-ready high-resolution PNG (up to 2048px), scalable vector SVG, or copy the image directly to your clipboard.",
       "faq1Q": "How do I create a UPI QR code for Google Pay, PhonePe, and Paytm?",
@@ -2140,7 +2140,7 @@
       "faq4A": "No. All QR codes generated are static and open-standard ISO/IEC 18004 barcodes. The destination data is encoded directly into the pixel modules, meaning they will work permanently and have no scan limits, fees, or redirect latency."
     },
     "randomNumberGenerator": {
-      "title": "Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & AI Picker",
+      "title": "Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & Picker",
       "subtitle": "Free Random Number Generator online with spinning wheel (with sound & confetti), 1-100 no repeats, visual coin flip, 3D dice roller, name picker, lottery numbers, decimals, TXT/CSV export, and CSPRNG hardware entropy.",
       "tabNumbers": "Numbers & Decimals",
       "tabWheel": "Spinner Wheel",
@@ -2207,7 +2207,7 @@
       "teamAHeading": "Team A",
       "teamBHeading": "Team B",
       "oddWarning": "(Note: Odd number of participants — one person gets a solo pass)",
-      "lotteryTitle": "AI Lucky Lottery Number Generator",
+      "lotteryTitle": "Lucky Lottery Number Generator",
       "lotterySubtitle": "Generate verified non-repeating lottery combinations for major world draws.",
       "lotteryPowerball": "Powerball (5 balls 1-69 + 1 Powerball 1-26)",
       "lotteryMegaMillions": "Mega Millions (5 balls 1-70 + 1 Mega Ball 1-25)",
@@ -2222,7 +2222,7 @@
       "phoneDisclaimer": "Notice: Generated numbers are for development, QA validation, and mock UI testing only.",
       "generatePhoneButton": "📱 Generate Test Numbers",
       "phoneCopied": "✓ Phone Number Copied!",
-      "aboutText": "The All-in-One Random Number Generator Wheel & List Studio is an advanced cryptographically secure pseudo-random number generation (CSPRNG) utility. Designed for developers, teachers, gamers, event organizers, and data analysts, it pairs standard integer and decimal sampling with an interactive Google-style spinner wheel, duplicate-free lottery pickers, name giveaways, and random pair matching. By harnessing the browser-native Web Crypto API (crypto.getRandomValues), every draw guarantees mathematical uniformity, zero seed bias, and complete offline privacy.",
+      "aboutText": "The Combined Random Number Generator Wheel & List Studio is an advanced cryptographically secure pseudo-random number generation (CSPRNG) utility. Designed for developers, teachers, gamers, event organizers, and data analysts, it pairs standard integer and decimal sampling with an interactive Google-style spinner wheel, duplicate-free lottery pickers, name giveaways, and random pair matching. By harnessing the browser-native Web Crypto API (crypto.getRandomValues), every draw guarantees mathematical uniformity, zero seed bias, and complete offline privacy.",
       "feature1": "Cryptographic CSPRNG Entropy: Employs hardware-seeded Web Crypto API algorithms to guarantee uniform, unbiased mathematical randomness.",
       "feature2": "Interactive Animated Spinner Wheel: Realistic rotational physics with customizable wheel segments for classrooms, giveaways, and games.",
       "feature3": "True No-Repeats & Precision Engine: Supports 1-100 without duplicates, configurable decimal floats (up to 6 digits), and instant statistical summaries.",
@@ -2244,7 +2244,7 @@
       "tabDiceCoin": "Dice & Coin Flip"
     },
     "bmiCalculator": {
-      "title": "AI BMI Calculator & Body Visualizer",
+      "title": "BMI Calculator & Body Visualizer",
       "subtitle": "Calculate your Body Mass Index with dynamic body visualizer, body fat %, ideal weight, BMR, and WHO/Asian scales.",
       "kgAndFeet": "Weight in kg & Height in Feet",
       "metric": "Metric (kg / cm)",
@@ -2262,7 +2262,7 @@
       "heightFeet": "Height (Feet)",
       "heightInches": "Inches",
       "yourBmi": "Your Body Mass Index",
-      "visualizerTitle": "AI Body Silhouette Visualizer",
+      "visualizerTitle": "Body Silhouette Visualizer",
       "bmiScale": "Interactive Body Mass Index Range",
       "under18": "< 18.5",
       "rangeNormal": "18.5–24.9",
@@ -2279,7 +2279,7 @@
       "activityActive": "Very Active (Heavy Exercise 6-7 Days/Wk)",
       "tdeeMaintenance": "Daily Maintenance Calories (TDEE)",
       "tdeeLabel": "Maintenance TDEE Calories",
-      "aiInsightTitle": "Smart AI Health Assessment",
+      "aiInsightTitle": "Health Assessment",
       "aiInsightOptimal": "Your BMI falls squarely within the healthy target range. Focus on maintaining balanced nutrition and regular physical strength.",
       "aiInsightLose": "Targeting a gradual weight reduction of approximately {delta} will bring your Body Mass Index into the optimal healthy classification.",
       "aiInsightGain": "A gradual weight gain of approximately {delta} through wholesome nutrition and resistance exercise will reach the recommended healthy threshold.",
@@ -2293,7 +2293,7 @@
       "normalWeight": "Normal Healthy Weight",
       "overweight": "Overweight",
       "obese": "Obese",
-      "compareTitle": "VelnoxLabs AI Visualizer vs Static Charts & Clinical Scans",
+      "compareTitle": "VelnoxLabs Visualizer vs Static Charts & Clinical Scans",
       "compareColFeature": "Capability / Feature",
       "compareRow1Feature": "Dynamic 3D Body Silhouette Simulation",
       "compareRow1Velnox": "Yes (Live morphing body avatar based on BMI & sex)",
@@ -2311,22 +2311,22 @@
       "compareRow4Velnox": "100% Free, instant in-browser, no sign-up",
       "compareRow4Chart": "Free, but completely unpersonalized",
       "compareRow4Dexa": "Costly ($100-$250), requires clinical appointment",
-      "aboutText": "The VelnoxLabs AI BMI Calculator and Body Visualizer provides a comprehensive body composition and health assessment. Tailored for male, female, and all adult age groups, it computes Body Mass Index across metric, imperial, and Commonwealth (kg and feet) units. Featuring WHO global thresholds, Asian/Indian clinical criteria, Deurenberg body fat percentage estimation, Devine ideal weight, and Mifflin-St Jeor daily maintenance calories (TDEE), it delivers clinical-grade insights instantly in browser memory.",
+      "aboutText": "The VelnoxLabs BMI Calculator and Body Visualizer provides a complete body composition and health assessment. Tailored for male, female, and all adult age groups, it computes Body Mass Index across metric, imperial, and Commonwealth (kg and feet) units. Featuring WHO global thresholds, Asian/Indian clinical criteria, Deurenberg body fat percentage estimation, Devine ideal weight, and Mifflin-St Jeor daily maintenance calories (TDEE), it delivers clinical-grade insights instantly in browser memory.",
       "feature1": "Dynamic Body Silhouette Visualizer: Live SVG avatar dynamically contours and scales body torso, waist, and limbs based on your BMI, sex, and age.",
-      "feature2": "Dual WHO and Asian Clinical Standards: Switch seamlessly between global WHO cutoffs and South Asian guidelines where metabolic risk begins at BMI 23.",
+      "feature2": "Dual WHO and Asian Clinical Standards: Switch smoothly between global WHO cutoffs and South Asian guidelines where metabolic risk begins at BMI 23.",
       "feature3": "Body Fat, Ideal Weight & BMR Calories: Computes body fat %, Devine ideal weight, and Mifflin-St Jeor TDEE daily maintenance calories.",
       "feature4": "Interactive Sliders & Complete Privacy: Drag intuitive range sliders with zero server logging and complete offline data confidentiality.",
       "step1Title": "Select Units & Enter Biometrics",
       "step1Body": "Choose between kg & Feet, Metric (kg/cm), or Imperial (lbs/ft), then set your sex and age.",
       "step2Title": "Adjust Weight & Height Sliders",
       "step2Body": "Use the synchronized range sliders or type your height and weight to observe real-time silhouette morphing.",
-      "step3Title": "Review AI Health Insights & Copy",
+      "step3Title": "Review Health Insights & Copy",
       "step3Body": "Examine your BMI classification, healthy weight target, body fat estimation, and daily calorie expenditure.",
       "faq1Q": "Why is a BMI calculator using kg and feet so popular in India?",
       "faq1A": "In India and Commonwealth nations, height is almost universally measured in feet and inches (e.g. 5'8\"), while body weight is measured in kilograms (e.g. 70 kg). Standard calculators force users to convert height into centimeters or meters. Our calculator includes a native 'kg & Feet' mode to eliminate manual unit conversion errors.",
       "faq2Q": "Why are BMI cutoffs lower for Asian and Indian populations?",
       "faq2A": "Clinical studies by the World Health Organization and Indian health bodies demonstrate that South Asian populations have higher body fat percentages and abdominal visceral fat at lower BMI levels compared to Western populations. Consequently, the Asian standard defines normal weight up to 22.9 (rather than 24.9) and classifies a BMI of 23.0 to 24.9 as overweight, helping identify early diabetes and cardiovascular risks.",
-      "faq3Q": "How does the AI Body Visualizer estimate silhouette changes?",
+      "faq3Q": "How does the Body Visualizer estimate silhouette changes?",
       "faq3A": "Our visualizer scales SVG body geometry dynamically based on your calculated Quetelet Index (BMI), sex-specific hip/shoulder ratios, and age adjustments. As you move the weight slider, the avatar adapts its proportions to give a visual approximation of physical body mass distribution.",
       "faq4Q": "Does BMI differentiate between muscle mass and body fat?",
       "faq4A": "Standard BMI only measures weight relative to height, meaning heavily muscled athletes may be categorized as overweight. To provide a more complete assessment, our tool integrates the Deurenberg body fat estimation model and Mifflin-St Jeor energy expenditure formulas alongside your BMI score."
@@ -2355,7 +2355,7 @@
     "salaryToHourlyCalculator": {
       "aboutText": "Professional compensation calculator converting between annual salary and equivalent hourly rates, broken down into daily, weekly, bi-weekly, and monthly payroll figures.",
       "feature1": "Accurate conversion based on customizable working hours per week (default 40) and paid weeks per year (default 52).",
-      "feature2": "Comprehensive earnings breakdown across hourly, daily (8-hour), weekly, bi-weekly, and monthly cycles.",
+      "feature2": "Complete earnings breakdown across hourly, daily (8-hour), weekly, bi-weekly, and monthly cycles.",
       "feature3": "Reverse calculation mode converting hourly billing rates into projected annual gross earnings.",
       "feature4": "Interactive overtime rate simulation and comparison for freelance and salaried employment.",
       "step1Title": "Choose Conversion Direction",
@@ -2371,10 +2371,10 @@
       "faq3Q": "Does the calculation deduct federal, state, or social security taxes?",
       "faq3A": "The figures represent gross pre-tax compensation; net take-home pay depends on individual tax brackets and local payroll deductions.",
       "faq4Q": "Can freelancers use this tool to calculate consulting day rates?",
-      "faq4A": "Yes, use the AI Freelance Rate Advisor tab to calculate sustainable contractor billing rates including overhead and non-billable hours.",
-      "title": "AI Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)",
-      "subtitle": "Free AI Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, AI freelance rate advisor, after-tax take-home estimates, and 1.5x overtime.",
-      "tabFreelance": "AI Freelance Rate Advisor",
+      "faq4A": "Yes, use the Freelance Rate Advisor tab to calculate sustainable contractor billing rates including overhead and non-billable hours.",
+      "title": "Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)",
+      "subtitle": "Free Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, freelance rate advisor, after-tax take-home estimates, and 1.5x overtime.",
+      "tabFreelance": "Freelance Rate Advisor",
       "ptoToggleLabel": "PTO & Vacation Adjuster"
     },
     "securePasswordGenerator": {
@@ -2400,7 +2400,7 @@
     },
     "slugGenerator": {
       "aboutText": "High-performance URL slug generator with Unicode transliteration, accent stripping, custom delimiter options, and reserved character sanitization for clean SEO permalinks.",
-      "feature1": "Robust Unicode normalization (NFKD) stripping diacritics and accents (é -> e, ü -> u, ñ -> n).",
+      "feature1": "Reliable Unicode normalization (NFKD) stripping diacritics and accents (é -> e, ü -> u, ñ -> n).",
       "feature2": "Configurable separators (hyphens, underscores, dots) and casing options (lowercase, uppercase, title).",
       "feature3": "Strips stop words and invalid URL characters while preserving alphanumeric keywords.",
       "feature4": "Real-time slug transformation supporting bulk article headlines, product names, and titles.",
@@ -2612,7 +2612,7 @@
     },
     "wordCounter": {
       "aboutText": "Real-time text analysis tool calculating word count, character count (with and without spaces), sentences, paragraphs, reading time, and speaking duration. Functioning as an advanced word length checker and keyword count tool, it provides live frequency breakdowns and lexical statistics for essays, articles, and SEO copy.",
-      "feature1": "Comprehensive word length checker and real-time lexical metrics: word count, character count, spaces, sentences, and paragraphs.",
+      "feature1": "Complete word length checker and real-time lexical metrics: word count, character count, spaces, sentences, and paragraphs.",
       "feature2": "Reading time and speaking duration estimations based on standard psychometric speech rates.",
       "feature3": "Integrated keyword count tool and keyword density analyzer to optimize editorial content and monitor target search terms.",
       "feature4": "100% client-side text processing ensuring essays, articles, and sensitive manuscripts remain private.",
@@ -2672,7 +2672,7 @@
       "downloadFilename": "converted-document.pdf",
       "aboutText": "The Image to PDF Converter is a secure, browser-native utility engineered to transform raster graphics (JPEG, PNG, WebP) into structured, portable PDF documents conforming to ISO 32000 (PDF) and PDF/A archiving conventions. Operating entirely client-side via JavaScript canvas rendering and jsPDF binary compilation, the engine normalizes variable image dimensions, resolves alpha channel transparency with background blending, and encapsulates pixel data into PDF stream objects without compression loss. By executing all document synthesis in local browser memory without server uploads, it delivers complete data confidentiality for sensitive scans, business invoices, and personal identification.",
       "feature1": "Client-Side Cryptographic Privacy: All image rendering, canvas parsing, and PDF stream generation occur in local browser memory with zero server uploads.",
-      "feature2": "Multi-Format Raster Processing: Seamlessly compiles JPEG, PNG, and WebP graphics with automated alpha transparency flattening to clean white backgrounds.",
+      "feature2": "Multi-Format Raster Processing: Smoothly compiles JPEG, PNG, and WebP graphics with automated alpha transparency flattening to clean white backgrounds.",
       "feature3": "Precise Dimensional & Page Control: Configure standard ISO A4 (595 × 842 pt), US Letter (612 × 792 pt), or adaptive per-image sizing with custom margins and aspect ratio preservation.",
       "feature4": "Interactive Sequence Reordering: Reorganize multi-page image sequences with intuitive move-up and move-down controls prior to single-pass binary PDF synthesis.",
       "step1Title": "Upload Source Images",
@@ -2736,8 +2736,8 @@
       "faq2A": "Yes! Rather than risking malware, bloatware, or paid paywalls with a Photo crop Editor free download, our Image cropper free tool operates entirely within your browser. You get professional features—including custom aspect ratio locking, circular avatar clipping, 90-degree rotations, horizontal/vertical flipping, and PNG/JPEG/WebP export—with zero installation, zero registration, and complete data privacy.",
       "faq3Q": "Can I use this tool to test image cropping for Angular or Flutter apps?",
       "faq3A": "Yes! Developers integrating libraries like ngx-image-cropper in Angular or the image_cropper package in Flutter frequently use our online editor as an interactive reference. You can test source image aspect ratios, evaluate coordinate boundaries, verify circular avatar masks, and preview exported image quality in WebP, PNG, or JPEG before configuring client-side UI crop widgets in your Image cropper Angular or Image cropper Flutter codebase.",
-      "faq4Q": "Is this an AI Image Cropper?",
-      "faq4A": "While many search for an Image cropper AI to automatically guess focal points, automated AI cropping often cuts off essential edges, text, or human subjects incorrectly. Our Image cropper online platform focuses on high-precision manual control: you get pixel-accurate drag handles, preset aspect ratios (1:1, 4:3, 16:9), freeform framing, and circular clipping paths, ensuring you always get the exact framing and resolution you want without unexpected AI distortions."
+      "faq4Q": "Is this an Image Cropper?",
+      "faq4A": "While many search for an Image cropper to automatically guess focal points, automated cropping often cuts off essential edges, text, or human subjects incorrectly. Our Image cropper online platform focuses on high-precision manual control: you get pixel-accurate drag handles, preset aspect ratios (1:1, 4:3, 16:9), freeform framing, and circular clipping paths, ensuring you always get the exact framing and resolution you want without unexpected distortions."
     },
     "fancyTextGenerator": {
       "title": "Free Fancy Font Generator for Instagram & All Social Media",
@@ -2989,7 +2989,7 @@
       "noRecent": "No recent emojis yet. Click any emoji to copy it.",
       "copiedBadge": "Copied!",
       "totalEmojis": "Emojis",
-      "aboutText": "Our Cute Emoji Copy & Keyboard is a fast, interactive Unicode directory designed for creators, gamers, and mobile communicators searching for 10000 emojis copy and paste combinations. Engineered as a high-speed Emoji keyboard shortcut that requires zero installation, it functions seamlessly across mobile and desktop, serving as the ultimate Emoji copy & keyboard android and iOS companion. Whether you need an Emoji copy & keyboard aesthetic collection for Instagram bios, TikTok captions, and Discord servers, or an intuitive Emoji copy & keyboard copy and paste workflow for quick messaging, our catalog organizes thousands of expressive Emoji symbols, smileys, hearts, and emoticons. While many users search for an Emoji copy & keyboard png export, all items here copy directly as genuine, lightweight UTF-8 text characters that render crisply across every app without external image hosting. Featuring a persistent Clipboard Deck, category navigation, real-time search, and local privacy, this Cute emoji copy & keyboard makes expressive typing effortless.",
+      "aboutText": "Our Cute Emoji Copy & Keyboard is a fast, interactive Unicode directory designed for creators, gamers, and mobile communicators searching for 10000 emojis copy and paste combinations. Engineered as a high-speed Emoji keyboard shortcut that requires zero installation, it functions smoothly across mobile and desktop, serving as the complete Emoji copy & keyboard android and iOS companion. Whether you need an Emoji copy & keyboard aesthetic collection for Instagram bios, TikTok captions, and Discord servers, or an intuitive Emoji copy & keyboard copy and paste workflow for quick messaging, our catalog organizes thousands of expressive Emoji symbols, smileys, hearts, and emoticons. While many users search for an Emoji copy & keyboard png export, all items here copy directly as genuine, lightweight UTF-8 text characters that render crisply across every app without external image hosting. Featuring a persistent Clipboard Deck, category navigation, real-time search, and local privacy, this Cute emoji copy & keyboard makes expressive typing simple.",
       "feature1": "Universal Unicode UTF-8 Encoding: Every emoji glyph uses standardized Unicode codepoints (including Emoji 15.1 and multi-codepoint Zero-Width Joiner sequences) that render natively on iOS, Android, macOS, Windows, and Linux.",
       "feature2": "Cross-Platform Flag & Symbol Rendering: Integrates high-definition vector flag rendering to overcome Windows OS font limitations while preserving genuine Unicode codepoints during all emoji copy paste operations.",
       "feature3": "Interactive Clipboard Deck & Multi-Select: Accumulate multiple emoji symbols in an interactive buffer deck to craft complex combinations and copy entire sequences to your clipboard in a single click.",
@@ -2998,12 +2998,12 @@
       "step1Body": "Filter by category pills (Smileys, Animals, Food, Objects, Flags) or use the search bar to locate specific emoji symbols by name or semantic keyword.",
       "step2Title": "Click to Copy or Build Combinations",
       "step2Body": "Click any emoji to instantly copy it to your system clipboard and automatically append it to your Emoji Clipboard Deck. Click the heart icon to save favorites.",
-      "step3Title": "Paste Anywhere Seamlessly",
+      "step3Title": "Paste Anywhere Smoothly",
       "step3Body": "Paste your copied emoji symbols directly into Instagram captions, Discord chats, WhatsApp messages, YouTube comments, or document titles.",
       "faq1Q": "How do I use this tool as an emoji keyboard shortcut on Android?",
       "faq1A": "To use this web tool as a rapid Emoji keyboard shortcut and Emoji copy & keyboard android solution, open the page in Chrome or any mobile browser on your Android device and tap the browser menu to select 'Add to Home screen'. This creates a one-tap shortcut icon alongside your native apps. When chatting or posting on social media, tap the home screen icon to launch the keyboard, click any cute or aesthetic emoji to add it to your Clipboard Deck or copy it instantly, and paste it directly into WhatsApp, Instagram, or text fields.",
       "faq2Q": "Can I download these emojis as PNG image files?",
-      "faq2A": "Currently, our tool operates primarily as a text-based Emoji copy & keyboard copy and paste system rather than a dedicated Emoji copy & keyboard png exporter. Because emojis are universal Unicode text characters rather than raster image files, copying them as text allows them to seamlessly adapt to any font size, background, and platform without consuming image bandwidth. However, our engineering team is actively exploring high-resolution vector and PNG image download options for creators in an upcoming release.",
+      "faq2A": "Currently, our tool operates primarily as a text-based Emoji copy & keyboard copy and paste system rather than a dedicated Emoji copy & keyboard png exporter. Because emojis are universal Unicode text characters rather than raster image files, copying them as text allows them to smoothly adapt to any font size, background, and platform without consuming image bandwidth. However, our engineering team is actively exploring high-resolution vector and PNG image download options for creators in an upcoming release.",
       "faq3Q": "Does the keyboard include cute and aesthetic emoji categories?",
       "faq3A": "Yes! Our Cute emoji copy & keyboard offers dedicated collections of Emoji copy & keyboard aesthetic symbols, sparkling stars, pastel hearts, cute animal faces, cozy food icons, and decorative text symbols. You can search for terms like 'sparkles', 'heart', 'cute', or 'star' in the instant search bar to find matching aesthetic emojis for your social media bios, aesthetic usernames, captions, and Discord server channels.",
       "faq4Q": "Are there really over 10000 emojis available to copy and paste?",
@@ -3036,8 +3036,8 @@
       "formatReference": "Cron Format Reference",
       "range": "Range: {range}",
       "rangeSunSat": "0-6 (Sun-Sat)",
-      "title": "AI Cron Expression Generator & Validator Online Free – Cron Formatter",
-      "subtitle": "The Best Free AI Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language AI, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export.",
+      "title": "Cron Expression Generator & Validator Online Free – Cron Formatter",
+      "subtitle": "The Best Free Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export.",
       "aboutText": "Our Best free cron expression generator & validator and Cron Expression Formatter is an indispensable DevOps and backend developer utility engineered to design, inspect, and decode automated recurring schedules. Operating as a fast, high-precision Cron expression validator, it parses both standard Linux 5-field crontab schedules and modern cloud formats without server round-trips. Whether you are configuring an AWS cron expression for AWS EventBridge and CloudWatch Events (utilizing 6 fields with year support), crafting a Spring cron expression for Java microservices, or relying on a Quartz cron expression generator for enterprise backend jobs, our tool translates complex cron strings into plain-English human-readable schedules. It also functions as a reliable Salesforce cron expression generator for Apex System.schedule jobs and serves as an intuitive Free formatter cron expression tool that organizes schedule components clearly. If you need a Free cron expression generator & validator java developers trust, our 100% client-side tool provides real-time schedule validation, next execution previews, and complete data privacy.",
       "feature1": "Visual Schedule Builder: Build complex recurring schedules using intuitive dropdowns and selectors without memorizing syntax",
       "feature2": "Human-Readable Schedule Translation: Instantly translates cryptic cron strings (like \"*/15 0-6 * * 1-5\") into clear English descriptions",
@@ -3057,7 +3057,7 @@
       "faq3A": "Our utility serves as an interactive Free formatter cron expression tool by breaking down cryptic asterisk strings into structured, human-readable sentences. Instead of guessing what '*/15 9-17 * * 1-5' means, the formatter translates it into 'Every 15 minutes, between 09:00 AM and 05:59 PM, Monday through Friday'. It also structures each individual time unit into distinct fields, making complex cron editing intuitive.",
       "faq4Q": "Does this support Java developers with Spring, Quartz, and Salesforce cron syntax?",
       "faq4A": "Yes! Our Free cron expression generator & validator java utility is fully equipped for enterprise Java backends. It supports the 6-field Spring cron expression used in @Scheduled annotations (which includes seconds), functions as a dedicated Quartz cron expression generator for Quartz Scheduler jobs, and acts as a Salesforce cron expression generator for Apex asynchronous schedules. You can quickly generate and verify schedules across all Java and enterprise frameworks.",
-      "aiPromptTitle": "AI Natural Language to Cron (English to Cron)",
+      "aiPromptTitle": "Natural Language to Cron (English to Cron)",
       "aiPromptPlaceholder": "Describe your schedule in plain English (e.g., Every weekday at 9:30 AM)...",
       "aiGenerateBtn": "Generate Cron",
       "aiUnrecognizedHint": "Could not match that phrase automatically. Try phrases like \"Every 5 minutes\" or \"Every Monday at 8 AM\", or use the visual builder below.",
@@ -3119,7 +3119,7 @@
       "kebabCase": "kebab-case",
       "clear": "Clear",
       "aboutText": "Sentence Case Converter & Title Case is a powerful, client-side case converter text utility that transforms strings between sentence case, Title Case, UPPERCASE, lowercase, camelCase, snake_case, and kebab-case instantly in your browser. Whether you need to convert small letter to capital in Excel spreadsheets, format headline capitalization with our case converter title case engine, or execute a sentence case converter in Excel data cleanup, this tool provides instant formatting with zero latency. Serving as a fast, secure case converter net solution and a 100% case converter free alternative to installing a bulky case converter extension, all text processing executes locally in browser memory with total privacy.",
-      "feature1": "12+ Essential Case Formats: Convert strings effortlessly between developer naming conventions and editorial casing",
+      "feature1": "12+ Essential Case Formats: Convert strings easily between developer naming conventions and editorial casing",
       "feature2": "Special Character & Delimiter Preservation: Intelligently handles spaces, underscores, hyphens, and multi-word token boundaries",
       "feature3": "Real-Time Statistics: Displays live character, word, sentence, and line count metrics alongside converted results",
       "feature4": "Instant Copy & Clear: One-click actions to copy formatted strings directly to your clipboard or clear workspace",
@@ -3139,8 +3139,8 @@
       "faq4A": "Yes. Because Excel lacks a native sentence case function (it only offers UPPER, LOWER, and PROPER), many spreadsheet users use our tool as their dedicated sentence case converter in Excel. Simply copy your data column, click Title Case or UPPERCASE, copy the output, and paste the formatted case converter text back into your spreadsheet."
     },
     "checksumCalculator": {
-      "title": "AI Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)",
-      "subtitle": "Free AI checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Compute and verify text, hex bytes, binary, or files in your browser.",
+      "title": "Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)",
+      "subtitle": "Free checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Compute and verify text, hex bytes, binary, or files in your browser.",
       "selectAlgorithm": "Select Algorithm",
       "simpleChecksum": "Simple Checksum",
       "inputText": "Input Text",
@@ -3152,7 +3152,7 @@
       "aboutText": "Checksum Calculator Online (MD5, SHA256, Binary, 16-bit & Modbus) is a high-performance, client-side data integrity tool engineered for developers, system administrators, embedded engineers, and security analysts. Operating entirely within browser memory using the native Web Crypto API, it computes cryptographic digests (SHA-256, SHA-512, MD5, SHA-1) alongside hardware and communication checksums (CRC-16 Modbus, CRC-32, Adler-32, Fletcher-16, 8-bit Modulo 256, and Two's Complement). Whether validating software releases, auditing telemetry packets, or diagnosing line-ending mismatches, all calculations execute 100% locally with zero server transmission.",
       "feature1": "Native Web Crypto API Acceleration: Generates SHA-256 and SHA-512 hashes using hardware-accelerated browser primitives",
       "feature2": "Industrial & Embedded Standards: Supports CRC-16 Modbus, CCITT, Adler-32, Fletcher-16, and 8-bit modulo arithmetic",
-      "feature3": "AI Mismatch Diagnostic Assistant: Identifies vendor hash formats and diagnoses common Windows CRLF vs Linux LF line-ending discrepancies",
+      "feature3": "Mismatch Diagnostic Assistant: Identifies vendor hash formats and diagnoses common Windows CRLF vs Linux LF line-ending discrepancies",
       "feature4": "Drag-and-Drop & 1-Click Manifest Export: Verify local files privately and export .sha256 or .md5 verification manifests instantly",
       "step1Title": "Choose Input Mode or File",
       "step1Body": "Select plain text, raw hex bytes, binary bitstreams, or drag and drop a local file.",
@@ -3175,7 +3175,7 @@
       "clearFile": "Clear File",
       "invalidHexHint": "Enter valid even-length hexadecimal bytes (e.g., 48 65 6C 6C 6F).",
       "invalidBinaryHint": "Enter valid 8-bit binary groups (multiples of 8 bits, e.g., 01001000).",
-      "verifyTitle": "AI Checksum Verifier & Auto-Detector",
+      "verifyTitle": "Checksum Verifier & Auto-Detector",
       "verifyPlaceholder": "Paste expected checksum or hash (MD5, SHA-256, CRC-32, Modbus, 16-bit) to verify...",
       "detectedFormat": "Detected: {format}",
       "matchFound": "MATCH! Verified against {algo}.",
@@ -3192,8 +3192,8 @@
       "fileSize": "Size",
       "dragDropText": "Drag & drop a file here, or click to browse",
       "dragDropActive": "Drop file here to calculate checksum...",
-      "diagLineEnding": "AI Diagnostic: Hash length matches {algo}, but mismatch detected. Your text has line breaks; try switching Line Endings between LF and CRLF.",
-      "diagTruncated": "AI Diagnostic: Checksum has {len} characters. Standard lengths are 32 (MD5), 40 (SHA-1), 64 (SHA-256), or 128 (SHA-512).",
+      "diagLineEnding": "Diagnostic: Hash length matches {algo}, but mismatch detected. Your text has line breaks; try switching Line Endings between LF and CRLF.",
+      "diagTruncated": "Diagnostic: Checksum has {len} characters. Standard lengths are 32 (MD5), 40 (SHA-1), 64 (SHA-256), or 128 (SHA-512).",
       "exportTitle": "1-Click Verification Manifest:",
       "exportSha256": "Export .sha256",
       "exportMd5": "Export .md5",
@@ -3209,9 +3209,9 @@
       "algoFletcher16": "Fletcher-16"
     },
     "colorConverter": {
-      "title": "AI Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "subtitle": "Free AI Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate AI harmonies.",
-      "aboutText": "Our free AI color converter online is an advanced color translation and palette extraction suite built for digital designers, frontend engineers, and print specialists. Operating as a versatile AI color image analyzer and professional Hex color converter, it translates values across digital RGB, HEX, HSL, print-ready CMYK, perceptual CIE-LAB, NCS (Natural Colour System), and Pantone matching systems. Whether you are using our Color converter RGB to hex to mirror the Google color converter widget, seeking a Black and white to colour photo converter to extract dominant palettes and colorize photo AI accents, or converting HEX to CMYK for packaging, this client-side web app delivers instant conversions with zero latency and complete privacy.",
+      "title": "Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "subtitle": "Free Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate harmonies.",
+      "aboutText": "Our free color converter online is an advanced color translation and palette extraction suite built for digital designers, frontend engineers, and print specialists. Operating as a versatile color image analyzer and professional Hex color converter, it translates values across digital RGB, HEX, HSL, print-ready CMYK, perceptual CIE-LAB, NCS (Natural Colour System), and Pantone matching systems. Whether you are using our Color converter RGB to hex to mirror the Google color converter widget, seeking a Black and white to colour photo converter to extract dominant palettes and colorize photo accents, or converting HEX to CMYK for packaging, this client-side web app delivers instant conversions with zero latency and complete privacy.",
       "feature1": "Multi-Format Color Translation: Instantly converts between HEX, RGB, HSL, CMYK, CIE LAB, NCS, and nearest Pantone values",
       "feature2": "Interactive Color Picker & Sliders: Fine-tune hues, saturation, and luminance with an interactive visual picker",
       "feature3": "WCAG 2.1 Contrast Ratio Analysis: Real-time readability ratings for text on white and dark backgrounds to meet accessibility standards",
@@ -3226,8 +3226,8 @@
       "faq1A": "To convert RGB to HEX, enter your red, green, and blue values into the RGB field or use our Color converter RGB to hex tool to immediately generate the 6-character hexadecimal code. To perform a Color converter HEX to CMYK calculation for print materials, our engine converts the RGB channels to subtractive CMYK percentages by calculating the black key (K = 1 - max(R,G,B)) and computing cyan, magenta, and yellow proportions accordingly.",
       "faq2Q": "Does this tool support LAB, NCS, and Pantone color matching?",
       "faq2A": "Yes! Our Color converter LAB module calculates CIE-L*a*b* coordinates representing perceptual lightness and chroma. We also provide instant NCS (Natural Colour System) standard approximation and map digital values to their closest Pantone (PMS) guide equivalents using Delta-E color distance formulas.",
-      "faq3Q": "Can I use this as an AI color image extractor or photo colorizer assistant?",
-      "faq3A": "Yes! While dedicated black and white to color AI free engines synthesize new pixels, our AI Image Color Extractor allows you to upload any black and white to colour photo or image to extract its dominant tonal hierarchy, primary accent colors, and matching HEX/RGB codes. You can then use our AI Color Harmonies to generate complementary and triadic palettes to colorize photos and graphic artwork accurately.",
+      "faq3Q": "Can I use this as an color image extractor or photo colorizer assistant?",
+      "faq3A": "Yes! While dedicated black and white to color AI free engines synthesize new pixels, our Image Color Extractor allows you to upload any black and white to colour photo or image to extract its dominant tonal hierarchy, primary accent colors, and matching HEX/RGB codes. You can then use our AI Color Harmonies to generate complementary and triadic palettes to colorize photos and graphic artwork accurately.",
       "faq4Q": "How does this tool compare to the Google color converter?",
       "faq4A": "Our tool expands beyond the standard Google color converter widget by adding simultaneous NCS (Natural Colour System) approximation, CIE LAB coordinates, closest Pantone PMS matching, and real-time WCAG 2.1 contrast ratios for accessibility auditing (AAA/AA compliance). All calculations run 100% locally in your browser with no file uploads to external servers.",
       "colorPreview": "Color Preview:",
@@ -3244,18 +3244,18 @@
       "wcagTitle": "WCAG 2.1 Contrast Ratio",
       "onWhiteText": "White Text",
       "onBlackText": "Black Text",
-      "aiHarmonyTitle": "AI Color Harmonies",
+      "aiHarmonyTitle": "Color Harmonies",
       "harmonyComp": "Complementary",
       "harmonyAnalog1": "Analogous -30°",
       "harmonyAnalog2": "Analogous +30°",
       "harmonyTriad1": "Triadic +120°",
       "harmonyTriad2": "Triadic +240°",
-      "imageExtractTitle": "AI Image Color Extractor",
+      "imageExtractTitle": "Image Color Extractor",
       "uploadImageBtn": "Upload Image"
     },
     "compoundInterestCalculator": {
-      "title": "AI Compound Interest Calculator India (Daily, Monthly, Yearly, SIP & Mutual Fund)",
-      "subtitle": "Free AI Compound Interest Calculator India. Calculate returns on Mutual Fund SIPs, SBI fixed deposits, and PPF with daily, monthly, and yearly compounding, step-up SIP, Rule of 72, and LTCG tax estimator.",
+      "title": "Compound Interest Calculator India (Daily, Monthly, Yearly, SIP & Mutual Fund)",
+      "subtitle": "Free Compound Interest Calculator India. Calculate returns on Mutual Fund SIPs, SBI fixed deposits, and PPF with daily, monthly, and yearly compounding, step-up SIP, Rule of 72, and LTCG tax estimator.",
       "initialPrincipal": "Initial Principal",
       "annualRate": "Annual Interest Rate (%):",
       "yearsLabel": "Years:",
@@ -3296,13 +3296,13 @@
       "currencyLabel": "Currency",
       "ltcgTaxToggle": "Mutual Fund LTCG (12.5%)",
       "doublingTitle": "Money Doubling Time",
-      "milestoneTitle": "AI Wealth Milestone Timeline",
+      "milestoneTitle": "Wealth Milestone Timeline",
       "compareTitle": "Compound Interest Tool Comparison",
       "compareColFeature": "Capability / Feature",
-      "aboutText": "AI Compound Interest Calculator India is a next-generation wealth projection tool engineered for Indian investors, mutual fund SIP planners, and fixed-income savers. Unlike basic bank calculators that only compute simple interest, our engine simulates daily, monthly, quarterly, and annual compounding with realistic annual step-up SIP increases, the mathematical Rule of 72, and the post-tax impact of Section 112A 12.5% Long-Term Capital Gains (LTCG) tax. Whether calculating SBI FD returns, analyzing index fund compounding, or projecting a ₹1 Crore retirement corpus, every scenario is modeled client-side with 100% privacy.",
+      "aboutText": "Compound Interest Calculator India is a next-generation wealth projection tool engineered for Indian investors, mutual fund SIP planners, and fixed-income savers. Unlike basic bank calculators that only compute simple interest, our engine simulates daily, monthly, quarterly, and annual compounding with realistic annual step-up SIP increases, the mathematical Rule of 72, and the post-tax impact of Section 112A 12.5% Long-Term Capital Gains (LTCG) tax. Whether calculating SBI FD returns, analyzing index fund compounding, or projecting a ₹1 Crore retirement corpus, every scenario is modeled client-side with 100% privacy.",
       "feature1": "Flexible Multi-Interval Compounding: Daily (365x), monthly (12x SIP), quarterly (4x SBI FD), and annual (PPF) compounding models",
       "feature2": "Step-Up SIP & Inflation Deflator: Model realistic salary raises with 0-50% annual SIP increments alongside purchasing power adjustments",
-      "feature3": "AI Wealth Milestones & Rule of 72: Automatically projects exact timelines to reach ₹10 Lakhs, ₹50 Lakhs, and ₹1 Crore milestones",
+      "feature3": "Wealth Milestones & Rule of 72: Automatically projects exact timelines to reach ₹10 Lakhs, ₹50 Lakhs, and ₹1 Crore milestones",
       "feature4": "Mutual Fund LTCG Tax Estimator: Evaluates net post-tax in-hand returns after the ₹1.25 Lakh exemption limit under Indian Finance Act 2024",
       "step1Title": "Input Investment Amounts",
       "step1Body": "Enter your initial lumpsum deposit and recurring monthly or annual contributions.",
@@ -3320,10 +3320,10 @@
       "faq4A": "Under the Indian Finance Act 2024, Long-Term Capital Gains (LTCG) on equity mutual funds held for more than 12 months are taxed at 12.5% on capital gains exceeding ₹1.25 Lakh in a financial year. Our calculator estimates this tax impact so you can see your true net in-hand wealth alongside pre-tax projections."
     },
     "cspHeaderBuilder": {
-      "title": "AI CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator",
-      "subtitle": "Free online AI CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export.",
-      "aboutText": "Our free CSP generator and formatter is an intuitive security wizard and browser-based CSP scanner engineered to protect web applications against Cross-Site Scripting (XSS), clickjacking, and data injection. Operating as an advanced CSP finder and syntax CSP Formatter, the tool validates directives against strict W3C recommendations and the official Google CSP Evaluator specifications. Whether you are performing routine CSP header checking, building rules inspired by the Paragonie CSP builder and open-source CSP Evaluator GitHub repositories, or running an automated Content Security Policy test, our AI engine audits directives in real time. It flags permissive wildcards, detects unsafe inline scripts, calculates an instant security score, and formats production-ready headers for Nginx, Apache, and HTML meta tags.",
-      "feature1": "Comprehensive Directive Coverage: Configure default-src, script-src, style-src, img-src, connect-src, frame-ancestors, and object-src",
+      "title": "CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator",
+      "subtitle": "Free online CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export.",
+      "aboutText": "Our free CSP generator and formatter is an intuitive security wizard and browser-based CSP scanner engineered to protect web applications against Cross-Site Scripting (XSS), clickjacking, and data injection. Operating as an advanced CSP finder and syntax CSP Formatter, the tool validates directives against strict W3C recommendations and the official Google CSP Evaluator specifications. Whether you are performing routine CSP header checking, building rules inspired by the Paragonie CSP builder and open-source CSP Evaluator GitHub repositories, or running an automated Content Security Policy test, our engine audits directives in real time. It flags permissive wildcards, detects unsafe inline scripts, calculates an instant security score, and formats production-ready headers for Nginx, Apache, and HTML meta tags.",
+      "feature1": "Complete Directive Coverage: Configure default-src, script-src, style-src, img-src, connect-src, frame-ancestors, and object-src",
       "feature2": "Security Risk Analysis: Automatically flags dangerous directives like \"unsafe-inline\" and \"unsafe-eval\" with Google CSP evaluator hardening recommendations",
       "feature3": "Nginx, Apache, & Next.js Export: Generates ready-to-paste snippets for Nginx configs, Apache .htaccess, Next.js headers, and HTML meta tags",
       "feature4": "Client-Side Policy Testing: Validate existing CSP headers without transmitting sensitive server configurations across the web",
@@ -3349,7 +3349,7 @@
       "formatBtn": "Format",
       "minifyBtn": "Minify",
       "hardenBtn": "Auto-Harden",
-      "evaluatorTitle": "AI CSP Evaluator & Security Score",
+      "evaluatorTitle": "CSP Evaluator & Security Score",
       "tipDefaultSrc": "Add default-src 'self' or 'none' as a fallback.",
       "tipObjectSrc": "Add object-src 'none' to block Flash/plugin XSS.",
       "tipFrameAncestors": "Add frame-ancestors 'none' to prevent clickjacking.",
@@ -3409,7 +3409,7 @@
       "formatHintItf14": "Requires exactly 14 numeric digits.",
       "formatHintMsi": "Supports numeric digits.",
       "formatHintPharmacode": "Supports numeric values between 3 and 131070.",
-      "aboutText": "VelnoxLabs Online barcode generator is an enterprise-grade Barcode generator AI and smart text to barcode generator engineered for retail, warehousing, logistics, and inventory management. Whether you need a Barcode generator free solution for single product labels, a high-throughput bulk barcode generator with instant ZIP packaging, or an intelligent barcode generator 128 engine for universal alphanumeric tracking, our tool creates precision vectors compliant with GS1, ISO/IEC 15417, and ISO/IEC 15420 international standards. Operating as a responsive in-browser Barcode Generator app, it offers a fast, zero-installation Free barcode generator AI alternative where barcodes in Code 128, EAN-13, UPC-A, ITF-14, MSI, and Pharmacode are rendered with 100% client-side privacy without transmitting proprietary SKU data over the web.",
+      "aboutText": "VelnoxLabs Online barcode generator is an enterprise-grade Barcode generator and smart text to barcode generator engineered for retail, warehousing, logistics, and inventory management. Whether you need a Barcode generator free solution for single product labels, a high-throughput bulk barcode generator with instant ZIP packaging, or an intelligent barcode generator 128 engine for universal alphanumeric tracking, our tool creates precision vectors compliant with GS1, ISO/IEC 15417, and ISO/IEC 15420 international standards. Operating as a responsive in-browser Barcode Generator app, it offers a fast, zero-installation Free barcode generator alternative where barcodes in Code 128, EAN-13, UPC-A, ITF-14, MSI, and Pharmacode are rendered with 100% client-side privacy without transmitting proprietary SKU data over the web.",
       "feature1": "Universal Symbology Standards: Generate Code 128, EAN-13, UPC-A, ITF-14, Code 39, MSI Plessey, and Pharmacode adhering to GS1 and ISO/IEC specifications",
       "feature2": "Lossless SVG & High-Res PNG Export: Download vector SVG files for crisp large-format printing or 2x high-resolution PNG images ready for packaging labels",
       "feature3": "High-Throughput Bulk Generation: Paste multiple SKUs into our bulk barcode generator to render batches simultaneously and download all assets in a compressed ZIP archive",
@@ -3424,13 +3424,13 @@
       "faq1A": "Yes. Our online barcode generator produces standard GS1-compliant EAN-13 and UPC-A barcodes for retail point-of-sale (POS) systems, as well as Code 128 and ITF-14 carton barcodes commonly mandated by Amazon FBA, major distributors, and automated logistics hubs.",
       "faq2Q": "How does the bulk barcode generator mode work?",
       "faq2A": "Our bulk barcode generator allows logistics and inventory teams to paste hundreds of SKUs or serial numbers—one per line. The tool validates each line against your chosen symbology and renders all barcodes simultaneously, allowing you to download all generated barcodes in one click as a compressed ZIP file.",
-      "faq3Q": "Is this a free barcode generator AI alternative and how is data protected?",
-      "faq3A": "Yes, this tool serves as a completely free barcode generator AI alternative without paywalls, sign-ups, or usage limits. More importantly, all barcode rendering runs 100% client-side inside your browser sandbox, ensuring your confidential product SKUs, pricing codes, and serial numbers never leave your local machine.",
+      "faq3Q": "Is this a free barcode generator alternative and how is data protected?",
+      "faq3A": "Yes, this tool serves as a completely free barcode generator alternative without paywalls, sign-ups, or usage limits. More importantly, all barcode rendering runs 100% client-side inside your browser sandbox, ensuring your confidential product SKUs, pricing codes, and serial numbers never leave your local machine.",
       "faq4Q": "What makes the barcode generator 128 format ideal for general use?",
       "faq4A": "A dedicated barcode generator 128 handles the full 128 ASCII character set—including uppercase letters, lowercase letters, numbers, and punctuation. Code 128 achieves superior data density compared to legacy formats, making it the preferred standard for logistics, shipping labels, asset tagging, and internal inventory management."
     },
     "csvToJson": {
-      "title": "AI Large CSV to JSON & JSON to CSV Converter",
+      "title": "Large CSV to JSON & JSON to CSV Converter",
       "subtitle": "Convert large CSV files to JSON and JSON to CSV with smart type inference (numbers/booleans), auto-delimiter detection, dot-notation nested objects, and NDJSON streaming export.",
       "modeCsvToJson": "CSV → JSON",
       "modeJsonToCsv": "JSON → CSV",
@@ -3457,7 +3457,7 @@
       "copy": "Copy Output",
       "copied": "Copied to Clipboard!",
       "outputPlaceholder": "Converted data will appear here in real-time...",
-      "aboutText": "The AI Large CSV to JSON & JSON to CSV Converter is a high-performance data transformation utility engineered for software developers, data scientists, and database administrators. It bridges tabular flat files with modern JSON architectures, providing automated delimiter detection, intelligent type casting (distinguishing numbers, booleans, and nulls from raw strings), dot-notation object nesting, and multiple export structures including 2D arrays, keyed dictionary maps, and streaming NDJSON.",
+      "aboutText": "The Large CSV to JSON & JSON to CSV Converter is a high-performance data transformation utility engineered for software developers, data scientists, and database administrators. It bridges tabular flat files with modern JSON architectures, providing automated delimiter detection, intelligent type casting (distinguishing numbers, booleans, and nulls from raw strings), dot-notation object nesting, and multiple export structures including 2D arrays, keyed dictionary maps, and streaming NDJSON.",
       "feature1": "Smart Type Inference: Automatically parses integers, floating-point decimals, booleans, and nulls instead of stringifying everything.",
       "feature2": "Auto-Delimiter & RFC 4180 Parsing: Reliably detects commas, semicolons, tabs, and pipes while handling quotes and embedded line breaks.",
       "feature3": "Dot-Notation Nested Schema: Converts dot-separated column headers (e.g., user.address.city) into deep, structured JSON hierarchies.",
@@ -3478,8 +3478,8 @@
       "faq4A": "NDJSON (Newline Delimited JSON) places one independent JSON object per line without enclosing array brackets. It is the industry standard for streaming big data into MongoDB, Google BigQuery, and Elasticsearch."
     },
     "jsonFormatter": {
-      "title": "AI JSON Formatter, Validator & Tree Viewer",
-      "subtitle": "Beautify, validate, minify, and inspect JSON payloads with interactive collapsible tree view and one-click AI auto-repair for broken LLM outputs.",
+      "title": "JSON Formatter, Validator & Tree Viewer",
+      "subtitle": "Beautify, validate, minify, and inspect JSON payloads with interactive collapsible tree view and one-click auto-repair for broken LLM outputs.",
       "presetsLabel": "Presets",
       "presetCleanApi": "Clean API Payload",
       "presetBrokenLlm": "Broken LLM Output (Fixer Demo)",
@@ -3492,10 +3492,10 @@
       "indentTabs": "Tabs",
       "indentMinified": "Minified (Compact)",
       "sortKeysLabel": "Sort Keys (A-Z)",
-      "autoRepairBtn": "Smart AI Auto-Repair",
+      "autoRepairBtn": "Auto-Repair",
       "viewCode": "Code View",
       "viewTree": "Tree View",
-      "repairSuccessHeading": "AI Repair Applied Successfully",
+      "repairSuccessHeading": "Repair Applied Successfully",
       "inputLabel": "JSON Input",
       "inputPlaceholder": "Paste raw JSON, broken LLM output, or Python dictionary here...",
       "outputLabel": "Formatted Output",
@@ -3504,25 +3504,25 @@
       "filterPlaceholder": "Filter keys and values...",
       "expandAll": "Expand All",
       "collapseAll": "Collapse All",
-      "treeFixSyntaxFirst": "Invalid JSON syntax. Fix syntax or click 'Smart AI Auto-Repair' to preview tree.",
+      "treeFixSyntaxFirst": "Invalid JSON syntax. Fix syntax or click 'Auto-Repair' to preview tree.",
       "treeEmptyState": "Paste or upload JSON to explore collapsible tree structure.",
       "copyBtn": "Copy",
       "copied": "Copied!",
       "downloadBtn": "Download .json",
       "syntaxErrorHeading": "JSON Syntax Error at Line {line}, Column {column}",
-      "repairNowBtn": "Fix Automatically with Smart AI Repair",
-      "aboutText": "The AI JSON Formatter, Validator & Tree Viewer is a professional browser utility designed for engineers, testers, and data analysts. It combines high-speed pretty-printing (with 2-space, 3-space, 4-space, and tab indentation) with an interactive collapsible tree viewer and an AI repair engine that automatically heals broken JSON produced by Large Language Models (ChatGPT, Claude, Gemini, DeepSeek).",
-      "feature1": "AI Smart Auto-Repair: Automatically strips markdown code blocks, heals trailing commas, fixes single quotes, and normalizes Python booleans",
+      "repairNowBtn": "Fix Automatically with Repair",
+      "aboutText": "The JSON Formatter, Validator & Tree Viewer is a professional browser utility designed for engineers, testers, and data analysts. It combines high-speed pretty-printing (with 2-space, 3-space, 4-space, and tab indentation) with an interactive collapsible tree viewer and an AI repair engine that automatically heals broken JSON produced by Large Language Models (ChatGPT, Claude, Gemini, DeepSeek).",
+      "feature1": "Auto-Repair: Automatically strips markdown code blocks, heals trailing commas, fixes single quotes, and normalizes Python booleans",
       "feature2": "Interactive Collapsible Tree Viewer: Color-coded hierarchy (strings, numbers, booleans, null) with one-click JSONPath copying",
       "feature3": "Customizable Indentation & Sorting: Switch between 2 spaces, 3 spaces, 4 spaces, tabs, and compact minification with alphabetical key sorting",
       "feature4": "Precise Error Detection: Pinpoints exact line and column numbers with context code snippets for fast debugging",
       "step1Title": "Paste or Upload JSON",
       "step1Body": "Paste your payload into the editor or upload a .json file. Supports clean JSON, broken LLM outputs, and Python dicts.",
       "step2Title": "Format, Repair, or Sort",
-      "step2Body": "Click 'Smart AI Auto-Repair' to fix syntax errors, choose your preferred indentation (2/4 spaces or tabs), and sort object keys.",
+      "step2Body": "Click 'Auto-Repair' to fix syntax errors, choose your preferred indentation (2/4 spaces or tabs), and sort object keys.",
       "step3Title": "Explore Tree or Download",
       "step3Body": "Switch to Tree View to inspect nested nodes and copy JSONPaths, or copy and download the cleaned JSON instantly.",
-      "faq1Q": "How does the AI Smart Auto-Repair feature fix broken JSON?",
+      "faq1Q": "How does the Auto-Repair feature fix broken JSON?",
       "faq1A": "Our client-side repair engine detects and corrects common LLM syntax bugs: stripping ```json markdown wrappers, removing trailing commas before closing braces/brackets, turning unquoted keys and single quotes into standard JSON double quotes, and normalizing Python True, False, and None.",
       "faq2Q": "What is the difference between Code View and Tree View?",
       "faq2A": "Code View displays formatted or minified text for direct editing and copying. Tree View renders an interactive, collapsible hierarchy with color-coded data types, key counts, and one-click JSONPath copying (e.g. $.data.user.id).",
@@ -3534,12 +3534,12 @@
       "faq5A": "Yes. The client engine handles multi-megabyte payloads efficiently, providing live byte counts, line tallies, depth metrics, and instant file download."
     },
     "gramsToCups": {
-      "title": "AI Grams to Cups Converter & Kitchen Measurement Calculator",
+      "title": "Grams to Cups Converter & Kitchen Measurement Calculator",
       "subtitle": "Convert grams to cups, ounces, tablespoons, and milliliters for 40+ verified culinary ingredients with smart density.",
       "cupStandardLabel": "Cup Standard",
       "popularPresets": "Popular Conversions",
       "tabConverter": "Omni Converter",
-      "tabRecipeParser": "AI Recipe Parser",
+      "tabRecipeParser": "Recipe Parser",
       "tabScaler": "Recipe Scaler",
       "tabTables": "Quick Tables & Print",
       "selectIngredientLabel": "Select Ingredient",
@@ -3560,7 +3560,7 @@
       "resultAnswerHeadline": "Exact Measurement Result",
       "copyConversion": "Copy Conversion",
       "copied": "✓ Copied",
-      "recipeParserTitle": "AI Recipe Text Parser",
+      "recipeParserTitle": "Recipe Text Parser",
       "recipeParserDesc": "Paste multi-line recipe ingredients to convert grams into cups instantly with smart ingredient matching.",
       "pasteRecipeLabel": "Paste Recipe Lines",
       "convertRecipeBtn": "Convert Recipe",
@@ -3571,7 +3571,7 @@
       "scalerDesc": "Multiply your recipe batch size by 0.5x, 1.5x, 2x, 3x, or 4x without recalculating manually.",
       "tablesTitle": "Baking Conversion Reference Tables",
       "printChartBtn": "Print Kitchen Chart",
-      "aboutText": "Our AI Grams to Cups Converter is a high-precision culinary conversion engine built for bakers, chefs, and home cooks. Unlike simple calculators that assume water weight, our tool computes exact ingredient densities from King Arthur Baking and USDA FoodData Central. Whether converting European recipes in grams to American cups or scaling multi-serving dishes, get instant bi-directional calculations across grams, cups, ounces, tablespoons, and milliliters.",
+      "aboutText": "Our Grams to Cups Converter is a high-precision culinary conversion engine built for bakers, chefs, and home cooks. Unlike simple calculators that assume water weight, our tool computes exact ingredient densities from King Arthur Baking and USDA FoodData Central. Whether converting European recipes in grams to American cups or scaling multi-serving dishes, get instant bi-directional calculations across grams, cups, ounces, tablespoons, and milliliters.",
       "feature1": "Omnidirectional 6-in-1 Conversion: Edit any box (grams, cups, oz, tbsp, tsp, ml) and instantly update all five others.",
       "feature2": "40+ USDA & King Arthur Verified Ingredients: Densities for flours, sugars, butter, rice, pasta, cheeses, and leaveners.",
       "feature3": "Global Cup Standards: Switch between US Customary (236.6ml), Metric (250ml), US Legal (240ml), UK Imperial (284ml), and Japan (200ml).",
@@ -4088,12 +4088,12 @@
       "faq5A": "Yes, locally in your browser."
     },
     "wordleUnlimitedGame": {
-      "title": "AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
-      "subtitle": "Play endless Wordle puzzles online for free! Choose 3, 4, 5, or 6-letter words, use Smart AI Hints, or challenge friends with a Custom Word.",
+      "title": "Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
+      "subtitle": "Play endless Wordle puzzles online for free! Choose 3, 4, 5, or 6-letter words, use Hints, or challenge friends with a Custom Word.",
       "notEnoughLetters": "Not enough letters!",
       "hardModeError": "Hard Mode: {letter} must be at position {pos}",
       "hardModeMissing": "Hard Mode: Guess must contain {letter}",
-      "hintRevealedMsg": "AI Hint: Letter {letter} is at position {pos}!",
+      "hintRevealedMsg": "Hint: Letter {letter} is at position {pos}!",
       "modeUnlimited": "Unlimited Mode",
       "modeDaily": "Daily Today",
       "customWordBtn": "Custom Word",
@@ -4101,11 +4101,11 @@
       "hardModeLabel": "Hard Mode",
       "howToPlayBtn": "How to Play",
       "lettersOption": "{count} Letters",
-      "aiHintBtn": "AI Hint",
+      "aiHintBtn": "Hint",
       "newWordBtn": "New Word",
       "quickGuideTitle": "How to Play",
       "quickGuideBody": "Guess the hidden word in 6 tries. Green = right spot, Yellow = wrong spot, Gray = not in word.",
-      "aiHintActiveLabel": "AI Hints",
+      "aiHintActiveLabel": "Hints",
       "winTitle": "Splendid! You Got It!",
       "loseTitle": "Out of Tries!",
       "secretWordLabel": "The word was",
@@ -4116,23 +4116,23 @@
       "customModalDesc": "Type any 3 to 6-letter English word and copy the secret link to challenge your friends!",
       "customInputPlaceholder": "ENTER WORD...",
       "copyCustomLinkBtn": "Copy Challenge Link",
-      "aboutText": "VelnoxLabs AI Wordle Unlimited is a free, zero-wait word puzzle supporting 3, 4, 5, and 6-letter words, Today's Daily challenge, Smart AI Hints, and Custom Word links.",
+      "aboutText": "VelnoxLabs Wordle Unlimited is a free, zero-wait word puzzle supporting 3, 4, 5, and 6-letter words, Today's Daily challenge, Hints, and Custom Word links.",
       "feature1": "True Unlimited Mode + Daily Today puzzle with streak tracking.",
       "feature2": "Supports 3-letter, 4-letter, 5-letter, and 6-letter English words.",
-      "feature3": "Smart AI Hint reveals exact letter positions + optional Hard Mode.",
+      "feature3": "Hint reveals exact letter positions + optional Hard Mode.",
       "feature4": "Create Custom Word links for friends and share Wordle emoji grids.",
       "step1Title": "Pick Word Length",
       "step1Body": "Choose 3, 4, 5, or 6 letters and Unlimited or Daily Today mode.",
       "step2Title": "Type Your Guess",
       "step2Body": "Use your physical keyboard or tap the on-screen QWERTY keys, then press Enter.",
-      "step3Title": "Use Color Clues & AI Hints",
-      "step3Body": "Green means right letter & spot, Yellow means wrong spot; tap AI Hint if stuck!",
-      "faq1Q": "How is AI Wordle Unlimited different from regular Wordle?",
-      "faq1A": "Regular Wordle locks you out after 1 word per day. Here you can play Unlimited words back-to-back, pick 3–6 letter lengths, and use AI Hints.",
+      "step3Title": "Use Color Clues & Hints",
+      "step3Body": "Green means right letter & spot, Yellow means wrong spot; tap Hint if stuck!",
+      "faq1Q": "How is Wordle Unlimited different from regular Wordle?",
+      "faq1A": "Regular Wordle locks you out after 1 word per day. Here you can play Unlimited words back-to-back, pick 3–6 letter lengths, and use Hints.",
       "faq2Q": "Can I play 3-letter, 4-letter, and 6-letter Wordle?",
       "faq2A": "Yes! Use the 3, 4, 5, and 6 Letters pills above the board anytime.",
-      "faq3Q": "How does the Smart AI Hint work?",
-      "faq3A": "Clicking AI Hint reveals one unguessed letter in its exact position (up to 2 hints per round).",
+      "faq3Q": "How does the Hint work?",
+      "faq3A": "Clicking Hint reveals one unguessed letter in its exact position (up to 2 hints per round).",
       "faq4Q": "What is Hard Mode?",
       "faq4A": "In Hard Mode, any Green or Yellow letters revealed in previous guesses must be reused in subsequent guesses.",
       "faq5Q": "Can I challenge a friend with my own word?",
@@ -4173,7 +4173,7 @@
       "playUnlimited": "Play Unlimited",
       "retry": "Retry",
       "crossPromoText": "Love word puzzles too? Try our endless 3–6 letter word game.",
-      "crossPromoCta": "Play AI Wordle Unlimited",
+      "crossPromoCta": "Play Wordle Unlimited",
       "guide1": "Focus (Stroop Test): Tap the ink color of the displayed word, ignoring the text.",
       "guide2": "Memory (Pattern Matrix): Memorize the blue tiles before they hide, then tap them.",
       "guide3": "Logic (Sequences): Spot the mathematical pattern and pick the missing number.",
@@ -4369,8 +4369,8 @@
       "fontStars": "Vice Star Tag",
       "fontBoxed": "Crew Bracket Tag",
       "crossPromoText": "Need 21+ WhatsApp & gaming font styles with blue symbols?",
-      "crossPromoCta": "Open AI Fancy Text Generator",
-      "aboutText": "Free all-in-one GTA 6 name and stylish font generator. Create authentic Leonida RP character cards for boys, girls, crews, and business fronts, or copy-paste Unicode GTA fonts.",
+      "crossPromoCta": "Open Fancy Text Generator",
+      "aboutText": "Free combined GTA 6 name and stylish font generator. Create authentic Leonida RP character cards for boys, girls, crews, and business fronts, or copy-paste Unicode GTA fonts.",
       "feature1": "Boy, Girl, Crew, and Business Front categories across Vice City, Los Santos, and Liberty City.",
       "feature2": "Lock & Re-Roll individual fields on your Leonida RP character card.",
       "feature3": "10+ copy-paste GTA 6 Unicode font styles and clan tags.",
@@ -4644,7 +4644,7 @@
       "doneMsg": "Done! Your PDF has been downloaded.",
       "errorMsg": "Could not process this PDF. Make sure it is not password-locked.",
       "crossPromoText": "Need to convert images into a 100KB or 200KB PDF?",
-      "crossPromoCta": "Open AI Image to PDF",
+      "crossPromoCta": "Open Image to PDF",
       "aboutText": "Unlimited, zero-upload PDF organizer powered by browser-side pdf-lib. Merge PDFs with JPG/PNG images, split book spreads in half, combine 2 pages into 1, and rotate or remove pages without ever uploading files.",
       "feature1": "Merge multiple PDFs and JPG/PNG images in custom order with zero file limits.",
       "feature2": "Split by page range, split 2-page book spreads in half, or merge 2 pages into 1.",
@@ -5346,7 +5346,7 @@
       "linkReaction": "Test Your Reaction Time",
       "aboutText": "Block Puzzle 8×8 & 10×10 Unlimited brings smooth, zero-wait HTML5 puzzle gameplay straight to desktop, Chromebook, tablet, and mobile browsers with zero forced video ads and 100% private local score tracking.",
       "feature1": "Three modes in one: Fast 8×8 Block Blast, spacious 10×10 Classic, and a synced UTC Daily Challenge seed.",
-      "feature2": "Works seamlessly with both pointer drag-and-drop and click-then-tap placement with live line-clear previews.",
+      "feature2": "Works smoothly with both pointer drag-and-drop and click-then-tap placement with live line-clear previews.",
       "feature3": "Includes 1 Free Undo per game, multi-line Combo streak multipliers, and +250 All Clear bonuses.",
       "feature4": "Instant load with no downloads, no sign-up walls, and kid-friendly stress-free rules.",
       "step1Title": "Pick Your Grid Mode",
@@ -5632,7 +5632,7 @@
       "guide4": "Stuck? Use your 1 Free Hint Pair per board to highlight two matching tiles, or craft custom boards to challenge friends!",
       "closeBtn": "Close",
       "moreGamesTitle": "More Free Unblocked Word & Brain Games",
-      "linkWordle": "Play AI Wordle Unlimited",
+      "linkWordle": "Play Wordle Unlimited",
       "linkBlockPuzzle": "Play Block Puzzle 8×8 & 10×10",
       "linkBrainGames": "Play Brain Games Online",
       "aboutText": "Connections Unlimited brings the hit 16-word grouping puzzle experience to desktop, Chromebook, and mobile browsers with zero daily locks, zero paywalls, and full native support in 10 languages.",
@@ -5815,7 +5815,7 @@
       "faq1Q": "How do I convert Word to PDF on my iPhone or Android phone?",
       "faq1A": "Open this page in Safari on iPhone or Chrome on Android and tap Choose Word File. Pick your .docx file from the Files app, iCloud Drive, Google Drive, or Downloads folder. Once the preview loads, tap Download PDF and your phone saves the finished PDF locally without installing an app.",
       "faq2Q": "Why do recruiters prefer ATS Selectable Vector PDF over screenshot PDFs?",
-      "faq2A": "Job boards like LinkedIn, Indeed, and Workday scan resumes as text. Smart Auto builds a true vector PDF with selectable words and clickable links for English and European documents, so applicant tracking software reads your resume effortlessly.",
+      "faq2A": "Job boards like LinkedIn, Indeed, and Workday scan resumes as text. Smart Auto builds a true vector PDF with selectable words and clickable links for English and European documents, so applicant tracking software reads your resume easily.",
       "faq3Q": "Is there an offline converter download for Windows or Mac?",
       "faq3A": "You do not need to download a risky installer or desktop software. Once this page loads in Chrome, Edge, or Safari, conversion happens inside browser memory—even if you disconnect from Wi-Fi.",
       "faq4Q": "Why does older binary .doc ask to be saved as .docx?",
@@ -5884,7 +5884,7 @@
       "linkMergeSplit": "Merge, Split & Organize PDF",
       "linkScanCleaner": "Clean Scanned PDF Background",
       "aboutText": "Filling out a lease agreement, medical intake sheet, W-9 tax form, or school permission slip should take two minutes—not a monthly Adobe Acrobat subscription or uploading sensitive bank details and SSNs to a random cloud site. This Fill & Sign PDF Editor runs locally inside your browser tab on desktop and mobile. Drop either a flat scanned PDF or a fillable government form: type crisp text in black, blue, or red ink, check boxes with vector checkmarks, cover mistakes cleanly with Whiteout, stamp today’s date, and sign using your mouse, finger, typed cursive font, or a clean transparent photo of your signature on paper.",
-      "feature1": "Three effortless ways to sign: draw freehand on screen, type your name in four realistic signature fonts, or upload a signature photo with automatic white-background removal.",
+      "feature1": "Three simple ways to sign: draw freehand on screen, type your name in four realistic signature fonts, or upload a signature photo with automatic white-background removal.",
       "feature2": "Works on flat scanned PDFs and also detects real interactive AcroForm fields (text boxes, checkboxes, dropdowns) automatically.",
       "feature3": "Includes Whiteout boxes to cleanly hide typos or crossed-out numbers before typing fresh text right over them.",
       "feature4": "Optional Flatten & Lock mode embeds all signatures, text, and form entries permanently into the PDF so nobody can drag or alter your signature later.",
@@ -6314,7 +6314,7 @@
       "feature1": "Dual Flatten Engine: flatten interactive AcroForm fields while keeping vector text sharp, OR fully raster-lock every annotation, stamp, and signature at up to 240 DPI.",
       "feature2": "Eco Ink-Saver Grayscale: strips faint gray box fills to pure white and lightens heavy solid fills so black ink lasts noticeably longer.",
       "feature3": "Smart Blank Page Detector: scans interior pixel ink percentage (ignoring thin scanner lid borders) and lets you review every flagged blank thumbnail before deleting.",
-      "feature4": "Privacy-first metadata cleanup strips hidden Author, Creator, and document history automatically when enabled.",
+      "feature4": "Local-first metadata cleanup strips hidden Author, Creator, and document history automatically when enabled.",
       "step1Title": "Drop your PDF into the workspace",
       "step1Body": "Your browser inspects form fields and measures ink percentage on every page locally without any server upload.",
       "step2Title": "Pick Flatten, Grayscale Ink-Saver & Blank rules",
@@ -6517,7 +6517,7 @@
       "faq3Q": "Can I convert specific tabs from a multi-sheet workbook?",
       "faq3A": "Yes. Use the checkboxes above the preview table to include or exclude any worksheet tab.",
       "faq4Q": "Does it support CSV files too?",
-      "faq4A": "Yes, both .csv and .tsv files work seamlessly alongside .xlsx workbooks."
+      "faq4A": "Yes, both .csv and .tsv files work smoothly alongside .xlsx workbooks."
     },
     "pdfToPowerpointConverter": {
       "title": "PDF to PowerPoint Converter Free (.pptx) – No Limit & Keeps Layout",
@@ -7547,7 +7547,7 @@
       "linkPercentCalc": "Percentage Calculator",
       "linkAgeCalc": "Age Calculator",
       "linkWordCounter": "Word Counter",
-      "aboutText": "VelnoxLabs GPA Calculator (4.0 Scale) is a fast, privacy-first tool for college, high school, and middle school students. Calculate unweighted or weighted (Honors +0.5, AP/IB +1.0) semester and cumulative GPA, toggle No-Credits mode for equal-weight report cards, test future goals with the What-If target solver, and convert international 100%, 5.0, 10-point, or 20-point grades to 4.0 — all locally in your browser.",
+      "aboutText": "VelnoxLabs GPA Calculator (4.0 Scale) is a fast, local-first tool for college, high school, and middle school students. Calculate unweighted or weighted (Honors +0.5, AP/IB +1.0) semester and cumulative GPA, toggle No-Credits mode for equal-weight report cards, test future goals with the What-If target solver, and convert international 100%, 5.0, 10-point, or 20-point grades to 4.0 — all locally in your browser.",
       "feature1": "Supports Standard 4.0, No A+ Scale, Simple (No +/-), and Canada 4.3 presets with Pass (P) and Withdraw (W) exclusion.",
       "feature2": "Weighted GPA toggle (+0.5 Honors, +1.0 AP/IB) following standard academic rule: failing grades (F) stay 0.0.",
       "feature3": "Multi-semester cumulative GPA calculator plus No-Credits mode for middle school and high school report cards.",
@@ -8481,7 +8481,7 @@
       "linkEcomCalc": "E-commerce Seller Profit Calculator",
       "linkMarginCalc": "Profit Margin & Markup Calculator",
       "linkQuoteGen": "Quotation & Estimate Generator",
-      "aboutText": "The VelnoxLabs Cash Flow Forecast Calculator helps small business owners, founders, agencies, and e-commerce brands spot cash crunches before they happen. Switch seamlessly between a 12-month planning horizon and a 13-week short-term cash forecast, start from editable industry baselines, adjust individual period inflows and outflows, track lowest cash balance and estimated runway, and download a clean Excel-ready UTF-8 CSV template or landscape PDF — all locally in your browser.",
+      "aboutText": "The VelnoxLabs Cash Flow Forecast Calculator helps small business owners, founders, agencies, and e-commerce brands spot cash crunches before they happen. Switch smoothly between a 12-month planning horizon and a 13-week short-term cash forecast, start from editable industry baselines, adjust individual period inflows and outflows, track lowest cash balance and estimated runway, and download a clean Excel-ready UTF-8 CSV template or landscape PDF — all locally in your browser.",
       "feature1": "Dual forecast horizons: 12-Month planning view and 13-Week short-term cash management view.",
       "feature2": "15 global currencies (USD, EUR, GBP, CAD, AUD, BRL, RUB, JPY, KRW, CNY, INR, and more) defaulting automatically to your site language.",
       "feature3": "Editable baseline generator with 4 industry scenarios (Agency, E-commerce, SaaS, Retail) plus deficit alerts and lowest-cash tracking.",

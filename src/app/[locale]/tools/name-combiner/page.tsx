@@ -698,7 +698,7 @@ export default function NameCombinerPage() {
   const handleDownloadTxt = () => {
     if (filteredCombinations.length === 0) return;
     const content =
-      `AI Name Combiner Results (${names.filter(Boolean).join(' + ')})\n` +
+      `Name Combiner Results (${names.filter(Boolean).join(' + ')})\n` +
       `Locale: ${locale.toUpperCase()} | Category: ${activeCategory.toUpperCase()}\n\n` +
       filteredCombinations
         .map((c, i) => `${i + 1}. ${c.name} [${c.tag || c.category}] (Flow: ${c.melodicScore}%)`)
@@ -737,7 +737,7 @@ export default function NameCombinerPage() {
       .map((n, i) => `${i + 1}. ${n}`)
       .join('\n');
     const footer =
-      '\n\nCreated on VelnoxLabs AI Name Combiner: https://www.velnoxlabs.com/tools/name-combiner';
+      '\n\nCreated on VelnoxLabs Name Combiner: https://www.velnoxlabs.com/tools/name-combiner';
     const text = encodeURIComponent(title + body + footer);
     window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
   };

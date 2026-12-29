@@ -15,8 +15,18 @@ export const navigationConfig: NavigationConfig = {
           id: 'all-tools',
           title: 'Browse',
           items: [
-            { id: 'all-tools', label: 'All Tools', href: '/tools', description: 'Browse all 51+ tools' },
-            { id: 'all-categories', label: 'All Categories', href: '/categories', description: 'Browse tools by category' },
+            {
+              id: 'all-tools',
+              label: 'All Tools',
+              href: '/tools',
+              description: 'Browse all 130+ tools',
+            },
+            {
+              id: 'all-categories',
+              label: 'All Categories',
+              href: '/categories',
+              description: 'Browse tools by category',
+            },
           ],
         },
       ],

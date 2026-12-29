@@ -404,10 +404,10 @@ export default function UrlParserPage() {
     '@graph': [
       {
         '@type': 'WebApplication',
-        name: 'AI URL Parser & Query String Extractor - VelnoxLabs',
+        name: 'URL Parser & Query String Extractor - VelnoxLabs',
         url: 'https://velnoxlabs.com/tools/url-parser-and-query-string-extractor',
         description:
-          'Free AI URL parser, UTM cleaner, and query string extractor online. Inspect URL components, strip tracking parameters, detect security risks, edit params, and export JSON.',
+          'Free online URL parser, UTM cleaner, and query string extractor. Inspect URL components, strip tracking parameters, detect security risks, edit params, and export JSON.',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any',
         offers: {

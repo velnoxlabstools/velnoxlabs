@@ -1385,7 +1385,7 @@ ${applyLtcgTax ? `Post-Tax Wealth (In-Hand): ${formatMoney(results.postTaxBalanc
                 }}
               >
                 <Sparkles size={16} />
-                <span>{tUI('milestoneTitle') || 'AI Wealth Milestone Timeline'}</span>
+                <span>{tUI('milestoneTitle') || 'Wealth Milestone Timeline'}</span>
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
                 {results.reachedMilestones.map((ms, idx) => (
@@ -1821,7 +1821,7 @@ ${applyLtcgTax ? `Post-Tax Wealth (In-Hand): ${formatMoney(results.postTaxBalanc
                   e: 'Complex formulas needed',
                 },
                 {
-                  feat: 'AI Milestones & Rule of 72',
+                  feat: 'Milestones & Rule of 72',
                   v: 'Automated (₹10L, ₹50L, ₹1Cr timeline)',
                   b: 'Not Available',
                   e: 'Not Available',

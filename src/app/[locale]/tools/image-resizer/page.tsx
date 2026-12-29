@@ -574,10 +574,10 @@ export default function ImageResizerPage() {
   const schemaData = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'AI Image Resizer in KB, MB & CM - VelnoxLabs',
+    name: 'Image Resizer in KB, MB & CM - VelnoxLabs',
     url: 'https://velnoxlabs.com/tools/image-resizer',
     description:
-      'Free AI online image resizer in KB, MB, and CM. Resize images to 20KB, 50KB, 100KB, or 200KB without cropping using AI Ambient Blur Fill and 300 DPI centimeter scaling.',
+      'Free online image resizer in KB, MB, and CM. Resize images to 20KB, 50KB, 100KB, or 200KB without cropping using Ambient Blur Fill and 300 DPI centimeter scaling.',
     applicationCategory: 'MultimediaApplication',
     operatingSystem: 'Any',
     offers: {
@@ -1193,10 +1193,10 @@ export default function ImageResizerPage() {
                 </tr>
                 <tr>
                   <td className="py-2.5 px-3 font-medium">
-                    AI Resize Without Cropping (Ambient Blur Fill)
+                    Resize Without Cropping (Ambient Blur Fill)
                   </td>
                   <td className="py-2.5 px-3 text-emerald-600 font-bold flex items-center gap-1">
-                    <Check className="w-3.5 h-3.5" /> Free Built-in AI Fill
+                    <Check className="w-3.5 h-3.5" /> Free Built-in Blur Fill
                   </td>
                   <td className="py-2.5 px-3 text-[var(--text-muted)]">Stretches / Crops</td>
                   <td className="py-2.5 px-3 text-[var(--text-muted)]">No</td>

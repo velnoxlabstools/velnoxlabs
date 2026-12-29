@@ -59,15 +59,23 @@ export function ToolSeoContent({
   const rawSlug = propSlug || propId || tool?.slug || '';
   const slug = rawSlug.replace(/^tool-/, '');
 
-  let name = propName || propNameDirect || tool?.name || slug;
+  const explicitName = (propName || propNameDirect || tool?.name || '').trim();
+  let name = explicitName || slug;
   let toolDictDesc = '';
 
   if (tTools && slug) {
     try {
-      if (tTools.has(`${slug}.name`)) {
-        name = tTools(`${slug}.name`);
-      } else if (tTools.has(`${slug}.title`)) {
-        name = tTools(`${slug}.title`);
+      // Only fall back to the catalog SEO title when no clean display name was provided,
+      // and strip trailing SEO keyword suffixes so visible headings stay natural.
+      if (!explicitName) {
+        const rawTitle = tTools.has(`${slug}.name`)
+          ? tTools(`${slug}.name`)
+          : tTools.has(`${slug}.title`)
+            ? tTools(`${slug}.title`)
+            : '';
+        if (rawTitle) {
+          name = rawTitle.split(/\s+[–-]\s+/)[0].trim();
+        }
       }
       if (tTools.has(`${slug}.description`)) {
         toolDictDesc = tTools(`${slug}.description`);

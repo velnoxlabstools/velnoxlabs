@@ -76,22 +76,22 @@ export default function InvoiceGeneratorPage() {
   const [activeTab, setActiveTab] = useState<'edit' | 'preview'>('edit');
   const [template, setTemplate] = useState<TemplateType>('modern');
 
-  // Business Information
+  // Business Information (generic editable starter sample)
   const [businessLogo, setBusinessLogo] = useState<string>('');
-  const [businessName, setBusinessName] = useState('VelnoxLabs Digital');
-  const [businessTaxId, setBusinessTaxId] = useState('GSTIN: 27AAAAA0000A1Z5');
-  const [businessEmail, setBusinessEmail] = useState('billing@velnoxlabs.com');
-  const [businessPhone, setBusinessPhone] = useState('+1 (555) 234-5678');
+  const [businessName, setBusinessName] = useState('Northwind Digital Studio');
+  const [businessTaxId, setBusinessTaxId] = useState('TAX-ID: 00-1234567');
+  const [businessEmail, setBusinessEmail] = useState('billing@example.com');
+  const [businessPhone, setBusinessPhone] = useState('+1 (206) 555-0142');
   const [businessAddress, setBusinessAddress] = useState(
-    '742 Evergreen Terrace, Suite 400\nSpringfield, OR 97477\nUnited States'
+    '420 Market Street, Suite 300\nSeattle, WA 98101\nUnited States'
   );
 
   // Client Information
-  const [clientName, setClientName] = useState('Acme Corporation');
-  const [clientTaxId, setClientTaxId] = useState('GSTIN / Tax ID: US-987654321');
-  const [clientEmail, setClientEmail] = useState('accounts@acme.com');
+  const [clientName, setClientName] = useState('Harbor Retail Co.');
+  const [clientTaxId, setClientTaxId] = useState('TAX-ID: 00-9876543');
+  const [clientEmail, setClientEmail] = useState('accounts@example.org');
   const [clientAddress, setClientAddress] = useState(
-    '100 Market Street, 12th Floor\nSan Francisco, CA 94105\nUnited States'
+    '100 Pine Street, Floor 5\nPortland, OR 97204\nUnited States'
   );
 
   // Invoice Meta
@@ -139,15 +139,15 @@ export default function InvoiceGeneratorPage() {
   const [shippingFee, setShippingFee] = useState(0);
 
   // Payment Details
-  const [bankName, setBankName] = useState('Chase Commercial Bank');
-  const [accountNumber, setAccountNumber] = useState('987654321098');
-  const [ifscSwift, setIfscSwift] = useState('CHASUS33 / IFSC: HDFC0001234');
-  const [upiId, setUpiId] = useState('billing@velnoxlabs');
+  const [bankName, setBankName] = useState('First Commercial Bank');
+  const [accountNumber, setAccountNumber] = useState('000123456789');
+  const [ifscSwift, setIfscSwift] = useState('SWIFT: EXAMPLEUS33');
+  const [upiId, setUpiId] = useState('');
   const [paymentTerms, setPaymentTerms] = useState(
-    'Payment is due within 14 days of invoice date. Late payments are subject to a 1.5% monthly fee.'
+    'Payment is due within 14 days of invoice date. Please include the invoice number on your transfer reference.'
   );
   const [notes, setNotes] = useState(
-    'Thank you for partnering with VelnoxLabs! For billing inquiries, email billing@velnoxlabs.com.'
+    'Thank you for your business. For billing questions, please reply to billing@example.com.'
   );
   const [signatoryName, setSignatoryName] = useState('Authorized Signatory');
 

@@ -273,7 +273,7 @@ export default function WordleUnlimitedGamePage() {
       )
       .join('\n');
     const scoreStr = gameStatus === 'won' ? `${guesses.length}/${MAX_GUESSES}` : `X/${MAX_GUESSES}`;
-    const text = `VelnoxLabs AI Wordle (${wordLength}L) ${scoreStr}\n\n${grid}\n\nvelnoxlabs.com/tools/wordle-unlimited-game`;
+    const text = `VelnoxLabs Wordle (${wordLength}L) ${scoreStr}\n\n${grid}\n\nvelnoxlabs.com/tools/wordle-unlimited-game`;
     navigator.clipboard.writeText(text);
     setCopiedShare(true);
     setTimeout(() => setCopiedShare(false), 2000);

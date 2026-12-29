@@ -691,10 +691,10 @@ export default function ImageFormatConverterPage() {
   const schemaData = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'AI Image Converter to JPG & Word (.docx) - VelnoxLabs',
+    name: 'Image Converter to JPG & Word (.docx) - VelnoxLabs',
     url: 'https://velnoxlabs.com/tools/image-format-converter',
     description:
-      'Free AI online image converter to JPG, Word (.docx), PDF, PNG & WebP. Client-side converter supporting 50KB & 20KB JPG targets and ChatGPT images with 100% privacy.',
+      'Free online image converter to JPG, Word (.docx), PDF, PNG & WebP. Client-side converter supporting 50KB & 20KB JPG targets and ChatGPT images with browser-local processing.',
     applicationCategory: 'MultimediaApplication',
     operatingSystem: 'Any',
     offers: {

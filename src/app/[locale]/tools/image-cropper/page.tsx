@@ -728,10 +728,10 @@ final croppedFile = await ImageCropper().cropImage(
   const schemaData = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'AI Image Cropper Online (By Pixel, CM & Shape) - VelnoxLabs',
+    name: 'Image Cropper Online (By Pixel, CM & Shape) - VelnoxLabs',
     url: 'https://velnoxlabs.com/tools/image-cropper',
     description:
-      'Free AI online image cropper by pixel, cm, and DPI. Features smart AI auto-crop, circular and irregular shape masks, passport photo presets, and Flutter/Angular code export.',
+      'Free online image cropper by pixel, cm, and DPI. Features auto-trim crop, circular and irregular shape masks, passport photo presets, and Flutter/Angular code export.',
     applicationCategory: 'MultimediaApplication',
     operatingSystem: 'Any',
     offers: {
@@ -1256,12 +1256,12 @@ final croppedFile = await ImageCropper().cropImage(
                   <td className="py-2.5 px-3 text-[var(--text-muted)]">Preset Ratios Only</td>
                 </tr>
                 <tr>
-                  <td className="py-2.5 px-3 font-medium">AI Auto-Trim & Subject Focus</td>
+                  <td className="py-2.5 px-3 font-medium">Auto-Trim & Subject Focus</td>
                   <td className="py-2.5 px-3 text-emerald-600 font-bold flex items-center gap-1">
-                    <Check className="w-3.5 h-3.5" /> 1-Click Free AI
+                    <Check className="w-3.5 h-3.5" /> 1-Click Free
                   </td>
                   <td className="py-2.5 px-3 text-[var(--text-muted)]">No</td>
-                  <td className="py-2.5 px-3 text-[var(--text-muted)]">Paid AI</td>
+                  <td className="py-2.5 px-3 text-[var(--text-muted)]">Paid</td>
                   <td className="py-2.5 px-3 text-[var(--text-muted)]">Account Required</td>
                 </tr>
                 <tr>

@@ -6,12 +6,12 @@
     "statsTools": "FERRAMENTAS",
     "statsCategories": "CATEGORIAS",
     "statsPrivacy": "PRIVACIDADE",
-    "popularTitle": "🔥 Ferramentas Populares",
+    "popularTitle": "Ferramentas populares",
     "popularSubtitle": "As ferramentas mais usadas pela nossa comunidade.",
-    "latestTitle": "🆕 Últimas Ferramentas",
+    "latestTitle": "Adicionadas recentemente",
     "latestSubtitle": "Ferramentas recém-adicionadas — experimente!",
     "allToolsTitle": "Todas as Ferramentas",
-    "allToolsSubtitle": "Explore todas as ferramentas para desenvolvedores prontas para uso.",
+    "allToolsSubtitle": "Explore ferramentas de negócios, finanças, PDF, imagem, dev e educação.",
     "openTool": "Abrir ferramenta →"
   },
   "Header": {
@@ -24,7 +24,7 @@
     "navBrowse": "NAVEGAR",
     "allTools": "Todas as Ferramentas",
     "allCategories": "Todas as Categorias",
-    "allToolsDesc": "Navegue pelas 51+ ferramentas",
+    "allToolsDesc": "Navegue pelas 130+ ferramentas",
     "allCategoriesDesc": "Navegar por categoria",
     "noToolsFound": "Nenhuma ferramenta encontrada para",
     "pricing": "Preços",
@@ -42,7 +42,7 @@
       },
       "security": {
         "name": "Segurança e Privacidade",
-        "description": "Ferramentas de hash, codificação e privacidade."
+        "description": "Hash, codificação e utilitários locais de privacidade."
       },
       "text": {
         "name": "Texto e Conteúdo",
@@ -111,32 +111,32 @@
     }
   },
   "AboutPage": {
-    "metaTitle": "Sobre VelnoxLabs - 51+ Ferramentas Gratuitas Baseadas em Navegador",
-    "metaDescription": "Saiba mais sobre VelnoxLabs. 51+ ferramentas gratuitas, rápidas e privadas baseadas em navegador para desenvolvedores e trabalho diário. Sem cadastro. 100% privacidade.",
+    "metaTitle": "Sobre a VelnoxLabs - Mais de 130 ferramentas grátis",
+    "metaDescription": "Conheça a VelnoxLabs: mais de 130 ferramentas gratuitas no navegador para desenvolvedores, negócios, estudantes e dia a dia. Sem cadastro.",
     "title": "Sobre VelnoxLabs",
-    "heroText": "VelnoxLabs é uma coleção de mais de 51 ferramentas gratuitas baseadas em navegador, projetadas para desenvolvedores e trabalho diário. Sem cadastro. Sem rastreamento. Sem cobranças ocultas. Apenas utilitários rápidos e privados que rodam 100% no seu navegador.",
+    "heroText": "A VelnoxLabs reúne mais de 130 ferramentas gratuitas no navegador: utilitários de código, PDF e imagem, calculadoras de negócios e finanças, estudo e jogos. Sem conta nem assinatura.",
     "features": {
-      "privateTitle": "🔒 Privado por Padrão",
+      "privateTitle": "Roda no seu navegador",
       "privateDesc": "Todas as ferramentas são executadas puramente do lado do cliente. Seus dados nunca saem do seu dispositivo, e nunca enviamos ou armazenamos seus dados em nenhum servidor.",
-      "frictionTitle": "⚡ Zero Atrito",
+      "frictionTitle": "Sem cadastro",
       "frictionDesc": "Sem criação de conta, formulários de cadastro ou paywalls. Abra a ferramenta que você precisa e complete sua tarefa instantaneamente.",
-      "devTitle": "🛠️ Feito para Desenvolvedores",
+      "devTitle": "Feito para tarefas reais",
       "devDesc": "Da formatação JSON à conversão de cURL e geração de Cron, nossas ferramentas otimizam seu fluxo de trabalho diário.",
-      "freeTitle": "🌍 Grátis para Sempre",
-      "freeDesc": "Acreditamos que utilitários essenciais devem ser acessíveis a todos. Todas as 51+ ferramentas são 100% gratuitas."
+      "freeTitle": "Grátis para usar",
+      "freeDesc": "Todas as mais de 130 ferramentas da VelnoxLabs são gratuitas."
     },
     "storyTitle": "Por Que Criei o VelnoxLabs",
     "storyText": "Eu estava cansado de sites de ferramentas lentos e cheios de anúncios que enviam seus dados para seus servidores apenas para formatar um simples arquivo JSON ou redimensionar uma imagem. Então criei o VelnoxLabs — um lugar onde você pode usar ferramentas diárias para desenvolvedores e utilitários sem nenhum atrito. Tudo roda no seu navegador, então sua privacidade está sempre protegida.",
     "contactTitle": "Entre em Contato",
     "contactText": "Tem feedback, sugestão de ferramenta, ou só quer dizer oi? Fique à vontade para nos contatar.",
-    "ctaButton": "Explorar as 51+ Ferramentas"
+    "ctaButton": "Ver mais de 130 ferramentas"
   },
   "ContactPage": {
     "metaTitle": "Contatar VelnoxLabs - Entre em Contato",
     "metaDescription": "Tem uma pergunta, feedback ou sugestão de ferramenta? Entre em contato com a equipe do VelnoxLabs. Respondemos em 24 horas.",
     "title": "Contate-nos",
     "subtitle": "Tem uma pergunta, feedback ou sugestão de ferramenta? Adoraríamos ouvir você.",
-    "emailTitle": "📧 Envie-nos um E-mail",
+    "emailTitle": "Envie um e-mail",
     "replyTime": "Normalmente respondemos em 24 horas.",
     "suggestionNote": "Para sugestões de ferramentas, por favor mencione o nome da ferramenta e o que ela deveria fazer."
   },
@@ -154,7 +154,7 @@
     "title": "Preços",
     "subtitle": "Todas as ferramentas do VelnoxLabs são 100% gratuitas. Sem cadastro, sem cobranças ocultas, sem paywalls.",
     "freeForever": "✨ Grátis para Sempre",
-    "freeForeverText": "Aproveite acesso ilimitado a todas as 51+ ferramentas, para sempre.",
+    "freeForeverText": "Aproveite acesso ilimitado a todas as 130+ ferramentas, para sempre.",
     "belief": "Acreditamos que utilitários essenciais devem ser acessíveis a todos."
   },
   "PrivacyPage": {
@@ -225,26 +225,26 @@
   },
   "Tools": {
     "user-agent-parser": {
-      "name": "Analisador User-Agent IA Online (Avançado) – ua-parser-js, Python, Java e PHP",
-      "description": "Analisador gratuito de User-Agent com IA online. Decodifique navegador, motor, SO, Client Hints e rastreadores IA com JavaScript puro, ua-parser-js (npm), Python, Java e PHP."
+      "name": "Analisador User-Agent Online (Avançado) – ua-parser-js, Python, Java e PHP",
+      "description": "Analisador gratuito de User-Agent online. Decodifique navegador, motor, SO, Client Hints e rastreadores com JavaScript puro, ua-parser-js (npm), Python, Java e PHP."
     },
     "ulid-generator-and-parser": {
-      "name": "Gerador, Decodificador e Validador ULID IA – Conversor ULID para UUID",
-      "description": "Ferramenta gratuita de IA online para criar, decodificar e validar ULIDs. Inclui geração monotônica ordenável, conversão ULID para timestamp ou UUID, comparativo ULID vs UUID e códigos Java/npm."
+      "name": "Gerador, Decodificador e Validador ULID – Conversor ULID para UUID",
+      "description": "Ferramenta gratuita online para criar, decodificar e validar ULIDs. Inclui geração monotônica ordenável, conversão ULID para timestamp ou UUID, comparativo ULID vs UUID e códigos Java/npm."
     },
     "nanoid-generator": {
-      "name": "Gerador de NanoID com IA Online – Alfabeto Personalizado e Calculadora de Colisão",
-      "description": "Gerador gratuito de NanoID com IA online com calculadora de colisão, alfabetos personalizados, prefixos estilo Stripe, exportação em lote (JSON/CSV/TXT) e exemplos de código para Node.js, Python, Rust, Go e C#."
+      "name": "Gerador de NanoID Online – Alfabeto Personalizado e Calculadora de Colisão",
+      "description": "Gerador gratuito de NanoID online com calculadora de colisão, alfabetos personalizados, prefixos estilo Stripe, exportação em lote (JSON/CSV/TXT) e exemplos de código para Node.js, Python, Rust, Go e C#."
     },
     "csp-header-builder-and-validator": {
-      "name": "Gerador e Formatador CSP com IA – Scanner CSP, Avaliador e Validador de Cabeçalhos",
-      "description": "Gerador e formatador CSP gratuito com IA. Crie, formate, avalie e teste cabeçalhos Content-Security-Policy com verificações de Google CSP Evaluator, modelos Paragonie e exportação para Nginx/Apache/Next.js."
+      "name": "Gerador e Formatador CSP – Scanner CSP, Avaliador e Validador de Cabeçalhos",
+      "description": "Gerador e formatador CSP gratuito. Crie, formate, avalie e teste cabeçalhos Content-Security-Policy com verificações de Google CSP Evaluator, modelos Paragonie e exportação para Nginx/Apache/Next.js."
     },
     "json-formatter": {
-      "name": "Formatador, Validador e Visualizador em Árvore JSON com IA – Reparo Online",
-      "description": "Formatador, validador e visualizador em árvore JSON com IA online gratuito. Embeleze, comprima, ordene chaves e repare JSON quebrado gerado por IA.",
-      "title": "Formatador, Validador e Visualizador em Árvore JSON com IA – Reparo Online",
-      "subtitle": "Formatador, validador e visualizador em árvore JSON com IA online gratuito. Embeleze, comprima, ordene chaves e repare JSON quebrado gerado por IA.",
+      "name": "Formatador, Validador e Visualizador em Árvore JSON – Reparo Online",
+      "description": "Formatador, validador e visualizador em árvore JSON online gratuito. Embeleze, comprima, ordene chaves e repare JSON quebrado gerado por.",
+      "title": "Formatador, Validador e Visualizador em Árvore JSON – Reparo Online",
+      "subtitle": "Formatador, validador e visualizador em árvore JSON online gratuito. Embeleze, comprima, ordene chaves e repare JSON quebrado gerado por.",
       "inputLabel": "Entrada JSON:",
       "outputLabel": "Saída Formatada:",
       "formatBtn": "Formatar / Embelezar",
@@ -267,43 +267,43 @@
       "faq3A": "Sim, esta ferramenta é totalmente responsiva e funciona em navegadores desktop, tablet e móveis."
     },
     "image-resizer": {
-      "name": "Redimensionador de Imagens IA em KB, MB e CM – Ajustar para 20KB, 50KB, 100KB Sem Cortar",
-      "description": "Redimensionador online gratuito com IA em KB, MB e CM. Ajuste fotos para 20KB, 50KB, 100KB ou 200KB, converta cm a 300 DPI para passaportes e adapte para o Instagram sem cortar usando preenchimento desfocado IA."
+      "name": "Redimensionador de Imagens em KB, MB e CM – Ajustar para 20KB, 50KB, 100KB Sem Cortar",
+      "description": "Redimensionador online gratuito em KB, MB e CM. Ajuste fotos para 20KB, 50KB, 100KB ou 200KB, converta cm a 300 DPI para passaportes e adapte para o Instagram sem cortar usando preenchimento desfocado."
     },
     "invoice-generator": {
-      "name": "Gerador de Faturas com IA Gratuito – PDF Sem Marca d'Água",
+      "name": "Gerador de Faturas Gratuito – PDF Sem Marca d'Água",
       "description": "Emita faturas profissionais em PDF em INR, Euro e USD. Alternativa gratuita e sem cadastro ao Zoho e Invoice-Generator.com."
     },
     "base64-encoder": {
-      "name": "Codificador e Decodificador Base64 IA – Arquivo para Base64 e Base64 para PDF",
-      "description": "Ferramenta IA gratuita online para codificar e decodificar Base64. Converta arquivos e imagens para Base64, decodifique Base64 para PDF, áudio ou vídeo com reparo automático."
+      "name": "Codificador e Decodificador Base64 – Arquivo para Base64 e Base64 para PDF",
+      "description": "Ferramenta gratuita online para codificar e decodificar Base64. Converta arquivos e imagens para Base64, decodifique Base64 para PDF, áudio ou vídeo com reparo automático."
     },
     "cron-expression-generator": {
-      "name": "Gerador e Validador de Expressões Cron com IA Grátis – Formatador Cron",
-      "description": "O melhor gerador e validador gratuito de expressões cron com IA online. Crie, valide e decodifique agendamentos para AWS, Spring, Quartz, Python e Linux com IA, prévias de fuso horário e exportação em 1 clique."
+      "name": "Gerador e Validador de Expressões Cron Grátis – Formatador Cron",
+      "description": "O melhor gerador e validador gratuito de expressões cron online. Crie, valide e decodifique agendamentos para AWS, Spring, Quartz, Python e Linux, prévias de fuso horário e exportação em 1 clique."
     },
     "word-counter": {
-      "name": "Contador de Palavras AI Online Grátis – Redações, PDF e Análise A a Z",
+      "name": "Contador de Palavras Online Grátis – Redações, PDF e Análise A a Z",
       "description": "Contador de palavras online grátis. Calcule palavras, caracteres, páginas estimadas, legibilidade, densidade de palavras-chave A-Z e atalhos do Word e Google Docs."
     },
     "csv-to-json": {
-      "name": "Conversor de CSV para JSON e JSON para CSV com IA para Arquivos Grandes – Inferência de Tipos e Objetos Aninhados",
-      "description": "Conversor gratuito de CSV para JSON e JSON para CSV com IA. Detecção automática de números e booleanos, delimitador inteligente e envio de arquivos."
+      "name": "Conversor de CSV para JSON e JSON para CSV para Arquivos Grandes – Inferência de Tipos e Objetos Aninhados",
+      "description": "Conversor gratuito de CSV para JSON e JSON para CSV. Detecção automática de números e booleanos, delimitador inteligente e envio de arquivos."
     },
     "curl-to-python-requests-converter": {
-      "name": "Conversor de cURL para Python Requests com IA – cURL para Postman, Python para cURL e HTTP",
+      "name": "Conversor de cURL para Python Requests – cURL para Postman, Python para cURL e HTTP",
       "description": "Conversor gratuito online de cURL para Python Requests, gerador de coleções Postman e ferramenta Python para cURL. Converta comandos cURL em Python (Requests e HTTPX), Postman v2.1 e Java instantaneamente."
     },
     "curl-to-fetch-and-axios-converter": {
-      "name": "Conversor cURL para Fetch e Axios com IA – Converter cURL em Axios Online, JS, Python e JSON",
-      "description": "Conversor gratuito de cURL para Fetch e Axios com IA. Converta comandos cURL do terminal para JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient e JSON em 1 clique."
+      "name": "Conversor cURL para Fetch e Axios – Converter cURL em Axios Online, JS, Python e JSON",
+      "description": "Conversor gratuito de cURL para Fetch e Axios. Converta comandos cURL do terminal para JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient e JSON em 1 clique."
     },
     "json-to-go-struct-generator": {
-      "name": "Gerador de Estruturas Go a partir de JSON com IA – Tags Golang, omitempty e json.Unmarshal",
+      "name": "Gerador de Estruturas Go a partir de JSON – Tags Golang, omitempty e json.Unmarshal",
       "description": "Converta JSON, dicionários Python e objetos JS em estruturas Go idiomáticas online. Suporta Go 1.18+ any, time.Time, ponteiros e exemplos de json.Unmarshal."
     },
     "json-to-pydantic-&-python-dataclass-generator": {
-      "name": "Gerador de Modelos Pydantic e Classes de Dados Python com IA – Pydantic V2, model_validate_json e JsonValue",
+      "name": "Gerador de Modelos Pydantic e Classes de Dados Python – Pydantic V2, model_validate_json e JsonValue",
       "description": "Converta JSON, dicionários Python e objetos JS em modelos Pydantic V2 e classes de dados Python online com suporte a model_validate_json e privacidade no navegador."
     },
     "json-to-typescript-interface-generator": {
@@ -311,67 +311,67 @@
       "description": "Converta JSON, dicionários Python, objetos JS e JSON Schema em interfaces TypeScript online. Identificação de propriedades opcionais (?) sem envio para servidores."
     },
     "json-to-zod-schema-generator": {
-      "name": "Gerador de Esquemas JSON para Zod com IA Online – Inferência Inteligente e TypeScript (Alternativa ao Transform.tools)",
-      "description": "O melhor gerador gratuito de esquemas JSON para Zod com IA online. Converta JSON em esquema Zod, JSON Schema (Draft-07), Python Pydantic e DTOs Java com inferência de tipos inteligente 100% no navegador."
+      "name": "Gerador de Esquemas JSON para Zod Online – Inferência Inteligente e TypeScript (Alternativa ao Transform.tools)",
+      "description": "O melhor gerador gratuito de esquemas JSON para Zod online. Converta JSON em esquema Zod, JSON Schema (Draft-07), Python Pydantic e DTOs Java com inferência de tipos inteligente 100% no navegador."
     },
     "json-yaml-converter": {
-      "name": "Conversor de JSON para YAML com IA Online – Formatador Gratuito para Swagger, Kubernetes e Docker",
-      "description": "Conversor gratuito com IA de JSON para YAML e YAML para JSON online. Compatível com dicionários Python (True/False/None), objetos JS, múltiplos manifestos Kubernetes (---) e esquemas OpenAPI."
+      "name": "Conversor de JSON para YAML Online – Formatador Gratuito para Swagger, Kubernetes e Docker",
+      "description": "Conversor gratuito de JSON para YAML e YAML para JSON online. Compatível com dicionários Python (True/False/None), objetos JS, múltiplos manifestos Kubernetes (---) e esquemas OpenAPI."
     },
     "url-parser-and-query-string-extractor": {
-      "name": "Analisador de URL e Extrator de Query String IA – Limpar UTM e Segurança",
-      "description": "Analisador de URL gratuito com IA, limpador UTM e extrator de parâmetros online. Inspecione componentes, remova rastreadores, detecte riscos e copie códigos JS, Python, .NET, PHP e Go."
+      "name": "Analisador de URL e Extrator de Query String – Limpar UTM e Segurança",
+      "description": "Analisador de URL gratuito, limpador UTM e extrator de parâmetros online. Inspecione componentes, remova rastreadores, detecte riscos e copie códigos JS, Python, .NET, PHP e Go."
     },
     "mime-type-lookup-and-extension-finder": {
-      "name": "Consulta de tipos MIME com IA e inspetor de arquivos – Verificador de Content-Type e Magic Bytes",
-      "description": "Ferramenta gratuita com IA para consulta de tipos MIME, extensões e verificador binário de magic bytes. Consulte mais de 120 formatos IANA, identifique extensões adulteradas e gere configurações para Nginx, Apache e S3."
+      "name": "Consulta de tipos MIME e inspetor de arquivos – Verificador de Content-Type e Magic Bytes",
+      "description": "Ferramenta gratuita para consulta de tipos MIME, extensões e verificador binário de magic bytes. Consulte mais de 120 formatos IANA, identifique extensões adulteradas e gere configurações para Nginx, Apache e S3."
     },
     "systemd-service-file-generator": {
-      "name": "Gerador de Arquivos Systemd IA Grátis – Unidades Ubuntu e Debian",
-      "description": "Gerador gratuito de arquivos de serviço systemd com IA para Ubuntu, Debian e Linux. Crie unidades .service protegidas visualmente ou via linha de comando com comandos systemctl prontos."
+      "name": "Gerador de Arquivos Systemd Grátis – Unidades Ubuntu e Debian",
+      "description": "Gerador gratuito de arquivos de serviço systemd para Ubuntu, Debian e Linux. Crie unidades .service protegidas visualmente ou via linha de comando com comandos systemctl prontos."
     },
     "regex-tester": {
-      "name": "Testador RegEx com IA – Python, Java, C# e JS",
-      "description": "Teste, depure e crie expressões regulares com IA, trechos de código em várias linguagens (Python, Java, C#), grupos e substituição."
+      "name": "Testador RegEx – Python, Java, C# e JS",
+      "description": "Teste, depure e crie expressões regulares, trechos de código em várias linguagens (Python, Java, C#), grupos e substituição."
     },
     "qr-code-generator": {
-      "name": "Gerador de Códigos QR com IA, Logo e Leitor – Criador UPI e em Lote",
+      "name": "Gerador de Códigos QR, Logo e Leitor – Criador UPI e em Lote",
       "description": "Crie códigos QR personalizados com logotipo, pagamentos UPI, criação em lote, WiFi, vCard, leitor e exportação em PNG/SVG de alta definição."
     },
     "user-agent": {
-      "name": "Analisador, Detector de Bots e Gerador de User-Agent IA – JS, Python, Java e PHP",
+      "name": "Analisador, Detector de Bots e Gerador de User-Agent – JS, Python, Java e PHP",
       "description": "Analisador e gerador gratuito de User-Agent com IA online. Decodifique navegador, motor, SO, arquitetura CPU, Client Hints e rastreadores de IA (GPTBot, ClaudeBot, Googlebot) com exemplos de código."
     },
     "unix-timestamp-converter": {
-      "name": "Conversor de Timestamp Unix IA e Época – Python, Excel e Windows",
+      "name": "Conversor de Timestamp Unix e Época – Python, Excel e Windows",
       "description": "Conversor gratuito de Unix timestamp e calculadora de data epoch online. Converta segundos, milissegundos, 17 dígitos e Windows FILETIME para UTC ou local com fórmulas Python e Excel."
     },
     "markdown-to-html-live-converter": {
-      "name": "Conversor de Markdown para HTML em Tempo Real com IA e HTML para Markdown – Pré-visualização e Tabelas GFM",
+      "name": "Conversor de Markdown para HTML em Tempo Real e HTML para Markdown – Pré-visualização e Tabelas GFM",
       "description": "Conversor gratuito em tempo real de Markdown para HTML e ferramenta inversa de HTML para Markdown. Suporte completo a tabelas GFM, pré-visualização, cópia de texto formatado para Google Docs/Gmail e download de HTML."
     },
     "url-encoder-decoder": {
-      "name": "Codificador e Decodificador de URL IA Grátis – Python, Java, C# e JS",
-      "description": "Codificador e decodificador de URL com IA gratuito online. Use encodeURIComponent ou encodeURI (%20 vs +), analise parâmetros de consulta e copie códigos em C#, Python, Java e JS."
+      "name": "Codificador e Decodificador de URL Grátis – Python, Java, C# e JS",
+      "description": "Codificador e decodificador de URL gratuito online. Use encodeURIComponent ou encodeURI (%20 vs +), analise parâmetros de consulta e copie códigos em C#, Python, Java e JS."
     },
     "uuid-generator": {
-      "name": "Gerador AI UUID v4 e v7 Online Grátis – Validador e Short UUID",
+      "name": "Gerador UUID v4 e v7 Online Grátis – Validador e Short UUID",
       "description": "Gere até 1.000 UUID v4 e v7 ordenáveis (RFC 4122/9562), converta para Short UUID de 22 caracteres, valide formatos e timestamps v7 e exporte TXT/JSON."
     },
     "hash-generator": {
-      "name": "Gerador de Hash com IA Online (MD5, SHA256, Bcrypt e Arquivos)",
+      "name": "Gerador de Hash Online (MD5, SHA256, Bcrypt e Arquivos)",
       "description": "Gerador de hash online gratuito (MD5, SHA256, Bcrypt e arquivos). Obtenha digests criptográficos SHA-256, MD5 e SHA-512 instantaneamente no navegador com total privacidade."
     },
     "secure-password-generator": {
-      "name": "Gerador de Senhas Seguras IA – Criador de Senhas Fortes e Cofre Gratuito",
-      "description": "Gerador gratuito de senhas seguras com IA online. Crie senhas muito fortes (12, 14, 16, 18 caracteres), frases memoráveis com nome, códigos PIN e listas em massa com privacidade total no cliente."
+      "name": "Gerador de Senhas Seguras – Criador de Senhas Fortes e Cofre Gratuito",
+      "description": "Gerador gratuito de senhas seguras online. Crie senhas muito fortes (12, 14, 16, 18 caracteres), frases memoráveis com nome, códigos PIN e listas em massa com privacidade total no cliente."
     },
     "checksum-calculator": {
-      "name": "Calculadora de Soma de Verificação IA Online (MD5, SHA256, 16 bits, CRC32 e Modbus)",
-      "description": "Calculadora de checksum com IA gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bits. Calcule e valide arquivos e textos diretamente no navegador."
+      "name": "Calculadora de Soma de Verificação Online (MD5, SHA256, 16 bits, CRC32 e Modbus)",
+      "description": "Calculadora de checksum gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bits. Calcule e valide arquivos e textos diretamente no navegador."
     },
     "hmac-generator": {
-      "name": "Gerador de HMAC-SHA256 com IA Online – Gerador de Chave Secreta e Validador PBKDF2",
+      "name": "Gerador de HMAC-SHA256 Online – Gerador de Chave Secreta e Validador PBKDF2",
       "description": "Gerador HMAC-SHA256 online gratuito. Calcule códigos de autenticação seguros para SHA256, SHA512 e MD5 instantaneamente com suporte a Base64."
     },
     "jwt-decoder-&-inspector": {
@@ -379,32 +379,32 @@
       "description": "Decodificador e inspetor de segurança JWT online gratuito para decodificar credenciais, verificar assinaturas HMAC com Web Crypto e auditar vulnerabilidades no navegador."
     },
     "html-encoder-decoder": {
-      "name": "Codificador e Decodificador HTML com IA Online – Decodificar Entidades HTML para Texto Simples",
+      "name": "Codificador e Decodificador HTML Online – Decodificar Entidades HTML para Texto Simples",
       "description": "Codificador e decodificador HTML online gratuito. Transforme entidades HTML em texto puro e faça o escape de caracteres reservados no navegador instantaneamente."
     },
     "color-converter": {
-      "name": "Conversor de Cores IA Grátis – HEX, RGB, CMYK, LAB, NCS e Pantone",
-      "description": "Conversor de cores gratuito online com IA (HEX, RGB, CMYK, LAB, NCS e Pantone). Converta RGB para HEX, HEX para CMYK, verifique contraste WCAG e extraia paletas de fotos."
+      "name": "Conversor de Cores Grátis – HEX, RGB, CMYK, LAB, NCS e Pantone",
+      "description": "Conversor de cores gratuito online (HEX, RGB, CMYK, LAB, NCS e Pantone). Converta RGB para HEX, HEX para CMYK, verifique contraste WCAG e extraia paletas de fotos."
     },
     "case-converter": {
-      "name": "Conversor de Maiúsculas IA e Tipo Título – Ferramenta de Texto Grátis",
-      "description": "Ferramenta gratuita de IA online para transformar textos em estilo frase, título, maiúsculas no Excel ou minúsculas no Word com mais de 12 opções."
+      "name": "Conversor de Maiúsculas e Tipo Título – Ferramenta de Texto Grátis",
+      "description": "Ferramenta gratuita online para transformar textos em estilo frase, título, maiúsculas no Excel ou minúsculas no Word com mais de 12 opções."
     },
     "lorem-ipsum": {
-      "name": "Gerador de Lorem Ipsum com IA (1000 Caracteres e Palavras) – Texto Fictício e Tags HTML",
-      "description": "Gerador gratuito de Lorem Ipsum com IA (1000 caracteres e contagem de palavras). Crie texto simulado em latim clássico, conteúdo temático e tags HTML para maquetes."
+      "name": "Gerador de Lorem Ipsum (1000 Caracteres e Palavras) – Texto Fictício e Tags HTML",
+      "description": "Gerador gratuito de Lorem Ipsum (1000 caracteres e contagem de palavras). Crie texto simulado em latim clássico, conteúdo temático e tags HTML para maquetes."
     },
     "text-diff-checker": {
-      "name": "Comparador de Diferenças de Texto IA Grátis – Diff Checker e Similaridade",
-      "description": "Comparador de textos com IA gratuito online e diff checker. Compare códigos, meça a porcentagem de similaridade e envie arquivos de texto para comparação lado a lado no Windows ou Mac."
+      "name": "Comparador de Diferenças de Texto Grátis – Diff Checker e Similaridade",
+      "description": "Comparador de textos gratuito online e diff checker. Compare códigos, meça a porcentagem de similaridade e envie arquivos de texto para comparação lado a lado no Windows ou Mac."
     },
     "name-combiner": {
-      "name": "Combinador de nomes com IA – Casais, bebês (menino/menina) e casas (2, 3 ou 4 nomes)",
-      "description": "Combinador gratuito de nomes com IA online para casais, bebês (menino/menina/unissex), casas e chácaras, casamentos e grupos de amigos. Misture 2, 3 ou 4 nomes em criações sonoras, hashtags de casamento e perfis sociais."
+      "name": "Combinador de nomes – Casais, bebês (menino/menina) e casas (2, 3 ou 4 nomes)",
+      "description": "Combinador gratuito de nomes online para casais, bebês (menino/menina/unissex), casas e chácaras, casamentos e grupos de amigos. Misture 2, 3 ou 4 nomes em criações sonoras, hashtags de casamento e perfis sociais."
     },
     "slug-generator": {
-      "name": "Gerador de Slugs IA Grátis – URL Slugify, Em Massa e Aleatório",
-      "description": "Gerador gratuito de slugs com IA online para transformar textos em URLs amigáveis para SEO instantaneamente. Suporta listas em massa, slugs aleatórios, remoção de stop words e exemplos."
+      "name": "Gerador de Slugs Grátis – URL Slugify, Em Massa e Aleatório",
+      "description": "Gerador gratuito de slugs online para transformar textos em URLs amigáveis para SEO instantaneamente. Suporta listas em massa, slugs aleatórios, remoção de stop words e exemplos."
     },
     "age-calculator": {
       "name": "Calculadora de Idade por Data de Nascimento – Ano, Mês e Dia",
@@ -478,12 +478,12 @@
       "suggestedToolsDescription": "Explore mais ferramentas gratuitas que podem ser úteis no dia a dia."
     },
     "tip-calculator": {
-      "name": "Calculadora de Gorjeta IA Grátis – Restaurante, Salão e Divisão de Conta",
-      "description": "Calculadora de gorjeta com IA gratuita online para restaurantes, salões de beleza e entregas. Calcule pré ou pós-impostos com valor fixo, arredondamento e fórmula ao vivo."
+      "name": "Calculadora de Gorjeta Grátis – Restaurante, Salão e Divisão de Conta",
+      "description": "Calculadora de gorjeta gratuita online para restaurantes, salões de beleza e entregas. Calcule pré ou pós-impostos com valor fixo, arredondamento e fórmula ao vivo."
     },
     "percentage-calculator": {
-      "name": "Calculadora de Porcentagem de Notas e Dinheiro – Calculadora IA Online",
-      "description": "Calcule porcentagem de notas de exames, SSLC, dinheiro, aumento percentual, diferença entre dois valores e fórmulas do Excel com IA."
+      "name": "Calculadora de Porcentagem de Notas e Dinheiro – Calculadora Online",
+      "description": "Calcule porcentagem de notas de exames, SSLC, dinheiro, aumento percentual, diferença entre dois valores e fórmulas do Excel."
     },
     "random-number-generator": {
       "name": "Gerador de Números Aleatórios e Roleta – 1-100 sem Repetições, Cara ou Coroa e Dados",
@@ -498,40 +498,40 @@
       "description": "Calculadora de descontos com impostos e alíquotas. Calcule abatimentos sobre preços de tabela, cupons progressivos acumulados, promoções compre um e leve dois e economia líquida."
     },
     "compound-interest-calculator": {
-      "name": "Calculadora de Juros Compostos IA (Diário, Mensal, Anual e Aportes)",
-      "description": "Calculadora gratuita de juros compostos com IA. Simule rendimentos de investimentos, poupança e fundos com capitalização diária, mensal e anual, regra dos 72 e inflação."
+      "name": "Calculadora de Juros Compostos (Diário, Mensal, Anual e Aportes)",
+      "description": "Calculadora gratuita de juros compostos. Simule rendimentos de investimentos, poupança e fundos com capitalização diária, mensal e anual, regra dos 72 e inflação."
     },
     "loan-emi-calculator": {
-      "name": "Calculadora de Parcelas de Empréstimo com IA e Otimizador de Amortização Antecipada – Imobiliário, Veículos e Pessoal",
-      "description": "Calculadora gratuita de prestações de financiamento com IA e simulador de amortização antecipada para crédito habitação, automóvel e pessoal. Tabela de amortização."
+      "name": "Calculadora de Parcelas de Empréstimo e Otimizador de Amortização Antecipada – Imobiliário, Veículos e Pessoal",
+      "description": "Calculadora gratuita de prestações de financiamento e simulador de amortização antecipada para crédito habitação, automóvel e pessoal. Tabela de amortização."
     },
     "salary-to-hourly-calculator": {
-      "name": "Calculadora de Salário para Valor Hora com IA (Anual, Mensal, Quinzenal e Líquido)",
-      "description": "Converta remuneração anual, mensal, quinzenal e horária com dedução de férias remuneradas, consultor de tarifas autônomas com IA e estimativa de salário líquido."
+      "name": "Calculadora de Salário para Valor Hora (Anual, Mensal, Quinzenal e Líquido)",
+      "description": "Converta remuneração anual, mensal, quinzenal e horária com dedução de férias remuneradas, consultor de tarifas autônomas e estimativa de salário líquido."
     },
     "grade-calculator": {
-      "name": "Calculadora de Nota Final com IA – Simulador de Notas e Avaliador de Testes",
-      "description": "Calculadora gratuita de nota final com IA e simulador de notas online. Calcule a média universitária ponderada, notas semestrais do ensino médio e pontuações de provas com matriz interativa e importação de programas do Canvas."
+      "name": "Calculadora de Nota Final – Simulador de Notas e Avaliador de Testes",
+      "description": "Calculadora gratuita de nota final e simulador de notas online. Calcule a média universitária ponderada, notas semestrais do ensino médio e pontuações de provas com matriz interativa e importação de programas do Canvas."
     },
     "fix-my-speaker": {
       "name": "Limpador de Alto-Falante – Ejetar Água e Som de Poeira 10000 Hz",
       "description": "Limpador de alto-falante online gratuito com ejeção de água, som de limpeza de poeira 10000 Hz, varredura de frequência (100–12000 Hz) e teste estéreo esquerdo/direito."
     },
     "image-compressor": {
-      "name": "Compressor de Imagens IA para 20KB, 50KB, 100KB e 1MB – Redutor de Fotos Inteligente Online",
-      "description": "Compressor de imagens online gratuito com IA para 20KB, 50KB, 100KB, 200KB e 1MB. Redução inteligente no navegador para passaportes, formulários, JPG, PNG e WebP sem perda de qualidade."
+      "name": "Compressor de Imagens para 20KB, 50KB, 100KB e 1MB – Redutor de Fotos Inteligente Online",
+      "description": "Compressor de imagens online gratuito para 20KB, 50KB, 100KB, 200KB e 1MB. Redução inteligente no navegador para passaportes, formulários, JPG, PNG e WebP sem perda de qualidade."
     },
     "image-format-converter": {
-      "name": "Conversor de Imagens IA para JPG e Word (.docx) – Conversor Online Gratuito (50KB, 20KB & PDF)",
-      "description": "Conversor gratuito de imagens com IA para JPG, Word (.docx), PDF, PNG e WebP. Converta fotos em documentos do Word, JPG abaixo de 50KB/20KB para editais e imagens de IA com sigilo total."
+      "name": "Conversor de Imagens para JPG e Word (.docx) – Conversor Online Gratuito (50KB, 20KB & PDF)",
+      "description": "Conversor gratuito de imagens para JPG, Word (.docx), PDF, PNG e WebP. Converta fotos em documentos do Word, JPG abaixo de 50KB/20KB para editais e imagens com sigilo total."
     },
     "image-cropper": {
-      "name": "Cortador de Imagens IA Online (Por Pixel, CM e Formas) – Corte Automático e Editor",
-      "description": "Cortador de imagens gratuito com IA por pixel, cm e 300 DPI. Inclui remoção automática de bordas, foco no assunto, máscaras circulares e irregulares, formatos de passaporte e código para Flutter e Angular."
+      "name": "Cortador de Imagens Online (Por Pixel, CM e Formas) – Corte Automático e Editor",
+      "description": "Cortador de imagens gratuito por pixel, cm e 300 DPI. Inclui remoção automática de bordas, foco no assunto, máscaras circulares e irregulares, formatos de passaporte e código para Flutter e Angular."
     },
     "image-to-pdf": {
-      "name": "Conversor de Imagem para PDF IA Online – JPG, PNG para PDF (100KB & 200KB)",
-      "description": "Conversor gratuito de imagem para PDF com IA. Converta imagens JPG, PNG, WebP e de IA em documentos PDF compactados de 100KB ou 200KB no navegador sem envios."
+      "name": "Conversor de Imagem para PDF Online – JPG, PNG para PDF (100KB & 200KB)",
+      "description": "Conversor gratuito de imagem para PDF. Converta imagens JPG, PNG, WebP e em documentos PDF compactados de 100KB ou 200KB no navegador sem envios."
     },
     "fancy-text-generator": {
       "name": "Gerador de Fontes para Redes Sociais – Instagram, Facebook e TikTok",
@@ -542,15 +542,15 @@
       "description": "Teclado de emojis com repetidor de 10000 emojis para copiar e colar, mais de 280 bandeiras do mundo, símbolos virais 𓆉, kaomoji japoneses e combinações estéticas com um clique para iPhone, Android e redes sociais."
     },
     "barcode-generator": {
-      "name": "Gerador de Código de Barras IA Grátis – Code 128, EAN-13 e Etiquetas",
+      "name": "Gerador de Código de Barras Grátis – Code 128, EAN-13 e Etiquetas",
       "description": "Gerador de código de barras online gratuito. Crie códigos Code 128, EAN-13, UPC-A com dígito verificador automático, etiquetas de preço, PNG transparente e exportação em massa ZIP."
     },
     "http-header-inspector-parser": {
-      "name": "Inspetor e Analisador de Cabeçalhos HTTP com IA – Auditoria de Segurança OWASP",
+      "name": "Inspetor e Analisador de Cabeçalhos HTTP – Auditoria de Segurança OWASP",
       "description": "Examine e avalie cabeçalhos de requisição e resposta com nosso analisador de cabeçalhos HTTP e verificação de segurança. Estruture dados em JSON e revise configurações de proteção instantaneamente."
     },
     "grams-to-cups-converter": {
-      "name": "Conversor de Gramas para Xícaras com IA – Farinha, Açúcar e Manteiga",
+      "name": "Conversor de Gramas para Xícaras – Farinha, Açúcar e Manteiga",
       "description": "O melhor conversor gratuito de gramas para xícaras e calculadora de medidas de culinária online. Converta gramas em xícaras, onças, colheres de sopa e mililitros para mais de 150 ingredientes de confeitaria."
     },
     "size-it-up-game": {
@@ -590,8 +590,8 @@
       "description": "Jogue grátis! Adivinhe o ano exato de invenções famosas, marcos espaciais e eventos históricos."
     },
     "wordle-unlimited-game": {
-      "name": "AI Wordle Unlimited Grátis – Jogo de Palavras de 3, 4, 5 e 6 Letras",
-      "description": "Jogue AI Wordle Unlimited grátis online! Adivinhe palavras de 3, 4, 5 e 6 letras sem limite diário, com Dicas de IA."
+      "name": "Wordle Unlimited Grátis – Jogo de Palavras de 3, 4, 5 e 6 Letras",
+      "description": "Jogue Wordle Unlimited grátis online! Adivinhe palavras de 3, 4, 5 e 6 letras sem limite diário, com Dicas."
     },
     "brain-games-online": {
       "name": "Jogos de Raciocínio Online Grátis – Quiz Cerebral e Memória",
@@ -896,8 +896,8 @@
       "subtitle": "Codificador e decodificador Base64 online gratuito. Codifique arquivos para Base64, decodifique imagens e processe URLs com privacidade no navegador."
     },
     "curlToFetch": {
-      "title": "Conversor cURL para Fetch e Axios com IA – Converter cURL em Axios Online, JS, Python e JSON",
-      "subtitle": "Conversor gratuito de cURL para Fetch e Axios com IA. Converta comandos cURL do terminal para JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient e JSON em 1 clique.",
+      "title": "Conversor cURL para Fetch e Axios – Converter cURL em Axios Online, JS, Python e JSON",
+      "subtitle": "Conversor gratuito de cURL para Fetch e Axios. Converta comandos cURL do terminal para JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient e JSON em 1 clique.",
       "aboutText": "O nosso conversor online de cURL para Fetch e Axios é uma ferramenta inteligente criada para simplificar o desenvolvimento de aplicações web modernas. Especializado na conversão de comandos de terminal para JavaScript com Fetch e Axios, traduz com precisão cabeçalhos personalizados, parâmetros de consulta, credenciais de autenticação e cargas de dados JSON em código pronto para produção. Engenheiros e programadores importam com frequência exemplos de documentações de APIs e repositórios do GitHub para transformar instruções cURL em sintaxe nativa de Fetch ou Axios. Quer necessite de converter uma chamada Axios GET com parâmetros ou de obter exemplos para Python ou Java, este conversor assegura resultados instantâneos com total privacidade do lado do cliente.",
       "feature1": "Análise rigorosa da sintaxe cURL: Processa cabeçalhos, parâmetros de URL, cookies, autenticação básica e formulários multipart",
       "feature2": "Geração multilíngue imediata: Converte diretamente para Fetch API nativa, Axios, Python requests, Java HttpClient e JSON",
@@ -913,7 +913,7 @@
       "faq1A": "Cole o comando cURL no editor. Uma instrução como `curl -X POST https://api.exemplo.com/dados -H 'Content-Type: application/json' -d '{\"chave\":\"valor\"}'` é convertida instantaneamente para Axios ou Fetch com suporte para promessas assíncronas.",
       "faq2Q": "Como converter uma requisição cURL GET para Axios (Axios get curl)?",
       "faq2A": "A conversão de um comando cURL GET com parâmetros de consulta e cabeçalhos para Axios é imediata. Por exemplo, `curl -X GET \"https://api.velnoxlabs.com/items?category=tools&limit=25\" -H \"Authorization: Bearer token\"` é convertido em código Axios limpo com `axios.get(url, { headers })`. O inspetor interativo destaca automaticamente todos os parâmetros e dados de autenticação.",
-      "faq3Q": "Como utilizar este conversor com IA para projetos em Python e Java?",
+      "faq3Q": "Como utilizar este conversor para projetos em Python e Java?",
       "faq3A": "Além de JavaScript Fetch e Axios, a ferramenta gera código preparado para Python (`requests`) e Java 11+ (`HttpClient`). Selecione os separadores indicados para ver a sintaxe convertida para essas linguagens.",
       "faq4Q": "O conversor suporta estruturas JSON complexas e APIs do GitHub?",
       "faq4A": "Sim. O conversor analisa dados JSON aninhados, parâmetros de URL, tokens Bearer e autenticação básica (-u). É totalmente compatível com APIs como GitHub, Stripe e Twilio, operando 100% no seu navegador com total privacidade.",
@@ -931,7 +931,7 @@
       "headersCount": "Cabeçalhos ({count})"
     },
     "curlToPython": {
-      "title": "Conversor de cURL para Python Requests com IA – cURL para Postman e Python para cURL",
+      "title": "Conversor de cURL para Python Requests – cURL para Postman e Python para cURL",
       "subtitle": "Conversor gratuito de cURL para Python Requests e gerador de coleções Postman. Converta comandos cURL em código Python limpo instantaneamente.",
       "aboutText": "Nosso conversor online de cURL para Python Requests é uma solução de alto rendimento criada para desenvolvedores e especialistas em dados. Atuando como uma alternativa privativa e moderna a plataformas tradicionais, ele traduz comandos do terminal para código Python requests com dicionários estruturados. Além de criar scripts em Python, funciona como um utilitário essencial para comandos de console Bash, tornando legíveis instruções longas de terminal. É frequentemente adotado em rotinas de cURL para Postman e na conferência de parâmetros do protocolo HTTP. Com tratamento para dados em JSON, ele converte argumentos -d e --data em estruturas nativas de Python com proteção total no navegador.",
       "feature1": "Código Python idiomático: formata cabeçalhos e cargas úteis como dicionários nativos preservando tipos e estruturas",
@@ -1084,8 +1084,8 @@
       "faq4A": "Receber dois produtos iguais custeando somente um deles corresponde a 50% de economia direta. Obter três itens pelo custo de dois equivale a um desconto real de 33,33%."
     },
     "gradeCalculator": {
-      "title": "Calculadora de Nota Final com IA – Simulador de Notas e Avaliador de Testes",
-      "subtitle": "Calculadora gratuita de nota final com IA e simulador de notas online. Calcule a média universitária ponderada, notas semestrais e pontuações de provas com matriz interativa.",
+      "title": "Calculadora de Nota Final – Simulador de Notas e Avaliador de Testes",
+      "subtitle": "Calculadora gratuita de nota final e simulador de notas online. Calcule a média universitária ponderada, notas semestrais e pontuações de provas com matriz interativa.",
       "aboutText": "Nossa calculadora de nota final e simulador de médias acadêmicas é uma solução completa desenvolvida para estudantes do ensino médio, universitários, professores e responsáveis. Seja para auxiliar educadores na apuração de notas de atividades ou para servir como aferidor preciso de avaliações, a plataforma simplifica a gestão do boletim escolar. Alunos podem acompanhar o progresso de semestres inteiros ou bimestres individuais. O utilitário atende com facilidade às demandas de cálculo de notas no ensino secundário e a sistemas baseados em soma de pontos ou porcentagens ponderadas. Equipado com um simulador preditivo, calcula com precisão a pontuação necessária no exame final para garantir a média desejada.",
       "feature1": "Categorias de avaliação flexíveis: adicione trabalhos e provas sem limites, definindo o peso percentual de cada item",
       "feature2": "Simulação de meta para a prova final: descobre a pontuação necessária para atingir uma nota A, B ou média desejada",
@@ -1117,7 +1117,7 @@
       "testQuickPreset": "Predefinições Rápidas de Questões"
     },
     "hashGenerator": {
-      "title": "Gerador de Hash com IA Online (MD5, SHA256, Bcrypt e Arquivos)",
+      "title": "Gerador de Hash Online (MD5, SHA256, Bcrypt e Arquivos)",
       "subtitle": "Gerador de hash online gratuito (MD5, SHA256, Bcrypt e arquivos). Obtenha digests criptográficos SHA-256, MD5 e SHA-512 instantaneamente no navegador com total privacidade.",
       "aboutText": "Nosso gerador de hash online é um recurso criptográfico moderno desenvolvido para programadores, analistas de segurança e administradores de infraestrutura. Funcionando como uma alternativa rápida que dispensa a necessidade de obter ou instalar programas adicionais no computador, simplifica a conferência de integridade. Quer você precise conferir checksums legados com MD5, calcular digests robustos com SHA-256 ou contar com um sistema online confiável para validação de assinaturas, esta página entrega resultados imediatos em memória local. Embora métodos como o Bcrypt utilizem derivação com sal criptográfico para credenciais de servidores, nossa solução serve como referência prática para análise de senhas e apuração de integridade de arquivos sem tráfego de dados para a nuvem.",
       "feature1": "Processamento simultâneo de algoritmos: gera resumos MD5, SHA-256 e SHA-512 em tempo real enquanto você digita",
@@ -1146,7 +1146,7 @@
       "tabBcrypt": "Bcrypt e Senhas",
       "tabMatcher": "Comparador e Validador de Hash",
       "tabCode": "Exemplos de Código",
-      "tabHashtags": "Hashtags para Redes Sociais com IA",
+      "tabHashtags": "Hashtags para Redes Sociais",
       "uppercaseActive": "MAIÚSCULAS",
       "lowercaseActive": "minúsculas",
       "hmacMode": "Modo HMAC (Chave Secreta)",
@@ -1177,14 +1177,14 @@
       "matchFailedTitle": "Checksums Não Coincidem!",
       "matchFailedDesc": "Os dois hashes diferem. O arquivo ou texto pode estar corrompido, modificado ou usar outro algoritmo.",
       "codeSnippetsTitle": "Exemplos de Código Criptográfico em Várias Linguagens (PHP, Java, Python, Node.js e Go)",
-      "hashtagGeneratorTitle": "Gerador de Hashtags com IA para Redes Sociais (Instagram, TikTok e X)",
+      "hashtagGeneratorTitle": "Gerador de Hashtags para Redes Sociais (Instagram, TikTok e X)",
       "quickTopics": "Categorias Rápidas",
-      "generateHashtagsBtn": "Gerar Hashtags com IA",
+      "generateHashtagsBtn": "Gerar Hashtags",
       "tagsGenerated": "hashtags geradas",
       "copyAllHashtags": "Copiar Todas as Hashtags"
     },
     "hmacGenerator": {
-      "title": "Gerador de HMAC-SHA256 com IA Online – Gerador de Chave Secreta e Validador PBKDF2",
+      "title": "Gerador de HMAC-SHA256 Online – Gerador de Chave Secreta e Validador PBKDF2",
       "subtitle": "Gerador HMAC-SHA256 online gratuito. Calcule códigos de autenticação seguros para SHA256, SHA512 e MD5 instantaneamente com suporte a Base64.",
       "aboutText": "Nosso gerador de assinaturas HMAC-SHA256 online é uma solução criptográfica moderna desenvolvida para desenvolvedores backend, arquitetos de nuvem e analistas de segurança. Executando localmente no navegador sem latência de servidores, apura códigos de autenticação de mensagens em conformidade com as normas RFC 2104 e FIPS PUB 198. Quer você precise validar webhooks com SHA256 ou necessite de representações em Base64 para integrar serviços como AWS, Stripe ou GitHub, este utilitário processa cargas úteis diretamente na memória. É um ambiente perfeito para validar rotinas em Python com `hmac.new()` ou implementações em Java com `Mac.getInstance(\"HmacSHA256\")`, assegurando total exatidão matemática nas autenticações de API.",
       "feature1": "Suporte a algoritmos padrão: calcula com precisão assinaturas HMAC-SHA256, HMAC-SHA512 e HMAC-MD5",
@@ -1253,7 +1253,7 @@
       "codeSnippetsSubtitle": "Exemplos criptográficos prontos para produção para assinar e validar requisições de webhook."
     },
     "htmlEncoderDecoder": {
-      "title": "Codificador e Decodificador HTML com IA Online – Decodificar Entidades HTML para Texto Simples",
+      "title": "Codificador e Decodificador HTML Online – Decodificar Entidades HTML para Texto Simples",
       "subtitle": "Codificador e decodificador HTML online gratuito. Transforme entidades HTML em texto puro e faça o escape de caracteres reservados no navegador instantaneamente.",
       "aboutText": "Nosso decodificador e codificador de entidades HTML online é um utilitário ágil projetado para desenvolvedores web com foco em escapar símbolos protegidos e restabelecer marcações codificadas. Operando como uma ferramenta gratuita no navegador, substitui caracteres reservados (&lt;, &gt;, &amp;, &quot;, &#39;) por sequências padronizadas e recupera o texto original com precisão absoluta. Atua como uma alternativa prática e moderna às tabelas estáticas do W3Schools ou arquivos de consulta em PDF. Quer você precise higienizar dados para conter vulnerabilidades de XSS, preparar tutoriais na web ou solucionar integrações em JavaScript ao manipular elementos do DOM, a plataforma processa tudo em memória local.",
       "feature1": "Conversão bidirecional ágil: alterne facilmente entre codificar (texto para entidades) e decodificar (entidades para texto legível)",
@@ -1305,7 +1305,7 @@
       "searchEntitiesPlaceholder": "Pesquisar símbolo, nome, entidade ou código..."
     },
     "httpHeaderInspector": {
-      "title": "Inspetor e Analisador de Cabeçalhos HTTP com IA – Auditoria de Segurança OWASP",
+      "title": "Inspetor e Analisador de Cabeçalhos HTTP – Auditoria de Segurança OWASP",
       "subtitle": "Examine e avalie cabeçalhos de requisição e resposta com nosso analisador de cabeçalhos HTTP e verificação de segurança. Estruture dados em JSON e revise configurações de proteção instantaneamente.",
       "aboutText": "Nosso analisador de cabeçalhos HTTP é uma suíte robusta no navegador para visualização e diagnóstico de cabeçalhos, desenvolvida para profissionais da web, engenharia DevSecOps e administração de sistemas. Seja para conduzir uma verificação de segurança automatizada alinhada às melhores práticas ou para avaliar dados em rotinas JavaScript, esta ferramenta decompõe linhas brutas em tabelas estruturadas de chave e valor. Desenvolvedores com frequência precisam verificar os cabeçalhos que o Chrome registra durante a depuração de tráfego de rede ou executar uma verificação de segurança para auditar servidores com base nas diretrizes recomendadas pela Snyk. Seja ao analisar um exemplo de cabeçalho HTTP de uma API, checar parâmetros de cache ou experimentar exemplos com metadados personalizados, nosso utilitário em JavaScript processa tudo localmente com total privacidade e sem latência de servidores remotos.",
       "feature1": "Divisão instantânea de texto: Remove linhas de status e organiza os dados em pares de chave e valor claros",
@@ -1358,7 +1358,7 @@
       "searchDictPlaceholder": "Pesquisar cabeçalho (ex. Cache-Control, HSTS, CORS)..."
     },
     "invoiceGenerator": {
-      "title": "Gerador de Faturas com IA Gratuito – PDF Sem Marca d'Água",
+      "title": "Gerador de Faturas Gratuito – PDF Sem Marca d'Água",
       "subtitle": "Crie faturas comerciais elegantes em poucos segundos — gere em PDF sem marcas d'água, multimoeda e sem limites.",
       "aboutText": "O Gerador de Faturas Gratuito é uma solução completa de cobrança comercial que opera do lado do cliente, permitindo que autônomos, prestadores de serviços e pequenas empresas emitam faturas profissionais no navegador. Com cálculo automático de itens, alíquotas de impostos, descontos, fretes e prazos de pagamento, o sistema oferece visualização ao vivo e exportação em PDF vetorial limpo. Sem necessidade de cadastro, assinaturas ou armazenamento em servidores.",
       "feature1": "Cálculos contábeis automáticos: calcula subtotais de produtos, impostos, descontos e o valor líquido total a pagar",
@@ -1381,9 +1381,9 @@
       "faq4A": "Basta clicar em salvar para gerar o arquivo PDF no seu computador ou celular e depois anexá-lo a um e-mail ou imprimi-lo para entrega."
     },
     "jsonToGoStruct": {
-      "title": "Gerador de Estruturas Go a partir de JSON com IA Online",
+      "title": "Gerador de Estruturas Go a partir de JSON Online",
       "subtitle": "Converta JSON, dicionários Python e objetos JS em estruturas Go idiomáticas com suporte a Go 1.18+ any, time.Time, ponteiros, tags omitempty e funções auxiliares para json.Unmarshal.",
-      "aboutText": "O Gerador de Estruturas Go a partir de JSON com IA é uma ferramenta que transforma dados JSON, dicionários Python e objetos JavaScript em estruturas Go limpas e padronizadas. Compatível com Go 1.18+ any, tipos de ponteiro para campos nulos (*string, *int64), inferência de carimbos ISO (time.Time) e tags de serialização personalizadas (json, bson, yaml, gorm).",
+      "aboutText": "O Gerador de Estruturas Go a partir de JSON é uma ferramenta que transforma dados JSON, dicionários Python e objetos JavaScript em estruturas Go limpas e padronizadas. Compatível com Go 1.18+ any, tipos de ponteiro para campos nulos (*string, *int64), inferência de carimbos ISO (time.Time) e tags de serialização personalizadas (json, bson, yaml, gorm).",
       "feature1": "Siglas Idiomáticas Go: Converte siglas como ID, URL, API, UUID, IP e HTTP em maiúsculas conforme as diretrizes oficiais de Go",
       "feature2": "Compatibilidade com Go 1.18+: Gera o moderno 'any' em vez de 'interface{}', com ponteiros para campos opcionais",
       "feature3": "Geração de Múltiplas Tags: Tags configuráveis para JSON, BSON (MongoDB), YAML, XML, GORM e SQL com omitempty",
@@ -1443,7 +1443,7 @@
       "faq5A": "Sim. Nosso analisador flexível detecta e normaliza dicionários Python com True, False e None e objetos JavaScript com chaves sem aspas."
     },
     "jsonToPydantic": {
-      "title": "Gerador de Modelos Pydantic e Classes de Dados Python com IA",
+      "title": "Gerador de Modelos Pydantic e Classes de Dados Python",
       "subtitle": "Converta JSON, dicionários Python ou objetos JS em modelos seguros Pydantic V2 e classes de dados nativas com suporte para model_validate_json e JsonValue.",
       "aboutText": "O Gerador de Pydantic e Dataclasses a partir de JSON transforma estruturas de dados arbitrárias em classes tipadas para Python. Com suporte tanto ao Pydantic V2 (BaseModel) quanto ao padrão @dataclass do Python 3.10+, o gerador infere tipos primitivos, organiza modelos aninhados, define anotações Optional e List e cria declarações Field(alias=\"...\") para chaves incompatíveis com a sintaxe do Python. Ideal para projetos com FastAPI e rotinas de ingestão de dados.",
       "feature1": "Suporte a dois estilos de modelo: alterne entre o padrão declarativo do Pydantic V2 e as @dataclasses da biblioteca padrão",
@@ -1550,8 +1550,8 @@
       "step2Body": "A ferramenta mapeia as propriedades em tempo real e compõe as regras de validação completas.",
       "step3Title": "Duplicar código Zod",
       "step3Body": "Clique no botão de duplicar para transferir as regras do esquema diretamente para seu projeto.",
-      "title": "Gerador de Esquemas JSON para Zod com IA Online – Inferência Inteligente e TypeScript (Alternativa ao Transform.tools)",
-      "subtitle": "O melhor gerador gratuito de esquemas JSON para Zod com IA online. Converta JSON em esquema Zod, JSON Schema (Draft-07), Python Pydantic e DTOs Java com inferência de tipos inteligente 100% no navegador.",
+      "title": "Gerador de Esquemas JSON para Zod Online – Inferência Inteligente e TypeScript (Alternativa ao Transform.tools)",
+      "subtitle": "O melhor gerador gratuito de esquemas JSON para Zod online. Converta JSON em esquema Zod, JSON Schema (Draft-07), Python Pydantic e DTOs Java com inferência de tipos inteligente 100% no navegador.",
       "clientSideNotice": "Processamento 100% no Navegador (Sem Envio para Servidores)",
       "aiInferenceBadge": "Mecanismo Heurístico Inteligente de Inferência de Tipos",
       "presets": "Predefinições",
@@ -1609,8 +1609,8 @@
       "step2Body": "Defina recuo de 2 espaços e ative a inserção protetora de aspas.",
       "step3Title": "Copie ou Baixe",
       "step3Body": "Inspecione os dados produzidos e salve o arquivo para uso na sua infraestrutura.",
-      "title": "Conversor de JSON para YAML com IA Online – Formatador Gratuito para Swagger, Kubernetes e Docker",
-      "subtitle": "Conversor inteligente com IA com suporte para dicionários Python (True/None), objetos JavaScript, Kubernetes multidocumento (---), Swagger e Spring YAML com privacidade total.",
+      "title": "Conversor de JSON para YAML Online – Formatador Gratuito para Swagger, Kubernetes e Docker",
+      "subtitle": "Conversor inteligente com suporte para dicionários Python (True/None), objetos JavaScript, Kubernetes multidocumento (---), Swagger e Spring YAML com privacidade total.",
       "clientSideNotice": "Processamento 100% no Navegador (Sem Envio para Servidores)",
       "presets": "Predefinições",
       "presetOpenApi": "Swagger / OpenAPI 3.0",
@@ -1704,13 +1704,13 @@
       "claimNbf": "Não Válido Antes de",
       "tokenActive": "ATIVA",
       "tokenExpired": "EXPIRADA",
-      "tokenFuture": "AINDA NÃO ATIVA",
+      "tokenFuture": "NDA NÃO ATIVA",
       "tokenImmortal": "SEM EXPIRAÇÃO (PERPÉTUA)",
       "aiAuditTitle": "Avaliação Inteligente de Risco de Segurança",
       "securityScore": "Pontuação de Saúde de Segurança"
     },
     "loanEmiCalculator": {
-      "title": "Calculadora de Parcelas de Empréstimo com IA e Otimizador",
+      "title": "Calculadora de Parcelas de Empréstimo e Otimizador",
       "subtitle": "Calcule a prestação mensal, simule amortizações antecipadas e aumentos progressivos, e consulte a tabela de amortização completa.",
       "homeLoan": "Financiamento Imobiliário",
       "carLoan": "Financiamento de Veículos",
@@ -1735,7 +1735,7 @@
       "payoffBy": "Quitação Prevista: {date}",
       "prepaymentSuccessTitle": "Economia de Juros Ativada",
       "prepaymentSavingsNotice": "Você economiza {savedInterest} em juros e quita sua dívida {months} meses mais cedo!",
-      "aiInsightsTitle": "Análise Financeira com IA",
+      "aiInsightsTitle": "Análise Financeira",
       "totalPrincipal": "Capital Financiado",
       "totalInterest": "Total de Juros",
       "totalPaid": "Custo Efetivo Total",
@@ -1755,7 +1755,7 @@
       "compareRow1Velnox": "3 Estratégias (Mensal, Avulsa, Progressiva)",
       "compareRow1Bank": "Raramente disponível",
       "compareRow1Excel": "Demanda fórmulas avançadas",
-      "compareRow2Feature": "Diagnóstico de Economia com IA",
+      "compareRow2Feature": "Diagnóstico de Economia",
       "compareRow2Velnox": "Alertas de Custo de Juros em Tempo Real",
       "compareRow2Bank": "Não disponível",
       "compareRow2Excel": "Não disponível",
@@ -1767,10 +1767,10 @@
       "compareRow4Velnox": "100% no Navegador (Nenhum dado enviado)",
       "compareRow4Bank": "Frequentemente solicita contatos",
       "compareRow4Excel": "Requer arquivo local",
-      "aboutText": "A Calculadora de Parcelas com IA e Otimizador de Amortização é uma ferramenta de engenharia financeira para planejar financiamentos residenciais, compra de automóveis e crédito pessoal. Aplicando os princípios do saldo devedor decrescente, demonstra com exatidão como adiantamentos de parcelas reduzem prazos e poupam expressivos recursos.",
+      "aboutText": "A Calculadora de Parcelas e Otimizador de Amortização é uma ferramenta de engenharia financeira para planejar financiamentos residenciais, compra de automóveis e crédito pessoal. Aplicando os princípios do saldo devedor decrescente, demonstra com exatidão como adiantamentos de parcelas reduzem prazos e poupam expressivos recursos.",
       "feature1": "Cálculo Matemático Rigoroso: Apura prestações fixas com exatidão conforme os padrões bancários.",
       "feature2": "Três Formatos de Amortização: Simule acréscimos mensais, aportes pontuais ou aumentos anuais progressivos.",
-      "feature3": "Dicas Financeiras com IA: Detecta se a proporção de juros está elevada e sugere passos para antecipar a quitação.",
+      "feature3": "Dicas Financeiras: Detecta se a proporção de juros está elevada e sugere passos para antecipar a quitação.",
       "feature4": "Cronograma Completo: Acompanhamento anual ou mensal exportável em arquivo CSV com um clique.",
       "step1Title": "Selecione a Modalidade e Valor",
       "step1Body": "Escolha entre casa, automóvel ou crédito pessoal, ou informe manualmente o montante pretendido.",
@@ -1788,11 +1788,11 @@
       "faq4A": "Não. Toda a computação ocorre estritamente na memória temporária do seu navegador web, assegurando total sigilo."
     },
     "loremIpsum": {
-      "title": "Gerador de Lorem Ipsum com IA (1000 Caracteres e Palavras)",
-      "subtitle": "Gere quantidades exatas de caracteres (1000 caracteres), palavras, tags HTML e texto simulado contextual com IA para maquetes e protótipos visuais.",
-      "aboutText": "O Gerador de Lorem Ipsum com IA é um mecanismo tipográfico avançado para desenhistas de interfaces, programadores e redatores. Ele permite definir limites rigorosos de caracteres (como 1000 caracteres exatos para testar quebras de linha), quantidades personalizadas de palavras e formatos estruturados em HTML, Markdown ou JSON. Os temas contextuais para tecnologia, comércio virtual e saúde fornecem uma prévia visual autêntica para apresentações a clientes.",
+      "title": "Gerador de Lorem Ipsum (1000 Caracteres e Palavras)",
+      "subtitle": "Gere quantidades exatas de caracteres (1000 caracteres), palavras, tags HTML e texto simulado contextual para maquetes e protótipos visuais.",
+      "aboutText": "O Gerador de Lorem Ipsum é um mecanismo tipográfico avançado para desenhistas de interfaces, programadores e redatores. Ele permite definir limites rigorosos de caracteres (como 1000 caracteres exatos para testar quebras de linha), quantidades personalizadas de palavras e formatos estruturados em HTML, Markdown ou JSON. Os temas contextuais para tecnologia, comércio virtual e saúde fornecem uma prévia visual autêntica para apresentações a clientes.",
       "feature1": "Dimensionamento Preciso de Caracteres e Palavras: Produza exatamente 1000 caracteres, 500 palavras ou quantidades sob medida com métricas ao vivo.",
-      "feature2": "Conteúdo Simulado Contextual com IA: Alterne entre latim clássico, tecnologia corporativa, comércio eletrônico, finanças e medicina.",
+      "feature2": "Conteúdo Simulado Contextual: Alterne entre latim clássico, tecnologia corporativa, comércio eletrônico, finanças e medicina.",
       "feature3": "Formatação em HTML e Markdown: Envolva parágrafos em tags <p>, listas com marcadores em <ul><li> ou tópicos Markdown com um só clique.",
       "feature4": "Cópia e Descarregamento Rápidos: Copie diretamente para a área de transferência ou baixe arquivos em formatos .txt, .html ou .json.",
       "step1Title": "Defina a Unidade e o Tema",
@@ -1811,9 +1811,9 @@
       "faq4A": "Sim. Todos os textos criados são inteiramente livres de direitos autorais e podem ser empregados em trabalhos pessoais, acadêmicos ou comerciais."
     },
     "markdownToHtml": {
-      "title": "Conversor de Markdown para HTML em Tempo Real com IA e HTML para Markdown",
+      "title": "Conversor de Markdown para HTML em Tempo Real e HTML para Markdown",
       "subtitle": "Converta Markdown compatível com GitHub (GFM) em HTML semântico em tempo real, copie texto formatado para Google Docs e Gmail, ou transforme HTML de volta em Markdown.",
-      "aboutText": "O Conversor de Markdown para HTML em Tempo Real com IA é um mecanismo de processamento instantâneo que traduz código GitHub Flavored Markdown (GFM) e CommonMark em HTML semântico estruturado ou texto formatado. Converte títulos (# para h1-h6), tipografia, citações, listas de tarefas (- [x]), blocos de código, tabelas GFM e links em elementos web acessíveis. Possui conversão inversa de HTML para Markdown, tornando-se a alternativa ideal e sem instalação ao Pandoc para redatores e programadores.",
+      "aboutText": "O Conversor de Markdown para HTML em Tempo Real é um mecanismo de processamento instantâneo que traduz código GitHub Flavored Markdown (GFM) e CommonMark em HTML semântico estruturado ou texto formatado. Converte títulos (# para h1-h6), tipografia, citações, listas de tarefas (- [x]), blocos de código, tabelas GFM e links em elementos web acessíveis. Possui conversão inversa de HTML para Markdown, tornando-se a alternativa ideal e sem instalação ao Pandoc para redatores e programadores.",
       "feature1": "Pré-visualização Visual e de Código em Tempo Real: Visualize a renderização tipográfica ou o código HTML higienizado instantaneamente enquanto digita.",
       "feature2": "Cópia em 1 Clique para Google Docs e Gmail: Copie texto rico formatado diretamente para a área de transferência sem exibir etiquetas HTML brutas.",
       "feature3": "Suporte Abrangente a Tabelas GFM e Listas de Tarefas: Renderização de tabelas com alinhamento (| col |), caixas de seleção interativas e índice analítico.",
@@ -1834,7 +1834,7 @@
       "faq4A": "Não. Todas as rotinas de conversão operam localmente na memória do seu navegador. Seus dados permanecem 100% seguros e confidenciais no seu computador."
     },
     "mimeTypeLookup": {
-      "aboutText": "A consulta de tipos MIME com IA e inspetor de arquivos é uma ferramenta de referência indispensável para desenvolvimento web e cibersegurança. Mapeia extensões de arquivo com tipos de mídia IANA oficiais e assinaturas binárias (magic bytes). Abrange mais de 120 formatos como documentos (PDF, DOCX), imagens (PNG, WebP, AVIF), áudio e vídeo (MP4, WebM), fontes (WOFF2) e dados (JSON, WASM). O inspetor de arquivos local analisa os primeiros bytes do arquivo diretamente no navegador sem enviar dados para servidores externos.",
+      "aboutText": "A consulta de tipos MIME e inspetor de arquivos é uma ferramenta de referência indispensável para desenvolvimento web e cibersegurança. Mapeia extensões de arquivo com tipos de mídia IANA oficiais e assinaturas binárias (magic bytes). Abrange mais de 120 formatos como documentos (PDF, DOCX), imagens (PNG, WebP, AVIF), áudio e vídeo (MP4, WebM), fontes (WOFF2) e dados (JSON, WASM). O inspetor de arquivos local analisa os primeiros bytes do arquivo diretamente no navegador sem enviar dados para servidores externos.",
       "feature1": "Busca bidirecional e mais de 120 formatos IANA: Pesquise por extensão (.webp), tipo MIME (image/webp) ou palavras-chave descritivas.",
       "feature2": "Assinaturas binárias e Magic Bytes: Exibe assinaturas hexadecimais autênticas para comprovar a verdadeira natureza do arquivo.",
       "feature3": "Inspetor local de arquivos e alerta de falsificação: Arraste e solte arquivos para identificar extensões renomeadas indevidamente.",
@@ -1856,12 +1856,12 @@
       "step2Body": "Examine a tabela com indicações de extensões, tipos oficiais e categorias associadas.",
       "step3Title": "Copie o cabeçalho Content-Type",
       "step3Body": "Clique na linha pretendida para copiar a definição exata para o seu servidor.",
-      "title": "Consulta de tipos MIME com IA e inspetor de arquivos – Verificador de Content-Type e Magic Bytes",
+      "title": "Consulta de tipos MIME e inspetor de arquivos – Verificador de Content-Type e Magic Bytes",
       "subtitle": "Pesquise mais de 120 formatos IANA, inspecione assinaturas binárias hexadecimais (magic bytes), detecte extensões adulteradas e gere cabeçalhos Content-Type para Nginx, Apache, Express e S3."
     },
     "nameCombiner": {
-      "title": "Combinador de nomes com IA – Casais, bebês (menino/menina) e casas (2, 3 ou 4 nomes)",
-      "subtitle": "Combinador gratuito de nomes com IA online para casais, nomes de bebês, casas e chácaras, e grupos de amigos. Misture 2, 3 ou 4 nomes com harmonia fonética e compartilhamento no WhatsApp.",
+      "title": "Combinador de nomes – Casais, bebês (menino/menina) e casas (2, 3 ou 4 nomes)",
+      "subtitle": "Combinador gratuito de nomes online para casais, nomes de bebês, casas e chácaras, e grupos de amigos. Misture 2, 3 ou 4 nomes com harmonia fonética e compartilhamento no WhatsApp.",
       "firstName": "Nome 1:",
       "firstNamePlaceholder": "ex. Lucas",
       "secondName": "Nome 2:",
@@ -1889,8 +1889,8 @@
       "noFavorites": "Nenhum favorito salvo ainda. Clique no coração para salvar.",
       "clearFavorites": "Limpar favoritos",
       "weddingHashtag": "Hashtag de casamento",
-      "aboutText": "Nosso combinador gratuito de nomes com inteligência artificial para casais, bebês, casamentos, casas e amigos é um sintetizador linguístico de alta precisão. Seja para criar apelidos de casal inesquecíveis, hashtags para convites de casamento, nomes de bebês delicados que unem as sílabas dos pais (para meninos, meninas ou neutros), ou nomes para sítios e residências familiares, nosso motor fonético gera dezenas de opções em tempo real com indicador de harmonia melódica. Também combina 3 e 4 nomes para grupos e famílias, com total privacidade no navegador.",
-      "feature1": "Motor fonético e melódico com IA: Divide os nomes em blocos sonoros e avalia a fluidez (82-99%), eliminando encontros consonantais ásperos.",
+      "aboutText": "Nosso combinador gratuito de nomes para casais, bebês, casamentos, casas e amigos é um sintetizador linguístico de alta precisão. Seja para criar apelidos de casal inesquecíveis, hashtags para convites de casamento, nomes de bebês delicados que unem as sílabas dos pais (para meninos, meninas ou neutros), ou nomes para sítios e residências familiares, nosso motor fonético gera dezenas de opções em tempo real com indicador de harmonia melódica. Também combina 3 e 4 nomes para grupos e famílias, com total privacidade no navegador.",
+      "feature1": "Motor fonético e melódico: Divide os nomes em blocos sonoros e avalia a fluidez (82-99%), eliminando encontros consonantais ásperos.",
       "feature2": "Filtro de gênero para bebês (menino / menina / unissex): Descubra nomes masculinos marcantes, femininos suaves ou opções unissex modernas.",
       "feature3": "Hashtags de casamento e perfis no Instagram: Gere hashtags personalizadas para casamentos e ideias de usuário para perfis de casal.",
       "feature4": "Compartilhamento no WhatsApp e exportação: Guarde seus nomes prediletos, compartilhe a lista no WhatsApp ou baixe nos formatos TXT e CSV.",
@@ -1910,8 +1910,8 @@
       "faq4A": "Sim, 100% livre de cobranças ou cadastros. Toda a geração ocorre instantaneamente no seu navegador com privacidade total."
     },
     "nanoidGenerator": {
-      "title": "Gerador de NanoID com IA Online – Alfabeto Personalizado e Calculadora de Colisão",
-      "subtitle": "Gerador gratuito de NanoID com IA online com calculadora de probabilidade de colisão, alfabetos personalizados, prefixos Stripe e exportação em lote. Alternativa rápida e compacta ao UUID para npm, Python, Rust, Go e C#.",
+      "title": "Gerador de NanoID Online – Alfabeto Personalizado e Calculadora de Colisão",
+      "subtitle": "Gerador gratuito de NanoID online com calculadora de probabilidade de colisão, alfabetos personalizados, prefixos Stripe e exportação em lote. Alternativa rápida e compacta ao UUID para npm, Python, Rust, Go e C#.",
       "length": "Tamanho do identificador:",
       "lengthPlaceholder": "Informe o tamanho (padrão 21)",
       "batchCount": "Quantidade em lote:",
@@ -1935,9 +1935,9 @@
       "outputPlaceholder": "Os NanoID criados surgirão aqui...",
       "comparisonTitle": "Comparativo: NanoID versus UUID v4",
       "codeSnippetsTitle": "Exemplos de integração para código",
-      "aboutText": "Nosso gerador de NanoID com IA online é um utilitário criptográfico de alto desempenho desenvolvido para profissionais que buscam uma alternativa ágil ao Yuuniworks e geradores UUID. Executado inteiramente no navegador sem nenhuma instalação, cria identificadores compactos e seguros usando a amostragem por máscara de bits oficial de Andrey Sitnik, eliminando totalmente o viés de módulo. Comparado ao UUID v4, o NanoID é 40% mais curto (21 caracteres contra 36) mantendo a mesma resistência contra colisões graças ao alfabeto seguro para URL de 64 caracteres. A ferramenta conta com calculadora de colisão em tempo real com taxas ajustáveis, otimizador de comprimento de banco de dados com IA, prefixos tipados no estilo Stripe, geração em lote de até 500 identificadores, download em JSON/CSV/TXT e validador de entropia de Shannon com total privacidade.",
+      "aboutText": "Nosso gerador de NanoID online é um utilitário criptográfico de alto desempenho desenvolvido para profissionais que buscam uma alternativa ágil ao Yuuniworks e geradores UUID. Executado inteiramente no navegador sem nenhuma instalação, cria identificadores compactos e seguros usando a amostragem por máscara de bits oficial de Andrey Sitnik, eliminando totalmente o viés de módulo. Comparado ao UUID v4, o NanoID é 40% mais curto (21 caracteres contra 36) mantendo a mesma resistência contra colisões graças ao alfabeto seguro para URL de 64 caracteres. A ferramenta conta com calculadora de colisão em tempo real com taxas ajustáveis, otimizador de comprimento de banco de dados, prefixos tipados no estilo Stripe, geração em lote de até 500 identificadores, download em JSON/CSV/TXT e validador de entropia de Shannon com total privacidade.",
       "feature1": "Segurança Criptográfica CSPRNG: API nativa Web Crypto com amostragem por máscara de bits e zero viés de módulo.",
-      "feature2": "Estimativa de Colisão em Tempo Real: Cálculos precisos com taxas configuráveis (100/h a 100K/s) e recomendações de escala para banco de dados com IA.",
+      "feature2": "Estimativa de Colisão em Tempo Real: Cálculos precisos com taxas configuráveis (100/h a 100K/s) e recomendações de escala para banco de dados.",
       "feature3": "Múltiplos Alfabetos e Prefixos Stripe: Predefinições seguras para URL, números, cupons sem caracteres confusos e prefixos seguros (usr_, ord_, txn_).",
       "feature4": "Geração em Lote e Exportação: Gere até 500 NanoIDs de uma vez e baixe como JSON, CSV ou texto simples sem conexões externas.",
       "step1Title": "Defina o tamanho e a quantidade do lote",
@@ -1956,12 +1956,12 @@
       "faq4A": "É 100% gratuito e confidencial. Nenhuma informação sai do seu navegador durante a criação dos identificadores."
     },
     "percentageCalculator": {
-      "title": "Calculadora de Porcentagem de Notas e Dinheiro – Calculadora IA Online",
-      "subtitle": "Calcule porcentagem de notas de exames, SSLC, dinheiro, aumento percentual, diferença entre dois valores e fórmulas do Excel com IA.",
+      "title": "Calculadora de Porcentagem de Notas e Dinheiro – Calculadora Online",
+      "subtitle": "Calcule porcentagem de notas de exames, SSLC, dinheiro, aumento percentual, diferença entre dois valores e fórmulas do Excel.",
       "tabGeneral": "Geral e Dois Números",
       "tabMarks": "Notas e Exames SSLC",
       "tabMoney": "Dinheiro e Negócios",
-      "tabAi": "Assistente Inteligente IA",
+      "tabAi": "Assistente Inteligente",
       "modeOf": "X% de Y",
       "modeIsWhatPercent": "X é quanto % de Y",
       "modeIncrease": "% de Aumento",
@@ -2043,10 +2043,10 @@
       "profitAmount": "Lucro bruto",
       "profitMargin": "Margem líquida (%)",
       "markupPercent": "Acréscimo sobre o custo (%)",
-      "aiTitle": "Solucionador de Porcentagem por Linguagem Natural IA",
+      "aiTitle": "Solucionador de Porcentagem por Linguagem Natural",
       "aiSubtitle": "Digite sua dúvida em linguagem cotidiana para resolução automática.",
       "aiPlaceholder": "Ex: Quanto é 18% de imposto sobre 4500? ou tirei 520 de 600 no SSLC",
-      "aiSolveButton": "Resolver com IA",
+      "aiSolveButton": "Resolver",
       "aiDetectedIntent": "Tipo de problema identificado:",
       "aiPrompt1": "18% de imposto sobre 2500",
       "aiPrompt2": "Tirei 540 de 600 pontos no SSLC",
@@ -2054,13 +2054,13 @@
       "aiPrompt4": "Salário subiu de 50000 para 65000",
       "aiPrompt5": "Diferença percentual entre 80 e 120",
       "aiUnrecognized": "Não foi possível reconhecer a estrutura matemática. Tente um dos exemplos.",
-      "aboutText": "A Calculadora de Porcentagem Completa com IA é um utilitário matemático avançado projetado para estudantes, professores e especialistas em finanças. Com recursos para cálculo de médias em exames como 10º SSLC e CBSE, criação automática de equações para Excel, cálculo de descontos, impostos, gorjetas e variação percentual entre valores, entrega resultados exatos instantaneamente com explicações passo a passo.",
-      "feature1": "Módulos dedicados especializados: Aritmética percentual geral, quadro de notas escolares, operações financeiras e processador de linguagem natural com IA.",
+      "aboutText": "A Calculadora de Porcentagem Completa é um utilitário matemático avançado projetado para estudantes, professores e especialistas em finanças. Com recursos para cálculo de médias em exames como 10º SSLC e CBSE, criação automática de equações para Excel, cálculo de descontos, impostos, gorjetas e variação percentual entre valores, entrega resultados exatos instantaneamente com explicações passo a passo.",
+      "feature1": "Módulos dedicados especializados: Aritmética percentual geral, quadro de notas escolares, operações financeiras e processador de linguagem natural.",
       "feature2": "Demonstração matemática passo a passo: Apresenta a fórmula formal, a substituição das grandezas e as simplificações intermediárias.",
       "feature3": "Gerador de fórmulas para Excel: Elabora automaticamente o código pronto para cópia e colagem no Microsoft Excel e Google Planilhas.",
       "feature4": "Processamento local seguro: Cálculos efetuados integralmente no navegador do usuário sem transmissão externa de informações.",
       "step1Title": "Escolha o modo ou formule a pergunta",
-      "step1Body": "Navegue entre Matemática geral, Notas SSLC, Dinheiro ou utilize o resolvedor por IA.",
+      "step1Body": "Navegue entre Matemática geral, Notas SSLC, Dinheiro ou utilize o resolvedor por.",
       "step2Title": "Insira os valores ou pontuações",
       "step2Body": "Preencha os montantes, pontuações de provas, alíquotas ou valores de comparação.",
       "step3Title": "Examine as etapas e copie a fórmula",
@@ -2071,17 +2071,17 @@
       "faq2A": "No Excel, calcule a razão básica com =A1/B1 e aplique formatação de Porcentagem (%). Para crescimento ou diferença percentual, use =(B1-A1)/A1. Para descontos, use =A1*(1-B1) e para acréscimos ou impostos, use =A1*(1+B1).",
       "faq3Q": "Qual a diferença entre aumento percentual e diferença percentual entre valores?",
       "faq3A": "O aumento percentual avalia a evolução a partir de um valor base de referência: ((Novo - Anterior) / Anterior) × 100. A diferença percentual compara duas quantias relativas à média de ambas sem hierarquia de origem: (|A - B| / ((A + B) / 2)) × 100.",
-      "faq4Q": "Como funciona a calculadora de porcentagens por IA gratuita?",
+      "faq4Q": "Como funciona a calculadora de porcentagens por gratuita?",
       "faq4A": "O sistema analisa sentenças comuns no próprio dispositivo (como \"18% de imposto sobre 2500\" ou \"510 de 600 pontos\"), identifica as variáveis numéricas e calcula as etapas matemáticas sem consultar servidores externos."
     },
     "qrCodeGenerator": {
-      "title": "Gerador de Códigos QR com IA, Logo e Leitor – Criador UPI e em Lote",
+      "title": "Gerador de Códigos QR, Logo e Leitor – Criador UPI e em Lote",
       "subtitle": "Crie códigos QR personalizados com logotipo, pagamentos UPI, criação em lote, WiFi, vCard, leitor e exportação em PNG/SVG de alta definição.",
       "tabCreate": "Criar QR",
       "tabUpi": "Pagamentos UPI",
       "tabBulk": "Criação em lote",
       "tabScanner": "Ler código QR",
-      "tabAi": "Assistente IA",
+      "tabAi": "Assistente",
       "typeUrl": "Endereço web",
       "typeText": "Texto simples",
       "typeWifi": "Rede WiFi",
@@ -2140,10 +2140,10 @@
       "scannerNoResult": "Nenhum código legível encontrado na imagem. Verifique a nitidez.",
       "openLink": "🔗 Acessar endereço",
       "copyDecoded": "📋 Obter dados",
-      "aiTitle": "Comandos em Linguagem Cotidiana e Criação com IA",
+      "aiTitle": "Comandos em Linguagem Cotidiana e Criação",
       "aiSubtitle": "Descreva sua necessidade em português claro ou veja recomendações para o ControlNet.",
       "aiInputPlaceholder": "Ex: Pagar 450 rupias para loja@okaxis ou conectar na WiFi Cafe senha Cafe2026",
-      "aiApplyButton": "Preencher com IA",
+      "aiApplyButton": "Preencher",
       "aiGuideTitle": "🎨 Guia para Arte com IA no Hugging Face / ControlNet",
       "aiGuideBody": "Para criar imagens artísticas no Stable Diffusion, gere o código com correção de falhas Alta (Level H) em arquivo PNG. No módulo ControlNet com o modelo controlnet_qrcode, ajuste o peso entre 1.15 e 1.35 para manter a estética e garantir que a leitura ótica funcione.",
       "aiPrompt1": "Pagar 500 para rahul@okaxis via UPI",
@@ -2158,13 +2158,13 @@
       "resolutionLabel": "Dimensão do arquivo:",
       "emptyPrompt": "Preencha os campos para visualizar a representação gráfica",
       "charactersCount": "{count} caracteres inseridos",
-      "aboutText": "O Gerador de Códigos QR com IA, Logo e Leitor é uma plataforma de ponta em conformidade com as normas industriais ISO/IEC 18004. Projetado para empresas, desenvolvedores e profissionais, possibilita a inserção de logotipos corporativos centrais, arranjos de pagamento UPI, processamento em lote com arquivo ZIP, compartilhamento de rede WiFi e cartões vCard. Toda a compilação ocorre internamente no navegador do usuário com total confidencialidade.",
+      "aboutText": "O Gerador de Códigos QR, Logo e Leitor é uma plataforma de ponta em conformidade com as normas industriais ISO/IEC 18004. Projetado para empresas, desenvolvedores e profissionais, possibilita a inserção de logotipos corporativos centrais, arranjos de pagamento UPI, processamento em lote com arquivo ZIP, compartilhamento de rede WiFi e cartões vCard. Toda a compilação ocorre internamente no navegador do usuário com total confidencialidade.",
       "feature1": "Versatilidade abrangente: Codifica endereços da web, instruções de pagamento UPI, cartões vCard, credenciais de WiFi e mensagens perenes.",
       "feature2": "Aplicação de logotipo central: Permite a inclusão de imagens com nível de correção H (30% de integridade recuperável) para leitura sem transtornos.",
       "feature3": "Geração simultânea em pacote ZIP: Crie até 50 códigos de uma única vez e obtenha-os organizados em pastas comprimidas.",
       "feature4": "Leitor integrado sem servidores: Arraste arquivos fotográficos para leitura direta no dispositivo sem transferência externa.",
       "step1Title": "Defina a modalidade de dados",
-      "step1Body": "Opte por links comuns, pagamentos UPI, conexões WiFi, fichas de contato, criação em lote ou instruções por IA.",
+      "step1Body": "Opte por links comuns, pagamentos UPI, conexões WiFi, fichas de contato, criação em lote ou instruções por.",
       "step2Title": "Ajuste a paleta de cores e o logo",
       "step2Body": "Defina as cores preferidas, anexe sua imagem central e consulte o indicador de contraste ótico.",
       "step3Title": "Exporte em resolução profissional",
@@ -2412,10 +2412,10 @@
       "faq3Q": "Os montantes calculados já descontam impostos e contribuições?",
       "faq3A": "Os valores representam rendimentos brutos; o salário líquido varia consoante os escalões fiscais e retenções locais.",
       "faq4Q": "Profissionais autônomos podem calcular diárias com esta ferramenta?",
-      "faq4A": "Sim, utilize a aba Consultor de valor por hora para autônomos com IA para precificar horas sustentáveis incluindo despesas gerais.",
-      "title": "Calculadora de Salário para Valor Hora com IA (Anual, Mensal, Quinzenal e Líquido)",
-      "subtitle": "Converta remuneração anual, mensal, quinzenal e horária com dedução de férias remuneradas, consultor de tarifas autônomas com IA e estimativa de salário líquido.",
-      "tabFreelance": "Consultor de valor por hora para profissionais autônomos com IA",
+      "faq4A": "Sim, utilize a aba Consultor de valor por hora para autônomos para precificar horas sustentáveis incluindo despesas gerais.",
+      "title": "Calculadora de Salário para Valor Hora (Anual, Mensal, Quinzenal e Líquido)",
+      "subtitle": "Converta remuneração anual, mensal, quinzenal e horária com dedução de férias remuneradas, consultor de tarifas autônomas e estimativa de salário líquido.",
+      "tabFreelance": "Consultor de valor por hora para profissionais autônomos",
       "ptoToggleLabel": "Ajuste de férias remuneradas e feriados"
     },
     "securePasswordGenerator": {
@@ -2760,7 +2760,7 @@
       "formatJpeg": "JPEG (Padrão)",
       "formatWebp": "WebP (Alta compressão)",
       "downloadFilename": "imagem-recortada",
-      "aboutText": "Nosso cortador de imagens gratuito é uma aplicação avançada no navegador criada como uma alternativa segura a qualquer editor de fotos que exige instalação. Seja para recortar imagens por pixels para layouts responsivos, cortar em centímetros para documentos e impressões, ou produzir avatares circulares, nosso sistema em canvas garante fidelidade total. Desenvolvedores de aplicações em Angular ou Flutter utilizam esta ferramenta como referência prática para testar proporções e dimensões de tela antes de programar componentes móveis. Enquanto soluções automáticas com IA costumam cortar partes essenciais das fotos, nosso editor oferece controle manual refinado com ajustes milimétricos, proporções 1:1, 4:3, 16:9, recorte circular e rotações sem perda de qualidade, com processamento 100% privado.",
+      "aboutText": "Nosso cortador de imagens gratuito é uma aplicação avançada no navegador criada como uma alternativa segura a qualquer editor de fotos que exige instalação. Seja para recortar imagens por pixels para layouts responsivos, cortar em centímetros para documentos e impressões, ou produzir avatares circulares, nosso sistema em canvas garante fidelidade total. Desenvolvedores de aplicações em Angular ou Flutter utilizam esta ferramenta como referência prática para testar proporções e dimensões de tela antes de programar componentes móveis. Enquanto soluções automáticas costumam cortar partes essenciais das fotos, nosso editor oferece controle manual refinado com ajustes milimétricos, proporções 1:1, 4:3, 16:9, recorte circular e rotações sem perda de qualidade, com processamento 100% privado.",
       "feature1": "Extração precisa em alta resolução: Mapeia as coordenadas para as dimensões nativas originais sem perda de nitidez ou interpolação",
       "feature2": "Proporções definidas e recorte circular: Alterne entre enquadramento livre, 1:1 quadrado, 4:3, 16:9 ou máscara circular para avatares",
       "feature3": "Preservação de transparência: Mantém fundos transparentes em PNG e WebP, ou aplica fundo branco uniforme para arquivos JPEG",
@@ -2777,8 +2777,8 @@
       "faq2A": "Sim! Em vez de instalar programas de computador pesados ou lidar com versões de teste pagas, nossa ferramenta web disponibiliza recursos completos direto no navegador. Você conta com trava de proporções, cortes circulares, rotações e múltiplos tipos de saída sem instalar nada e sem fornecer dados cadastrais.",
       "faq3Q": "Posso utilizar este utilitário para validar recortes no Angular ou Flutter?",
       "faq3A": "Com certeza! Quem programa com ngx-image-cropper no Angular ou com o pacote image_cropper no Flutter usa nosso editor para simular enquadramentos de fotos, validar máscaras circulares e inspecionar a qualidade em WebP, PNG ou JPEG antes de implementar componentes em seus aplicativos.",
-      "faq4Q": "Trata-se de um cortador de imagens com inteligência artificial?",
-      "faq4A": "Muitos procuram ferramentas com IA, mas cortes automatizados frequentemente cortam partes importantes ou expressões faciais por engano. Nossa ferramenta online aposta na precisão do ajuste manual: você tem controle total sobre os pontos de seleção, proporções matemáticas e formatos de corte para obter um resultado perfeito e sem distorções."
+      "faq4Q": "Trata-se de um cortador de imagens?",
+      "faq4A": "Muitos procuram ferramentas, mas cortes automatizados frequentemente cortam partes importantes ou expressões faciais por engano. Nossa ferramenta online aposta na precisão do ajuste manual: você tem controle total sobre os pontos de seleção, proporções matemáticas e formatos de corte para obter um resultado perfeito e sem distorções."
     },
     "fancyTextGenerator": {
       "title": "Gerador Grátis de Fontes para Instagram e Todas as Redes Sociais",
@@ -2945,12 +2945,12 @@
       "p_youtube_note": "",
       "ex_youtube_bio": "Tutoriais terça e sexta",
       "ex_youtube_name": "Pixel Craft",
-      "ex_youtube_caption": "LINKS E CAPÍTULOS ABAIXO",
+      "ex_youtube_caption": "LINKS E CAPÍTULOS ABXO",
       "ex_youtube_profile": "Inscreva-se para análises reais",
       "p_twitter_title": "Gerador de Fontes para X / Twitter",
       "p_twitter_desc": "Destaque aberturas de threads, títulos curtos e bios no X com negrito, itálico, serif e monoespaçado.",
       "p_twitter_note": "Nota: @handles no X aceitam apenas ASCII simples. Use Unicode no Nome, Bio ou Posts.",
-      "ex_twitter_bio": "Escrevo sobre IA e produto",
+      "ex_twitter_bio": "Escrevo sobre e produto",
       "ex_twitter_name": "Rafael Lima",
       "ex_twitter_caption": "O que realmente funcionou:",
       "ex_twitter_profile": "Threads | Notas | Projetos",
@@ -3077,8 +3077,8 @@
       "formatReference": "Referência de Formato Cron",
       "range": "Intervalo: {range}",
       "rangeSunSat": "0-6 (Dom-Sáb)",
-      "title": "Gerador e Validador de Expressões Cron com IA Grátis – Formatador Cron",
-      "subtitle": "O melhor gerador e validador gratuito de expressões cron com IA online. Crie, valide e decodifique agendamentos para AWS, Spring, Quartz, Python e Linux com IA, prévias de fuso horário e exportação em 1 clique.",
+      "title": "Gerador e Validador de Expressões Cron Grátis – Formatador Cron",
+      "subtitle": "O melhor gerador e validador gratuito de expressões cron online. Crie, valide e decodifique agendamentos para AWS, Spring, Quartz, Python e Linux, prévias de fuso horário e exportação em 1 clique.",
       "aboutText": "Nosso gerador e validador de expressões cron é um utilitário essencial para equipes de DevOps e desenvolvedores backend projetado para criar, revisar e interpretar agendamentos automáticos. Operando como um validador de alta precisão, ele analisa tanto a sintaxe convencional de 5 campos do crontab do Linux quanto padrões de nuvem sem tráfego de rede. Quer você precise configurar gatilhos para AWS EventBridge e CloudWatch (com suporte a 6 campos incluindo o ano), definir agendamentos Spring para microsserviços Java ou estruturar rotinas empresariais no Quartz, nosso sistema traduz combinações cifradas em frases claras e compreensíveis. Também funciona perfeitamente como gerador para rotinas do Salesforce Apex e serve como um prático organizador visual de sintaxe cron que ordena cada fração de tempo. Para programadores Java que procuram um utilitário confiável, nossa ferramenta opera 100% no navegador, fornecendo validação instantânea, estimativa de execuções futuras e total privacidade.",
       "feature1": "Construtor visual de rotinas: crie agendamentos periódicos por meio de seletores intuitivos sem precisar memorizar comandos",
       "feature2": "Tradução para português claro: transforma códigos de cron difíceis (como '*/15 0-6 * * 1-5') em frases inteligíveis",
@@ -3098,7 +3098,7 @@
       "faq3A": "Ela decifra sequências complexas de caracteres em explicações gramaticais claras. Em vez de interpretar '*/15 9-17 * * 1-5', o sistema esclarece: 'A cada 15 minutos, entre 09:00 e 17:59, de segunda a sexta-feira'. Além disso, separa visualmente cada unidade de tempo para facilitar ajustes manuais.",
       "faq4Q": "Existe suporte completo para os padrões Java, Spring, Quartz e Salesforce?",
       "faq4A": "Sim! O utilitário atende com precisão aos ecossistemas Java corporativos. Ele reconhece a sintaxe de 6 campos com segundos usada na anotação @Scheduled do Spring, integra-se às diretrizes do Quartz Scheduler e gera agendamentos compatíveis com o comando System.schedule do Salesforce Apex.",
-      "aiPromptTitle": "IA Linguagem Natural para Cron (Inglês para Cron)",
+      "aiPromptTitle": "Linguagem Natural para Cron (Inglês para Cron)",
       "aiPromptPlaceholder": "Descreva o horário em inglês (ex. Every weekday at 9:30 AM)...",
       "aiGenerateBtn": "Criar Cron",
       "aiUnrecognizedHint": "Frase não reconhecida. Tente \"Every 5 minutes\" ou use os campos abaixo.",
@@ -3167,8 +3167,8 @@
       "faq4A": "Sim. Como o Excel não possui uma fórmula nativa específica para início de frase (disponibiliza apenas MAIÚSCULA, MINÚSCULA e PRI.MAIÚSCULA), muitos profissionais utilizam nossa página para padronizar frases vindas de planilhas. Basta colar o conteúdo, aplicar a transformação e colar o texto pronto de volta."
     },
     "checksumCalculator": {
-      "title": "Calculadora de Soma de Verificação IA Online (MD5, SHA256, 16 bits, CRC32 e Modbus)",
-      "subtitle": "Calculadora de checksum com IA gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bits. Calcule e valide arquivos e textos diretamente no navegador.",
+      "title": "Calculadora de Soma de Verificação Online (MD5, SHA256, 16 bits, CRC32 e Modbus)",
+      "subtitle": "Calculadora de checksum gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bits. Calcule e valide arquivos e textos diretamente no navegador.",
       "selectAlgorithm": "Selecionar Algoritmo",
       "simpleChecksum": "Soma Simples",
       "inputText": "Texto de Entrada",
@@ -3177,10 +3177,10 @@
       "hashPlaceholder": "O resultado surgirá aqui...",
       "copy": "Copiar",
       "copied": "Copiado!",
-      "aboutText": "A Calculadora de Soma de Verificação Online com IA é uma ferramenta voltada à integridade de dados executada no navegador via Web Crypto API. Processa resumos criptográficos (SHA-256, SHA-512, MD5) e verificações industriais (CRC-16 Modbus, CRC-32, Adler-32, Fletcher-16).",
+      "aboutText": "A Calculadora de Soma de Verificação Online é uma ferramenta voltada à integridade de dados executada no navegador via Web Crypto API. Processa resumos criptográficos (SHA-256, SHA-512, MD5) e verificações industriais (CRC-16 Modbus, CRC-32, Adler-32, Fletcher-16).",
       "feature1": "Aceleração Web Crypto API: Gera resumos SHA-256 e SHA-512 com aceleração de hardware nativa",
       "feature2": "Padrões Industriais e Embarcados: Compatível com CRC-16 Modbus, CCITT, Adler-32 e aritmética de 8 bits",
-      "feature3": "Assistente Diagnóstico de IA: Identifica divergências de quebra de linha Windows CRLF versus Linux LF",
+      "feature3": "Assistente Diagnóstico: Identifica divergências de quebra de linha Windows CRLF versus Linux LF",
       "feature4": "Arrastar e Soltar com Exportação: Valide arquivos de forma privada e exporte manifestos .sha256 num clique",
       "step1Title": "Selecione a Entrada ou Arquivo",
       "step1Body": "Escolha texto puro, bytes hexadecimais, sequências binárias ou solte um arquivo.",
@@ -3203,7 +3203,7 @@
       "clearFile": "Limpar Arquivo",
       "invalidHexHint": "Insira bytes hexadecimais pares válidos (ex.: 48 65 6C 6C 6F).",
       "invalidBinaryHint": "Insira grupos binários múltiplos de 8 bits (ex.: 01001000).",
-      "verifyTitle": "Verificador e Detector Automático de Soma IA",
+      "verifyTitle": "Verificador e Detector Automático de Soma",
       "verifyPlaceholder": "Cole o hash ou soma esperada (MD5, SHA-256, CRC-32, Modbus)...",
       "detectedFormat": "Detectado: {format}",
       "matchFound": "CORRESPONDÊNCIA! Validado com {algo}.",
@@ -3220,8 +3220,8 @@
       "fileSize": "Tamanho",
       "dragDropText": "Arraste e solte um arquivo aqui ou clique para navegar",
       "dragDropActive": "Solte o arquivo para efetuar o cálculo...",
-      "diagLineEnding": "Diagnóstico IA: O comprimento confere com {algo}. O texto possui quebras de linha; tente alternar entre LF e CRLF.",
-      "diagTruncated": "Diagnóstico IA: A soma contém {len} caracteres. Os padrões habituais são 32 (MD5), 40 (SHA-1), 64 (SHA-256) ou 128 (SHA-512).",
+      "diagLineEnding": "Diagnóstico: O comprimento confere com {algo}. O texto possui quebras de linha; tente alternar entre LF e CRLF.",
+      "diagTruncated": "Diagnóstico: A soma contém {len} caracteres. Os padrões habituais são 32 (MD5), 40 (SHA-1), 64 (SHA-256) ou 128 (SHA-512).",
       "exportTitle": "Arquivo de Verificação em 1 Clique:",
       "exportSha256": "Exportar .sha256",
       "exportMd5": "Exportar .md5",
@@ -3237,9 +3237,9 @@
       "algoFletcher16": "Fletcher-16"
     },
     "colorConverter": {
-      "title": "Conversor de Cores IA Grátis – HEX, RGB, CMYK, LAB, NCS e Pantone",
-      "subtitle": "Conversor de cores gratuito online com IA (HEX, RGB, CMYK, LAB, NCS e Pantone). Converta RGB para HEX, HEX para CMYK, verifique contraste WCAG e extraia paletas de fotos.",
-      "aboutText": "O nosso conversor de cores gratuito com IA é uma suíte abrangente de tradução e extração cromática desenvolvida para designers de interfaces, desenvolvedores e profissionais gráficos. Atuando como analisador de tons de imagens e conversor de códigos hexadecimais, converte com exatidão parâmetros entre RGB digital, HEX, HSL, CMYK para impressão gráfica, espaço perceptual CIE-LAB, sistema padrão NCS (Natural Colour System) e referências Pantone. Seja para usar uma alternativa ao seletor de cores do Google, extrair paletas de imagens em preto e branco para projetos de colorização ou calcular valores CMYK para materiais impressos, este aplicativo opera no navegador com resposta instantânea e total privacidade.",
+      "title": "Conversor de Cores Grátis – HEX, RGB, CMYK, LAB, NCS e Pantone",
+      "subtitle": "Conversor de cores gratuito online (HEX, RGB, CMYK, LAB, NCS e Pantone). Converta RGB para HEX, HEX para CMYK, verifique contraste WCAG e extraia paletas de fotos.",
+      "aboutText": "O nosso conversor de cores gratuito é uma suíte abrangente de tradução e extração cromática desenvolvida para designers de interfaces, desenvolvedores e profissionais gráficos. Atuando como analisador de tons de imagens e conversor de códigos hexadecimais, converte com exatidão parâmetros entre RGB digital, HEX, HSL, CMYK para impressão gráfica, espaço perceptual CIE-LAB, sistema padrão NCS (Natural Colour System) e referências Pantone. Seja para usar uma alternativa ao seletor de cores do Google, extrair paletas de imagens em preto e branco para projetos de colorização ou calcular valores CMYK para materiais impressos, este aplicativo opera no navegador com resposta instantânea e total privacidade.",
       "feature1": "Conversão multiformato precisa: Traduz valores entre HEX, RGB, HSL, CMYK, CIE LAB, NCS e o Pantone correspondente",
       "feature2": "Seletor interativo e controles visuais: Ajuste matriz, saturação e luminosidade com visualização imediata",
       "feature3": "Controle de contraste WCAG 2.1: Cálculo contínuo da legibilidade do texto sobre fundos claros e escuros (padrões AA e AAA)",
@@ -3272,18 +3272,18 @@
       "wcagTitle": "Taxa de Contraste WCAG 2.1",
       "onWhiteText": "Texto branco",
       "onBlackText": "Texto preto",
-      "aiHarmonyTitle": "Harmonias Cromáticas com IA",
+      "aiHarmonyTitle": "Harmonias Cromáticas",
       "harmonyComp": "Complementar",
       "harmonyAnalog1": "Análogo -30°",
       "harmonyAnalog2": "Análogo +30°",
       "harmonyTriad1": "Triádico +120°",
       "harmonyTriad2": "Triádico +240°",
-      "imageExtractTitle": "Extrator de Cores de Imagem com IA",
+      "imageExtractTitle": "Extrator de Cores de Imagem",
       "uploadImageBtn": "Enviar imagem"
     },
     "compoundInterestCalculator": {
-      "title": "Calculadora de Juros Compostos IA (Diário, Mensal, Anual e Aportes)",
-      "subtitle": "Calculadora gratuita de juros compostos com IA. Simule rendimentos de investimentos, poupança e fundos com capitalização diária, mensal e anual, regra dos 72 e inflação.",
+      "title": "Calculadora de Juros Compostos (Diário, Mensal, Anual e Aportes)",
+      "subtitle": "Calculadora gratuita de juros compostos. Simule rendimentos de investimentos, poupança e fundos com capitalização diária, mensal e anual, regra dos 72 e inflação.",
       "initialPrincipal": "Capital Inicial",
       "annualRate": "Taxa de Juros Anual (%):",
       "yearsLabel": "Anos:",
@@ -3324,13 +3324,13 @@
       "currencyLabel": "Moeda",
       "ltcgTaxToggle": "Estimativa de Imposto sobre Ganhos",
       "doublingTitle": "Tempo para Dobrar o Capital (Regra dos 72)",
-      "milestoneTitle": "Metas Patrimoniais com IA",
+      "milestoneTitle": "Metas Patrimoniais",
       "compareTitle": "Comparativo de Simuladores de Juros Compostos",
       "compareColFeature": "Recurso / Capacidade",
-      "aboutText": "A Calculadora de Juros Compostos com IA projeta o crescimento financeiro simulando capitalizações diárias, mensais, trimestrais e anuais com aumentos graduais de aportes e ajuste de poder de compra frente à inflação.",
+      "aboutText": "A Calculadora de Juros Compostos projeta o crescimento financeiro simulando capitalizações diárias, mensais, trimestrais e anuais com aumentos graduais de aportes e ajuste de poder de compra frente à inflação.",
       "feature1": "Múltiplas Frequências de Capitalização: Cálculo preciso para regimes diário, mensal, trimestral e anual",
       "feature2": "Aportes Progressivos e Inflação: Simule aumentos salariais nos aportes e visualize o valor real futuro",
-      "feature3": "Marcos com IA e Regra dos 72: Descubra o tempo exato para dobrar seu dinheiro e alcançar metas",
+      "feature3": "Marcos e Regra dos 72: Descubra o tempo exato para dobrar seu dinheiro e alcançar metas",
       "feature4": "Tabelas Detalhadas e Exportação: Acompanhe a evolução ano a ano ou mês a mês e exporte em CSV",
       "step1Title": "Preencha os Valores",
       "step1Body": "Informe o montante inicial e os depósitos recorrentes mensais ou anuais.",
@@ -3348,8 +3348,8 @@
       "faq4A": "Porque a perda de poder de compra reduz o ganho real. A calculadora exibe o montante equivalente no poder de compra de hoje."
     },
     "cspHeaderBuilder": {
-      "title": "Gerador e Formatador CSP com IA – Scanner CSP, Avaliador e Validador de Cabeçalhos",
-      "subtitle": "Gerador e formatador CSP gratuito com IA. Crie, formate, avalie e teste cabeçalhos Content-Security-Policy com verificações de Google CSP Evaluator, modelos Paragonie e exportação para Nginx/Apache/Next.js.",
+      "title": "Gerador e Formatador CSP – Scanner CSP, Avaliador e Validador de Cabeçalhos",
+      "subtitle": "Gerador e formatador CSP gratuito. Crie, formate, avalie e teste cabeçalhos Content-Security-Policy com verificações de Google CSP Evaluator, modelos Paragonie e exportação para Nginx/Apache/Next.js.",
       "aboutText": "O nosso gerador e formatador CSP gratuito é uma ferramenta de segurança e scanner CSP no navegador desenvolvida para proteger aplicações web contra ataques de Cross-Site Scripting (XSS), clickjacking e injeção de dados. Atuando como um avançado verificador e organizador de sintaxe CSP, valida diretivas de acordo com as recomendações rigorosas do W3C e os critérios do Google CSP Evaluator. Seja para uma análise rotineira de cabeçalhos CSP, para estruturar regras baseadas no Paragonie CSP builder e repositórios do GitHub, ou para conduzir testes de Content-Security-Policy, a nossa solução audita as políticas em tempo real, previne o uso de caracteres universais inseguros e formata cabeçalhos prontos para Nginx, Apache e tags meta HTML.",
       "feature1": "Cobertura ampla de diretivas: Configure default-src, script-src, style-src, img-src, connect-src, frame-ancestors e object-src",
       "feature2": "Análise de riscos de segurança: Sinaliza termos perigosos como \"unsafe-inline\" e \"unsafe-eval\" com diretrizes do Google CSP Evaluator",
@@ -3377,7 +3377,7 @@
       "formatBtn": "Formatar",
       "minifyBtn": "Minificar",
       "hardenBtn": "Proteger",
-      "evaluatorTitle": "Avaliador CSP com IA e Pontuação de Segurança",
+      "evaluatorTitle": "Avaliador CSP e Pontuação de Segurança",
       "tipDefaultSrc": "Adicione default-src 'self' ou 'none' como diretiva de contingência.",
       "tipObjectSrc": "Adicione object-src 'none' para impedir ataques XSS via plugins ou Flash.",
       "tipFrameAncestors": "Adicione frame-ancestors 'none' para evitar o clickjacking.",
@@ -3458,7 +3458,7 @@
       "faq4A": "O Code 128 comporta todos os 128 caracteres da tabela ASCII com altíssima densidade de informação, tornando-se a base da logística global e da identificação de ativos."
     },
     "csvToJson": {
-      "title": "Conversor de CSV para JSON e JSON para CSV com IA para Arquivos Grandes",
+      "title": "Conversor de CSV para JSON e JSON para CSV para Arquivos Grandes",
       "subtitle": "Converta arquivos CSV extensos para JSON e vice-versa com inferência inteligente de números e booleanos, delimitador automático e objetos aninhados.",
       "modeCsvToJson": "CSV → JSON",
       "modeJsonToCsv": "JSON → CSV",
@@ -3485,7 +3485,7 @@
       "copy": "Copiar Saída",
       "copied": "Copiado para a Área de Transferência!",
       "outputPlaceholder": "Os dados convertidos serão exibidos aqui em tempo real...",
-      "aboutText": "O Conversor de CSV para JSON com IA é uma aplicação desenvolvida para engenheiros de software e analistas de dados. Ele transforma registros tabulares em estruturas JSON ricas, reconhecendo tipos numéricos e booleanos de forma nativa e permitindo hierarquias a partir de cabeçalhos com ponto.",
+      "aboutText": "O Conversor de CSV para JSON é uma aplicação desenvolvida para engenheiros de software e analistas de dados. Ele transforma registros tabulares em estruturas JSON ricas, reconhecendo tipos numéricos e booleanos de forma nativa e permitindo hierarquias a partir de cabeçalhos com ponto.",
       "feature1": "Tipagem Automática Inteligente : Interpreta números inteiros, fracionários e booleanos sem forçar o uso de texto entre aspas.",
       "feature2": "Identificação Automática de Separador : Reconhece vírgulas, ponto e vírgula, tabs e barras respeitando campos com aspas.",
       "feature3": "Estruturas Aninhadas por Ponto : Converte títulos como cliente.endereco.cidade em objetos encadeados autênticos.",
@@ -3506,11 +3506,11 @@
       "faq4A": "O padrão NDJSON grava um objeto JSON individual por linha, sendo a convenção ideal para carregar grandes cargas no MongoDB ou BigQuery."
     },
     "jsonFormatter": {
-      "title": "Formatador, Validador e Visualizador em Árvore JSON com IA",
-      "subtitle": "Formate, valide, compacte e inspecione dados JSON com visualização em árvore recolhível e reparo automático por IA para saídas com erros.",
+      "title": "Formatador, Validador e Visualizador em Árvore JSON",
+      "subtitle": "Formate, valide, compacte e inspecione dados JSON com visualização em árvore recolhível e reparo automático por para saídas com erros.",
       "presetsLabel": "Modelos",
       "presetCleanApi": "Resposta de API Limpa",
-      "presetBrokenLlm": "Saída de IA com Erros (Demo)",
+      "presetBrokenLlm": "Saída com Erros (Demo)",
       "presetNestedConfig": "Configuração Aninhada",
       "presetPythonDict": "Dicionário Python / Parâmetros",
       "indentLabel": "Indentação",
@@ -3520,10 +3520,10 @@
       "indentTabs": "Tabulações",
       "indentMinified": "Minificado (Linha única)",
       "sortKeysLabel": "Ordenar Chaves (A-Z)",
-      "autoRepairBtn": "Reparo Inteligente com IA",
+      "autoRepairBtn": "Reparo Inteligente",
       "viewCode": "Modo Código",
       "viewTree": "Modo Árvore",
-      "repairSuccessHeading": "Reparo com IA Concluído com Sucesso",
+      "repairSuccessHeading": "Reparo Concluído com Sucesso",
       "inputLabel": "Entrada JSON",
       "inputPlaceholder": "Cole JSON bruto, saída de modelo de linguagem ou dicionário Python aqui...",
       "outputLabel": "Saída Formatada",
@@ -3538,14 +3538,14 @@
       "copied": "Copiado!",
       "downloadBtn": "Baixar .json",
       "syntaxErrorHeading": "Erro de Sintaxe JSON na Linha {line}, Coluna {column}",
-      "repairNowBtn": "Reparar Automaticamente com IA",
-      "aboutText": "O Formatador, Validador e Visualizador em Árvore JSON com IA é uma ferramenta voltada para engenheiros de software e analistas. Oferece formatação rápida com espaçamento personalizável, navegação em árvore expansível e um algoritmo capaz de corrigir falhas recorrentes em dados gerados por modelos de inteligência artificial.",
-      "feature1": "Reparo Inteligente com IA: Remove marcações markdown, vírgulas residuais, aspas simples e adapta constantes Python",
+      "repairNowBtn": "Reparar Automaticamente",
+      "aboutText": "O Formatador, Validador e Visualizador em Árvore JSON é uma ferramenta voltada para engenheiros de software e analistas. Oferece formatação rápida com espaçamento personalizável, navegação em árvore expansível e um algoritmo capaz de corrigir falhas recorrentes em dados gerados por modelos de inteligência artificial.",
+      "feature1": "Reparo Inteligente: Remove marcações markdown, vírgulas residuais, aspas simples e adapta constantes Python",
       "feature2": "Visualizador em Árvore Interativo: Estrutura colorida por tipos de dados com cópia de caminhos JSONPath com um clique",
       "feature3": "Indentação e Ordenação Flexíveis: Alterne entre 2, 3, 4 espaços, tabs ou minificação, com ordenação alfabética de propriedades",
       "feature4": "Detecção Precisa de Erros: Aponta o número exato de linha e coluna com visualização do trecho com defeito",
       "step1Title": "Cole ou Envie seu JSON",
-      "step1Body": "Insira o código no editor ou faça upload de um arquivo .json. Aceita JSON tradicional, saídas de IA e sintaxe Python.",
+      "step1Body": "Insira o código no editor ou faça upload de um arquivo .json. Aceita JSON tradicional, saídas e sintaxe Python.",
       "step2Title": "Formate, Repare ou Ordene",
       "step2Body": "Clique em 'Reparo Inteligente com IA' para corrigir a sintaxe, selecione o espaçamento e ordene as chaves.",
       "step3Title": "Explore a Árvore ou Baixe",
@@ -3562,12 +3562,12 @@
       "faq5A": "Sim. A ferramenta manipula arquivos de vários megabytes com estabilidade, informando o peso total e o volume de linhas."
     },
     "gramsToCups": {
-      "title": "Conversor de Gramas para Xícaras e Calculadora Culinária com IA",
+      "title": "Conversor de Gramas para Xícaras e Calculadora Culinária",
       "subtitle": "Converta gramas em xícaras, onças, colheres de sopa e mililitros para mais de 40 ingredientes certificados de culinária.",
       "cupStandardLabel": "Padrão da Xícara",
       "popularPresets": "Conversões Populares",
       "tabConverter": "Conversor Completo",
-      "tabRecipeParser": "Leitor de Receitas IA",
+      "tabRecipeParser": "Leitor de Receitas",
       "tabScaler": "Ajustador de Porções",
       "tabTables": "Tabelas e Impressão",
       "selectIngredientLabel": "Selecionar Ingrediente",
@@ -3588,7 +3588,7 @@
       "resultAnswerHeadline": "Resultado Exato da Medida",
       "copyConversion": "Copiar Conversão",
       "copied": "✓ Copiado",
-      "recipeParserTitle": "Leitor de Texto de Receitas com IA",
+      "recipeParserTitle": "Leitor de Texto de Receitas",
       "recipeParserDesc": "Cole o texto da receita para converter gramas em xícaras automaticamente.",
       "pasteRecipeLabel": "Colar Ingredientes",
       "convertRecipeBtn": "Converter Receita",
@@ -3599,7 +3599,7 @@
       "scalerDesc": "Multiplique as porções da receita por 0.5x, 1.5x, 2x, 3x ou 4x sem cálculos complicados.",
       "tablesTitle": "Tabelas de Conversão de Confeitaria",
       "printChartBtn": "Imprimir Tabela",
-      "aboutText": "Nosso conversor de gramas para xícaras com IA oferece cálculos culinários com precisão profissional, usando densidades certificadas pelo USDA e King Arthur Baking.",
+      "aboutText": "Nosso conversor de gramas para xícaras oferece cálculos culinários com precisão profissional, usando densidades certificadas pelo USDA e King Arthur Baking.",
       "feature1": "Conversão 6 em 1 Bidirecional: Altere qualquer campo e todas as outras unidades se sincronizam em tempo real.",
       "feature2": "Mais de 40 ingredientes certificados pelo USDA: Farinhas, açúcares, manteiga, arroz, massas e queijos.",
       "feature3": "Padrões Globais de Xícaras: Xícara americana (236.6 ml), métrica (250 ml) e britânica (284 ml).",
@@ -4116,12 +4116,12 @@
       "faq5A": "Sim, no navegador."
     },
     "wordleUnlimitedGame": {
-      "title": "AI Wordle Unlimited Grátis – 3, 4, 5 e 6 Letras",
-      "subtitle": "Jogue Wordle sem limite diário grátis! Escolha 3, 4, 5 ou 6 letras, use Dicas de IA ou crie palavras personalizadas.",
+      "title": "Wordle Unlimited Grátis – 3, 4, 5 e 6 Letras",
+      "subtitle": "Jogue Wordle sem limite diário grátis! Escolha 3, 4, 5 ou 6 letras, use Dicas ou crie palavras personalizadas.",
       "notEnoughLetters": "Faltam letras!",
       "hardModeError": "Modo Difícil: {letter} deve estar na posição {pos}",
       "hardModeMissing": "Modo Difícil: deve conter {letter}",
-      "hintRevealedMsg": "Dica de IA: a letra {letter} está na posição {pos}!",
+      "hintRevealedMsg": "Dica: a letra {letter} está na posição {pos}!",
       "modeUnlimited": "Modo Ilimitado",
       "modeDaily": "Palavra do Dia",
       "customWordBtn": "Palavra Própria",
@@ -4129,11 +4129,11 @@
       "hardModeLabel": "Difícil",
       "howToPlayBtn": "Como Jogar",
       "lettersOption": "{count} Letras",
-      "aiHintBtn": "Dica IA",
+      "aiHintBtn": "Dica",
       "newWordBtn": "Nova Palavra",
       "quickGuideTitle": "Como Jogar",
       "quickGuideBody": "Adivinhe a palavra em 6 tentativas. Verde = lugar certo, Amarelo = lugar errado, Cinza = não tem.",
-      "aiHintActiveLabel": "Dicas de IA",
+      "aiHintActiveLabel": "Dicas",
       "winTitle": "Incrível! Você Acertou!",
       "loseTitle": "Fim das Tentativas!",
       "secretWordLabel": "A palavra era",
@@ -4144,10 +4144,10 @@
       "customModalDesc": "Digite uma palavra em inglês de 3 a 6 letras e copie o link para desafiar seus amigos!",
       "customInputPlaceholder": "DIGITE A PALAVRA...",
       "copyCustomLinkBtn": "Copiar Link do Desafio",
-      "aboutText": "AI Wordle Unlimited traz partidas infinitas de 3 a 6 letras com Dicas de IA e links personalizados.",
+      "aboutText": "Wordle Unlimited traz partidas infinitas de 3 a 6 letras com Dicas e links personalizados.",
       "feature1": "Modo Ilimitado + Palavra do Dia.",
       "feature2": "Palavras de 3, 4, 5 e 6 letras.",
-      "feature3": "Dica de IA inteligente + Modo Difícil.",
+      "feature3": "Dica inteligente + Modo Difícil.",
       "feature4": "Links personalizados e grade de emojis.",
       "step1Title": "Escolha o Tamanho",
       "step1Body": "Selecione 3, 4, 5 ou 6 letras.",
@@ -4156,10 +4156,10 @@
       "step3Title": "Use as Cores e Dicas",
       "step3Body": "Verde = exato, Amarelo = em outra posição.",
       "faq1Q": "Qual a diferença para o Wordle comum?",
-      "faq1A": "Sem limite diário, 3–6 letras e Dicas de IA.",
+      "faq1A": "Sem limite diário, 3–6 letras e Dicas.",
       "faq2Q": "Posso jogar com 4 ou 6 letras?",
       "faq2A": "Sim, nos botões acima do tabuleiro.",
-      "faq3Q": "Como funciona a Dica IA?",
+      "faq3Q": "Como funciona a Dica ?",
       "faq3A": "Revela uma letra na posição exata.",
       "faq4Q": "O que é o Modo Difícil?",
       "faq4A": "Obriga a reutilizar letras verdes e amarelas já reveladas.",
@@ -4201,7 +4201,7 @@
       "playUnlimited": "Jogar Ilimitado",
       "retry": "Tentar novamente",
       "crossPromoText": "Gosta de jogos de palavras? Experimente nosso Wordle.",
-      "crossPromoCta": "Jogar AI Wordle Unlimited",
+      "crossPromoCta": "Jogar Wordle Unlimited",
       "guide1": "Foco (Stroop): Toque na cor da tinta, ignorando o texto.",
       "guide2": "Memória: Memorize os blocos azuis antes que sumam.",
       "guide3": "Lógica: Encontre o padrão numérico da sequência.",
@@ -7288,7 +7288,7 @@
     },
     "socialMediaTrendsExplorer": {
       "title": "Explorador de Tendências em Redes Sociais – Instagram, TikTok e YouTube",
-      "subtitle": "Acesse os hubs oficiais de tendências do Instagram, TikTok e YouTube por país, abra o Google Trends filtrado para YouTube e gere ideias locais sem IA — zero APIs e zero dados falsos.",
+      "subtitle": "Acesse os hubs oficiais de tendências do Instagram, TikTok e YouTube por país, abra o Google Trends filtrado para YouTube e gere ideias locais sem — zero APIs e zero dados falsos.",
       "breadcrumbTools": "Ferramentas",
       "noApiBadge": "Sem API • Sem Scraping • Sem Dados Falsos",
       "curatedDateLabel": "Fontes oficiais verificadas: {date}",
@@ -7353,7 +7353,7 @@
       "nicheSeed_entertainment": "resenha filme",
       "nicheSeed_music": "música nova",
       "nicheSeed_gaming": "clipes games",
-      "nicheSeed_tech": "ferramentas IA",
+      "nicheSeed_tech": "ferramentas",
       "nicheSeed_beauty": "rotina skincare",
       "nicheSeed_fitness": "treino em casa",
       "nicheSeed_education": "dicas estudo",
@@ -7380,7 +7380,7 @@
       "sec_topics_title": "Tópicos em alta e interesse de busca",
       "sec_topics_desc": "Compare picos em tempo real, busca Web, Google Notícias e YouTube Search.",
       "sec_ideas_title": "Gerador local de ideias",
-      "sec_ideas_desc": "Modelos sem IA no navegador para títulos, Reels, Shorts, legendas, ganchos e hashtags.",
+      "sec_ideas_desc": "Modelos sem no navegador para títulos, Reels, Shorts, legendas, ganchos e hashtags.",
       "res_ig_creators_title": "Instagram @creators",
       "res_ig_creators_desc": "Guias oficiais de tendências Reels publicados pela Meta.",
       "res_ig_hashtag_title": "Hashtag no Instagram",
@@ -7420,7 +7420,7 @@
       "res_tp_yt_title": "Explorar: YouTube",
       "res_tp_yt_desc": "Demanda de vídeo no YouTube (gprop=youtube).",
       "suggestedHashtagsTitle": "Hashtags sugeridas para “{topic}”",
-      "hashtagDisclaimer": "Aviso: sugestões locais sem IA, NÃO são rankings ao vivo verificados.",
+      "hashtagDisclaimer": "Aviso: sugestões locais sem, NÃO são rankings ao vivo verificados.",
       "ideasHeading": "Ideias geradas para “{topic}”",
       "ideaGroup_titles": "Ideias de títulos",
       "ideaGroup_reels": "Ideias de Reels",
@@ -7459,11 +7459,11 @@
       "linkEmoji": "Copiar Emojis e Símbolos",
       "linkWordCounter": "Contador de Palavras",
       "linkSlug": "Gerador de Slug",
-      "aboutText": "O Explorador de Tendências da VelnoxLabs reúne links oficiais (TikTok Creative Center, YouTube Charts, Instagram @creators e Google Trends) e um gerador local de ideias sem IA.",
+      "aboutText": "O Explorador de Tendências da VelnoxLabs reúne links oficiais (TikTok Creative Center, YouTube Charts, Instagram @creators e Google Trends) e um gerador local de ideias sem.",
       "feature1": "Links oficiais para Instagram, TikTok, YouTube e Google Trends (gprop=youtube).",
       "feature2": "18 mercados internacionais com avisos transparentes.",
       "feature3": "Separação clara entre fontes oficiais, interesse de busca e ideias locais.",
-      "feature4": "Gerador local sem IA com cópia em um clique.",
+      "feature4": "Gerador local sem com cópia em um clique.",
       "step1Title": "Escolha tema e país",
       "step1Body": "Digite um termo e selecione país, nicho e período.",
       "step2Title": "Abra hubs oficiais",
@@ -7477,14 +7477,14 @@
       "faq3Q": "Web Search e YouTube Search são iguais?",
       "faq3A": "Não, o link do YouTube usa gprop=youtube.",
       "faq4Q": "As hashtags geradas são verificadas ao vivo?",
-      "faq4A": "Não, são sugestões locais sem IA.",
+      "faq4A": "Não, são sugestões locais sem.",
       "faq5Q": "Preciso de chave API?",
       "faq5A": "Não, totalmente grátis e local.",
       "faq6Q": "Quais países estão disponíveis?",
       "faq6A": "18 mercados internacionais incluindo EUA, Reino Unido, Canadá, Austrália, Alemanha, França, Espanha, Itália, Brasil, Portugal, Japão, Coreia do Sul, México, Holanda, Suécia, Singapura, EAU e Global.",
       "faq7Q": "Por que não fazemos scraping?",
       "faq7A": "Viola termos de uso e fornece dados instáveis.",
-      "faq8Q": "Como funciona sem IA?",
+      "faq8Q": "Como funciona sem ?",
       "faq8A": "Usa modelos locais determinísticos aplicados ao seu tema.",
       "faq9Q": "O que exige API oficial?",
       "faq9A": "Tabelas embutidas com volume de hashtags e rankings privados de áudio.",

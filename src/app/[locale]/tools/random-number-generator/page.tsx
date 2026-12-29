@@ -3580,7 +3580,7 @@ export default function RandomNumberGeneratorPage() {
                       color: aiSmartLotto ? '#eab308' : 'var(--text-muted)',
                     }}
                   >
-                    {aiSmartLotto ? '✓ AI Smart Filter: Active' : 'Off (Flat Random)'}
+                    {aiSmartLotto ? '✓ Smart Filter: Active' : 'Off (Flat Random)'}
                   </button>
                 </div>
                 <button

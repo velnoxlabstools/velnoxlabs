@@ -841,7 +841,7 @@ echo $id;`,
                       }}
                     >
                       <Sparkles size={14} />
-                      <span>{aiOptimizerOpen ? 'Close AI Optimizer' : 'AI Length Optimizer'}</span>
+                      <span>{aiOptimizerOpen ? 'Close Length Optimizer' : 'Length Optimizer'}</span>
                     </button>
                   </div>
                 </div>

@@ -18,12 +18,12 @@ export const tools: Tool[] = [
       'discord',
       '10000 emojis copy and paste',
       '𓆉 symbols copy and paste',
-      'AI Emoji copy and paste',
+      'Emoji copy and paste',
       'Emoji symbols',
-      'AI Emoji copy and paste iphone',
+      'Emoji copy and paste iphone',
       'Emoji copy paste',
       '1000 Emoji copy and paste',
-      'AI emoji text',
+      'emoji text',
       'world flags',
       'country flag emoji',
       'kaomoji',
@@ -134,9 +134,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-image-cropper',
     slug: 'image-cropper',
-    name: 'AI Image Cropper Online (By Pixel, CM & Shape) – Auto Crop & Photo Editor',
+    name: 'Image Cropper Online (By Pixel, CM & Shape) – Auto Crop & Photo Editor',
     description:
-      'Free AI online image cropper by pixel, cm, and 300 DPI. Features AI auto-trim, subject focus, circular & irregular shape masks, passport photo presets, and Flutter/Angular code export.',
+      'Free online image cropper by pixel, cm, and 300 DPI. Features auto-trim, subject focus, circular & irregular shape masks, passport photo presets, and Flutter/Angular code export.',
     categoryId: 'cat-media',
     tags: [
       'image cropper ai',
@@ -169,9 +169,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-image-to-pdf',
     slug: 'image-to-pdf',
-    name: 'AI Image to PDF Converter Online – JPG, PNG to PDF (100KB & 200KB)',
+    name: 'Image to PDF Converter Online – JPG, PNG to PDF (100KB & 200KB)',
     description:
-      'Free AI online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser with zero uploads.',
+      'Free online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser with zero uploads.',
     categoryId: 'cat-media',
     tags: [
       'image to pdf converter free ai',
@@ -280,9 +280,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-user-agent-parser',
     slug: 'user-agent-parser',
-    name: 'AI User-Agent Parser Online (Advanced) – ua-parser-js, Python, Java & PHP',
+    name: 'User-Agent Parser Online (Advanced) – ua-parser-js, Python, Java & PHP',
     description:
-      'Free AI User-Agent parser online. Decode browser, engine, OS, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with Vanilla JS, ua-parser-js (npm), Python, Java & PHP snippets.',
+      'Free User-Agent parser online. Decode browser, engine, OS, Client Hints, and crawlers (GPTBot, ClaudeBot, Googlebot) with Vanilla JS, ua-parser-js (npm), Python, Java & PHP snippets.',
     categoryId: 'cat-dev',
     tags: [
       'user agent parser online',
@@ -312,9 +312,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-ulid',
     slug: 'ulid-generator-and-parser',
-    name: 'AI ULID Generator, Decoder & Validator – ULID to UUID Converter',
+    name: 'ULID Generator, Decoder & Validator – ULID to UUID Converter',
     description:
-      'Free AI ULID generator, decoder, and validator online. Generate monotonic sortable ULIDs, convert ULID to timestamp or UUID, compare ULID vs UUID, and copy Java, npm, and Python snippets.',
+      'Free ULID generator, decoder, and validator online. Generate monotonic sortable ULIDs, convert ULID to timestamp or UUID, compare ULID vs UUID, and copy Java, npm, and Python snippets.',
     categoryId: 'cat-security',
     tags: [
       'ulid',
@@ -343,9 +343,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-nanoid',
     slug: 'nanoid-generator',
-    name: 'AI NanoID Generator Online – Custom Alphabet & Collision Calculator',
+    name: 'NanoID Generator Online – Custom Alphabet & Collision Calculator',
     description:
-      'Free online AI NanoID Generator with collision calculator, custom alphabet presets, Stripe-style prefixes, batch export (JSON/CSV/TXT), and code snippets for Node.js, Python, Rust, Go & C#.',
+      'Free online NanoID Generator with collision calculator, custom alphabet presets, Stripe-style prefixes, batch export (JSON/CSV/TXT), and code snippets for Node.js, Python, Rust, Go & C#.',
     categoryId: 'cat-security',
     tags: [
       'nanoid',
@@ -381,9 +381,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-csp-builder',
     slug: 'csp-header-builder-and-validator',
-    name: 'AI CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator',
+    name: 'CSP Generator & Formatter – CSP Scanner, Evaluator & Header Validator',
     description:
-      'Free online AI CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export.',
+      'Free online CSP Generator, Formatter, and CSP Scanner. Build, format, evaluate, and test Content Security Policy headers with Google CSP evaluator checks, Paragonie builder presets, and Nginx/Apache/Next.js export.',
     categoryId: 'cat-security',
     tags: [
       'csp format',
@@ -420,9 +420,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-formatter',
     slug: 'json-formatter',
-    name: 'AI JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online',
+    name: 'JSON Formatter, Validator & Tree Viewer – Auto-Repair Broken JSON Online',
     description:
-      'Free online AI JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.',
+      'Free online JSON formatter, validator, and interactive tree viewer. Beautify, minify, sort keys, and auto-repair broken LLM JSON with exact line/column error detection.',
     categoryId: 'cat-dev',
     tags: [
       'json',
@@ -455,9 +455,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-image-resize',
     slug: 'image-resizer',
-    name: 'AI Image Resizer in KB, MB & CM – Resize to 20KB, 50KB, 100KB Without Cropping',
+    name: 'Image Resizer in KB, MB & CM – Resize to 20KB, 50KB, 100KB Without Cropping',
     description:
-      'Free AI online image resizer in KB, MB & CM. Resize photos to 20KB, 50KB, 100KB, or 200KB, convert cm at 300 DPI for passports, and resize for Instagram without cropping using AI Ambient Blur Fill.',
+      'Free online image resizer in KB, MB & CM. Resize photos to 20KB, 50KB, 100KB, or 200KB, convert cm at 300 DPI for passports, and resize for Instagram without cropping using Ambient Blur Fill.',
     categoryId: 'cat-image',
     tags: [
       'ai image resizer',
@@ -490,9 +490,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-image-compressor',
     slug: 'image-compressor',
-    name: 'AI Image Compressor to 20KB, 50KB, 100KB & 1MB – Smart Online Photo Reducer',
+    name: 'Image Compressor to 20KB, 50KB, 100KB & 1MB – Smart Online Photo Reducer',
     description:
-      'Free AI online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Smart browser-based photo reducer for passport, UPSC/SSC forms, JPG, PNG & WebP with zero quality loss.',
+      'Free online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Smart browser-based photo reducer for passport, UPSC/SSC forms, JPG, PNG & WebP with zero quality loss.',
     categoryId: 'cat-image',
     tags: [
       'image',
@@ -529,9 +529,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-image-format-converter',
     slug: 'image-format-converter',
-    name: 'AI Image Converter to JPG & Word (.docx) – Free Online Converter (50KB, 20KB & PDF)',
+    name: 'Image Converter to JPG & Word (.docx) – Free Online Converter (50KB, 20KB & PDF)',
     description:
-      'Free online AI image converter to JPG, Word (.docx), PDF, PNG & WebP. Convert photos to Word documents, JPG under 50KB/20KB for govt portals, and ChatGPT/AI images with 100% browser privacy.',
+      'Free online image converter to JPG, Word (.docx), PDF, PNG & WebP. Convert photos to Word documents, JPG under 50KB/20KB for govt portals, and ChatGPT/AI images with 100% browser privacy.',
     categoryId: 'cat-image',
     tags: [
       'image converter to jpg & word',
@@ -565,9 +565,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-invoice-generator',
     slug: 'invoice-generator',
-    name: 'AI Free Invoice Generator – No Watermark PDF, India GST & Templates',
+    name: 'Free Invoice Generator – PDF Invoices, Tax & Templates',
     description:
-      'Free AI invoice generator online with no watermark. Create professional PDF invoices, GST/VAT tax bills, freelance invoices, and billing receipts in USD, EUR, INR, and global currencies with instant download.',
+      'Free invoice generator online with no watermark. Create professional PDF invoices, GST/VAT tax bills, freelance invoices, and billing receipts in USD, EUR, INR, and global currencies with instant download.',
     categoryId: 'cat-business',
     tags: [
       'free invoice generator ai',
@@ -599,9 +599,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-base64',
     slug: 'base64-encoder',
-    name: 'AI Base64 Encoder & Decoder Online – File to Base64 & Base64 to PDF',
+    name: 'Base64 Encoder & Decoder Online – File to Base64 & Base64 to PDF',
     description:
-      'Free AI Base64 encoder & decoder online. Convert image/file to Base64, decode Base64 to PDF, audio, video & images with AI auto-repair, 76-char MIME wrap, Base64URL, and HTML/CSS snippets.',
+      'Free Base64 encoder & decoder online. Convert image/file to Base64, decode Base64 to PDF, audio, video & images with auto-repair, 76-char MIME wrap, Base64URL, and HTML/CSS snippets.',
     categoryId: 'cat-converters',
     tags: [
       'base64',
@@ -639,9 +639,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-cron',
     slug: 'cron-expression-generator',
-    name: 'AI Cron Expression Generator & Validator Online Free – Cron Formatter',
+    name: 'Cron Expression Generator & Validator Online Free – Cron Formatter',
     description:
-      'The Best Free AI Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language AI, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export.',
+      'The Best Free Cron Expression Generator & Validator Online. Build, validate, and decode AWS cron expression, Spring cron expression, Quartz, Python, and Linux schedules with natural-language AI, timezone run previews, and 1-click GitHub Actions/Kubernetes/Python export.',
     categoryId: 'cat-dev',
     tags: [
       'ai expression generator online free',
@@ -677,9 +677,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-word-counter',
     slug: 'word-counter',
-    name: 'AI Word Counter & Online Word Count Tool – Free Essay, PDF & A to Z Analyzer',
+    name: 'Word Counter & Online Word Count Tool – Free Essay, PDF & A to Z Analyzer',
     description:
-      'Free AI word counter & online word count tool. Count words, characters, sentences, paragraphs, reading time, readability grade, A to Z keyword density, social media limits, handwritten essay estimates, and MS Word/Google Docs shortcuts.',
+      'Free word counter & online word count tool. Count words, characters, sentences, paragraphs, reading time, readability grade, A to Z keyword density, social media limits, handwritten essay estimates, and MS Word/Google Docs shortcuts.',
     categoryId: 'cat-text',
     tags: [
       'text',
@@ -709,9 +709,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-csv-json',
     slug: 'csv-to-json',
-    name: 'AI Large CSV to JSON & JSON to CSV Converter – Smart Type Inference, Auto-Delimiter & Nested Schema',
+    name: 'Large CSV to JSON & JSON to CSV Converter – Smart Type Inference, Auto-Delimiter & Nested Schema',
     description:
-      'Free online AI Large CSV to JSON and JSON to CSV converter. Features smart type inference, auto-delimiter detection, dot-notation nested objects, 2D arrays, NDJSON, and drag-and-drop file upload.',
+      'Free online Large CSV to JSON and JSON to CSV converter. Features smart type inference, auto-delimiter detection, dot-notation nested objects, 2D arrays, NDJSON, and drag-and-drop file upload.',
     categoryId: 'cat-dev',
     tags: [
       'csv',
@@ -741,9 +741,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-curl-python',
     slug: 'curl-to-python-requests-converter',
-    name: 'AI cURL to Python Requests Converter Online – cURL to Postman, Python to cURL & HTTP',
+    name: 'cURL to Python Requests Converter Online – cURL to Postman, Python to cURL & HTTP',
     description:
-      'Free online AI cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into Python (Requests & HTTPX), Postman Collection v2.1, Java, and convert Python/Raw HTTP back into cURL.',
+      'Free online cURL to Python Requests converter, Postman collection generator, and Python to cURL tool. Convert bash cURL commands into Python (Requests & HTTPX), Postman Collection v2.1, Java, and convert Python/Raw HTTP back into cURL.',
     categoryId: 'cat-dev',
     tags: [
       'ai curl to python requests converter online',
@@ -778,9 +778,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-curl-fetch',
     slug: 'curl-to-fetch-and-axios-converter',
-    name: 'AI cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON',
+    name: 'cURL to Fetch & Axios Converter – Convert cURL to Axios Online, JavaScript, Python & JSON',
     description:
-      'Free online AI cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets.',
+      'Free online cURL to Fetch & Axios Converter. Convert terminal cURL commands to JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient, and pretty-printed JSON payloads with 1-click presets.',
     categoryId: 'cat-dev',
     tags: [
       'curl',
@@ -818,9 +818,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-http-inspector',
     slug: 'http-header-inspector-parser',
-    name: 'AI HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check',
+    name: 'HTTP Header Inspector & Parser – Security Headers Analyzer & OWASP Check',
     description:
-      'Free AI HTTP Header Inspector & Parser. Analyze HTTP response headers, audit OWASP security headers with automated A+ grading, inspect browser client headers, and copy code snippets.',
+      'Free HTTP Header Inspector & Parser. Analyze HTTP response headers, audit OWASP security headers with automated A+ grading, inspect browser client headers, and copy code snippets.',
     categoryId: 'cat-dev',
     tags: [
       'http header checker tool',
@@ -848,7 +848,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-go',
     slug: 'json-to-go-struct-generator',
-    name: 'AI JSON to Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal',
+    name: 'JSON to Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal',
     description:
       'Convert JSON, Python dicts, and JS objects into idiomatic Go structs online. Supports Go 1.18+ any, time.Time, pointer types for nullables, omitempty tags, and json.Unmarshal snippets.',
     categoryId: 'cat-dev',
@@ -883,7 +883,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-pydantic',
     slug: 'json-to-pydantic-&-python-dataclass-generator',
-    name: 'AI JSON to Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue',
+    name: 'JSON to Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue',
     description:
       'Convert JSON, Python dicts, and JS objects into Pydantic V2 BaseModels and Python dataclasses online. Features model_validate_json snippets, JsonValue, snake_case Field aliases, and PEP 604 type unions.',
     categoryId: 'cat-dev',
@@ -917,9 +917,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-ts',
     slug: 'json-to-typescript-interface-generator',
-    name: 'AI JSON to TypeScript Interface Online – Python Dict, JS Object & JSON Schema to TS (VS Code Alternative)',
+    name: 'JSON to TypeScript Interface Online – Python Dict, JS Object & JSON Schema to TS (VS Code Alternative)',
     description:
-      'Convert JSON, Python dicts, JS objects, and JSON Schema to TypeScript interfaces or type aliases online. Multi-sample array merging (optional fields ?), JSDoc examples, and 100% client-side privacy.',
+      'Convert JSON, Python dicts, JS objects, and JSON Schema to TypeScript interfaces or type aliases online. Multi-sample array merging (optional fields?), JSDoc examples, and 100% client-side privacy.',
     categoryId: 'cat-dev',
     tags: [
       'json',
@@ -947,9 +947,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-zod',
     slug: 'json-to-zod-schema-generator',
-    name: 'AI JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)',
+    name: 'JSON to Zod Schema Generator Online – Smart Type Inference & TypeScript Builder (Transform.tools Alternative)',
     description:
-      'The Best Free AI JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side.',
+      'The Best Free JSON to Zod Schema Generator Online. Convert JSON to Zod schema, JSON Schema (Draft-07), Python Pydantic, and Java DTOs with smart type inference (email, URL, UUID, ISO datetime, auto-optional fields). Derives TypeScript types and modular sub-schemas 100% client-side.',
     categoryId: 'cat-dev',
     tags: [
       'ai json to zod schema generator online',
@@ -985,9 +985,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-json-yaml',
     slug: 'json-yaml-converter',
-    name: 'AI JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose',
+    name: 'JSON to YAML Converter Online – Free Smart Formatter for Swagger, Kubernetes & Docker Compose',
     description:
-      'Free AI JSON to YAML and YAML to JSON converter online. Supports Python dicts (True/False/None), JS objects, Kubernetes multi-document manifests (---), Swagger/OpenAPI schemas, and Docker Compose port quoting 100% client-side.',
+      'Free JSON to YAML and YAML to JSON converter online. Supports Python dicts (True/False/None), JS objects, Kubernetes multi-document manifests (---), Swagger/OpenAPI schemas, and Docker Compose port quoting 100% client-side.',
     categoryId: 'cat-converters',
     tags: [
       'json',
@@ -1020,9 +1020,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-url-parser',
     slug: 'url-parser-and-query-string-extractor',
-    name: 'AI URL Parser & Query String Extractor – Clean UTM, Edit Params & Security Check',
+    name: 'URL Parser & Query String Extractor – Clean UTM, Edit Params & Security Check',
     description:
-      'Free AI URL parser, UTM cleaner, and query string extractor online. Inspect URL components, strip tracking parameters, detect security risks, edit params, and copy JS, Python, .NET, PHP & Go snippets.',
+      'Free URL parser, UTM cleaner, and query string extractor online. Inspect URL components, strip tracking parameters, detect security risks, edit params, and copy JS, Python,.NET, PHP & Go snippets.',
     categoryId: 'cat-dev',
     tags: [
       'url',
@@ -1054,9 +1054,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-mime-lookup',
     slug: 'mime-type-lookup-and-extension-finder',
-    name: 'AI MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker',
+    name: 'MIME Type Lookup & File Inspector – Content-Type & Magic Bytes Checker',
     description:
-      'Free online AI MIME type lookup, extension finder, and client-side binary magic bytes checker. Inspect 120+ IANA media types, verify genuine file signatures, detect MIME spoofing, and generate Nginx, Apache, and S3 configs.',
+      'Free online MIME type lookup, extension finder, and client-side binary magic bytes checker. Inspect 120+ IANA media types, verify genuine file signatures, detect MIME spoofing, and generate Nginx, Apache, and S3 configs.',
     categoryId: 'cat-dev',
     tags: [
       'mime',
@@ -1090,9 +1090,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-systemd',
     slug: 'systemd-service-file-generator',
-    name: 'AI Systemd Service File Generator Free – Ubuntu & Debian Unit Maker',
+    name: 'Systemd Service File Generator Free – Ubuntu & Debian Unit Maker',
     description:
-      'Free AI systemd service file generator for Ubuntu, Debian & Linux. Build hardened .service unit files visually or via command line, explore systemd examples, and copy systemctl start commands instantly.',
+      'Free systemd service file generator for Ubuntu, Debian & Linux. Build hardened.service unit files visually or via command line, explore systemd examples, and copy systemctl start commands instantly.',
     categoryId: 'cat-dev',
     tags: [
       'systemd',
@@ -1123,9 +1123,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-regex-tester',
     slug: 'regex-tester',
-    name: 'AI RegEx Tester Online – JavaScript, Python, Java & C# Regular Expression Generator',
+    name: 'RegEx Tester Online – JavaScript, Python, Java & C# Regular Expression Generator',
     description:
-      'Free AI expression generator & validator online. Generate regular expressions from text with Regex AI generator, Google Forms regex validation presets, multi-language code snippets (Python, Java, C#, JS), capture groups, and instant export.',
+      'Free expression generator & validator online. Generate regular expressions from text with Regex generator, Google Forms regex validation presets, multi-language code snippets (Python, Java, C#, JS), capture groups, and instant export.',
     categoryId: 'cat-dev',
     tags: [
       'regex',
@@ -1158,9 +1158,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-qr-code',
     slug: 'qr-code-generator',
-    name: 'AI QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker',
+    name: 'QR Code Generator with Logo & Scanner – Free UPI & Bulk QR Maker',
     description:
-      'Free AI QR Code Generator online to create custom QR codes with logo, UPI payment QR codes, bulk QR generation, WiFi, vCard, scanner, and high-res PNG/SVG download.',
+      'Free QR Code Generator online to create custom QR codes with logo, UPI payment QR codes, bulk QR generation, WiFi, vCard, scanner, and high-res PNG/SVG download.',
     categoryId: 'cat-dev',
     tags: [
       'qr',
@@ -1195,9 +1195,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-user-agent',
     slug: 'user-agent',
-    name: 'AI User-Agent Parser, Bot Detector & Generator – JS, Python, Java & PHP',
+    name: 'User-Agent Parser, Bot Detector & Generator – JS, Python, Java & PHP',
     description:
-      'Free AI User-Agent parser, generator, and bot identifier online. Decode browser, engine, OS, CPU architecture, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with JS, Python, Java & PHP snippets.',
+      'Free User-Agent parser, generator, and bot identifier online. Decode browser, engine, OS, CPU architecture, Client Hints, and crawlers (GPTBot, ClaudeBot, Googlebot) with JS, Python, Java & PHP snippets.',
     categoryId: 'cat-dev',
     tags: [
       'user-agent',
@@ -1228,9 +1228,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-unix-ts',
     slug: 'unix-timestamp-converter',
-    name: 'AI Unix Timestamp Converter & Epoch Date Calculator – Python, Excel & Windows',
+    name: 'Unix Timestamp Converter & Epoch Date Calculator – Python, Excel & Windows',
     description:
-      'Free AI Unix timestamp converter and epoch date calculator online. Convert epoch seconds, milliseconds, 17-digit Chrome, and Windows FILETIME timestamps to UTC/local date with Python and Excel formulas.',
+      'Free Unix timestamp converter and epoch date calculator online. Convert epoch seconds, milliseconds, 17-digit Chrome, and Windows FILETIME timestamps to UTC/local date with Python and Excel formulas.',
     categoryId: 'cat-dev',
     tags: [
       'unix',
@@ -1260,9 +1260,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-markdown-html',
     slug: 'markdown-to-html-live-converter',
-    name: 'AI Markdown to HTML Live Converter & HTML to Markdown – Visual Preview & GFM Tables (Pandoc Alternative)',
+    name: 'Markdown to HTML Live Converter & HTML to Markdown – Visual Preview & GFM Tables (Pandoc Alternative)',
     description:
-      'Free online AI Markdown to HTML live converter and reverse HTML to Markdown tool. Full GFM tables support, live visual preview, one-click rich text copy for Google Docs/Gmail, task lists, and standalone HTML download.',
+      'Free online Markdown to HTML live converter and reverse HTML to Markdown tool. Full GFM tables support, live visual preview, one-click rich text copy for Google Docs/Gmail, task lists, and standalone HTML download.',
     categoryId: 'cat-text',
     tags: [
       'markdown',
@@ -1292,9 +1292,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-svg-optimizer',
     slug: 'url-encoder-decoder',
-    name: 'AI URL Encoder & Decoder Online Free – Python, Java, C# & JS',
+    name: 'URL Encoder & Decoder Online Free – Python, Java, C# & JS',
     description:
-      'Free AI URL encoder & decoder online. Percent-encode with encodeURIComponent or encodeURI (%20 vs +), decode URLs, inspect query params, and copy C#, Python, Java, JS & HTML snippets.',
+      'Free URL encoder & decoder online. Percent-encode with encodeURIComponent or encodeURI (%20 vs +), decode URLs, inspect query params, and copy C#, Python, Java, JS & HTML snippets.',
     categoryId: 'cat-converters',
     tags: [
       'url',
@@ -1324,9 +1324,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-uuid',
     slug: 'uuid-generator',
-    name: 'AI UUID v4 & v7 Generator Online Free – Validator & Short UUID',
+    name: 'UUID v4 & v7 Generator Online Free – Validator & Short UUID',
     description:
-      'Free AI UUID v4 & v7 generator online. Generate up to 1,000 RFC 4122/9562 UUIDs, convert to 22-char Short UUID, validate UUID v4 format & v7 timestamps, compare UUID v4 vs v7, and export TXT/JSON.',
+      'Free UUID v4 & v7 generator online. Generate up to 1,000 RFC 4122/9562 UUIDs, convert to 22-char Short UUID, validate UUID v4 format & v7 timestamps, compare UUID v4 vs v7, and export TXT/JSON.',
     categoryId: 'cat-security',
     tags: [
       'uuid',
@@ -1353,9 +1353,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-hash',
     slug: 'hash-generator',
-    name: 'AI Hash Generator Online – All Hashes (MD5, SHA256, SHA512, Bcrypt & File Checksum)',
+    name: 'Hash Generator Online – All Hashes (MD5, SHA256, SHA512, Bcrypt & File Checksum)',
     description:
-      'Free AI Hash Generator Online. Compute SHA-256, MD5, SHA-512, SHA-3, and Bcrypt hashes instantly. Calculate local file checksums and compare hash digests with 100% client-side privacy.',
+      'Free Hash Generator Online. Compute SHA-256, MD5, SHA-512, SHA-3, and Bcrypt hashes instantly. Calculate local file checksums and compare hash digests with 100% client-side privacy.',
     categoryId: 'cat-security',
     tags: [
       'hash generator online sha256',
@@ -1386,9 +1386,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-password',
     slug: 'secure-password-generator',
-    name: 'AI Secure Password Generator – Very Strong Password Maker & Free Vault',
+    name: 'Secure Password Generator – Very Strong Password Maker & Free Vault',
     description:
-      'Free AI secure password generator online. Generate very strong passwords (12, 14, 16, 18 characters), memorable passphrases with name, PINs, and bulk lists with 100% private client-side encryption.',
+      'Free secure password generator online. Generate very strong passwords (12, 14, 16, 18 characters), memorable passphrases with name, PINs, and bulk lists with 100% private client-side encryption.',
     categoryId: 'cat-security',
     tags: [
       'password',
@@ -1416,9 +1416,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-checksum',
     slug: 'checksum-calculator',
-    name: 'AI Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)',
+    name: 'Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)',
     description:
-      'Free AI checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Drag & drop files, verify vendor hashes, export manifests, and detect line-ending mismatches.',
+      'Free checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Drag & drop files, verify vendor hashes, export manifests, and detect line-ending mismatches.',
     categoryId: 'cat-security',
     tags: [
       'checksum',
@@ -1454,9 +1454,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-hmac',
     slug: 'hmac-generator',
-    name: 'AI HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier',
+    name: 'HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier',
     description:
-      'Free AI HMAC-SHA256 Generator Online and Secret Key Generator. Compute SHA-256, SHA-512, and MD5 HMAC signatures in Hex, Base64, and Base64URL with PBKDF2 key derivation and constant-time verification.',
+      'Free HMAC-SHA256 Generator Online and Secret Key Generator. Compute SHA-256, SHA-512, and MD5 HMAC signatures in Hex, Base64, and Base64URL with PBKDF2 key derivation and constant-time verification.',
     categoryId: 'cat-security',
     tags: [
       'hmac-sha256 online',
@@ -1520,9 +1520,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-html-encoder',
     slug: 'html-encoder-decoder',
-    name: 'AI HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code',
+    name: 'HTML Encoder & Decoder Online – Decode HTML Entities to Plain Text & JavaScript Code',
     description:
-      'Free AI HTML Encoder & Decoder Online. Encode and decode all HTML5 entities, escape reserved characters, strip HTML to plain text, and copy JavaScript code snippets.',
+      'Free HTML Encoder & Decoder Online. Encode and decode all HTML5 entities, escape reserved characters, strip HTML to plain text, and copy JavaScript code snippets.',
     categoryId: 'cat-converters',
     tags: [
       'html encoder & decoder online free',
@@ -1551,9 +1551,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-color',
     slug: 'color-converter',
-    name: 'AI Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone',
+    name: 'Color Converter Online Free – HEX, RGB, CMYK, LAB, NCS & Pantone',
     description:
-      'Free AI Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate AI harmonies.',
+      'Free Color Converter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Convert RGB to HEX, HEX to CMYK, check WCAG contrast, extract dominant colors from photos, and generate harmonies.',
     categoryId: 'cat-converters',
     tags: [
       'ai color converter online free',
@@ -1595,9 +1595,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-case',
     slug: 'case-converter',
-    name: 'AI Sentence Case Converter & Title Case – Free Text Case Converter Online',
+    name: 'Sentence Case Converter & Title Case – Free Text Case Converter Online',
     description:
-      'Free AI sentence case converter and title case text tool online. Convert small letter to capital in Excel, change uppercase to lowercase in Word, and transform text across 12+ case formats instantly.',
+      'Free sentence case converter and title case text tool online. Convert small letter to capital in Excel, change uppercase to lowercase in Word, and transform text across 12+ case formats instantly.',
     categoryId: 'cat-text',
     tags: [
       'text',
@@ -1626,9 +1626,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-lorem',
     slug: 'lorem-ipsum',
-    name: 'AI Lorem Ipsum Generator (1000 Characters & Word) – Contextual Dummy Text & HTML Tags',
+    name: 'Lorem Ipsum Generator (1000 Characters & Word) – Contextual Dummy Text & HTML Tags',
     description:
-      'Free AI Lorem Ipsum generator (1000 characters & word count). Generate custom Latin dummy text, modern tech/business placeholder copy, HTML tags, and markdown for mockups.',
+      'Free Lorem Ipsum generator (1000 characters & word count). Generate custom Latin dummy text, modern tech/business placeholder copy, HTML tags, and markdown for mockups.',
     categoryId: 'cat-text',
     tags: [
       'text',
@@ -1660,9 +1660,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-text-diff',
     slug: 'text-diff-checker',
-    name: 'AI Text Difference Checker Online Free – Diff Checker & Text Compare',
+    name: 'Text Difference Checker Online Free – Diff Checker & Text Compare',
     description:
-      'Free AI text difference checker online & diff checker tool. Compare code, check text similarity percentage, and upload text files for side-by-side comparison on Windows, Mac, or browser with 100% privacy.',
+      'Free text difference checker online & diff checker tool. Compare code, check text similarity percentage, and upload text files for side-by-side comparison on Windows, Mac, or browser with 100% privacy.',
     categoryId: 'cat-text',
     tags: [
       'text',
@@ -1692,9 +1692,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-name-combiner',
     slug: 'name-combiner',
-    name: 'AI Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)',
+    name: 'Name Combiner – Couples, Baby Names (Boy/Girl) & House (2, 3 or 4 Names)',
     description:
-      'Free online AI Name Combiner for couples, baby names (boy/girl/unisex), house & villa, marriage, and squad nicknames. Blend 2, 3, or 4 names into aesthetic portmanteau mashups, wedding hashtags, and Instagram handles.',
+      'Free online Name Combiner for couples, baby names (boy/girl/unisex), house & villa, marriage, and squad nicknames. Blend 2, 3, or 4 names into aesthetic portmanteau mashups, wedding hashtags, and Instagram handles.',
     categoryId: 'cat-text',
     tags: [
       'name-combiner',
@@ -1727,9 +1727,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-slug',
     slug: 'slug-generator',
-    name: 'AI Slug Generator Free – URL Slugify, Bulk & Random Slug Maker',
+    name: 'Slug Generator Free – URL Slugify, Bulk & Random Slug Maker',
     description:
-      'Free AI slug generator online to convert text to slug instantly. Generate clean SEO URL slugs, bulk slug lists, and random unique slugs with stop-word removal, Unicode transliteration, and slugify code examples.',
+      'Free slug generator online to convert text to slug instantly. Generate clean SEO URL slugs, bulk slug lists, and random unique slugs with stop-word removal, Unicode transliteration, and slugify code examples.',
     categoryId: 'cat-text',
     tags: [
       'slug',
@@ -1927,7 +1927,7 @@ export const tools: Tool[] = [
     slug: 'age-calculator',
     name: 'Age Calculator by Date of Birth – Year, Month & Day Calculator',
     description:
-      'Free online AI age calculator by date of birth for India & worldwide. Calculate exact age in years, months, days, decimal age, target cutoff date eligibility, life milestones, planetary age, and compare two ages.',
+      'Free online age calculator by date of birth for India & worldwide. Calculate exact age in years, months, days, decimal age, target cutoff date eligibility, life milestones, planetary age, and compare two ages.',
     categoryId: 'cat-utility',
     tags: [
       'age',
@@ -1958,9 +1958,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-tip',
     slug: 'tip-calculator',
-    name: 'AI Tip Calculator Free – Restaurant, Hair Salon & Bill Split Studio',
+    name: 'Tip Calculator Free – Restaurant, Hair Salon & Bill Split Studio',
     description:
-      'Free AI tip calculator & restaurant bill splitter online. Calculate pre-tax or post-tax tips for dining, hair salons, and delivery with flat tip amounts, smart rounding, country etiquette, and formula breakdown.',
+      'Free tip calculator & restaurant bill splitter online. Calculate pre-tax or post-tax tips for dining, hair salons, and delivery with flat tip amounts, smart rounding, country etiquette, and formula breakdown.',
     categoryId: 'cat-utility',
     tags: [
       'tip',
@@ -1988,9 +1988,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-percentage',
     slug: 'percentage-calculator',
-    name: 'Percentage Calculator of Marks & Money – AI Percentage Calculator Online',
+    name: 'Percentage Calculator – Marks, Money, Discounts & Change',
     description:
-      'Free AI Percentage Calculator online to calculate percentage of marks, SSLC exams, money, percentage increase, difference between two numbers, and Excel formulas with step-by-step breakdown.',
+      'Free Percentage Calculator online to calculate percentage of marks, SSLC exams, money, percentage increase, difference between two numbers, and Excel formulas with step-by-step breakdown.',
     categoryId: 'cat-utility',
     tags: [
       'percentage',
@@ -2020,7 +2020,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-random',
     slug: 'random-number-generator',
-    name: 'Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & AI Picker',
+    name: 'Random Number Generator & Wheel – 1-100 No Repeats, Coin Flip & Picker',
     description:
       'Free Random Number Generator online with spinning wheel (with sound & confetti), 1-100 no repeats, visual coin flip, 3D dice roller, name picker, lottery numbers, decimals, TXT/CSV export, and CSPRNG hardware entropy.',
     categoryId: 'cat-utility',
@@ -2064,9 +2064,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-bmi',
     slug: 'bmi-calculator',
-    name: 'AI BMI Calculator & Body Visualizer – Male, Female, kg, Feet & Age (WHO & Asian Scale)',
+    name: 'BMI Calculator & Body Visualizer – Male, Female, kg, Feet & Age (WHO & Asian Scale)',
     description:
-      'Free AI BMI Calculator & 3D Body Visualizer for Male, Female, and all ages. Calculate Body Mass Index in kg and feet, body fat %, ideal weight, BMR calories, and WHO/Asian scales.',
+      'Free BMI Calculator & 3D Body Visualizer for Male, Female, and all ages. Calculate Body Mass Index in kg and feet, body fat %, ideal weight, BMR calories, and WHO/Asian scales.',
     categoryId: 'cat-health',
     tags: [
       'ai bmi calculator female',
@@ -2202,9 +2202,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-discount',
     slug: 'discount-calculator',
-    name: 'AI Discount Calculator with GST & Tax – Percentage & Sale Price Calculator',
+    name: 'Discount Calculator with GST & Tax – Percentage & Sale Price Calculator',
     description:
-      'Free AI-powered Discount Calculator with Indian GST slabs (5%, 12%, 18%, 28%) and global sales tax. Calculate retail MRP discounts, wholesale tax, stacked coupons, BOGO deals, and net savings in Rupees (₹) and global currencies.',
+      'Free Discount Calculator with Indian GST slabs (5%, 12%, 18%, 28%) and global sales tax. Calculate retail MRP discounts, wholesale tax, stacked coupons, BOGO deals, and net savings in Rupees (₹) and global currencies.',
     categoryId: 'cat-shopping',
     tags: [
       'ai discount calculator india',
@@ -2269,9 +2269,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-emi',
     slug: 'loan-emi-calculator',
-    name: 'AI Loan EMI Calculator & Prepayment Optimizer – Home, Car & Personal Loan (Monthly Schedule & Interest Saver)',
+    name: 'Loan EMI Calculator & Prepayment Optimizer – Home, Car & Personal Loan (Monthly Schedule & Interest Saver)',
     description:
-      'Free online AI Loan EMI Calculator & Prepayment Optimizer for Home Loan, Car Loan, Personal Loan & SBI. Simulate extra monthly EMI, lump sum payoff, annual step-up savings, and full amortization schedule.',
+      'Free online Loan EMI Calculator & Prepayment Optimizer for Home Loan, Car Loan, Personal Loan & SBI. Simulate extra monthly EMI, lump sum payoff, annual step-up savings, and full amortization schedule.',
     categoryId: 'cat-finance',
     tags: [
       'emi',
@@ -2303,9 +2303,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-salary',
     slug: 'salary-to-hourly-calculator',
-    name: 'AI Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)',
+    name: 'Salary to Hourly Calculator India & US (Hourly to Salary, Monthly, Weekly & Bi-Weekly Pay)',
     description:
-      'Free AI Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, AI freelance rate advisor, after-tax take-home estimates, 1.5x overtime, and $50k–$60k instant conversion.',
+      'Free Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, freelance rate advisor, after-tax take-home estimates, 1.5x overtime, and $50k–$60k instant conversion.',
     categoryId: 'cat-finance',
     tags: [
       'ai salary to hourly calculator india',
@@ -2385,9 +2385,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-barcode-generator',
     slug: 'barcode-generator',
-    name: 'AI Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker',
+    name: 'Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker',
     description:
-      'Free AI online barcode generator & text to barcode generator. Create Code 128, EAN-13, UPC-A barcodes with auto check-digit fix, product price labels, transparent PNG/SVG download, and bulk ZIP export.',
+      'Free online barcode generator & text to barcode generator. Create Code 128, EAN-13, UPC-A barcodes with auto check-digit fix, product price labels, transparent PNG/SVG download, and bulk ZIP export.',
     categoryId: 'cat-business',
     tags: [
       'barcode',
@@ -2421,9 +2421,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-grams-cups',
     slug: 'grams-to-cups-converter',
-    name: 'AI Grams to Cups Converter & Kitchen Calculator – Flour, Sugar, Butter',
+    name: 'Grams to Cups Converter & Kitchen Calculator – Flour, Sugar, Butter',
     description:
-      'The Best Free AI Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 40+ verified culinary ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing.',
+      'The Best Free Grams to Cups Converter & Kitchen Measurement Calculator Online. Convert grams to cups, cups to grams, ounces, tablespoons, teaspoons, and milliliters for 40+ verified culinary ingredients (flour, sugar, butter, rice, pasta). Supports US, Metric, and UK cup standards with smart recipe parsing.',
     categoryId: 'cat-converters',
     tags: [
       'ai grams to cups calculator',
@@ -2677,9 +2677,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-wordle-unlimited-game',
     slug: 'wordle-unlimited-game',
-    name: 'AI Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game',
+    name: 'Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game',
     description:
-      'Play AI Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter English words with no daily limit. Features Today Daily Word, Unlimited Mode, Smart AI Hints, Hard Mode, and Custom Word Challenge links.',
+      'Play Wordle Unlimited free online! Guess 3, 4, 5, and 6-letter English words with no daily limit. Features Today Daily Word, Unlimited Mode, Smart Hints, Hard Mode, and Custom Word Challenge links.',
     categoryId: 'cat-games',
     tags: [
       'ai wordle unlimited free',
@@ -2945,7 +2945,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-pdf-to-word-converter',
     slug: 'pdf-to-word-converter',
-    name: 'PDF to Word Converter Free – Editable .docx & Scanned OCR Online',
+    name: 'PDF to Word Converter Free – Editable.docx & Scanned OCR Online',
     description:
       'Turn any PDF into an editable Word (.docx) document right inside your browser without uploading files to a server. Keeps headings and paragraphs intact, runs OCR on scanned pages, and lets you edit text before downloading.',
     categoryId: 'cat-media',
@@ -2971,7 +2971,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-word-to-pdf-converter',
     slug: 'word-to-pdf-converter',
-    name: 'Word to PDF Converter Free – Convert .docx to PDF Online & Offline',
+    name: 'Word to PDF Converter Free – Convert.docx to PDF Online & Offline',
     description:
       'Convert Word (.docx), RTF, and text documents into crisp PDF files right inside your browser with zero file uploads. Keeps tables, headings, lists, and images intact on desktop or phone.',
     categoryId: 'cat-media',
@@ -3183,7 +3183,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-pdf-to-excel-converter',
     slug: 'pdf-to-excel-converter',
-    name: 'PDF to Excel Converter Free (.xlsx / .csv) – Bank Statements & Tables',
+    name: 'PDF to Excel Converter Free (.xlsx /.csv) – Bank Statements & Tables',
     description:
       'Convert PDF tables and bank statements to editable Excel (.xlsx) or CSV right in your browser without uploading files, sign-up, or email.',
     categoryId: 'cat-media',
@@ -3209,7 +3209,7 @@ export const tools: Tool[] = [
   {
     id: 'tool-excel-to-pdf-converter',
     slug: 'excel-to-pdf-converter',
-    name: 'Excel to PDF Converter Free – Fit to One Page (.xlsx / .csv to PDF)',
+    name: 'Excel to PDF Converter Free – Fit to One Page (.xlsx /.csv to PDF)',
     description:
       'Convert Excel (.xlsx) and CSV spreadsheets to crisp PDFs right in your browser. Fit all columns on one page, choose Landscape or Portrait, US Letter or A4, with zero uploads.',
     categoryId: 'cat-media',
@@ -3728,7 +3728,7 @@ export const tools: Tool[] = [
     slug: 'study-timetable-planner',
     name: 'Study Timetable Planner – Automatic Weekly Schedule & Study Time Calculator',
     description:
-      'Free automatic study timetable generator and study time calculator for students. Plan weekly exam schedules from credit hours and difficulty, edit time blocks, print templates, and export .ics or CSV.',
+      'Free automatic study timetable generator and study time calculator for students. Plan weekly exam schedules from credit hours and difficulty, edit time blocks, print templates, and export.ics or CSV.',
     categoryId: 'cat-education',
     tags: [
       'study timetable planner',

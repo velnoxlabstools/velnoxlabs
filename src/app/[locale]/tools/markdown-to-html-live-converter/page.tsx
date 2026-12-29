@@ -393,8 +393,7 @@ export default function MarkdownToHtmlPage() {
   const [outputView, setOutputView] = useState<ViewOutput>('preview');
 
   // Markdown to HTML inputs/outputs
-  const [markdownInput, setMarkdownInput] =
-    useState<string>(`# 🚀 AI Markdown to HTML Live Converter
+  const [markdownInput, setMarkdownInput] = useState<string>(`# Markdown to HTML Live Converter
 
 Convert standard and **GitHub Flavored Markdown (GFM)** into clean HTML or copy directly as **Rich Text** for Google Docs & Gmail!
 

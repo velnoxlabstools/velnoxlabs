@@ -545,10 +545,10 @@ export default function ImageCompressorPage() {
   const schemaData = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'AI Image Compressor to 20KB, 50KB, 100KB & 1MB - VelnoxLabs',
+    name: 'Image Compressor to 20KB, 50KB, 100KB & 1MB - VelnoxLabs',
     url: 'https://velnoxlabs.com/tools/image-compressor',
     description:
-      'Free AI online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Smart photo reducer with binary-search target size compression, zero quality loss, and 100% browser privacy.',
+      'Free online image compressor to 20KB, 50KB, 100KB, 200KB & 1MB. Photo reducer with binary-search target size compression and 100% browser-local processing.',
     applicationCategory: 'MultimediaApplication',
     operatingSystem: 'Any',
     offers: {

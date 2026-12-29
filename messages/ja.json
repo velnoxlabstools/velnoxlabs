@@ -6,12 +6,12 @@
     "statsTools": "ツール数",
     "statsCategories": "カテゴリ",
     "statsPrivacy": "プライバシー",
-    "popularTitle": "🔥 人気のツール",
+    "popularTitle": "人気のツール",
     "popularSubtitle": "コミュニティで最も利用されているツール。",
-    "latestTitle": "🆕 新着ツール",
+    "latestTitle": "最近追加されたツール",
     "latestSubtitle": "新しく追加されたツールをお試しください！",
     "allToolsTitle": "すべてのツール",
-    "allToolsSubtitle": "即座に使用可能なすべての開発者向けツールをご覧ください。",
+    "allToolsSubtitle": "ビジネス・金融・PDF・画像・開発・学習・日常向けのツールを探せます。",
     "openTool": "ツールを開く →"
   },
   "Header": {
@@ -24,7 +24,7 @@
     "navBrowse": "ブラウズ",
     "allTools": "すべてのツール",
     "allCategories": "すべてのカテゴリ",
-    "allToolsDesc": "全51種以上のツールを閲覧",
+    "allToolsDesc": "全130種以上のツールを閲覧",
     "allCategoriesDesc": "カテゴリ別にツールを探す",
     "noToolsFound": "該当するツールが見つかりません：",
     "pricing": "料金プラン",
@@ -42,7 +42,7 @@
       },
       "security": {
         "name": "セキュリティ & プライバシー",
-        "description": "ハッシュ計算、暗号化・復号、プライバシー保護ツール。"
+        "description": "ハッシュ、エンコード、ローカル処理のプライバシー系ツール。"
       },
       "text": {
         "name": "テキスト & コンテンツ",
@@ -111,32 +111,32 @@
     }
   },
   "AboutPage": {
-    "metaTitle": "VelnoxLabs について - 51種以上の無料ブラウザ完結ツール",
-    "metaDescription": "VelnoxLabs のご紹介。登録不要、100%プライバシー保護の高速・安全なブラウザ完結型開発者向けツールを提供します。",
+    "metaTitle": "VelnoxLabsについて - 130種以上の無料ブラウザツール",
+    "metaDescription": "VelnoxLabsは開発・ビジネス・学習・PDF・画像向けの130種以上の無料ブラウザツールを提供しています。登録不要で利用できます。",
     "title": "VelnoxLabs について",
-    "heroText": "VelnoxLabs は、開発者や日常業務のために設計された 51 種類以上の無料ブラウザ完結型ツールのコレクションです。会員登録不要、トラッキングなし、隠れた費用も一切ありません。すべての処理がブラウザ内で安全・高速に実行されます。",
+    "heroText": "VelnoxLabsには、開発ツール、PDF・画像編集、ビジネス・金融計算機、学習ツール、ミニゲームなど130種以上の無料ブラウザツールが揃っています。登録や課金は不要です。",
     "features": {
-      "privateTitle": "🔒 完全プライバシー設計",
+      "privateTitle": "ブラウザ内で完結",
       "privateDesc": "すべてのツールはクライアントサイド（ブラウザ内）で動作します。データが端末外に送信されることはなく、サーバーへの保存も行いません。",
-      "frictionTitle": "⚡ 手間ゼロですぐに使える",
+      "frictionTitle": "登録不要",
       "frictionDesc": "アカウント登録やフォーム入力、有料プランの壁はありません。必要なツールを開いて即座にタスクを完了できます。",
-      "devTitle": "🛠️ 開発者のための実用設計",
+      "devTitle": "実務向けに設計",
       "devDesc": "JSON 整形から cURL コマンド変換、Cron 表現生成まで、日常の開発ワークフローを強力にサポートします。",
-      "freeTitle": "🌍 永久に無料",
-      "freeDesc": "基本的で便利なユーティリティは誰もが自由に使えるべきだと信じています。全 51 種類以上のツールを完全無料でご利用いただけます。"
+      "freeTitle": "ずっと無料",
+      "freeDesc": "VelnoxLabsの130種以上のツールはすべて無料で利用できます。"
     },
     "storyTitle": "VelnoxLabs を作った理由",
     "storyText": "簡単な JSON の整形や画像のサイズ変更のためだけに、データをサーバーにアップロードさせたり、広告だらけで読み込みが遅いツールサイトに不満を感じていました。そこで、何のストレスもなく日々の開発・作業ツールを使える場所として VelnoxLabs を開発しました。すべてがブラウザ内で完結するため、常にデータプライバシーが守られます。",
     "contactTitle": "お問い合わせ",
     "contactText": "フィードバック、新しいツールのリクエスト、その他ご質問など、いつでもお気軽にご連絡ください。",
-    "ctaButton": "すべてのツール（51種以上）を見る"
+    "ctaButton": "130種以上のツールを見る"
   },
   "ContactPage": {
     "metaTitle": "お問い合わせ - VelnoxLabs",
     "metaDescription": "ご質問、ご意見、ツールのリクエストなど、VelnoxLabs チームにお気軽にお問い合わせください。通常24時間以内に返信いたします。",
     "title": "お問い合わせ",
     "subtitle": "ご質問、フィードバック、新機能のリクエストなど、皆様からのメッセージをお待ちしております。",
-    "emailTitle": "📧 メールでのお問い合わせ",
+    "emailTitle": "メールでのお問い合わせ",
     "replyTime": "通常24時間以内にご返信いたします。",
     "suggestionNote": "新しいツールのリクエストの場合は、ツール名と想定される機能の詳細をご記入ください。"
   },
@@ -218,25 +218,25 @@
   },
   "Tools": {
     "user-agent-parser": {
-      "name": "AI User-Agent解析ツール オンライン (高機能版) – ua-parser-js・Python・Java・PHP",
+      "name": "User-Agent解析ツール オンライン (高機能版) – ua-parser-js・Python・Java・PHP",
       "description": "無料のAIオンラインUser-Agent解析ツール。ブラウザ、エンジン、OS、Client Hints、AIクローラーを瞬時に解読し、標準JS、ua-parser-js (npm)、Python、Java、PHPコードを提供。"
     },
     "ulid-generator-and-parser": {
-      "name": "AI ULID 生成・デコード＆検証ツール – ULID から UUID 相互変換",
-      "description": "無料のオンライン AI ULID 生成・解析・検証ツール。厳密な単調増加 ULID 作成、タイムスタンプ抽出、ULID と UUID の相互変換、ULID vs UUID 比較表、Java・npm コード例に対応。"
+      "name": "ULID 生成・デコード＆検証ツール – ULID から UUID 相互変換",
+      "description": "無料のオンライン ULID 生成・解析・検証ツール。厳密な単調増加 ULID 作成、タイムスタンプ抽出、ULID と UUID の相互変換、ULID vs UUID 比較表、Java・npm コード例に対応。"
     },
     "nanoid-generator": {
-      "name": "AI NanoID オンライン生成ツール – カスタム文字セット & 衝突確率計算機",
-      "description": "無料のAI NanoIDオンライン生成ツール。衝突確率計算機、カスタムアルファベット設定、Stripe風プレフィックス、一括エクスポート（JSON/CSV/TXT）、Node.js・Python・Rust・Go・C#向けコードサンプルを搭載。"
+      "name": "NanoID オンライン生成ツール – カスタム文字セット & 衝突確率計算機",
+      "description": "無料のNanoIDオンライン生成ツール。衝突確率計算機、カスタムアルファベット設定、Stripe風プレフィックス、一括エクスポート（JSON/CSV/TXT）、Node.js・Python・Rust・Go・C#向けコードサンプルを搭載。"
     },
     "csp-header-builder-and-validator": {
-      "name": "AI CSPジェネレーター＆構文整形ツール – CSPスキャナー、診断評価＆検証ツール",
-      "description": "無料のAI CSPジェネレーター、フォーマッター、セキュリティ診断ツール。Google CSP Evaluatorの基準チェック、Paragonieプリセット、Nginx/Apache/Next.js向け出力でContent-Security-Policyを即座に作成・検証。"
+      "name": "CSPジェネレーター＆構文整形ツール – CSPスキャナー、診断評価＆検証ツール",
+      "description": "無料のCSPジェネレーター、フォーマッター、セキュリティ診断ツール。Google CSP Evaluatorの基準チェック、Paragonieプリセット、Nginx/Apache/Next.js向け出力でContent-Security-Policyを即座に作成・検証。"
     },
     "json-formatter": {
-      "name": "AI JSON整形・検証・ツリービューア – 破損JSON自動修復オンライン",
+      "name": "JSON整形・検証・ツリービューア – 破損JSON自動修復オンライン",
       "description": "無料のオンラインAI JSON整形、バリデーター、インタラクティブツリービューア。JSONの整形、圧縮、キーの並べ替え、LLM出力の自動修復に対応。",
-      "title": "AI JSON整形・検証・ツリービューア – 破損JSON自動修復オンライン",
+      "title": "JSON整形・検証・ツリービューア – 破損JSON自動修復オンライン",
       "subtitle": "無料のオンラインAI JSON整形、バリデーター、インタラクティブツリービューア。JSONの整形、圧縮、キーの並べ替え、LLM出力の自動修復に対応。",
       "inputLabel": "JSON 入力:",
       "outputLabel": "整形結果:",
@@ -260,43 +260,43 @@
       "faq3A": "はい、完全レスポンシブ対応しており、PC・タブレット・モバイルの各ブラウザで快適に動作します。"
     },
     "image-resizer": {
-      "name": "AI画像リサイズツール KB・MB・CM指定 – 20KB・50KB・100KBへ切り抜きなしでサイズ変更",
-      "description": "無料のAIオンライン画像リサイズツール。20KB・50KB・100KB・200KBへの容量指定、パスポート用300 DPI cm指定、AI背景ぼかしによる切り抜きなしのInstagramリサイズに完全対応。"
+      "name": "画像リサイズツール KB・MB・CM指定 – 20KB・50KB・100KBへ切り抜きなしでサイズ変更",
+      "description": "無料のオンライン画像リサイズツール。20KB・50KB・100KB・200KBへの容量指定、パスポート用300 DPI cm指定、背景ぼかしによる切り抜きなしのInstagramリサイズに完全対応。"
     },
     "invoice-generator": {
-      "name": "無料AI請求書作成ツール – 透かしなしPDF出力・適格請求書対応",
+      "name": "無料請求書作成ツール – 透かしなしPDF出力・適格請求書対応",
       "description": "INR、ユーロ、USDに対応したPDF請求書を無料で作成。ログイン不要で使えるZohoおよびInvoice-Generator代替。"
     },
     "base64-encoder": {
-      "name": "AI Base64 エンコード・デコード – 画像/ファイル変換・PDF・音声プレビュー",
-      "description": "無料のAIオンラインBase64変換ツール。複数ファイルや画像のBase64化、PDF・画像・音声・動画のデコード＆プレビュー、76文字MIME折り返し、HTML/CSSスニペットに対応。"
+      "name": "Base64 エンコード・デコード – 画像/ファイル変換・PDF・音声プレビュー",
+      "description": "無料のオンラインBase64変換ツール。複数ファイルや画像のBase64化、PDF・画像・音声・動画のデコード＆プレビュー、76文字MIME折り返し、HTML/CSSスニペットに対応。"
     },
     "cron-expression-generator": {
-      "name": "無料AI Cron式ジェネレーター＆バリデーター – クーロン構文フォーマッター",
-      "description": "最高峰の無料オンラインAI Cron式ジェネレーター＆バリデーター。AWS、Spring、Quartz、Python、Linuxの定期実行スケジュールを自然言語AIとタイムゾーン実行プレビューで構築・検証・解読。"
+      "name": "無料Cron式ジェネレーター＆バリデーター – クーロン構文フォーマッター",
+      "description": "最高峰の無料オンラインCron式ジェネレーター＆バリデーター。AWS、Spring、Quartz、Python、Linuxの定期実行スケジュールを自然言語とタイムゾーン実行プレビューで構築・検証・解読。"
     },
     "word-counter": {
-      "name": "AI 無料オンライン文字数・単語数カウントツール – レポート・PDF・A-Z分析",
+      "name": "無料オンライン文字数・単語数カウントツール – レポート・PDF・A-Z分析",
       "description": "無料のオンライン文字数・単語数カウンター。単語数、文字数、ページ数換算、可読性スコア、A-Zキーワード密度、Word/Google Docsショートカットを即座に表示。"
     },
     "csv-to-json": {
-      "name": "AI 大容量 CSV JSON 相互変換 – 型推論・区切り文字自動検出・階層構造化対応",
-      "description": "無料の AI 大容量 CSV JSON 相互変換ツール。数値や真偽値の自動型推論、区切り文字判定、ドット記法による階層化、ファイル読込に対応。"
+      "name": "大容量 CSV JSON 相互変換 – 型推論・区切り文字自動検出・階層構造化対応",
+      "description": "無料の 大容量 CSV JSON 相互変換ツール。数値や真偽値の自動型推論、区切り文字判定、ドット記法による階層化、ファイル読込に対応。"
     },
     "curl-to-python-requests-converter": {
-      "name": "AI cURLからPython Requestsへのオンライン変換ツール – cURLからPostman、PythonからcURLへ",
-      "description": "無料のオンラインAI cURLからPython Requestsへの変換ツール、Postmanコレクション生成ツール、およびPythonからcURLへの変換ツール。cURLコマンドをPython（Requests・HTTPX）、Postman v2.1、Javaに瞬時に変換します。"
+      "name": "cURLからPython Requestsへのオンライン変換ツール – cURLからPostman、PythonからcURLへ",
+      "description": "無料のオンラインcURLからPython Requestsへの変換ツール、Postmanコレクション生成ツール、およびPythonからcURLへの変換ツール。cURLコマンドをPython（Requests・HTTPX）、Postman v2.1、Javaに瞬時に変換します。"
     },
     "curl-to-fetch-and-axios-converter": {
-      "name": "AI cURL to Fetch & Axios 変換ツール – cURLをAxios、JS、Python、JSONにオンライン変換",
-      "description": "無料のAI cURL to Fetch & Axios変換ツール。ターミナルのcURLコマンドをJavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient、JSONへ1クリックで変換します。"
+      "name": "cURL to Fetch & Axios 変換ツール – cURLをAxios、JS、Python、JSONにオンライン変換",
+      "description": "無料のcURL to Fetch & Axios変換ツール。ターミナルのcURLコマンドをJavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient、JSONへ1クリックで変換します。"
     },
     "json-to-go-struct-generator": {
-      "name": "AI JSONからGo構造体へのオンライン変換ジェネレーター – Golangタグ、omitempty & json.Unmarshal",
+      "name": "JSONからGo構造体へのオンライン変換ジェネレーター – Golangタグ、omitempty & json.Unmarshal",
       "description": "JSON、Python辞書、JSオブジェクトを標準的なGo構造体にオンラインで変換。Go 1.18+ any、time.Time、ポインタ型、json.Unmarshalコードをサポート。"
     },
     "json-to-pydantic-&-python-dataclass-generator": {
-      "name": "AI対応 JSON・Pydanticモデル & Pythonデータクラス生成ツール – Pydantic V2、model_validate_json、JsonValue対応",
+      "name": "対応 JSON・Pydanticモデル & Pythonデータクラス生成ツール – Pydantic V2、model_validate_json、JsonValue対応",
       "description": "JSON、Python辞書、JSオブジェクトからPydantic V2モデルおよびPythonデータクラスをオンラインで即座に自動生成。model_validate_jsonの記述例やJsonValueに対応。"
     },
     "json-to-typescript-interface-generator": {
@@ -304,67 +304,67 @@
       "description": "ブラウザ上で安全にJSON、Python辞書、JSオブジェクト、JSON SchemaをTypeScriptのinterfaceやtypeへ高精度変換。省略可能フィールド（?）自動検出完備。"
     },
     "json-to-zod-schema-generator": {
-      "name": "無料AI JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
-      "description": "最高峰の無料オンラインAI JSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。"
+      "name": "無料JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
+      "description": "最高峰の無料オンラインJSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。"
     },
     "json-yaml-converter": {
-      "name": "AI対応 JSON・YAML相互変換オンライン – 無料 Swagger、Kubernetes、Docker対応フォーマッター",
-      "description": "AI搭載の無料JSON・YAML双方向変換ツール。Python辞書(True/False/None)、JSオブジェクト、Kubernetes複数リソース(---)、Swagger/OpenAPIスキーマをブラウザ内で完全安全に変換。"
+      "name": "対応 JSON・YAML相互変換オンライン – 無料 Swagger、Kubernetes、Docker対応フォーマッター",
+      "description": "無料JSON・YAML双方向変換ツール。Python辞書(True/False/None)、JSオブジェクト、Kubernetes複数リソース(---)、Swagger/OpenAPIスキーマをブラウザ内で完全安全に変換。"
     },
     "url-parser-and-query-string-extractor": {
-      "name": "AI URL解析＆クエリ抽出ツール – UTM削除・パラメータ編集・安全性チェック",
-      "description": "無料のAIオンラインURLパーサー＆UTMクリーナー。URLの構成要素分解、トラッキングパラメータ一括削除、セキュリティ警告、ネストURL/Base64解析、JS/Python/.NET/PHP/Goコードに対応。"
+      "name": "URL解析＆クエリ抽出ツール – UTM削除・パラメータ編集・安全性チェック",
+      "description": "無料のオンラインURLパーサー＆UTMクリーナー。URLの構成要素分解、トラッキングパラメータ一括削除、セキュリティ警告、ネストURL/Base64解析、JS/Python/.NET/PHP/Goコードに対応。"
     },
     "mime-type-lookup-and-extension-finder": {
-      "name": "AI MIME タイプ検索 & ファイル検証ツール – Content-Type & マジックバイト解析",
-      "description": "無料のオンラインAI MIMEタイプ検索、拡張子ファインダー、およびバイナリ・マジックバイト検査ツール。120以上のIANAメディア規格の検索、ファイル偽装検知、Nginx・Apache・S3用設定コードの自動生成に対応。"
+      "name": "MIME タイプ検索 & ファイル検証ツール – Content-Type & マジックバイト解析",
+      "description": "無料のオンラインMIMEタイプ検索、拡張子ファインダー、およびバイナリ・マジックバイト検査ツール。120以上のIANAメディア規格の検索、ファイル偽装検知、Nginx・Apache・S3用設定コードの自動生成に対応。"
     },
     "systemd-service-file-generator": {
-      "name": "AI 無料 Systemd サービスファイル生成器 – Ubuntu・Debian 対応",
-      "description": "Ubuntu、Debian、Linux 向けの無料 AI Systemd サービス設定ツール。GUI フォームやコマンドライン形式で安全な .service ユニットを作成し、systemctl 起動コマンドを即コピーできます。"
+      "name": "無料 Systemd サービスファイル生成器 – Ubuntu・Debian 対応",
+      "description": "Ubuntu、Debian、Linux 向けの無料Systemd サービス設定ツール。GUI フォームやコマンドライン形式で安全な .service ユニットを作成し、systemctl 起動コマンドを即コピーできます。"
     },
     "regex-tester": {
-      "name": "AI正規表現チェッカー – Python・Java・C#・JS対応",
-      "description": "AIによる正規表現自動作成、Python、Java、C#、JS向けコード出力、グループ位置解析、リアルタイム置換に対応。"
+      "name": "正規表現チェッカー – Python・Java・C#・JS対応",
+      "description": "による正規表現自動作成、Python、Java、C#、JS向けコード出力、グループ位置解析、リアルタイム置換に対応。"
     },
     "qr-code-generator": {
-      "name": "ロゴ対応・スキャナー搭載 AI QRコード作成ツール – 無料 UPI・一括生成",
+      "name": "ロゴ対応・スキャナー搭載 QRコード作成ツール – 無料 UPI・一括生成",
       "description": "ロゴ挿入、UPI決済QR、一括作成、WiFi接続、vCard連絡先、画像読み取りスキャナー、高解像度PNG/SVG保存に対応した高機能ツールです。"
     },
     "user-agent": {
-      "name": "AI User-Agent解析・ボット判定＆生成ツール – JS・Python・Java・PHP対応",
+      "name": "User-Agent解析・ボット判定＆生成ツール – JS・Python・Java・PHP対応",
       "description": "無料のAIオンラインUser-Agent解析・生成・ボット判定ツール。ブラウザ、エンジン、OS、CPUアーキテクチャ、Client Hints、AIクローラー（GPTBot、ClaudeBot、Googlebot）を瞬時に解析。"
     },
     "unix-timestamp-converter": {
-      "name": "AI Unix タイムスタンプ変換＆エポック日時計算 – Python・Excel・Windows",
-      "description": "無料のオンライン AI Unix タイムスタンプ変換ツール。秒・ミリ秒・17桁 Chrome・Windows FILETIME を自動判定し UTC/現地時刻へ変換、Python や Excel 数式も掲載。"
+      "name": "Unix タイムスタンプ変換＆エポック日時計算 – Python・Excel・Windows",
+      "description": "無料のオンライン Unix タイムスタンプ変換ツール。秒・ミリ秒・17桁 Chrome・Windows FILETIME を自動判定し UTC/現地時刻へ変換、Python や Excel 数式も掲載。"
     },
     "markdown-to-html-live-converter": {
-      "name": "AI Markdown HTML リアルタイム変換 & HTML Markdown 逆変換 – 視覚的プレビュー & GFM 表対応",
-      "description": "無料の AI Markdown HTML リアルタイム変換および HTML から Markdown への逆変換ツール。GFM 表の完全対応、視覚的プレビュー、Google ドキュメント・Gmail 向け装飾テキストコピー、HTML ダウンロード完備。"
+      "name": "Markdown HTML リアルタイム変換 & HTML Markdown 逆変換 – 視覚的プレビュー & GFM 表対応",
+      "description": "無料の Markdown HTML リアルタイム変換および HTML から Markdown への逆変換ツール。GFM 表の完全対応、視覚的プレビュー、Google ドキュメント・Gmail 向け装飾テキストコピー、HTML ダウンロード完備。"
     },
     "url-encoder-decoder": {
-      "name": "AI 無料 URL エンコード＆デコード – Python・Java・C#・JS",
-      "description": "無料のオンライン AI URL エンコード＆デコードツール。encodeURIComponent と encodeURI（%20 と + 切替）、クエリパラメータ解析に加え C#・Python・Java・JS コード例を収録。"
+      "name": "無料 URL エンコード＆デコード – Python・Java・C#・JS",
+      "description": "無料のオンライン URL エンコード＆デコードツール。encodeURIComponent と encodeURI（%20 と + 切替）、クエリパラメータ解析に加え C#・Python・Java・JS コード例を収録。"
     },
     "uuid-generator": {
-      "name": "AI 無料オンライン UUID v4・v7 生成＆検証ツール – Short UUID 対応",
+      "name": "無料オンライン UUID v4・v7 生成＆検証ツール – Short UUID 対応",
       "description": "RFC 4122/9562 準拠の UUID v4 および時系列ソート可能な UUID v7 を最大 1,000 件一括生成。22文字の Short UUID 変換、検証、v7 時刻抽出、TXT/JSON 出力に対応。"
     },
     "hash-generator": {
-      "name": "AI オンラインハッシュ生成＆検証ツール (MD5, SHA256, Bcrypt, ファイル対応)",
+      "name": "オンラインハッシュ生成＆検証ツール (MD5, SHA256, Bcrypt, ファイル対応)",
       "description": "無料オンラインハッシュ生成ツール。ブラウザ上で SHA-256、MD5、SHA-512 の暗号化ハッシュ値を瞬時に生成。外部通信なしで安心のセキュリティ。"
     },
     "secure-password-generator": {
-      "name": "AI 安全なパスワード生成器 – 強力なパスワード作成と無料保管庫",
-      "description": "無料のオンライン AI 安全なパスワード生成ツール。12、14、16、18文字の強力なパスワード、名前入りパスフレーズ、PINコード、一括リストを端末完結の安全性で作成できます。"
+      "name": "安全なパスワード生成器 – 強力なパスワード作成と無料保管庫",
+      "description": "無料のオンライン 安全なパスワード生成ツール。12、14、16、18文字の強力なパスワード、名前入りパスフレーズ、PINコード、一括リストを端末完結の安全性で作成できます。"
     },
     "checksum-calculator": {
-      "name": "AIオンラインチェックサム計算機（MD5・SHA256・16ビット・CRC32・Modbus）",
-      "description": "MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32、16ビット対応の無料AIチェックサム計算機。ブラウザ内でファイルやテキストの整合性を即座に検証します。"
+      "name": "オンラインチェックサム計算機（MD5・SHA256・16ビット・CRC32・Modbus）",
+      "description": "MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32、16ビット対応の無料チェックサム計算機。ブラウザ内でファイルやテキストの整合性を即座に検証します。"
     },
     "hmac-generator": {
-      "name": "AI オンラインHMAC-SHA256生成ツール – 秘密鍵ジェネレーター＆PBKDF2検証器",
+      "name": "オンラインHMAC-SHA256生成ツール – 秘密鍵ジェネレーター＆PBKDF2検証器",
       "description": "無料オンライン HMAC-SHA256 署名生成器。SHA256、SHA512、MD5 の認証コードを即座に計算。16進数および Base64 形式の検証に対応。"
     },
     "jwt-decoder-&-inspector": {
@@ -372,32 +372,32 @@
       "description": "ブラウザ上で安全にトークンを解析し、Web CryptoによるHMAC署名検証、有効期限の確認、脆弱性診断を実行できる完全クライアント完結型ツール。"
     },
     "html-encoder-decoder": {
-      "name": "AI オンラインHTMLエンコーダー＆デコーダー – HTMLエンティティ・プレーンテキスト変換",
+      "name": "オンラインHTMLエンコーダー＆デコーダー – HTMLエンティティ・プレーンテキスト変換",
       "description": "無料オンライン HTML エンコーダー＆デコーダー。HTML 特殊文字の実体参照変換やプレーンテキストへの復元をブラウザ上で即座に実行。"
     },
     "color-converter": {
-      "name": "AI カラー変換ツール 無料オンライン – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "description": "無料のAIオンラインカラー変換ツール (HEX, RGB, CMYK, LAB, NCS & Pantone)。RGBからHEXへの変換、CMYK算出、WCAGコントラスト診断、画像からの配色抽出に対応。"
+      "name": "カラー変換ツール 無料オンライン – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "description": "無料のオンラインカラー変換ツール (HEX, RGB, CMYK, LAB, NCS & Pantone)。RGBからHEXへの変換、CMYK算出、WCAGコントラスト診断、画像からの配色抽出に対応。"
     },
     "case-converter": {
-      "name": "AI 英文大文字・小文字＆タイトルケース変換 – 無料オンラインツール",
-      "description": "無料のオンライン AI テキスト変換ツール。文頭大文字、タイトルケース、Excel での大文字化、Word での小文字化など 12 種類以上の形式に即座に切り替えられます。"
+      "name": "英文大文字・小文字＆タイトルケース変換 – 無料オンラインツール",
+      "description": "無料のオンライン テキスト変換ツール。文頭大文字、タイトルケース、Excel での大文字化、Word での小文字化など 12 種類以上の形式に即座に切り替えられます。"
     },
     "lorem-ipsum": {
-      "name": "AI Lorem Ipsum ダミーテキスト生成 (1000文字・単語) – 文脈適応テキスト & HTMLタグ対応",
-      "description": "無料の AI Lorem Ipsum 生成ツール (1000文字・単語数指定)。伝統的なラテン語ダミーテキスト、業種別文脈テキスト、HTMLタグ付き出力を提供。"
+      "name": "Lorem Ipsum ダミーテキスト生成 (1000文字・単語) – 文脈適応テキスト & HTMLタグ対応",
+      "description": "無料の Lorem Ipsum 生成ツール (1000文字・単語数指定)。伝統的なラテン語ダミーテキスト、業種別文脈テキスト、HTMLタグ付き出力を提供。"
     },
     "text-diff-checker": {
-      "name": "AI 無料テキスト差分チェッカー – コード比較＆類似度判定ツール",
-      "description": "無料のオンライン AI テキスト差分比較＆類似度チェッカー。プログラムコード比較、類似率パーセント表示、ローカルファイル読み込みによる左右並列比較がブラウザ内で完結します。"
+      "name": "無料テキスト差分チェッカー – コード比較＆類似度判定ツール",
+      "description": "無料のオンライン テキスト差分比較＆類似度チェッカー。プログラムコード比較、類似率パーセント表示、ローカルファイル読み込みによる左右並列比較がブラウザ内で完結します。"
     },
     "name-combiner": {
-      "name": "AI 名前結合ツール – カップル・赤ちゃんの命名（男の子/女の子）・家の愛称（2〜4名対応）",
-      "description": "無料のオンラインAI名前結合ツール。カップルの愛称、赤ちゃんの名付け（男の子/女の子/中性）、新築住宅・別荘の命名、結婚式のハッシュタグ、グループ名を2〜4つの名前から自動生成します。"
+      "name": "名前結合ツール – カップル・赤ちゃんの命名（男の子/女の子）・家の愛称（2〜4名対応）",
+      "description": "無料のオンライン名前結合ツール。カップルの愛称、赤ちゃんの名付け（男の子/女の子/中性）、新築住宅・別荘の命名、結婚式のハッシュタグ、グループ名を2〜4つの名前から自動生成します。"
     },
     "slug-generator": {
-      "name": "AI 無料 URL スラッグ生成器 – 一括・ランダム対応 Slugify ツール",
-      "description": "無料のオンライン AI URL スラッグ生成ツール。見出しやテキストをクリーンな SEO スラッグへ即座に整え、一括作成やランダム固有スラッグ、ストップワード除外に対応します。"
+      "name": "無料 URL スラッグ生成器 – 一括・ランダム対応 Slugify ツール",
+      "description": "無料のオンライン URL スラッグ生成ツール。見出しやテキストをクリーンな SEO スラッグへ即座に整え、一括作成やランダム固有スラッグ、ストップワード除外に対応します。"
     },
     "age-calculator": {
       "name": "生年月日から年齢計算 – 年・月・日・満年齢・惑星年齢計算機",
@@ -471,12 +471,12 @@
       "suggestedToolsDescription": "日常作業に便利な他の無料オンラインツールもぜひお試しください。"
     },
     "tip-calculator": {
-      "name": "AI 無料チップ計算機 – レストラン・美容院＆割り勘スタジオ",
-      "description": "無料のオンライン AI チップ計算＆割り勘ツール。レストランや美容室・デリバリーの相場提案、税前/税後計算、定額チップ、端数切り上げ、国別マナーと計算式に対応。"
+      "name": "無料チップ計算機 – レストラン・美容院＆割り勘スタジオ",
+      "description": "無料のオンライン チップ計算＆割り勘ツール。レストランや美容室・デリバリーの相場提案、税前/税後計算、定額チップ、端数切り上げ、国別マナーと計算式に対応。"
     },
     "percentage-calculator": {
-      "name": "点数と金額のパーセント計算機 – オンライン AI パーセント計算ツール",
-      "description": "テストの得点率、SSLC試験の成績、商業割引や消費税、増加率、2つの数値の差、Excel数式をAIで即座に計算します。"
+      "name": "点数と金額のパーセント計算機 – オンライン パーセント計算ツール",
+      "description": "テストの得点率、SSLC試験の成績、商業割引や消費税、増加率、2つの数値の差、Excel数式をで即座に計算します。"
     },
     "random-number-generator": {
       "name": "乱数生成＆ルーレット – 1〜100 重複なし、コイントス・サイコロ抽選",
@@ -491,39 +491,39 @@
       "description": "消費税率に対応した高精度な割引計算機。定価からの値引き額、複合クーポンの適用結果、セット割引、実質節約額を瞬時に算出できます。"
     },
     "compound-interest-calculator": {
-      "name": "AI複利計算機（日次・月次・年次・積立投資シミュレーター）",
-      "description": "日次・月次・年次の複利計算、積立増額設定、72の法則、インフレ調整に対応した無料AI複利計算シミュレーターです。"
+      "name": "複利計算機（日次・月次・年次・積立投資シミュレーター）",
+      "description": "日次・月次・年次の複利計算、積立増額設定、72の法則、インフレ調整に対応した無料複利計算シミュレーターです。"
     },
     "loan-emi-calculator": {
-      "name": "AI ローン返済シミュレーター & 繰上返済最適化 – 住宅ローン・マイカーローン・カードローン (返済予定表 & 利息削減)",
-      "description": "無料の AI ローン返済シミュレーター。住宅ローン、自動車ローン、個人ローンの毎月返済額、繰上返済による利息軽減額、返済予定表を詳細試算。"
+      "name": "ローン返済シミュレーター & 繰上返済最適化 – 住宅ローン・マイカーローン・カードローン (返済予定表 & 利息削減)",
+      "description": "無料の ローン返済シミュレーター。住宅ローン、自動車ローン、個人ローンの毎月返済額、繰上返済による利息軽減額、返済予定表を詳細試算。"
     },
     "salary-to-hourly-calculator": {
-      "name": "AI給与・時給換算電卓（年収・月給・隔週給・税引後手取り計算）",
-      "description": "年収・月給・隔週給・時給を即時相互換算。有給休暇控除、AIフリーランス推奨単価診断、税引後手取り額シミュレーション、残業代計算に対応。"
+      "name": "給与・時給換算電卓（年収・月給・隔週給・税引後手取り計算）",
+      "description": "年収・月給・隔週給・時給を即時相互換算。有給休暇控除、フリーランス推奨単価診断、税引後手取り額シミュレーション、残業代計算に対応。"
     },
     "grade-calculator": {
-      "name": "AI最終成績計算ツール – 成績シミュレーター＆テスト採点ツール",
-      "description": "無料のオンラインAI最終成績計算ツールおよび目標成績シミュレーター。重み付け大学GPA、高校の学期成績、テストの得点をインタラクティブな目標マトリクスで計算し、シラバスやCanvasのテキストを貼り付けて瞬時に自動算出できます。"
+      "name": "最終成績計算ツール – 成績シミュレーター＆テスト採点ツール",
+      "description": "無料のオンライン最終成績計算ツールおよび目標成績シミュレーター。重み付け大学GPA、高校の学期成績、テストの得点をインタラクティブな目標マトリクスで計算し、シラバスやCanvasのテキストを貼り付けて瞬時に自動算出できます。"
     },
     "fix-my-speaker": {
       "name": "スピーカークリーナー – 水抜き＆10000 Hz ほこり除去サウンド",
       "description": "水抜き音波、10000 Hzのほこり除去音、100〜12000 Hzの周波数スイープ、左右ステレオスピーカーテストを備えた無料のオンラインスピーカークリーナー。"
     },
     "image-compressor": {
-      "name": "AI画像圧縮ツール 20KB・50KB・100KB・1MB対応 – 高精度オンライン画像縮小",
-      "description": "完全無料のAIオンライン画像圧縮ツール。20KB、50KB、100KB、200KB、1MBへの指定サイズ圧縮に対応。パスポート申請や各種証明写真、願書提出向けに画質を落とさず高速圧縮。"
+      "name": "画像圧縮ツール 20KB・50KB・100KB・1MB対応 – 高精度オンライン画像縮小",
+      "description": "完全無料のオンライン画像圧縮ツール。20KB、50KB、100KB、200KB、1MBへの指定サイズ圧縮に対応。パスポート申請や各種証明写真、願書提出向けに画質を落とさず高速圧縮。"
     },
     "image-format-converter": {
-      "name": "AI画像変換ツール JPG・Word (.docx) 変換 – 完全無料オンライン (50KB・20KB・PDF対応)",
+      "name": "画像変換ツール JPG・Word (.docx) 変換 – 完全無料オンライン (50KB・20KB・PDF対応)",
       "description": "完全無料のAIオンライン画像変換ツール。JPG、Word (.docx)、PDF、PNG、WebPへ簡単変換。公的申請向けJPG 50KB/20KB指定、写真のWord文書化、ChatGPT画像変換を完全ブラウザ完結で提供。"
     },
     "image-cropper": {
-      "name": "AI画像切り抜きツール (ピクセル・CM・図形指定) – 自動トリミング＆無料写真編集",
-      "description": "無料のAIオンライン画像切り抜きツール。ピクセル、センチメートル(cm)、300 DPI指定に対応。AI余白自動カット、被写体フォーカス、円形・星・ハート切り抜き、パスポート規定、Flutter/Angularコード出力を搭載。"
+      "name": "画像切り抜きツール (ピクセル・CM・図形指定) – 自動トリミング＆無料写真編集",
+      "description": "無料のオンライン画像切り抜きツール。ピクセル、センチメートル(cm)、300 DPI指定に対応。余白自動カット、被写体フォーカス、円形・星・ハート切り抜き、パスポート規定、Flutter/Angularコード出力を搭載。"
     },
     "image-to-pdf": {
-      "name": "AI画像PDF変換ツール オンライン – JPG・PNGをPDFに (100KB・200KB圧縮対応)",
+      "name": "画像PDF変換ツール オンライン – JPG・PNGをPDFに (100KB・200KB圧縮対応)",
       "description": "無料のAIオンライン画像PDF変換ツール。JPG、PNG、WebP、AI生成画像をサーバー送信なしでブラウザ上で100KBや200KB以下の圧縮PDFへ一括変換。"
     },
     "fancy-text-generator": {
@@ -535,16 +535,16 @@
       "description": "10000個の絵文字を1クリックで連続複製してコピーできる無料ツール。世界280カ国以上の国旗、話題の𓆉ヒエログリフ、かわいい顔文字、おしゃれな絵文字の組み合わせをiPhone、Android、SNSですぐに使えます。"
     },
     "barcode-generator": {
-      "name": "AIバーコード生成ツール無料 – Code 128・EAN-13・値札シール作成",
+      "name": "バーコード生成ツール無料 – Code 128・EAN-13・値札シール作成",
       "description": "Code 128、EAN-13、UPC-A対応の無料オンラインバーコード作成ツール。チェックデジット自動計算、商品名・価格ラベル、透過PNG/SVG保存、一括ZIP出力に対応。"
     },
     "http-header-inspector-parser": {
-      "name": "AI HTTPヘッダー解析＆インスペクター – OWASPセキュリティヘッダー診断ツール",
+      "name": "HTTPヘッダー解析＆インスペクター – OWASPセキュリティヘッダー診断ツール",
       "description": "オンラインの HTTP ヘッダーアナライザーとセキュリティヘッダー検査で、リクエストおよびレスポンスヘッダーを詳細に分析。JSON 構造に整理し、セキュリティ構成を素早く確認できます。"
     },
     "grams-to-cups-converter": {
-      "name": "無料AI グラムからカップ換算＆計量スプーン計算機 – 小麦粉・砂糖・バター",
-      "description": "最高峰の無料オンラインAIグラムからカップ換算＆お菓子作り計量計算機。小麦粉、砂糖、バター、パスタ、お米など150種類以上の食材をグラム、カップ、オンス、大さじ、小さじ、ミリリットルに正確換算。"
+      "name": "無料グラムからカップ換算＆計量スプーン計算機 – 小麦粉・砂糖・バター",
+      "description": "最高峰の無料オンライングラムからカップ換算＆お菓子作り計量計算機。小麦粉、砂糖、バター、パスタ、お米など150種類以上の食材をグラム、カップ、オンス、大さじ、小さじ、ミリリットルに正確換算。"
     },
     "size-it-up-game": {
       "name": "Size It Up 無制限＆デイリー – ビジュアルサイズ推定ゲーム",
@@ -583,8 +583,8 @@
       "description": "歴史的出来事・大発明・宇宙開発の年号を当てる無料タイムラインクイズ！毎日5問・アーカイブ・無制限対応。"
     },
     "wordle-unlimited-game": {
-      "name": "AI Wordle Unlimited 無料 – 3・4・5・6文字の無制限英単語ゲーム",
-      "description": "回数無制限で遊べる無料AI Wordle！3・4・5・6文字モード、デイリー問題、AIヒント、カスタム単語リンク対応。"
+      "name": "Wordle Unlimited 無料 – 3・4・5・6文字の無制限英単語ゲーム",
+      "description": "回数無制限で遊べる無料Wordle！3・4・5・6文字モード、デイリー問題、ヒント、カスタム単語リンク対応。"
     },
     "brain-games-online": {
       "name": "無料脳トレゲームオンライン – 毎日の脳トレクイズ＆記憶力トレーニング",
@@ -889,8 +889,8 @@
       "subtitle": "無料のオンライン Base64 エンコード & デコードツール。ファイルの Base64 化、Base64 画像デコード、URL 安全なエンコードをブラウザ上で即座に実行。"
     },
     "curlToFetch": {
-      "title": "AI cURL to Fetch & Axios 変換ツール – cURLをAxios、JS、Python、JSONにオンライン変換",
-      "subtitle": "無料のAI cURL to Fetch & Axios変換ツール。ターミナルのcURLコマンドをJavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient、JSONへ1クリックで変換します。",
+      "title": "cURL to Fetch & Axios 変換ツール – cURLをAxios、JS、Python、JSONにオンライン変換",
+      "subtitle": "無料のcURL to Fetch & Axios変換ツール。ターミナルのcURLコマンドをJavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient、JSONへ1クリックで変換します。",
       "aboutText": "当サイトのオンラインcURL to Fetch & Axios変換ツールは、現代のWeb開発を効率化するために構築されたブラウザ完結型のコード生成ツールです。cURLコマンドをJavaScriptのFetch APIおよびAxiosコードへ正確に変換し、カスタムヘッダー、クエリパラメータ、認証トークン、JSONペイロードを実用的なコードに変換します。開発者がAPI仕様書やGitHubのリポジトリにあるcURLサンプルを実務用コードへ変換する際に広く利用されています。URLパラメータ付きのAxios GET変換や、Python、Java向けのサンプル生成にも対応し、ブラウザ内処理による完全な機密性を保持しながら即座に変換を実行します。",
       "feature1": "網羅的なcURL構文解析: ヘッダー、クエリ引数、Cookie、Basic認証、マルチパートフォームデータを正確に処理",
       "feature2": "複数言語への即時出力: ネイティブFetch API、Axiosクライアント、Python requests、Java HttpClient、JSONへ一括対応",
@@ -906,7 +906,7 @@
       "faq1A": "エディタにcURLコマンドを入力するだけで変換されます。例えば `curl -X POST https://api.example.com/data -H 'Content-Type: application/json' -d '{\"key\":\"value\"}'` といったコマンドは、AxiosやFetchの非同期コードへ瞬時に変換されます。",
       "faq2Q": "cURLのGETリクエストをAxios（Axios get curl）に変換するには？",
       "faq2A": "クエリパラメータや認証ヘッダーを含むcURL GETコマンドの変換も瞬時に完了します。例えば `curl -X GET \"https://api.velnoxlabs.com/items?category=tools&limit=25\" -H \"Authorization: Bearer token\"` は、`axios.get(url, { headers })` を使ったスマートなAxiosコードに変換されます。リクエストインスペクターがパラメータを自動抽出します。",
-      "faq3Q": "このAI cURL変換ツールをPythonやJavaで利用するには？",
+      "faq3Q": "このcURL変換ツールをPythonやJavaで利用するには？",
       "faq3A": "JavaScriptのFetchやAxiosに加えて、Pythonの `requests` やモダンなJava 11以降の `HttpClient` 向けコードも1クリックで出力できます。対応する言語タブを選ぶだけで構文を確認できます。",
       "faq4Q": "複雑なJSONデータやGitHub APIの形式に対応していますか？",
       "faq4A": "はい。ネストされたJSONペイロード、URLパラメータ、Bearerトークン、Basic認証（-u）に対応しています。GitHub、Stripe、Twilioなどの主要API呼び出しをブラウザ内のみで安全に処理します。",
@@ -924,8 +924,8 @@
       "headersCount": "ヘッダー ({count})"
     },
     "curlToPython": {
-      "title": "AI cURLからPython Requestsへのオンライン変換ツール – cURLからPostman＆PythonからcURLへ",
-      "subtitle": "無料のオンラインAI cURLからPython Requestsへの変換ツール。cURLターミナルコマンドを直ちに明瞭なPythonコードに変換します。",
+      "title": "cURLからPython Requestsへのオンライン変換ツール – cURLからPostman＆PythonからcURLへ",
+      "subtitle": "無料のオンラインcURLからPython Requestsへの変換ツール。cURLターミナルコマンドを直ちに明瞭なPythonコードに変換します。",
       "aboutText": "本オンライン cURL から Python Requests 変換ツールは、エンジニアやデータアナリスト向けに開発された高速Webツールです。従来型のレガシーツールに代わる安全なローカル完結型ソリューションとして、ターミナルコマンドを読みやすい辞書形式の Python requests コードへとスムーズに変換します。Pythonスクリプトの出力にとどまらず、Bashの複雑なワンライナーを保守性の高いコードへと整理するシェル変換ツールとしても重宝します。Postmanでのリクエスト作成やHTTPプロトコルの詳細確認、ヘッダー検査などにも幅広く利用されています。ネストしたJSONデータにも対応し、-d や --data の内容をPythonネイティブな辞書型へ安全に変換します。",
       "feature1": "Pythonicなコード出力：ヘッダーやデータをネイティブなPython辞書形式として正確にフォーマット",
       "feature2": "スマートな認証＆JSON判定：-uオプションをHTTPBasicAuthに、JSONデータをjson=引数に自動バインド",
@@ -1077,8 +1077,8 @@
       "faq4A": "同じ価格の製品を2点選び、そのうち1点分が無料になる場合、全体としてちょうど50%引きに相当します。3点選んで1点無料になる場合は、実質33.33%引きとなります。"
     },
     "gradeCalculator": {
-      "title": "AI最終成績計算ツール – 成績シミュレーター＆テスト採点ツール",
-      "subtitle": "無料のオンラインAI最終成績計算ツールおよび目標成績シミュレーター。重み付け大学GPA、高校の学期成績、テストの得点をインタラクティブな目標マトリクスで計算できます。",
+      "title": "最終成績計算ツール – 成績シミュレーター＆テスト採点ツール",
+      "subtitle": "無料のオンライン最終成績計算ツールおよび目標成績シミュレーター。重み付け大学GPA、高校の学期成績、テストの得点をインタラクティブな目標マトリクスで計算できます。",
       "aboutText": "当「最終成績計算器＆目標成績シミュレーター」は、高校生、大学生、指導教員、保護者のために開発された総合学習評価ツールです。日々の課題や宿題の採点を行う教員用評価ツールとしても、定期テストや試験の得点管理ツールとしても、学業成績の把握を格段に簡素化します。学期全体の総合成績や学期ごとの中間評価を的確に把握でき、高校生が重視する GPA 計算や、総得点制・加重配点制のシラバスにも柔軟に対応します。便利な目標予測（What-If）機能により、希望する最終評価を獲得するために今後の期末試験で何点取る必要があるかを正確に導き出せます。",
       "feature1": "自由な配分比率設定：課題や試験を無制限に追加し、それぞれに個別のパーセント比率を設定可能",
       "feature2": "期末試験の目標逆算：希望する目標グレード（Aや85%など）に届くための必要点数を自動計算",
@@ -1110,7 +1110,7 @@
       "testQuickPreset": "問題数のクイック選択"
     },
     "hashGenerator": {
-      "title": "AI オンラインハッシュ生成＆検証ツール (MD5, SHA256, Bcrypt, ファイル対応)",
+      "title": "オンラインハッシュ生成＆検証ツール (MD5, SHA256, Bcrypt, ファイル対応)",
       "subtitle": "無料オンラインハッシュ生成ツール。ブラウザ上で SHA-256、MD5、SHA-512 の暗号化ハッシュ値を瞬時に生成。外部通信なしで安心のセキュリティ。",
       "aboutText": "当オンラインハッシュ計算ツールは、ソフトウェア開発者、セキュリティ技術者、インフラ管理者のために設計された高性能なブラウザ完結型暗号ユーティリティです。デスクトップ専用ソフトを端末にセットアップすることなく、手軽に利用できる軽量な代替手段として活躍します。旧来の整合性確認に用いられる MD5 の照合、現代のセキュリティ標準である SHA-256 の算出、信頼性の高い SHA256 オンライン照合に至るまで、メモリ上で瞬時にダイジェスト値を算出します。Bcrypt のようなソルト付き反復計算を伴う認証向けアルゴリズムとは異なり、本ツールはパスワードのハッシュ値検証やファイルの完全性確認に最適であり、データが外部サーバーへ送信される心配は一切ありません。",
       "feature1": "複数アルゴリズムの同時算出：入力と同時にMD5、SHA-256、SHA-512のハッシュダイジェストを並行生成",
@@ -1139,7 +1139,7 @@
       "tabBcrypt": "Bcrypt＆パスワード",
       "tabMatcher": "ハッシュ一致判定＆照合",
       "tabCode": "プログラムコード実装例",
-      "tabHashtags": "AI SNSハッシュタグ生成",
+      "tabHashtags": "SNSハッシュタグ生成",
       "uppercaseActive": "大文字",
       "lowercaseActive": "小文字",
       "hmacMode": "HMACモード (秘密鍵認証)",
@@ -1170,14 +1170,14 @@
       "matchFailedTitle": "チェックサムが一致しません！",
       "matchFailedDesc": "2つのハッシュ値が異なります。ファイルや文字列が破損・改ざんされているか、異なるアルゴリズムが使用されている可能性があります。",
       "codeSnippetsTitle": "多言語対応 暗号化コード実装例 (PHP, Java, Python, Node.js, Go)",
-      "hashtagGeneratorTitle": "AI SNSハッシュタグ生成ツール (Instagram, TikTok, X対応)",
+      "hashtagGeneratorTitle": "SNSハッシュタグ生成ツール (Instagram, TikTok, X対応)",
       "quickTopics": "クイックカテゴリ",
-      "generateHashtagsBtn": "AIハッシュタグを生成",
+      "generateHashtagsBtn": "ハッシュタグを生成",
       "tagsGenerated": "個のハッシュタグが生成されました",
       "copyAllHashtags": "すべてのハッシュタグをコピー"
     },
     "hmacGenerator": {
-      "title": "AI オンラインHMAC-SHA256生成ツール – 秘密鍵ジェネレーター＆PBKDF2検証器",
+      "title": "オンラインHMAC-SHA256生成ツール – 秘密鍵ジェネレーター＆PBKDF2検証器",
       "subtitle": "無料オンライン HMAC-SHA256 署名生成器。SHA256、SHA512、MD5 の認証コードを即座に計算。16進数および Base64 形式の検証に対応。",
       "aboutText": "当オンライン HMAC-SHA256 署名計算ツールは、バックエンドエンジニア、クラウド技術者、セキュリティ監査担当者のために設計された専門暗号ユーティリティです。サーバー通信を介さずブラウザ内で高速に動作し、RFC 2104 および FIPS PUB 198 の業界標準に準拠したメッセージ認証符号（HMAC）を算出します。Webhook の整合性確認で広く使われる SHA256 の認証や、AWS、Stripe、GitHub などの API 署名に必要な Base64 連携に至るまで、ローカル環境で安全に処理されます。Python の `hmac.new()` や Java の `Mac.getInstance(\"HmacSHA256\")` で生成された認証ダイジェストと完全に一致するかを検証するのに最適な環境を提供します。",
       "feature1": "主要アルゴリズムの完全対応：業界標準のHMAC-SHA256、HMAC-SHA512、HMAC-MD5の正確な計算を提供",
@@ -1246,7 +1246,7 @@
       "codeSnippetsSubtitle": "Webhookリクエストの署名生成と検証にそのまま使える本番対応コード実装集。"
     },
     "htmlEncoderDecoder": {
-      "title": "AI オンラインHTMLエンコーダー＆デコーダー – HTMLエンティティ・プレーンテキスト変換",
+      "title": "オンラインHTMLエンコーダー＆デコーダー – HTMLエンティティ・プレーンテキスト変換",
       "subtitle": "無料オンライン HTML エンコーダー＆デコーダー。HTML 特殊文字の実体参照変換やプレーンテキストへの復元をブラウザ上で即座に実行。",
       "aboutText": "当オンライン HTML 実体参照エンコーダー＆デコーダーは、Web 開発者が特殊記号のエスケープやエスケープされたマークアップの復元を行うために設計された高機能ツールです。ブラウザ上で動作する無料の軽量ツールとして、予約文字（&lt;, &gt;, &amp;, &quot;, &#39;）を安全な実体参照コードに置き換え、元のテキストへと正確に戻します。W3Schools などのリファレンス表や静的な PDF チートシートを調べる手間に代わる便利なツールとして定評があります。クロスサイトスクリプティング（XSS）対策としての文字列無害化、技術文書でのコード表示、JavaScript による DOM 解析処理に至るまで、ローカル環境で瞬時に処理を完了します。",
       "feature1": "双方向の即時変換：エンコード（文字列→HTMLエンティティ）とデコード（エンティティ→平文）を素早く切り替え",
@@ -1298,7 +1298,7 @@
       "searchEntitiesPlaceholder": "記号、名前、コードで検索..."
     },
     "httpHeaderInspector": {
-      "title": "AI HTTPヘッダー解析＆インスペクター – OWASPセキュリティヘッダー診断ツール",
+      "title": "HTTPヘッダー解析＆インスペクター – OWASPセキュリティヘッダー診断ツール",
       "subtitle": "オンラインの HTTP ヘッダーアナライザーとセキュリティヘッダー検査で、リクエストおよびレスポンスヘッダーを詳細に分析。JSON 構造に整理し、セキュリティ構成を素早く確認できます。",
       "aboutText": "当ツールの HTTP ヘッダーアナライザーは、ウェブ開発者、DevSecOps エンジニア、システム管理者のために構築された高機能なブラウザ完結型ヘッダー診断スイートです。業界のベストプラクティスに基づいたセキュリティヘッダー検査を素早く実施したい場合や、JavaScript の処理フローでヘッダーを構造化したい場合など、複数行の生のヘッダーテキストを直感的なキーと値の表に瞬時に分解します。開発現場では、Chrome の通信デバッグ時に取得した HTTP ヘッダーを確認したり、Snyk 等のセキュリティ基準に照らし合わせて安全設定を検証したりする場面が日常的に発生します。API レスポンスの HTTP ヘッダーサンプルを評価する際も、キャッシュ制御ディレクティブを確認する際も、当 JavaScript ツールはサーバーとの通信を一切行わず、100% 完全なプライバシー保護下でローカル分析を行います。",
       "feature1": "複数行テキストの即時分解：ステータス行を自動除外し、生のヘッダーを整然としたキーと値のペアに整理",
@@ -1351,7 +1351,7 @@
       "searchDictPlaceholder": "ヘッダーを検索 (例: Cache-Control, HSTS, CORS)..."
     },
     "invoiceGenerator": {
-      "title": "無料AI請求書作成ツール – 透かしなしPDF出力・適格請求書対応",
+      "title": "無料請求書作成ツール – 透かしなしPDF出力・適格請求書対応",
       "subtitle": "わずか数秒でプロ仕様の請求書を作成——透かしなしPDF出力、多通貨対応、完全無料・登録不要。",
       "aboutText": "無料請求書ジェネレーターは、フリーランス、個人事業主、中小企業向けに設計された完全ブラウザ完結型の請求書作成ツールです。複数明細行の自動計算、消費税率、割引、送料、支払期日、振込先備考欄の設定に対応。入力と同時にプレビュー画面がリアルタイムに更新され、ワンクリックで印刷対応の高品質ベクターPDFを生成可能。アカウント登録も月間制限もなく、完全無料でご利用いただけます。",
       "feature1": "正確な明細連動計算：小計、消費税額、値引き額、最終請求金額をリアルタイムで自動計算",
@@ -1374,9 +1374,9 @@
       "faq4A": "「PDFをダウンロード」を押すと端末にPDFファイルが保存されますので、それをメールに添付して送付するか、印刷してご郵送ください。"
     },
     "jsonToGoStruct": {
-      "title": "AI JSONからGo構造体へのオンライン変換ジェネレーター",
+      "title": "JSONからGo構造体へのオンライン変換ジェネレーター",
       "subtitle": "JSON、Python辞書、JavaScriptオブジェクトを最新のGo 1.18+ any、time.Time、ポインタ型、omitemptyタグ、json.Unmarshal補助関数を備えた標準的なGo構造体に変換します。",
-      "aboutText": "AI JSON to Go Struct Generatorは、JSONデータ、Python辞書、JavaScriptオブジェクトから、清潔で慣用的なGo構造体を自動生成する高性能開発ツールです。最新のGo 1.18+ any、null値用ポインタ型（*string、*int64）、ISOタイムスタンプ認識（time.Time）、各種タグ（json、bson、yaml、gorm）に対応しています。",
+      "aboutText": "JSON to Go Struct Generatorは、JSONデータ、Python辞書、JavaScriptオブジェクトから、清潔で慣用的なGo構造体を自動生成する高性能開発ツールです。最新のGo 1.18+ any、null値用ポインタ型（*string、*int64）、ISOタイムスタンプ認識（time.Time）、各種タグ（json、bson、yaml、gorm）に対応しています。",
       "feature1": "慣用的な頭字語の命名: ID、URL、API、UUID、IP、HTTPなどの頭字語をGo公式規約に従って大文字に自動変換",
       "feature2": "Go 1.18+最新仕様対応: 非推奨となった'interface{}'の代わりに'any'を採用し、任意フィールドをポインタ化",
       "feature3": "複数タグ生成: JSON、BSON（MongoDB）、YAML、XML、GORM、SQLタグに対応し、omitemptyの付与も可能",
@@ -1436,7 +1436,7 @@
       "faq5A": "はい。柔軟なパーサーにより、True、False、Noneを含むPython辞書や、クォートなしキーのJavaScriptオブジェクトも自動変換できます。"
     },
     "jsonToPydantic": {
-      "title": "AI対応 JSON・Pydanticモデル & Pythonデータクラス生成ツール",
+      "title": "対応 JSON・Pydanticモデル & Pythonデータクラス生成ツール",
       "subtitle": "JSON、Python辞書、JSオブジェクトを型安全なPydantic V2モデルや標準データクラスへ高精度に変換。model_validate_jsonおよびJsonValueに完全対応。",
       "aboutText": "JSONからPydantic＆Dataclassへの変換ツールは、PythonおよびFastAPI開発者のための型定義生成ツールです。任意のJSONデータ構造を解析し、Pydantic V2（BaseModel）やPython 3.10+標準の@dataclass定義を自動出力。基本型の推論、ネストされたサブモデルの分離、Optional[T]やList[T]のアノテーション付与、Python予約語と競合するキーに対するField(alias=\"...\")の自動補完を備えています。",
       "feature1": "PydanticとDataclassの双方に対応：Pydantic V2モデルと標準ライブラリ@dataclassをワンクリックで切り替え",
@@ -1543,8 +1543,8 @@
       "faq3A": "追加のライブラリ導入やターミナル操作が不要で、ブラウザ上で直感的にスキーマを確認・コピーできる利便性があります。",
       "faq4Q": "Python、Java、C++ の開発にも利用できますか？",
       "faq4A": "Zod 自体は TypeScript 専用ですが、生成されたスキーマ構造をもとに Python の Pydantic や Java、C++ のデータクラス設計にスムーズに反映できます。",
-      "title": "無料AI JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
-      "subtitle": "最高峰の無料オンラインAI JSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。",
+      "title": "無料JSONからZodスキーマジェネレーター – 高精度型推論＆TypeScriptビルダー (Transform.tools代替)",
+      "subtitle": "最高峰の無料オンラインJSONからZodスキーマジェネレーター。JSONからZodスキーマ、JSONスキーマ(Draft-07)、Python Pydantic、Java DTOへスマート変換。完全クライアント処理で安全に型定義を生成。",
       "clientSideNotice": "100% ブラウザ内完結の安全処理（サーバー送信なし）",
       "aiInferenceBadge": "スマート型推論＆パターン認識エンジン",
       "presets": "サンプル設定",
@@ -1599,8 +1599,8 @@
       "faq3A": "はい、区切り線で分かれた各ドキュメントをJSON配列の要素としてきれいに整理して出力します。",
       "faq4Q": "入力したサーバー設定データの安全性は？",
       "faq4A": "完全に安全です。すべての変換処理はお使いの端末のブラウザ内メモリでのみ動作し、通信は行われません。",
-      "title": "AI対応 JSON・YAML相互変換オンライン – 無料 Swagger、Kubernetes、Docker対応フォーマッター",
-      "subtitle": "Python辞書(True/None)、JavaScriptオブジェクト、Kubernetes複数リソース(---)、Swagger、Spring YAMLの構文を自動処理するAI対応コンバーターです。",
+      "title": "対応 JSON・YAML相互変換オンライン – 無料 Swagger、Kubernetes、Docker対応フォーマッター",
+      "subtitle": "Python辞書(True/None)、JavaScriptオブジェクト、Kubernetes複数リソース(---)、Swagger、Spring YAMLの構文を自動処理する対応コンバーターです。",
       "clientSideNotice": "100% ブラウザ内完結の安全処理（サーバー送信なし）",
       "presets": "サンプル設定",
       "presetOpenApi": "Swagger / OpenAPI 3.0",
@@ -1697,7 +1697,7 @@
       "securityScore": "セキュリティ健全度スコア"
     },
     "loanEmiCalculator": {
-      "title": "AI ローン返済シミュレーター & 繰上返済最適化",
+      "title": "ローン返済シミュレーター & 繰上返済最適化",
       "subtitle": "毎月の返済額を瞬時に算出し、繰上返済や増額返済による利息削減効果と返済予定表を詳細に確認できます。",
       "homeLoan": "住宅ローン",
       "carLoan": "マイカーローン",
@@ -1722,7 +1722,7 @@
       "payoffBy": "完済予定年月 : {date}",
       "prepaymentSuccessTitle": "利息軽減効果が反映されました",
       "prepaymentSavingsNotice": "利息を {savedInterest} 削減し、返済期間を {months} ヶ月短縮できます！",
-      "aiInsightsTitle": "AI 財務診断アドバイス",
+      "aiInsightsTitle": "財務診断アドバイス",
       "totalPrincipal": "元金総額",
       "totalInterest": "お支払利息総額",
       "totalPaid": "総返済金額",
@@ -1742,7 +1742,7 @@
       "compareRow1Velnox": "3種類の柔軟な試算 (毎月・一括・段階増額)",
       "compareRow1Bank": "機能がないか簡易的",
       "compareRow1Excel": "複雑な計算式が必要",
-      "compareRow2Feature": "AI 利息診断機能",
+      "compareRow2Feature": "利息診断機能",
       "compareRow2Velnox": "利息負担率の警告と削減提案を即時表示",
       "compareRow2Bank": "非対応",
       "compareRow2Excel": "非対応",
@@ -1754,10 +1754,10 @@
       "compareRow4Velnox": "100% ブラウザ内で完結 (外部送信なし)",
       "compareRow4Bank": "連絡先の入力を求められる場合あり",
       "compareRow4Excel": "ローカルファイル管理が必要",
-      "aboutText": "AI ローン返済シミュレーターは、住宅ローンやオートローン、教育資金などの元利均等返済計画を精密に算出する金融計算ツールです。残高スライド計算方式を基礎とし、毎月の余裕資金による繰上返済やボーナス等のスポット充当がもたらす期間短縮と利息削減を可視化します。",
+      "aboutText": "ローン返済シミュレーターは、住宅ローンやオートローン、教育資金などの元利均等返済計画を精密に算出する金融計算ツールです。残高スライド計算方式を基礎とし、毎月の余裕資金による繰上返済やボーナス等のスポット充当がもたらす期間短縮と利息削減を可視化します。",
       "feature1": "元利均等返済の厳密計算: 金融機関標準の算式に基づき、1円単位まで正確な支払額を計算。",
       "feature2": "3通りの繰上返済比較: 毎月の少額増額、特定年の一括返済、定期増額の効果を検証可能。",
-      "feature3": "AI 利息比率アドバイス: 元金に対する利息過多を検知し、最適な返済戦略を提案。",
+      "feature3": "利息比率アドバイス: 元金に対する利息過多を検知し、最適な返済戦略を提案。",
       "feature4": "年次・月次の償還予定表: 借入残高の推移を表で把握でき、CSVファイルとして一括保存可能。",
       "step1Title": "借入目的と金額の選択",
       "step1Body": "住宅、自動車、教育などのプリセットから選択するか、ご希望の借入金額を入力します。",
@@ -1775,9 +1775,9 @@
       "faq4A": "いいえ。すべての計算処理はお客様のブラウザ内メモリでのみ実行され、外部サーバーに送信または記録されることは一切ありません。"
     },
     "loremIpsum": {
-      "title": "AI Lorem Ipsum ダミーテキスト生成 (1000文字・単語)",
+      "title": "Lorem Ipsum ダミーテキスト生成 (1000文字・単語)",
       "subtitle": "指定文字数 (1000文字など)、単語数、HTMLタグ、デザイン試作用の文脈適応ダミーテキストを瞬時に生成します。",
-      "aboutText": "AI Lorem Ipsum 生成ツールは、デザイナーやウェブ制作者のための高度なダミーテキスト作成ツールです。従来の単調なラテン語にとどまらず、テキスト枠の検証に適した厳密な文字数指定（1000文字など）、単語数、段落数、さらに HTML・Markdown・JSON 形式での構造化出力をサポートします。IT・クラウド・電子商取引・医療などの文脈に即したテキストにより、本番環境さながらのレイアウト確認が可能です。",
+      "aboutText": "Lorem Ipsum 生成ツールは、デザイナーやウェブ制作者のための高度なダミーテキスト作成ツールです。従来の単調なラテン語にとどまらず、テキスト枠の検証に適した厳密な文字数指定（1000文字など）、単語数、段落数、さらに HTML・Markdown・JSON 形式での構造化出力をサポートします。IT・クラウド・電子商取引・医療などの文脈に即したテキストにより、本番環境さながらのレイアウト確認が可能です。",
       "feature1": "文字数・単語数の厳密指定: 1000文字ジャスト、500単語など自由な長さをリアルタイム統計とともに生成。",
       "feature2": "業種に応じた文脈ダミーテキスト: キケロの古典ラテン語、SaaS技術、ネット販売、金融、医療など多彩な語彙に対応。",
       "feature3": "HTML・Markdown タグ自動付与: 段落を <p> タグ、リストを <ul><li>、または Markdown 記法で瞬時に装飾。",
@@ -1798,9 +1798,9 @@
       "faq4A": "はい。生成されたすべての文章は著作権フリーであり、個人制作から受託開発、商用プロジェクトまで制限なく利用できます。"
     },
     "markdownToHtml": {
-      "title": "AI Markdown HTML リアルタイム変換 & HTML Markdown 逆変換",
+      "title": "Markdown HTML リアルタイム変換 & HTML Markdown 逆変換",
       "subtitle": "GitHub 仕様 Markdown (GFM) をリアルタイムでセマンティック HTML に変換し、Google ドキュメントや Gmail 向けの装飾テキストとしてコピー、または HTML を Markdown へ復元します。",
-      "aboutText": "AI Markdown HTML リアルタイム変換ツールは、GitHub Flavored Markdown (GFM) や CommonMark 記法を構造化された HTML または書式付きリッチテキストへ瞬時に変換する処理エンジンです。見出し (# から h1-h6)、文字装飾、引用、タスクリスト (- [x])、コードブロック、GFM 表、リンクを正確な要素へ変換します。HTML から Markdown への逆変換機能も備えており、技術文書作成者やブロガーにとって導入不要な理想の Pandoc 代替ツールとなります。",
+      "aboutText": "Markdown HTML リアルタイム変換ツールは、GitHub Flavored Markdown (GFM) や CommonMark 記法を構造化された HTML または書式付きリッチテキストへ瞬時に変換する処理エンジンです。見出し (# から h1-h6)、文字装飾、引用、タスクリスト (- [x])、コードブロック、GFM 表、リンクを正確な要素へ変換します。HTML から Markdown への逆変換機能も備えており、技術文書作成者やブロガーにとって導入不要な理想の Pandoc 代替ツールとなります。",
       "feature1": "リアルタイム視覚・コードプレビュー: 入力と同時にレンダリング結果の書式表示と整理された HTML コードを切り替えて確認可能。",
       "feature2": "Google ドキュメント・Gmail 向け 1 クリックコピー: ブラウザ標準機能により装飾付きリッチテキストとしてクリップボードへ保存し、生のタグなしで貼り付け可能。",
       "feature3": "GFM 表およびタスクリスト完全対応: 列の配置指定 (| 列 |)、チェックボックス、目次自動生成に標準対応。",
@@ -1821,7 +1821,7 @@
       "faq4A": "いいえ。すべての解析処理はお使いのブラウザ内部メモリで完結します。大切な文書やデータが外部に送信される心配はありません。"
     },
     "mimeTypeLookup": {
-      "aboutText": "当サイトのAI MIMEタイプ検索 & ファイル検証ツールは、Web開発者、ネットワークエンジニア、セキュリティ専門家向けのリファレンスユーティリティです。ファイル拡張子を公式のIANAメディアタイプおよび16進数マジックバイト署名と照合します。PDF、DOCX、PNG、WebP、AVIF、MP4、WOFF2、JSON、WASMなど120種類以上の規格を網羅。ブラウザ完結型のローカルファイル検査機能により、外部サーバーへデータを送信することなく、ファイルの冒頭16バイトから真のファイル種別を判定し拡張子の改ざんを暴きます。",
+      "aboutText": "当サイトのMIMEタイプ検索 & ファイル検証ツールは、Web開発者、ネットワークエンジニア、セキュリティ専門家向けのリファレンスユーティリティです。ファイル拡張子を公式のIANAメディアタイプおよび16進数マジックバイト署名と照合します。PDF、DOCX、PNG、WebP、AVIF、MP4、WOFF2、JSON、WASMなど120種類以上の規格を網羅。ブラウザ完結型のローカルファイル検査機能により、外部サーバーへデータを送信することなく、ファイルの冒頭16バイトから真のファイル種別を判定し拡張子の改ざんを暴きます。",
       "feature1": "双方向検索 & 120種類以上のIANA規格: 拡張子（.json）、MIME文字列、または形式の概要から即座に絞り込み。",
       "feature2": "バイナリ・マジックバイト（16進数署名）表示: PNGの「89 50 4E 47」など公式シグネチャを正確に確認可能。",
       "feature3": "ブラウザ内完結のファイル検査 & 拡張子偽装検知: ファイルをドラッグ＆ドロップするだけで、実行ファイル等の危険な偽装を瞬時に判別。",
@@ -1840,12 +1840,12 @@
       "faq3A": "はい。最新の次世代画像フォーマット（image/webp、image/avif）やフォント（font/woff2）など現代のWeb標準を網羅しています。",
       "faq4Q": "このデータはIANAの公式仕様に基づいていますか？",
       "faq4A": "はい。IANAが管理する公式メディアタイプリストおよび各RFCの定義に準拠して正確にまとめられています。",
-      "title": "AI MIME タイプ検索 & ファイル検証ツール – Content-Type & マジックバイト解析",
+      "title": "MIME タイプ検索 & ファイル検証ツール – Content-Type & マジックバイト解析",
       "subtitle": "120種類以上のIANAメディア規格を検索し、バイナリヘッダー（マジックバイト）を検証。偽装された拡張子を検知し、Nginx・Apache・Express・S3用の設定コードを即座に生成します。"
     },
     "nameCombiner": {
-      "title": "AI 名前結合ツール – カップル・赤ちゃんの命名（男の子/女の子）・家の愛称（2〜4名対応）",
-      "subtitle": "カップル、赤ちゃんの名付け、住宅や別荘のネーミング、友達グループ向けの無料AI名前結合ツール。2人〜4人の名前を音韻調和アルゴリズムで美しくブレンドします。",
+      "title": "名前結合ツール – カップル・赤ちゃんの命名（男の子/女の子）・家の愛称（2〜4名対応）",
+      "subtitle": "カップル、赤ちゃんの名付け、住宅や別荘のネーミング、友達グループ向けの無料名前結合ツール。2人〜4人の名前を音韻調和アルゴリズムで美しくブレンドします。",
       "firstName": "名前 1:",
       "firstNamePlaceholder": "例: レン",
       "secondName": "名前 2:",
@@ -1873,8 +1873,8 @@
       "noFavorites": "お気に入りはまだありません。ハートマークを押して保存できます。",
       "clearFavorites": "一覧をクリア",
       "weddingHashtag": "結婚ハッシュタグ",
-      "aboutText": "当サイトの無料オンラインAI名前結合ツールは、人生の節目や家族の絆を形にするための音声言語合成ユーティリティです。カップルのロマンチックなペアネームや結婚式用のハッシュタグ、両親の名前の響きを取り入れた赤ちゃんの名前（男の子・女の子・中性）、家族の家や別荘の愛称など、AI音韻エンジンが発音の美しさ（メロディックスコア）を評価しながら多彩な候補をリアルタイムで生成します。最大4名までの名前の合成に対応し、すべての処理はお使いの端末内で安全に完結します。",
-      "feature1": "AI音韻・メロディックエンジン: 音節の区切りを解析し、82〜99%の音韻流暢性スコアを付与。発音しにくい子音の重複を自動回避します。",
+      "aboutText": "当サイトの無料オンライン名前結合ツールは、人生の節目や家族の絆を形にするための音声言語合成ユーティリティです。カップルのロマンチックなペアネームや結婚式用のハッシュタグ、両親の名前の響きを取り入れた赤ちゃんの名前（男の子・女の子・中性）、家族の家や別荘の愛称など、音韻エンジンが発音の美しさ（メロディックスコア）を評価しながら多彩な候補をリアルタイムで生成します。最大4名までの名前の合成に対応し、すべての処理はお使いの端末内で安全に完結します。",
+      "feature1": "音韻・メロディックエンジン: 音節の区切りを解析し、82〜99%の音韻流暢性スコアを付与。発音しにくい子音の重複を自動回避します。",
       "feature2": "赤ちゃんの性別フィルター（男の子 / 女の子 / 中性）: 男の子らしい力強い響き、女の子らしい優しい響き、中性的な名前へワンクリックで絞り込み。",
       "feature3": "結婚式ハッシュタグ & SNSアカウント名: 結婚式の招待状やInstagram・TikTokで使える愛らしいカップル向けタグやハンドルネームを作成。",
       "feature4": "WhatsApp共有 & 一括ダウンロード: お気に入りの候補をリスト化し、家族へWhatsAppで直接共有したり、TXTやCSV形式で保存可能。",
@@ -1894,8 +1894,8 @@
       "faq4A": "完全無料です。利用回数の上限や有料会員登録などはなく、すべての端末で即座に快適にご利用いただけます。"
     },
     "nanoidGenerator": {
-      "title": "AI NanoID オンライン生成ツール – カスタム文字セット & 衝突確率計算機",
-      "subtitle": "無料のAI NanoIDオンライン生成ツール。衝突確率計算機、カスタム文字セット設定、Stripe風プレフィックス、一括エクスポート機能を備え、npm・Python・Rust・Go・C#に対応した軽量で高速なUUID代替ツール。",
+      "title": "NanoID オンライン生成ツール – カスタム文字セット & 衝突確率計算機",
+      "subtitle": "無料のNanoIDオンライン生成ツール。衝突確率計算機、カスタム文字セット設定、Stripe風プレフィックス、一括エクスポート機能を備え、npm・Python・Rust・Go・C#に対応した軽量で高速なUUID代替ツール。",
       "length": "識別子の長さ:",
       "lengthPlaceholder": "長さを入力（標準 21）",
       "batchCount": "一括生成数:",
@@ -1919,9 +1919,9 @@
       "outputPlaceholder": "作成された NanoID がここに表示されます...",
       "comparisonTitle": "NanoID と UUID v4 の詳細比較",
       "codeSnippetsTitle": "開発者向けコード連携例",
-      "aboutText": "無料のオンラインAI NanoID生成ツールは、Yuuniworksや一般的なUUIDジェネレーターの高性能な代替として設計されたブラウザ完結型の暗号ユーティリティです。外部ライブラリのインストール不要で、Andrey Sitnik氏の公式NanoID仕様に準拠したビットマスク拒否サンプリングを採用し、剰余バイアス（Modulo Bias）を完全に排除した高品質な一意識別子を生成します。UUID v4と比較して40%短く（36文字に対し21文字）、64種類のURLセーフ文字セットにより同等以上の耐衝突性を実現。生成速度を自由に調整できる衝突確率シミュレーター、データベース規模に応じたAI長さ最適化機能、Stripe形式のエンティティ接頭辞、最大500件の一括生成、JSON/CSV/TXTエクスポート、シャノン情報量（エントロピー）検証ツールを完備し、クライアント端末内で安全に動作します。",
+      "aboutText": "無料のオンラインNanoID生成ツールは、Yuuniworksや一般的なUUIDジェネレーターの高性能な代替として設計されたブラウザ完結型の暗号ユーティリティです。外部ライブラリのインストール不要で、Andrey Sitnik氏の公式NanoID仕様に準拠したビットマスク拒否サンプリングを採用し、剰余バイアス（Modulo Bias）を完全に排除した高品質な一意識別子を生成します。UUID v4と比較して40%短く（36文字に対し21文字）、64種類のURLセーフ文字セットにより同等以上の耐衝突性を実現。生成速度を自由に調整できる衝突確率シミュレーター、データベース規模に応じた長さ最適化機能、Stripe形式のエンティティ接頭辞、最大500件の一括生成、JSON/CSV/TXTエクスポート、シャノン情報量（エントロピー）検証ツールを完備し、クライアント端末内で安全に動作します。",
       "feature1": "CSPRNG 暗号学的乱数生成: Web Crypto APIとビットマスク拒否サンプリングによる剰余バイアスの完全排除。",
-      "feature2": "リアルタイム衝突確率シミュレータ: 生成速度（100件/時〜10万件/秒）に応じた正確な計算とAIデータベース規模分析。",
+      "feature2": "リアルタイム衝突確率シミュレータ: 生成速度（100件/時〜10万件/秒）に応じた正確な計算とデータベース規模分析。",
       "feature3": "多彩な文字セットとStripe風接頭辞: URLセーフ、数字、見間違い防止クーポン用プリセット、型安全な接頭辞（usr_, ord_, txn_）。",
       "feature4": "一括生成とファイル書き出し: 最大500件のNanoIDをワンクリックで生成し、JSON配列、CSV、テキスト形式で即座に保存可能。",
       "step1Title": "長さと生成個数を指定",
@@ -1940,12 +1940,12 @@
       "faq4A": "登録不要・完全無料です。すべての乱数取得はブラウザ内のローカル環境で行われるため、作成された ID が外部へ送信される心配はありません。"
     },
     "percentageCalculator": {
-      "title": "点数と金額のパーセント計算機 – オンライン AI パーセント計算ツール",
-      "subtitle": "テストの得点率、SSLC試験の成績、商業割引や消費税、増加率、2つの数値の差、Excel数式をAIで即座に計算します。",
+      "title": "点数と金額のパーセント計算機 – オンライン パーセント計算ツール",
+      "subtitle": "テストの得点率、SSLC試験の成績、商業割引や消費税、増加率、2つの数値の差、Excel数式をで即座に計算します。",
       "tabGeneral": "基本計算・2つの数値",
       "tabMarks": "テスト成績・SSLC試験",
       "tabMoney": "金額・ビジネス計算",
-      "tabAi": "AI スマート解析",
+      "tabAi": "スマート解析",
       "modeOf": "Y の X%",
       "modeIsWhatPercent": "X は Y の何%",
       "modeIncrease": "増加率 (%)",
@@ -2027,10 +2027,10 @@
       "profitAmount": "粗利総額",
       "profitMargin": "売上総利益率 (%)",
       "markupPercent": "原価加算率 (%)",
-      "aiTitle": "AI 自然言語パーセント計算アシスタント",
-      "aiSubtitle": "日常の言葉や文章をそのまま入力するだけで、AIが自動で数式を認識して解を導きます。",
+      "aiTitle": "自然言語パーセント計算アシスタント",
+      "aiSubtitle": "日常の言葉や文章をそのまま入力するだけで、が自動で数式を認識して解を導きます。",
       "aiPlaceholder": "例: 4500円に対する消費税10%はいくら？ や SSLCで600点中520点取った",
-      "aiSolveButton": "AI で計算",
+      "aiSolveButton": "で計算",
       "aiDetectedIntent": "認識された問題形式：",
       "aiPrompt1": "2500円の消費税18%",
       "aiPrompt2": "SSLCで600点中540点",
@@ -2038,13 +2038,13 @@
       "aiPrompt4": "給与が50000から65000に増額",
       "aiPrompt5": "80と120のパーセント差異",
       "aiUnrecognized": "明確な数値と割合のパターンが検出されませんでした。下の例をお試しください。",
-      "aboutText": "オールインワンのパーセント計算機＆AI解法システムは、学生、教育者、会計士、オフィス業務に従事する皆様のために設計された高機能数学ツールです。10年生のSSLCやCBSE試験の点数パーセント換算、Excel用の関数作成、消費税やセール割引、割り勘の金額算出、2つの数値間の増減率比較まで、瞬時に正確な数値をステップ解説付きで提供します。",
-      "feature1": "多彩な計算エンジン：基本の割合、学生向け試験成績表、商業金融計算、自然言語AI認識の4つの専用モードを完備。",
+      "aboutText": "オールインワンのパーセント計算機＆解法システムは、学生、教育者、会計士、オフィス業務に従事する皆様のために設計された高機能数学ツールです。10年生のSSLCやCBSE試験の点数パーセント換算、Excel用の関数作成、消費税やセール割引、割り勘の金額算出、2つの数値間の増減率比較まで、瞬時に正確な数値をステップ解説付きで提供します。",
+      "feature1": "多彩な計算エンジン：基本の割合、学生向け試験成績表、商業金融計算、自然言語認識の4つの専用モードを完備。",
       "feature2": "詳細なステップ別解法：数学的な計算公式、代入した数値、途中式をわかりやすく表示し、学習や確認に役立ちます。",
       "feature3": "表計算シート用関数の生成：現在の計算に応じた Microsoft Excel や Google スプレッドシート用の数式をワンクリックで取得。",
       "feature4": "端末内で完結する安心の機密性：外部サーバーへ一切データを送信せず、お使いのブラウザ内部で高度な計算を実行します。",
-      "step1Title": "モード選択またはAIプロンプト入力",
-      "step1Body": "基本計算、試験成績、金額計算のタブを選ぶか、AI入力欄に日本語で質問を入力します。",
+      "step1Title": "モード選択またはプロンプト入力",
+      "step1Body": "基本計算、試験成績、金額計算のタブを選ぶか、入力欄に日本語で質問を入力します。",
       "step2Title": "数値や得点の入力",
       "step2Body": "基準となる数値、試験の獲得点、割引率、または比較したい2つの数値を入力します。",
       "step3Title": "手順の確認とExcel数式の取得",
@@ -2055,17 +2055,17 @@
       "faq2A": "Excelで基本の割合を求めるには =A1/B1 と入力し、セルの表示形式を「パーセンテージ(%)」に設定します。増加率や2つの数値の差を計算する場合は =(B1-A1)/A1 を使用します。割引計算には =A1*(1-B1)、増額や税金の加算には =A1*(1+B1) を適用します。",
       "faq3Q": "パーセント増加率と2つの数値のパーセント差異の違いは何ですか？",
       "faq3A": "増加率（Percentage Increase）は基準となる元の数値からの伸びを計算します：((新数値 - 旧数値) / 旧数値) × 100。一方、パーセント差異（Percentage Difference）は基準を定めず2数の平均値を分母として相対差を測ります：(|A - B| / ((A + B) / 2)) × 100。",
-      "faq4Q": "無料のオンラインAIパーセント計算ツールはどのように動作しますか？",
-      "faq4A": "当サイトのAIシステムは、ブラウザ内の軽量自然言語パターンエンジンを用いて文章（「2500円の18%税金」や「600点中510点」など）を瞬時に解析し、文脈に合わせた計算を外部通信なしでローカル完結で実行します。"
+      "faq4Q": "無料のオンラインパーセント計算ツールはどのように動作しますか？",
+      "faq4A": "当サイトのシステムは、ブラウザ内の軽量自然言語パターンエンジンを用いて文章（「2500円の18%税金」や「600点中510点」など）を瞬時に解析し、文脈に合わせた計算を外部通信なしでローカル完結で実行します。"
     },
     "qrCodeGenerator": {
-      "title": "ロゴ対応・スキャナー搭載 AI QRコード作成ツール – 無料 UPI・一括生成",
+      "title": "ロゴ対応・スキャナー搭載 QRコード作成ツール – 無料 UPI・一括生成",
       "subtitle": "ロゴ挿入、UPI決済QR、一括作成、WiFi接続、vCard連絡先、画像読み取りスキャナー、高解像度PNG/SVG保存に対応した高機能ツールです。",
       "tabCreate": "QR作成",
       "tabUpi": "UPI決済QR",
       "tabBulk": "一括作成",
       "tabScanner": "QR読み取り",
-      "tabAi": "AI アシスタント",
+      "tabAi": "ガイド",
       "typeUrl": "WebサイトURL",
       "typeText": "プレーンテキスト",
       "typeWifi": "WiFiネットワーク",
@@ -2124,10 +2124,10 @@
       "scannerNoResult": "この画像からQRコードを検出できませんでした。画像の明るさやピントをご確認ください。",
       "openLink": "🔗 リンク先を開く",
       "copyDecoded": "📋 内容を取得",
-      "aiTitle": "自然言語プロンプト変換＆AIアート作成ガイド",
+      "aiTitle": "自然言語プロンプト変換＆アート作成ガイド",
       "aiSubtitle": "日常会話のような文章から自動でQRコードを組み立て、Stable Diffusion等の生成AI設定も案内します。",
       "aiInputPlaceholder": "例: shop@okaxis へ 450ルピーの送金 または WiFi名 CafeWiFi パスワード Coffee2026",
-      "aiApplyButton": "AIで自動反映して作成",
+      "aiApplyButton": "で自動反映して作成",
       "aiGuideTitle": "🎨 Hugging Face / ControlNet AI QRアート作成手順",
       "aiGuideBody": "Stable Diffusion を用いてSNSで話題の美しいイラスト一体型QRコードを生成する際は、当ツールの高誤り訂正（レベルH）でPNG画像を保存してください。ControlNetの controlnet_qrcode モデルを適用し、制御強度を 1.15〜1.35 付近に設定することで、視覚的な美しさとスマートフォンのスキャン性能を両立できます。",
       "aiPrompt1": "rahul@okaxis 宛てに 500ルピーの送金",
@@ -2142,13 +2142,13 @@
       "resolutionLabel": "画像解像度：",
       "emptyPrompt": "上部に文字やURLを入力するとQRコードが即時描画されます",
       "charactersCount": "{count} 文字をエンコード中",
-      "aboutText": "ロゴ対応・スキャナー搭載のAI QRコード作成ツールは、国際標準規格 ISO/IEC 18004 に準拠した高精度なコード作成環境です。中央への企業ロゴ配置、インドUPI決済の送金コード、複数件のZIP一括保存、WiFiパスワードの自動接続、vCard電子名刺、AIアート向けカラー設定に対応しています。すべての処理はお使いのブラウザ内部で安全に完結し、個人情報や決済データが外部サーバーへ送信されることはありません。",
+      "aboutText": "ロゴ対応・スキャナー搭載のQRコード作成ツールは、国際標準規格 ISO/IEC 18004 に準拠した高精度なコード作成環境です。中央への企業ロゴ配置、インドUPI決済の送金コード、複数件のZIP一括保存、WiFiパスワードの自動接続、vCard電子名刺、アート向けカラー設定に対応しています。すべての処理はお使いのブラウザ内部で安全に完結し、個人情報や決済データが外部サーバーへ送信されることはありません。",
       "feature1": "多彩なプロトコル対応：標準URL、UPI決済、WiFi接続設定、名刺データ、SMS、長文テキストを無期限でコード化。",
       "feature2": "ロゴ配置とレベルH保護：最大30%の欠損に耐えうる最高誤り訂正（Level H）により、中央にロゴを重ねても抜群のスキャン率を維持。",
       "feature3": "最大50件のZIP一括生成：大量のWebリンクや商品IDをまとめてQRコード化し、整理されたZIPアーカイブとして保存可能。",
       "feature4": "端末内で即時読み取る画像スキャナー：画像をドラッグするだけで通信を行わずにブラウザローカルで安全にデータを抽出。",
       "step1Title": "種別または用途の選択",
-      "step1Body": "Webリンク、UPI支払い、WiFi、電子名刺、一括処理、またはAI自然言語入力から選んでください。",
+      "step1Body": "Webリンク、UPI支払い、WiFi、電子名刺、一括処理、または自然言語入力から選んでください。",
       "step2Title": "配色とロゴのカスタマイズ",
       "step2Body": "ブランドカラーを指定し、中央に配置したいロゴ画像を読み込ませ、コントラストを確認します。",
       "step3Title": "高解像度での画像保存",
@@ -2230,7 +2230,7 @@
       "teamAHeading": "チーム A",
       "teamBHeading": "チーム B",
       "oddWarning": "（注：参加人数が奇数のため、1名が単独となります）",
-      "lotteryTitle": "AI ロト＆ラッキーナンバー予想",
+      "lotteryTitle": "ロト＆ラッキーナンバー予想",
       "lotterySubtitle": "世界の主要な宝くじに対応した重複のない高精度な予想数字を抽出します。",
       "lotteryPowerball": "パワーボール (本数字5個 1-69 + パワーボール 1-26)",
       "lotteryMegaMillions": "メガミリオンズ (本数字5個 1-70 + メガボール 1-25)",
@@ -2394,10 +2394,10 @@
       "faq3Q": "計算される金額は税引き後の手取り額ですか？",
       "faq3A": "算出される金額は総支給額（額面）です。実際の手取り額は各種所得税、住民税、社会保険料の控除額により異なります。",
       "faq4Q": "フリーランスの日当や請求単価の計算にも活用できますか？",
-      "faq4A": "はい、「AIフリーランス適正時給診断」タブで非請求時間や諸経費（1.3倍〜1.5倍）を加味した適正請求単価を自動算出できます。",
-      "title": "AI給与・時給換算電卓（年収・月給・隔週給・税引後手取り計算）",
-      "subtitle": "年収・月給・隔週給・時給を即時相互換算。有給休暇控除、AIフリーランス推奨単価診断、税引後手取り額シミュレーション、残業代計算に対応。",
-      "tabFreelance": "AIフリーランス適正時給診断",
+      "faq4A": "はい、「フリーランス適正時給診断」タブで非請求時間や諸経費（1.3倍〜1.5倍）を加味した適正請求単価を自動算出できます。",
+      "title": "給与・時給換算電卓（年収・月給・隔週給・税引後手取り計算）",
+      "subtitle": "年収・月給・隔週給・時給を即時相互換算。有給休暇控除、フリーランス推奨単価診断、税引後手取り額シミュレーション、残業代計算に対応。",
+      "tabFreelance": "フリーランス適正時給診断",
       "ptoToggleLabel": "有給休暇・祝日控除設定"
     },
     "securePasswordGenerator": {
@@ -2742,7 +2742,7 @@
       "formatJpeg": "JPEG (標準圧縮)",
       "formatWebp": "WebP (高圧縮率)",
       "downloadFilename": "cropped-image",
-      "aboutText": "当ツールの無料オンライン画像トリミング機能は、ソフトウェアのインストールが不要で高精度な写真切り抜きが行えるブラウザ完結型エディターです。Web 用バナー向けのピクセル単位トリミング、証明写真や印刷物向けの cm 指定サイズ調整、各種 SNS の丸型アイコン作成など、あらゆる用途に柔軟に対応します。Angular や Flutter を用いたアプリケーション開発の現場でも、縦横比や画像座標の事前シミュレーション用ツールとして重宝されています。重要な部分を自動で切り落としがちな AI 任せのトリミングとは異なり、微細なドラッグ調整、1:1・4:3・16:9 の比率固定、円形マスク、画質劣化のない回転機能を備え、すべての処理はお手元の端末内で安全に完結します。",
+      "aboutText": "当ツールの無料オンライン画像トリミング機能は、ソフトウェアのインストールが不要で高精度な写真切り抜きが行えるブラウザ完結型エディターです。Web 用バナー向けのピクセル単位トリミング、証明写真や印刷物向けの cm 指定サイズ調整、各種 SNS の丸型アイコン作成など、あらゆる用途に柔軟に対応します。Angular や Flutter を用いたアプリケーション開発の現場でも、縦横比や画像座標の事前シミュレーション用ツールとして重宝されています。重要な部分を自動で切り落としがちな 任せのトリミングとは異なり、微細なドラッグ調整、1:1・4:3・16:9 の比率固定、円形マスク、画質劣化のない回転機能を備え、すべての処理はお手元の端末内で安全に完結します。",
       "feature1": "高解像度サブピクセル抽出：トリミング範囲を元画像の解像度へ正確にマッピングし、ぼやけのない鮮明な切り抜きを実現",
       "feature2": "アスペクト比固定＆円形マスク：フリーハンド、1:1 正方形、4:3、16:9、プロフィール用円形クリッピングを即座に切り替え可能",
       "feature3": "透過保持と各種画像形式対応：PNG や WebP の透明度をそのまま保持し、JPEG 出力時は背景を綺麗な白地で整えます",
@@ -2759,8 +2759,8 @@
       "faq2A": "はい、可能です！ソフトウェアを PC やスマートフォンにダウンロードすることなく、Web ブラウザ上ですぐに作業できます。アスペクト比の固定、丸型アイコンの作成、90度回転、各種画像形式での保存など、便利な編集機能が登録不要でいつでも使えます。",
       "faq3Q": "Angular や Flutter のアプリ開発で画像切り抜きの確認に使えますか？",
       "faq3A": "はい、役立ちます！Angular の ngx-image-cropper や Flutter の image_cropper パッケージを導入しているエンジニアが、縦横比の確認や丸型アイコンのくり抜き具合、出力画像の品質比較を行うための検証ツールとして広く活用されています。",
-      "faq4Q": "このツールは AI による自動トリミング機能ですか？",
-      "faq4A": "AI による自動トリミングは、被写体の顔や大事なテキストを誤って切り落としてしまうケースがあります。当ツールはあえて高精度な手動操作にこだわっており、ピクセル単位の細かな調整や比率指定によって、意図した通りの構図で確実に画像を切り抜くことができます。"
+      "faq4Q": "このツールは による自動トリミング機能ですか？",
+      "faq4A": "による自動トリミングは、被写体の顔や大事なテキストを誤って切り落としてしまうケースがあります。当ツールはあえて高精度な手動操作にこだわっており、ピクセル単位の細かな調整や比率指定によって、意図した通りの構図で確実に画像を切り抜くことができます。"
     },
     "fancyTextGenerator": {
       "title": "Instagram・全SNS対応 無料おしゃれフォントジェネレーター",
@@ -3059,8 +3059,8 @@
       "formatReference": "Cron フォーマットリファレンス",
       "range": "範囲: {range}",
       "rangeSunSat": "0-6 (日-土)",
-      "title": "無料AI Cron式ジェネレーター＆バリデーター – クーロン構文フォーマッター",
-      "subtitle": "最高峰の無料オンラインAI Cron式ジェネレーター＆バリデーター。AWS、Spring、Quartz、Python、Linuxの定期実行スケジュールを自然言語AIとタイムゾーン実行プレビューで構築・検証・解読。",
+      "title": "無料Cron式ジェネレーター＆バリデーター – クーロン構文フォーマッター",
+      "subtitle": "最高峰の無料オンラインCron式ジェネレーター＆バリデーター。AWS、Spring、Quartz、Python、Linuxの定期実行スケジュールを自然言語とタイムゾーン実行プレビューで構築・検証・解読。",
       "aboutText": "当「高機能無料 Cron 式ジェネレーター＆バリデーター」は、DevOps エンジニアやバックエンド開発者が定期自動実行タスクを設計・検証・解読するために開発された専門ユーティリティです。高速かつ高精度な Cron 式検証ツールとして、サーバーとの通信を行わずにブラウザ上で標準的な Linux の 5 フィールド crontab 構文や最新のクラウド仕様を即座に解析します。年指定に対応した 6 フィールド構成の AWS EventBridge や CloudWatch Events 用の AWS スケジュール作成、Java マイクロサービスにおける Spring の @Scheduled 設定、Quartz Scheduler での大規模バッチ処理、さらには Salesforce Apex の System.schedule 登録に至るまで、難解な記号列を自然で分かりやすい日本語のスケジュール解説文に変換します。各時間要素を綺麗に整理する無料の Cron 構文整形・解読機能も備え、Java 開発現場で安心して使えるクライアント完結型ツールとして、リアルタイムのエラー検知と次回実行プレビュー、万全のプライバシー保護を提供します。",
       "feature1": "直感的なGUIビルダー：記法を暗記していなくても、ドロップダウン選択で複雑なスケジュール式を作成可能",
       "feature2": "自然な日本語による逆引き解説：「*/15 0-6 * * 1-5」などの複雑な式を分かりやすい日本語テキストに即座にデコード",
@@ -3080,7 +3080,7 @@
       "faq3A": "本ツールはアスタリスクやスラッシュなどの記号列を構文解析し、直感的な日本語の文章として表示します。例えば '*/15 9-17 * * 1-5' と入力すると、「月曜日から金曜日の 09:00 から 17:59 の間、15 分ごと」のように分かりやすく解説されます。各時間単位が個別の枠に整理されるため、手動調整も直感的に行えます。",
       "faq4Q": "Java、Spring、Quartz、Salesforce のスケジュール構文に対応していますか？",
       "faq4A": "はい、エンタープライズ Java 開発を完全にサポートしています。秒単位を含む Spring の @Scheduled アノテーション用 6 フィールド構文、Quartz Scheduler 用のジョブ定義、そして Salesforce Apex の非同期スケジュール設定に対応しており、主要なバックエンド基盤の定期実行設定を迅速に作成・検証できます。",
-      "aiPromptTitle": "AI自然言語からCron生成（英語入力）",
+      "aiPromptTitle": "自然言語からCron生成（英語入力）",
       "aiPromptPlaceholder": "英語でスケジュールを入力（例: Every weekday at 9:30 AM）...",
       "aiGenerateBtn": "Cronを作成",
       "aiUnrecognizedHint": "自動解釈できませんでした。\"Every 5 minutes\" などを試すか下の各欄で調整してください。",
@@ -3149,8 +3149,8 @@
       "faq4A": "はい、大いにご活用いただけます。Excelには文頭のみを大文字にする専用関数が標準搭載されていないため（UPPER、LOWER、PROPERのみ）、多くの方が当ツールをExcel用の文頭大文字化ツールとして併用しています。列データをコピーして変換し、表に戻すだけで素早く作業が完了します。"
     },
     "checksumCalculator": {
-      "title": "AIオンラインチェックサム計算機（MD5・SHA256・16ビット・CRC32・Modbus）",
-      "subtitle": "MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32、16ビット対応の無料AIチェックサム計算機。ブラウザ内でファイルやテキストの整合性を即座に検証します。",
+      "title": "オンラインチェックサム計算機（MD5・SHA256・16ビット・CRC32・Modbus）",
+      "subtitle": "MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32、16ビット対応の無料チェックサム計算機。ブラウザ内でファイルやテキストの整合性を即座に検証します。",
       "selectAlgorithm": "アルゴリズムを選択",
       "simpleChecksum": "簡易チェックサム",
       "inputText": "入力テキスト",
@@ -3159,10 +3159,10 @@
       "hashPlaceholder": "結果がここに表示されます...",
       "copy": "コピー",
       "copied": "コピー完了！",
-      "aboutText": "AIオンラインチェックサム計算機は、ブラウザ標準のWeb Crypto APIを活用した高速かつ安全なデータ完全性検証ツールです。SHA-256、SHA-512、MD5、CRC-16 Modbus、CRC-32、Adler-32などの暗号学的ハッシュおよび産業通信チェックサムを完全に端末内で算出します。",
+      "aboutText": "オンラインチェックサム計算機は、ブラウザ標準のWeb Crypto APIを活用した高速かつ安全なデータ完全性検証ツールです。SHA-256、SHA-512、MD5、CRC-16 Modbus、CRC-32、Adler-32などの暗号学的ハッシュおよび産業通信チェックサムを完全に端末内で算出します。",
       "feature1": "Web Crypto API高速処理: ブラウザのハードウェア支援によりSHA-256・SHA-512を瞬時に生成",
       "feature2": "産業および組み込み規格対応: CRC-16 Modbus、CCITT、Adler-32、8ビット総和を網羅",
-      "feature3": "AI不一致診断アシスタント: Windows改行（CRLF）とLinux改行（LF）の差異を自動判定",
+      "feature3": "不一致診断アシスタント: Windows改行（CRLF）とLinux改行（LF）の差異を自動判定",
       "feature4": "ドラッグ＆ドロップと即座エクスポート: ファイルを完全非公開で検査し、.sha256ファイルを1クリック保存",
       "step1Title": "入力形式またはファイルを選択",
       "step1Body": "テキスト、16進数バイト、2進数ビット列を選択するか、ファイルをドラッグします。",
@@ -3185,7 +3185,7 @@
       "clearFile": "ファイルを解除",
       "invalidHexHint": "有効な偶数桁の16進数を入力してください（例: 48 65 6C 6C 6F）。",
       "invalidBinaryHint": "8ビット単位の2進数を入力してください（例: 01001000）。",
-      "verifyTitle": "AIチェックサム照合・自動判別機",
+      "verifyTitle": "チェックサム照合・自動判別機",
       "verifyPlaceholder": "検証したいハッシュ（MD5、SHA-256、CRC-32、Modbus等）を入力...",
       "detectedFormat": "判別形式: {format}",
       "matchFound": "一致確認！ {algo} と照合されました。",
@@ -3202,8 +3202,8 @@
       "fileSize": "ファイル容量",
       "dragDropText": "ファイルをここにドラッグ＆ドロップ、または選択",
       "dragDropActive": "ファイルを離して計算を開始...",
-      "diagLineEnding": "AI診断: 文字数は {algo} と一致しますが不一致です。改行（LFとCRLF）の切り替えをご確認ください。",
-      "diagTruncated": "AI診断: 入力は {len} 文字です。標準的な桁数は 32 (MD5)、40 (SHA-1)、64 (SHA-256)、128 (SHA-512) です。",
+      "diagLineEnding": "診断: 文字数は {algo} と一致しますが不一致です。改行（LFとCRLF）の切り替えをご確認ください。",
+      "diagTruncated": "診断: 入力は {len} 文字です。標準的な桁数は 32 (MD5)、40 (SHA-1)、64 (SHA-256)、128 (SHA-512) です。",
       "exportTitle": "1クリック検証ファイル出力:",
       "exportSha256": ".sha256 を保存",
       "exportMd5": ".md5 を保存",
@@ -3219,13 +3219,13 @@
       "algoFletcher16": "Fletcher-16"
     },
     "colorConverter": {
-      "title": "AI カラー変換ツール 無料オンライン – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "subtitle": "無料のAIオンラインカラー変換ツール (HEX, RGB, CMYK, LAB, NCS & Pantone)。RGBからHEXへの変換、CMYK算出、WCAGコントラスト診断、画像からの配色抽出に対応。",
-      "aboutText": "当サイトの無料AIカラー変換ツールは、Webデザイナー、フロントエンド開発者、印刷制作者のために設計された高機能な色空間変換・パレット抽出スイートです。画像カラーアナライザーおよびプロ向けHEX変換ツールとして機能し、デジタルRGB、HEX、HSL、印刷用CMYK、知覚色空間CIE-LAB、国際標準NCS（Natural Colour System）、近似Pantoneコードを相互に瞬時に変換します。Googleのカラーピッカーの上位互換として活用したり、白黒写真から主要な階調パレットを抽出して着色作業に役立てたり、印刷物のCMYK値を調べたりする際にも、ブラウザ内のみで完全なプライバシーを保ちながら高速に動作します。",
+      "title": "カラー変換ツール 無料オンライン – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "subtitle": "無料のオンラインカラー変換ツール (HEX, RGB, CMYK, LAB, NCS & Pantone)。RGBからHEXへの変換、CMYK算出、WCAGコントラスト診断、画像からの配色抽出に対応。",
+      "aboutText": "当サイトの無料カラー変換ツールは、Webデザイナー、フロントエンド開発者、印刷制作者のために設計された高機能な色空間変換・パレット抽出スイートです。画像カラーアナライザーおよびプロ向けHEX変換ツールとして機能し、デジタルRGB、HEX、HSL、印刷用CMYK、知覚色空間CIE-LAB、国際標準NCS（Natural Colour System）、近似Pantoneコードを相互に瞬時に変換します。Googleのカラーピッカーの上位互換として活用したり、白黒写真から主要な階調パレットを抽出して着色作業に役立てたり、印刷物のCMYK値を調べたりする際にも、ブラウザ内のみで完全なプライバシーを保ちながら高速に動作します。",
       "feature1": "多彩な形式の相互変換: HEX、RGB、HSL、CMYK、CIE LAB、NCS、近似Pantone値へ一括変換",
       "feature2": "直感的なカラーピッカー: 色相、彩度、明度を視覚的に微調整できるプレビュー機能付き",
       "feature3": "WCAG 2.1 コントラスト比診断: 白文字・黒文字の可読性をリアルタイム評価し、アクセシビリティ基準（AA/AAA）を確認",
-      "feature4": "AI調和色＆画像パレット抽出: 補色や類似色などのカラースキームを自動計算し、写真から主要カラーを抽出",
+      "feature4": "調和色＆画像パレット抽出: 補色や類似色などのカラースキームを自動計算し、写真から主要カラーを抽出",
       "step1Title": "色コードの入力または選択",
       "step1Body": "HEXコード（例：#3B82F6）やRGB値を直接入力するか、カラーサークルから好みの色を選びます。",
       "step2Title": "各色空間の数値を確認",
@@ -3254,18 +3254,18 @@
       "wcagTitle": "WCAG 2.1 コントラスト比",
       "onWhiteText": "白文字",
       "onBlackText": "黒文字",
-      "aiHarmonyTitle": "AI 配色ハーモニー",
+      "aiHarmonyTitle": "配色ハーモニー",
       "harmonyComp": "補色",
       "harmonyAnalog1": "類似色 -30°",
       "harmonyAnalog2": "類似色 +30°",
       "harmonyTriad1": "トライアド +120°",
       "harmonyTriad2": "トライアド +240°",
-      "imageExtractTitle": "AI 画像カラー抽出",
+      "imageExtractTitle": "画像カラー抽出",
       "uploadImageBtn": "画像をアップロード"
     },
     "compoundInterestCalculator": {
-      "title": "AI複利計算機（日次・月次・年次・積立投資シミュレーター）",
-      "subtitle": "日次・月次・年次の複利計算、積立増額設定、72の法則、インフレ調整に対応した無料AI複利計算シミュレーターです。",
+      "title": "複利計算機（日次・月次・年次・積立投資シミュレーター）",
+      "subtitle": "日次・月次・年次の複利計算、積立増額設定、72の法則、インフレ調整に対応した無料複利計算シミュレーターです。",
       "initialPrincipal": "当初元本",
       "annualRate": "想定年利 (%):",
       "yearsLabel": "運用期間 (年):",
@@ -3306,13 +3306,13 @@
       "currencyLabel": "表示通貨",
       "ltcgTaxToggle": "譲渡益課税シミュレーション",
       "doublingTitle": "資産倍増年数（72の法則）",
-      "milestoneTitle": "AI資産到達マイルストーン",
+      "milestoneTitle": "資産到達マイルストーン",
       "compareTitle": "複利計算ツールの機能比較",
       "compareColFeature": "比較項目 / 機能",
-      "aboutText": "AI複利計算機は、日次・月次・四半期・年次の複利計算モデルに対応し、定期増額やつみたて投資の将来価値をインフレ調整後実質価値とともに高精度にシミュレーションします。",
+      "aboutText": "複利計算機は、日次・月次・四半期・年次の複利計算モデルに対応し、定期増額やつみたて投資の将来価値をインフレ調整後実質価値とともに高精度にシミュレーションします。",
       "feature1": "柔軟な複利頻度設定: 日次（365回）、月次（積立投資）、四半期、年次の各複利モデルに対応",
       "feature2": "積立ステップアップ＆インフレ換算: 毎年の増額シミュレーションと実質購買力評価",
-      "feature3": "AIマイルストーン＆72の法則: 資産倍増にかかる年数や目標到達までの期間を自動算出",
+      "feature3": "マイルストーン＆72の法則: 資産倍増にかかる年数や目標到達までの期間を自動算出",
       "feature4": "月次・年次詳細テーブルとCSV出力: 投資推移の詳細を月単位・年単位で確認しCSV保存が可能",
       "step1Title": "金額を設定",
       "step1Body": "初期投資元本と、毎月または毎年の積立額を入力します。",
@@ -3330,9 +3330,9 @@
       "faq4A": "物価上昇によって将来のお金の価値が目減りするためです。当ツールは現在の購買力に換算した実質価値も併記します。"
     },
     "cspHeaderBuilder": {
-      "title": "AI CSPジェネレーター＆構文整形ツール – CSPスキャナー、診断評価＆検証ツール",
-      "subtitle": "無料のAI CSPジェネレーター、フォーマッター、セキュリティ診断ツール。Google CSP Evaluatorの基準チェック、Paragonieプリセット、Nginx/Apache/Next.js向け出力でContent-Security-Policyを即座に作成・検証。",
-      "aboutText": "当サイトの無料CSPジェネレーター＆構文整形ツールは、Webアプリケーションをクロスサイトスクリプティング（XSS）、クリックジャッキング、データインジェクション攻撃から防御するために設計されたブラウザ完結型のCSPスキャナーです。高度なCSP探索・構文フォーマッターとして機能し、W3C規格および公式のGoogle CSP Evaluator仕様に準拠して各ディレクティブを厳密に検証します。日常的なCSPヘッダーの確認作業、Paragonie CSP builderやGitHubリポジトリを参考にしたポリシー設計、Content-Security-Policyの自動テストに至るまで、AIエンジンがリアルタイムに診断し、Nginx、Apache、HTML metaタグ用の安全なヘッダーを出力します。",
+      "title": "CSPジェネレーター＆構文整形ツール – CSPスキャナー、診断評価＆検証ツール",
+      "subtitle": "無料のCSPジェネレーター、フォーマッター、セキュリティ診断ツール。Google CSP Evaluatorの基準チェック、Paragonieプリセット、Nginx/Apache/Next.js向け出力でContent-Security-Policyを即座に作成・検証。",
+      "aboutText": "当サイトの無料CSPジェネレーター＆構文整形ツールは、Webアプリケーションをクロスサイトスクリプティング（XSS）、クリックジャッキング、データインジェクション攻撃から防御するために設計されたブラウザ完結型のCSPスキャナーです。高度なCSP探索・構文フォーマッターとして機能し、W3C規格および公式のGoogle CSP Evaluator仕様に準拠して各ディレクティブを厳密に検証します。日常的なCSPヘッダーの確認作業、Paragonie CSP builderやGitHubリポジトリを参考にしたポリシー設計、Content-Security-Policyの自動テストに至るまで、エンジンがリアルタイムに診断し、Nginx、Apache、HTML metaタグ用の安全なヘッダーを出力します。",
       "feature1": "全ディレクティブの網羅的サポート: default-src、script-src、style-src、img-src、connect-src、frame-ancestors、object-srcに対応",
       "feature2": "セキュリティリスク分析: \"unsafe-inline\" や \"unsafe-eval\" などの脆弱な設定を検出し、Google CSP Evaluator基準で改善提案",
       "feature3": "Nginx・Apache・Next.js対応: Nginx設定ファイル、Apache .htaccess、Next.js、HTMLメタタグ用の記述を1クリック出力",
@@ -3359,7 +3359,7 @@
       "formatBtn": "整形",
       "minifyBtn": "圧縮",
       "hardenBtn": "自動強化",
-      "evaluatorTitle": "AI CSP診断評価＆セキュリティスコア",
+      "evaluatorTitle": "CSP診断評価＆セキュリティスコア",
       "tipDefaultSrc": "フォールバックとして default-src 'self' または 'none' を追加してください。",
       "tipObjectSrc": "プラグイン経由のXSSを防ぐため object-src 'none' を追加してください。",
       "tipFrameAncestors": "クリックジャッキングを防ぐため frame-ancestors 'none' を追加してください。",
@@ -3440,7 +3440,7 @@
       "faq4A": "Code 128はアスキー全128文字を表現できる柔軟性と優れたデータ圧縮密度を備えており、国際的な配送伝票や社内資産管理の標準規格として最も広く採用されています。"
     },
     "csvToJson": {
-      "title": "AI 大容量 CSV JSON 相互変換ツール",
+      "title": "大容量 CSV JSON 相互変換ツール",
       "subtitle": "大容量の CSV ファイルと JSON を相互に瞬時変換。数値・真偽値の自動型推論、区切り文字自動判別、ドット記法の階層化に対応。",
       "modeCsvToJson": "CSV → JSON",
       "modeJsonToCsv": "JSON → CSV",
@@ -3467,7 +3467,7 @@
       "copy": "出力をコピー",
       "copied": "クリップボードにコピーしました！",
       "outputPlaceholder": "変換されたデータがリアルタイムにここに表示されます...",
-      "aboutText": "AI 大容量 CSV JSON 相互変換ツールは、エンジニアやデータ分析者のための高速データ変換ツールです。表形式の生データを構造化された JSON へと正確に移行し、数値や真偽値の正確な認識、階層オブジェクトの生成、NDJSON 形式への書き出しを快適に行えます。",
+      "aboutText": "大容量 CSV JSON 相互変換ツールは、エンジニアやデータ分析者のための高速データ変換ツールです。表形式の生データを構造化された JSON へと正確に移行し、数値や真偽値の正確な認識、階層オブジェクトの生成、NDJSON 形式への書き出しを快適に行えます。",
       "feature1": "高度な自動型推論 : すべてを文字列化せず、整数・小数・真偽値を本来のデータ型として正確に変換。",
       "feature2": "区切り文字の自動判定 : カンマ、セミコロン、タブ、パイプを自動判別し、引用符内の改行も厳密に処理。",
       "feature3": "ドット記法の階層化 : user.address.city のような列見出しを深層の階層オブジェクトへと自動構築。",
@@ -3488,8 +3488,8 @@
       "faq4A": "NDJSON は配列の全体括弧を設けず、各行に1つの JSON オブジェクトを改行区切りで記述する仕様です。BigQuery や Elasticsearch への一括取込に最適です。"
     },
     "jsonFormatter": {
-      "title": "AI JSON整形・検証・ツリービューア",
-      "subtitle": "折りたたみ可能なインタラクティブツリービューと、AIが生成した破損JSONのワンクリック自動修復機能を備えた高性能ツールです。",
+      "title": "JSON整形・検証・ツリービューア",
+      "subtitle": "折りたたみ可能なインタラクティブツリービューと、が生成した破損JSONのワンクリック自動修復機能を備えた高性能ツールです。",
       "presetsLabel": "プリセット",
       "presetCleanApi": "標準的なAPIレスポンス",
       "presetBrokenLlm": "破損したLLM出力（修復デモ）",
@@ -3502,10 +3502,10 @@
       "indentTabs": "タブ",
       "indentMinified": "圧縮（1行化）",
       "sortKeysLabel": "キーの並べ替え (A-Z)",
-      "autoRepairBtn": "AIスマート自動修復",
+      "autoRepairBtn": "スマート自動修復",
       "viewCode": "コード表示",
       "viewTree": "ツリー表示",
-      "repairSuccessHeading": "AI修復が正常に適用されました",
+      "repairSuccessHeading": "修復が正常に適用されました",
       "inputLabel": "JSON入力",
       "inputPlaceholder": "未整形のJSON、LLMからの出力テキスト、Python辞書などをここに貼り付けてください...",
       "outputLabel": "整形出力",
@@ -3514,25 +3514,25 @@
       "filterPlaceholder": "キーや値を検索...",
       "expandAll": "すべて展開",
       "collapseAll": "すべて折りたたむ",
-      "treeFixSyntaxFirst": "JSON構文が無効です。構文を修正するか「AIスマート自動修復」をクリックしてください。",
+      "treeFixSyntaxFirst": "JSON構文が無効です。構文を修正するか「スマート自動修復」をクリックしてください。",
       "treeEmptyState": "JSONを貼り付けるかアップロードすると階層構造が表示されます。",
       "copyBtn": "コピー",
       "copied": "コピー完了！",
       "downloadBtn": ".jsonをダウンロード",
       "syntaxErrorHeading": "JSON構文エラー: {line}行目, {column}文字目",
-      "repairNowBtn": "AIで自動修復する",
-      "aboutText": "AI JSON整形・検証・ツリービューアは、エンジニアやテスター向けに開発されたブラウザツールです。自由なインデント調整、折りたたみ可能なツリー探索に加え、生成AI（ChatGPT、Claude、Geminiなど）が出力する構文エラー付きJSONを自動修復するエンジンを内蔵しています。",
-      "feature1": "AIスマート自動修復: マークダウン記法、余分な末尾カンマ、シングルクォート、Python定数を標準JSON規格へ自動変換",
+      "repairNowBtn": "で自動修復する",
+      "aboutText": "JSON整形・検証・ツリービューアは、エンジニアやテスター向けに開発されたブラウザツールです。自由なインデント調整、折りたたみ可能なツリー探索に加え、生成AI（ChatGPT、Claude、Geminiなど）が出力する構文エラー付きJSONを自動修復するエンジンを内蔵しています。",
+      "feature1": "スマート自動修復: マークダウン記法、余分な末尾カンマ、シングルクォート、Python定数を標準JSON規格へ自動変換",
       "feature2": "インタラクティブツリービューア: データ型ごとの色分け表示とワンクリックでのJSONPathパス取得",
       "feature3": "自由な整形とソート: 2/3/4スペース、タブ、1行圧縮の切り替えとアルファベット順のキーソート",
       "feature4": "高精度なエラー検出: 構文エラーの行番号・列番号と該当コード周辺をピンポイント表示",
       "step1Title": "JSONの貼り付けまたはアップロード",
-      "step1Body": "エディタに直接入力するか.jsonファイルを読み込みます。壊れたAI出力やPython辞書にも対応します。",
+      "step1Body": "エディタに直接入力するか.jsonファイルを読み込みます。壊れた出力やPython辞書にも対応します。",
       "step2Title": "整形・修復・並べ替えの実行",
-      "step2Body": "「AIスマート自動修復」で文法エラーを直し、好みのインデントを選んでキーを整理します。",
+      "step2Body": "「スマート自動修復」で文法エラーを直し、好みのインデントを選んでキーを整理します。",
       "step3Title": "ツリーの確認またはダウンロード",
       "step3Body": "ツリー表示に切り替えて構造を調べたり、整えられたJSONファイルを即座に保存できます。",
-      "faq1Q": "AI修復機能はどのように壊れたJSONを直すのですか？",
+      "faq1Q": "修復機能はどのように壊れたJSONを直すのですか？",
       "faq1A": "ブラウザ内の修復エンジンが```jsonマークダウンの除去、末尾の不要なカンマ削除、シングルクォートのダブルクォート化、PythonのTrue/False/Noneの標準化を即座に行います。",
       "faq2Q": "コード表示とツリー表示の違いは何ですか？",
       "faq2A": "コード表示はテキストの編集やコピー用です。ツリー表示は要素を視覚的に折りたたんで階層を確認し、JSONPathを取得するのに役立ちます。",
@@ -3544,12 +3544,12 @@
       "faq5A": "はい。数メガバイトのデータでも軽快に動作し、ファイル容量や行数をリアルタイムに把握できます。"
     },
     "gramsToCups": {
-      "title": "AI グラムからカップ換算＆お菓子・お料理計量計算ツール",
+      "title": "グラムからカップ換算＆お菓子・お料理計量計算ツール",
       "subtitle": "海外レシピのグラム表記を日本のカップ(200ml)や大さじ・小さじ・mlに一括高精度換算。",
       "cupStandardLabel": "カップの規格",
       "popularPresets": "定番の換算",
       "tabConverter": "相互換算ツール",
-      "tabRecipeParser": "AIレシピ変換",
+      "tabRecipeParser": "レシピ変換",
       "tabScaler": "分量倍率計算",
       "tabTables": "換算早見表・印刷",
       "selectIngredientLabel": "食材を選択",
@@ -3570,7 +3570,7 @@
       "resultAnswerHeadline": "正確な計量結果",
       "copyConversion": "結果をコピー",
       "copied": "✓ コピー完了",
-      "recipeParserTitle": "AIレシピ一括変換ツール",
+      "recipeParserTitle": "レシピ一括変換ツール",
       "recipeParserDesc": "海外レシピのテキストを貼り付けるだけで、グラム表記を日本のカップ表記へ一括変換します。",
       "pasteRecipeLabel": "レシピテキストを貼り付け",
       "convertRecipeBtn": "レシピを変換",
@@ -3581,7 +3581,7 @@
       "scalerDesc": "0.5倍、1.5倍、2倍、3倍、4倍の分量を自動計算。",
       "tablesTitle": "お菓子作り計量早見表",
       "printChartBtn": "早見表を印刷",
-      "aboutText": "当AIグラム・カップ換算ツールは、USDAおよびKing Arthur Bakingの公認比重データに基づいた高精度な料理・製菓用単位換算ツールです。海外レシピのUSカップと日本規格のカップの違いも自動調整します。",
+      "aboutText": "当グラム・カップ換算ツールは、USDAおよびKing Arthur Bakingの公認比重データに基づいた高精度な料理・製菓用単位換算ツールです。海外レシピのUSカップと日本規格のカップの違いも自動調整します。",
       "feature1": "6項目双方向リアルタイム換算: グラム、カップ、オンス、大さじ、小さじ、mlのどれを入力しても他が瞬時に連動。",
       "feature2": "40種以上の公認食材比重を網羅: 小麦粉、グラニュー糖、バター、パスタ、お米などの正確な密度データ。",
       "feature3": "世界のカップ規格に対応: 日本カップ(200ml)、USカップ(236.6ml)、メートル法カップ(250ml)をワンクリック切替。",
@@ -4098,12 +4098,12 @@
       "faq5A": "はい、ブラウザに保存されます。"
     },
     "wordleUnlimitedGame": {
-      "title": "AI Wordle Unlimited 無料 – 3・4・5・6文字英単語ゲーム",
-      "subtitle": "回数無制限の無料Wordle！3・4・5・6文字から選択可能、AIヒント・ハードモード・カスタム問題リンク付き。",
+      "title": "Wordle Unlimited 無料 – 3・4・5・6文字英単語ゲーム",
+      "subtitle": "回数無制限の無料Wordle！3・4・5・6文字から選択可能、ヒント・ハードモード・カスタム問題リンク付き。",
       "notEnoughLetters": "文字数が足りません！",
       "hardModeError": "ハードモード：{pos}文字目は {letter} にする必要があります",
       "hardModeMissing": "ハードモード：{letter} を含める必要があります",
-      "hintRevealedMsg": "AIヒント：{pos}文字目は「{letter}」です！",
+      "hintRevealedMsg": "ヒント：{pos}文字目は「{letter}」です！",
       "modeUnlimited": "無制限モード",
       "modeDaily": "今日の問題",
       "customWordBtn": "カスタム問題",
@@ -4111,11 +4111,11 @@
       "hardModeLabel": "ハード",
       "howToPlayBtn": "遊び方",
       "lettersOption": "{count}文字",
-      "aiHintBtn": "AIヒント",
+      "aiHintBtn": "ヒント",
       "newWordBtn": "新しい単語",
       "quickGuideTitle": "遊び方",
       "quickGuideBody": "6回以内に英単語を当てましょう。緑＝位置も正解、黄＝別の位置にある、灰＝含まれない。",
-      "aiHintActiveLabel": "AIヒント",
+      "aiHintActiveLabel": "ヒント",
       "winTitle": "お見事！正解です！",
       "loseTitle": "残念！回数切れ！",
       "secretWordLabel": "正解の単語",
@@ -4126,22 +4126,22 @@
       "customModalDesc": "3〜6文字の英単語を入力して、友達に問題リンクを送りましょう！",
       "customInputPlaceholder": "英単語を入力...",
       "copyCustomLinkBtn": "チャレンジリンクをコピー",
-      "aboutText": "3〜6文字の英単語を無制限に遊べる無料Wordle。デイリー問題やAIヒントも搭載。",
+      "aboutText": "3〜6文字の英単語を無制限に遊べる無料Wordle。デイリー問題やヒントも搭載。",
       "feature1": "無制限モード＋毎日更新デイリー問題。",
       "feature2": "3文字・4文字・5文字・6文字に対応。",
-      "feature3": "AIヒント機能＋ハードモード。",
+      "feature3": "ヒント機能＋ハードモード。",
       "feature4": "友達へのカスタム問題リンク＆絵文字シェア。",
       "step1Title": "文字数を選ぶ",
       "step1Body": "3・4・5・6文字から選択します。",
       "step2Title": "単語を入力",
       "step2Body": "キーボードで入力してEnterを押します。",
-      "step3Title": "色とAIヒントを活用",
+      "step3Title": "色とヒントを活用",
       "step3Body": "緑と黄色のヒントから正解を導きます。",
       "faq1Q": "通常のWordleとの違いは？",
-      "faq1A": "1日1回の制限がなく、3〜6文字とAIヒントが使えます。",
+      "faq1A": "1日1回の制限がなく、3〜6文字とヒントが使えます。",
       "faq2Q": "4文字や6文字でも遊べますか？",
       "faq2A": "はい、盤面上のボタンからいつでも変更できます。",
-      "faq3Q": "AIヒントとは？",
+      "faq3Q": "ヒントとは？",
       "faq3A": "まだ当てていない文字の正確な位置を1つ教えてくれます。",
       "faq4Q": "ハードモードとは？",
       "faq4A": "判明した緑や黄色の文字を次の予想で必ず使うルールです。",
@@ -4183,7 +4183,7 @@
       "playUnlimited": "無制限で遊ぶ",
       "retry": "もう一度",
       "crossPromoText": "英単語パズルも好きですか？無制限Wordleも遊べます。",
-      "crossPromoCta": "AI Wordle Unlimitedを遊ぶ",
+      "crossPromoCta": "Wordle Unlimitedを遊ぶ",
       "guide1": "集中力（ストループテスト）：文字の意味に惑わされず、文字のインク色をタップ。",
       "guide2": "記憶力：青く光ったマスの位置を覚えてタップ。",
       "guide3": "論理力：数列の法則を見抜いて「？」に入る数字を選択。",
@@ -4379,7 +4379,7 @@
       "fontStars": "バイススタータグ",
       "fontBoxed": "クルー括弧タグ",
       "crossPromoText": "他にも21種類以上の装飾フォントや絵文字を使いたいですか？",
-      "crossPromoCta": "AIおしゃれ文字ジェネレーターを開く",
+      "crossPromoCta": "おしゃれ文字ジェネレーターを開く",
       "aboutText": "男女別のGTA 6 / レオニダRPキャラクター名とコピペ対応GTA風フォントを無料で作成できるオールインワンツールです。",
       "feature1": "男性・女性・クルー・裏ビジネスの4カテゴリー＆3都市に対応。",
       "feature2": "気に入った項目をロックして他だけ再抽選できる機能付き。",
@@ -7362,7 +7362,7 @@
       "sec_topics_title": "話題トピック・検索トレンド",
       "sec_topics_desc": "急上昇、Web検索、Googleニュース、YouTube検索を分けて比較。",
       "sec_ideas_title": "ローカル・アイデア生成",
-      "sec_ideas_desc": "AI不要のテンプレートでタイトル・リール・ショート・本文・フックを作成。",
+      "sec_ideas_desc": "不要のテンプレートでタイトル・リール・ショート・本文・フックを作成。",
       "res_ig_creators_title": "Instagram @creators",
       "res_ig_creators_desc": "Meta公式のリールトレンド解説。",
       "res_ig_hashtag_title": "Instagramハッシュタグ",
@@ -7402,7 +7402,7 @@
       "res_tp_yt_title": "YouTube検索トレンド",
       "res_tp_yt_desc": "gprop=youtubeで動画検索需要を表示。",
       "suggestedHashtagsTitle": "「{topic}」向け提案ハッシュタグ",
-      "hashtagDisclaimer": "注意：AI不要のローカル提案であり、検証済みライブ順位ではありません。",
+      "hashtagDisclaimer": "注意：不要のローカル提案であり、検証済みライブ順位ではありません。",
       "ideasHeading": "「{topic}」のアイデア案",
       "ideaGroup_titles": "タイトル案",
       "ideaGroup_reels": "リール案",
@@ -7445,7 +7445,7 @@
       "feature1": "Instagram・TikTok・YouTube・Googleトレンド(gprop=youtube)の公式リンク集約。",
       "feature2": "18の国際市場に対応し制限事項を明示。",
       "feature3": "公式ライブ情報・検索関心度・ローカル案を明確に区別。",
-      "feature4": "AI不要のローカルアイデア生成＆ワンクリックコピー。",
+      "feature4": "不要のローカルアイデア生成＆ワンクリックコピー。",
       "step1Title": "トピックと国を選択",
       "step1Body": "キーワード・国・ジャンル・期間を選びます。",
       "step2Title": "公式ハブを開く",
@@ -7459,14 +7459,14 @@
       "faq3Q": "GoogleのWeb検索とYouTube検索は同じ？",
       "faq3A": "いいえ。YouTube用はgprop=youtubeを指定します。",
       "faq4Q": "提案ハッシュタグはライブ急上昇ですか？",
-      "faq4A": "いいえ、AI不要のローカル提案です。",
+      "faq4A": "いいえ、不要のローカル提案です。",
       "faq5Q": "APIキーや登録は不要？",
       "faq5A": "はい、完全無料・登録不要です。",
       "faq6Q": "対応国は？",
       "faq6A": "米・英・加・豪・独・仏・西・伊・伯・葡・日・韓・墨・蘭・瑞・新・UAE・全世界の18市場です。",
       "faq7Q": "スクレイピングしない理由は？",
       "faq7A": "利用規約違反になりデータの信頼性も低いためです。",
-      "faq8Q": "AIなしのアイデア生成の仕組みは？",
+      "faq8Q": "なしのアイデア生成の仕組みは？",
       "faq8A": "ローカルのテンプレートと入力語を組み合わせて生成します。",
       "faq9Q": "APIがないとできないことは？",
       "faq9A": "ハッシュタグ検索数の自動埋め込みや非公開音源チャートの取得です。",

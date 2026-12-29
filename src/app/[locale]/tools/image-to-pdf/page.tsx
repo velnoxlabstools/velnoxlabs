@@ -378,10 +378,10 @@ export default function ImageToPdfPage() {
     '@graph': [
       {
         '@type': 'WebApplication',
-        name: 'AI Image to PDF Converter Online - VelnoxLabs',
+        name: 'Image to PDF Converter Online - VelnoxLabs',
         url: 'https://velnoxlabs.com/tools/image-to-pdf',
         description:
-          'Free AI online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser.',
+          'Free online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser.',
         applicationCategory: 'MultimediaApplication',
         operatingSystem: 'Any',
         offers: {

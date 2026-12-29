@@ -6,12 +6,12 @@
     "statsTools": "实用工具",
     "statsCategories": "工具分类",
     "statsPrivacy": "隐私保障",
-    "popularTitle": "🔥 热门工具",
+    "popularTitle": "热门工具",
     "popularSubtitle": "社区开发者最常使用的工具。",
-    "latestTitle": "🆕 最新上线",
+    "latestTitle": "最近新增",
     "latestSubtitle": "新加入的实用工具，欢迎体验！",
     "allToolsTitle": "全部工具",
-    "allToolsSubtitle": "浏览所有已完整实现、即刻可用的开发者工具。",
+    "allToolsSubtitle": "涵盖商业、金融、PDF、图片、开发、教育与日常效率工具。",
     "openTool": "立即使用 →"
   },
   "Header": {
@@ -24,7 +24,7 @@
     "navBrowse": "浏览",
     "allTools": "全部工具",
     "allCategories": "全部分类",
-    "allToolsDesc": "浏览全部 51+ 款实用工具",
+    "allToolsDesc": "浏览全部 130+ 款实用工具",
     "allCategoriesDesc": "按分类筛选工具",
     "noToolsFound": "未找到匹配工具：",
     "pricing": "价格",
@@ -42,7 +42,7 @@
       },
       "security": {
         "name": "安全与隐私",
-        "description": "哈希计算、编解码及隐私优先的安全工具。"
+        "description": "哈希、编码及浏览器本地隐私工具。"
       },
       "text": {
         "name": "文本与内容",
@@ -111,32 +111,32 @@
     }
   },
   "AboutPage": {
-    "metaTitle": "关于 VelnoxLabs - 51+ 免费浏览器端开发工具",
-    "metaDescription": "了解 VelnoxLabs。提供 51+ 款免费、极速、私密的纯前端开发者与日常工具，无需注册，100% 保护隐私。",
+    "metaTitle": "关于 VelnoxLabs - 130+ 免费浏览器工具",
+    "metaDescription": "了解 VelnoxLabs：提供 130 多款免费浏览器端工具，覆盖开发、商业、金融、PDF、图片、学习与日常计算，无需注册。",
     "title": "关于 VelnoxLabs",
-    "heroText": "VelnoxLabs 是一个专为开发者和日常工作打造的在线工具合集，汇集了 51+ 款免费工具。无需注册、无跟踪埋点、无隐藏费用，所有运算 100% 在您的本地浏览器中完成。",
+    "heroText": "VelnoxLabs 汇集 130 多款免费浏览器端工具，涵盖开发辅助、PDF 与图片处理、商业及金融计算器、学习工具与小游戏。无需注册账号或付费订阅。",
     "features": {
-      "privateTitle": "🔒 原生隐私优先",
+      "privateTitle": "在浏览器内运行",
       "privateDesc": "所有工具均完全在客户端执行。您的数据绝不会离开本机设备，我们绝不会将您的输入内容上传或存储至任何服务器。",
-      "frictionTitle": "⚡ 零门槛即用",
+      "frictionTitle": "无需注册",
       "frictionDesc": "无需创建账号、无需填写繁琐表单，更没有付费阻碍。打开即用，秒级完成您的任务。",
-      "devTitle": "🛠️ 专为开发者打造",
+      "devTitle": "面向实际工作",
       "devDesc": "从 JSON 格式化到 cURL 命令转换、Cron 表达式生成，全方位助力加速您的日常开发流程。",
-      "freeTitle": "🌍 永久免费开放",
-      "freeDesc": "我们坚信基础生产力工具应当人人唾手可得。全部 51+ 款工具均 100% 免费供您使用。"
+      "freeTitle": "免费使用",
+      "freeDesc": "VelnoxLabs 上所有 130+ 工具均可免费打开使用。"
     },
     "storyTitle": "为什么创建 VelnoxLabs",
     "storyText": "我们深感市面上许多在线工具站点充斥着烦人的广告、加载缓慢，甚至仅为了格式化一段简单的 JSON 或调整图片大小就把用户数据上传到远程服务器。因此我们打造了 VelnoxLabs —— 一个清爽纯粹、无缝高效的工具平台。所有计算均在本地浏览器中运行，让您的数据隐私始终坚不可摧。",
     "contactTitle": "与我们联系",
     "contactText": "有任何使用反馈、新工具建议，或者想与我们交流？欢迎随时联系。",
-    "ctaButton": "浏览全部 51+ 款工具"
+    "ctaButton": "浏览全部 130+ 工具"
   },
   "ContactPage": {
     "metaTitle": "联系 VelnoxLabs - 获取支持与交流",
     "metaDescription": "有问题、建议或新功能想法？随时联系 VelnoxLabs 团队，我们通常在 24 小时内回复。",
     "title": "联系我们",
     "subtitle": "有任何疑问、功能反馈或工具需求？我们期待听到您的声音。",
-    "emailTitle": "📧 发送邮件",
+    "emailTitle": "发送邮件",
     "replyTime": "我们通常会在 24 小时内给予答复。",
     "suggestionNote": "如果是新工具建议，请注明工具名称及其期望实现的功能。"
   },
@@ -154,7 +154,7 @@
     "title": "价格方案",
     "subtitle": "VelnoxLabs 全部工具 100% 永久免费。无套路、无隐藏收费、无功能锁。",
     "freeForever": "✨ 永久免费",
-    "freeForeverText": "无限制畅享平台内全部 51+ 款工具，永久免费。",
+    "freeForeverText": "无限制畅享平台内全部 130+ 款工具，永久免费。",
     "belief": "我们坚信核心工具应当惠及每一位创造者。"
   },
   "PrivacyPage": {
@@ -218,26 +218,26 @@
   },
   "Tools": {
     "user-agent-parser": {
-      "name": "AI User-Agent 在线解析器 (高级版) – ua-parser-js、Python、Java 与 PHP",
+      "name": "User-Agent 在线解析器 (高级版) – ua-parser-js、Python、Java 与 PHP",
       "description": "免费在线 AI User-Agent 解析工具。解码浏览器、内核、操作系统、Client Hints 与 AI 爬虫，提供原生 JS、ua-parser-js (npm)、Python、Java 与 PHP 代码示例。"
     },
     "ulid-generator-and-parser": {
-      "name": "AI ULID 生成器、解码器与校验器 – ULID 转 UUID 互转工具",
-      "description": "免费在线 AI ULID 生成器、解码器与格式验证器。支持严格单调递增 ULID 生成、提取时间戳、ULID 与 UUID 双向无损互转、ULID vs UUID 对比及 Java / npm 代码示例。"
+      "name": "ULID 生成器、解码器与校验器 – ULID 转 UUID 互转工具",
+      "description": "免费在线 ULID 生成器、解码器与格式验证器。支持严格单调递增 ULID 生成、提取时间戳、ULID 与 UUID 双向无损互转、ULID vs UUID 对比及 Java / npm 代码示例。"
     },
     "nanoid-generator": {
-      "name": "AI NanoID 在线生成器 – 自定义字符集与碰撞概率计算器",
-      "description": "免费在线 AI NanoID 生成器，配备碰撞概率计算器、自定义字符集预设、Stripe 风格前缀、批量导出（JSON/CSV/TXT）以及针对 Node.js、Python、Rust、Go 与 C# 的集成代码。"
+      "name": "NanoID 在线生成器 – 自定义字符集与碰撞概率计算器",
+      "description": "免费在线 NanoID 生成器，配备碰撞概率计算器、自定义字符集预设、Stripe 风格前缀、批量导出（JSON/CSV/TXT）以及针对 Node.js、Python、Rust、Go 与 C# 的集成代码。"
     },
     "csp-header-builder-and-validator": {
-      "name": "AI CSP 策略生成与排版器 – CSP 语法检测、安全评估与标头校验工具",
-      "description": "免费在线 AI CSP 生成、排版与检测工具。借助 Google CSP Evaluator 评估机制、Paragonie 规则预设与 Nginx/Apache/Next.js 导出功能，快速构建并测试内容安全策略。"
+      "name": "CSP 策略生成与排版器 – CSP 语法检测、安全评估与标头校验工具",
+      "description": "免费在线 CSP 生成、排版与检测工具。借助 Google CSP Evaluator 评估机制、Paragonie 规则预设与 Nginx/Apache/Next.js 导出功能，快速构建并测试内容安全策略。"
     },
     "json-formatter": {
-      "name": "AI JSON格式化、验证与树形查看器 – 在线自动修复损坏JSON",
-      "description": "免费在线AI JSON格式化、验证工具与交互式树形查看器。美化、压缩、按字母排序键名，一键自动修复大模型生成的破损JSON并精确指示错误行列。",
-      "title": "AI JSON格式化、验证与树形查看器 – 在线自动修复损坏JSON",
-      "subtitle": "免费在线AI JSON格式化、验证工具与交互式树形查看器。美化、压缩、按字母排序键名，一键自动修复大模型生成的破损JSON并精确指示错误行列。",
+      "name": "JSON格式化、验证与树形查看器 – 在线自动修复损坏JSON",
+      "description": "免费在线JSON格式化、验证工具与交互式树形查看器。美化、压缩、按字母排序键名，一键自动修复大模型生成的破损JSON并精确指示错误行列。",
+      "title": "JSON格式化、验证与树形查看器 – 在线自动修复损坏JSON",
+      "subtitle": "免费在线JSON格式化、验证工具与交互式树形查看器。美化、压缩、按字母排序键名，一键自动修复大模型生成的破损JSON并精确指示错误行列。",
       "inputLabel": "JSON 输入：",
       "outputLabel": "格式化输出：",
       "formatBtn": "格式化 / 美化",
@@ -260,43 +260,43 @@
       "faq3A": "是的，本工具采用全面自适应设计，完美兼容桌面端、平板及手机浏览器。"
     },
     "image-resizer": {
-      "name": "AI图片大小调整工具 (KB、MB与厘米) – 无裁剪精准调整至20KB、50KB、100KB",
-      "description": "免费AI在线图片尺寸与体积调整器。精准缩小至20KB、50KB、100KB或200KB，支持300 DPI厘米证件照换算，并采用AI环境模糊填充实现Instagram等比例无裁剪缩放。"
+      "name": "图片大小调整工具 (KB、MB与厘米) – 无裁剪精准调整至20KB、50KB、100KB",
+      "description": "免费在线图片尺寸与体积调整器。精准缩小至20KB、50KB、100KB或200KB，支持300 DPI厘米证件照换算，并采用环境模糊填充实现Instagram等比例无裁剪缩放。"
     },
     "invoice-generator": {
-      "name": "免费AI发票生成器 – 无水印PDF导出与税务模板",
+      "name": "免费发票生成器 – 无水印PDF导出与税务模板",
       "description": "免费在线开具支持INR卢比、欧元与美元的专业PDF发票，无需登录，Zoho与Invoice-Generator的理想替代。"
     },
     "base64-encoder": {
-      "name": "AI 在线 Base64 编码与解码 – 图片/文件转 Base64 及 Base64 转 PDF",
-      "description": "免费AI在线Base64编解码工具。支持多文件与图片批量转Base64、Base64还原为PDF/图片/音视频预览、76字符MIME换行、HTML/CSS代码片段及JSON批量导出。"
+      "name": "在线 Base64 编码与解码 – 图片/文件转 Base64 及 Base64 转 PDF",
+      "description": "免费在线Base64编解码工具。支持多文件与图片批量转Base64、Base64还原为PDF/图片/音视频预览、76字符MIME换行、HTML/CSS代码片段及JSON批量导出。"
     },
     "cron-expression-generator": {
-      "name": "AI Cron 表达式生成与校验器在线免费版 – 定时任务格式化排版工具",
-      "description": "优质免费在线 AI Cron 表达式生成与校验器。轻松创建、校验并解析 AWS、Spring、Quartz、Python 及 Linux 定时调度指令，具备自然语言 AI 转换、时区预览及一键导出功能。"
+      "name": "Cron 表达式生成与校验器在线免费版 – 定时任务格式化排版工具",
+      "description": "优质免费在线 Cron 表达式生成与校验器。轻松创建、校验并解析 AWS、Spring、Quartz、Python 及 Linux 定时调度指令，具备自然语言 转换、时区预览及一键导出功能。"
     },
     "word-counter": {
-      "name": "AI 在线字数统计与文本分析工具 – 免费论文、PDF 与词频分析",
+      "name": "在线字数统计与文本分析工具 – 免费论文、PDF 与词频分析",
       "description": "免费在线字数与字符统计工具。实时统计字数、字符数、预估页数、可读性评分、A-Z 关键词密度、社交媒体字数限制及 Word 和 Google 文档快捷键。"
     },
     "csv-to-json": {
-      "name": "AI 大文件 CSV 转 JSON 与 JSON 转 CSV 转换器 – 智能类型推断、分隔符自适应与深层嵌套",
-      "description": "免费在线 AI 大文件 CSV 与 JSON 双向转换工具。支持数值布尔类型识别、自动分隔符检测、点号路径多层嵌套及拖拽上传。"
+      "name": "大文件 CSV 转 JSON 与 JSON 转 CSV 转换器 – 智能类型推断、分隔符自适应与深层嵌套",
+      "description": "免费在线 大文件 CSV 与 JSON 双向转换工具。支持数值布尔类型识别、自动分隔符检测、点号路径多层嵌套及拖拽上传。"
     },
     "curl-to-python-requests-converter": {
-      "name": "AI cURL 转 Python Requests 在线转换器 – cURL 转 Postman、Python 转 cURL 与 HTTP",
-      "description": "免费在线 AI cURL 转 Python Requests 转换器、Postman 集合生成器及 Python 转 cURL 工具。支持将 cURL 终端命令转换至 Python (Requests 与 HTTPX)、Postman v2.1、Java，并支持反向转换。"
+      "name": "cURL 转 Python Requests 在线转换器 – cURL 转 Postman、Python 转 cURL 与 HTTP",
+      "description": "免费在线 cURL 转 Python Requests 转换器、Postman 集合生成器及 Python 转 cURL 工具。支持将 cURL 终端命令转换至 Python (Requests 与 HTTPX)、Postman v2.1、Java，并支持反向转换。"
     },
     "curl-to-fetch-and-axios-converter": {
-      "name": "AI cURL 转 Fetch 与 Axios 转换器 – 在线将 cURL 转换为 Axios、JS、Python 与 JSON",
-      "description": "免费 AI cURL 转 Fetch 与 Axios 在线转换器。一键将终端 cURL 命令转换为 JavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient 及格式化 JSON 代码。"
+      "name": "cURL 转 Fetch 与 Axios 转换器 – 在线将 cURL 转换为 Axios、JS、Python 与 JSON",
+      "description": "免费 cURL 转 Fetch 与 Axios 在线转换器。一键将终端 cURL 命令转换为 JavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient 及格式化 JSON 代码。"
     },
     "json-to-go-struct-generator": {
-      "name": "AI JSON转Go结构体在线生成器 – Golang结构体标签、omitempty与json.Unmarshal",
+      "name": "JSON转Go结构体在线生成器 – Golang结构体标签、omitempty与json.Unmarshal",
       "description": "在线将JSON、Python字典和JS对象转换为标准的Go结构体。支持Go 1.18+ any、time.Time、空值指针类型及json.Unmarshal辅助解析代码。"
     },
     "json-to-pydantic-&-python-dataclass-generator": {
-      "name": "AI 在线 JSON 转 Pydantic 模型与 Python 数据类生成器 – 完美支持 Pydantic V2、model_validate_json 与 JsonValue",
+      "name": "在线 JSON 转 Pydantic 模型与 Python 数据类生成器 – 完美支持 Pydantic V2、model_validate_json 与 JsonValue",
       "description": "在线将 JSON、Python 字典及 JS 对象转换为类型安全的 Pydantic V2 模型与 Python 原生数据类。提供 model_validate_json 示例、JsonValue 及下划线别名映射。"
     },
     "json-to-typescript-interface-generator": {
@@ -304,67 +304,67 @@
       "description": "免费在线将 JSON、Python 字典、JS 对象字面量及 JSON Schema 转换为 TypeScript 接口或类型别名，自动推断可选字段（?），本地离线运行。"
     },
     "json-to-zod-schema-generator": {
-      "name": "AI JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
-      "description": "优质免费在线 AI JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。"
+      "name": "JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
+      "description": "优质免费在线 JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。"
     },
     "json-yaml-converter": {
-      "name": "AI 在线 JSON 转 YAML 互转工具 – 免费支持 Swagger、Kubernetes 与 Docker 的智能格式化器",
-      "description": "基于 AI 的免费在线 JSON 与 YAML 双向转换器。支持 Python 字典 (True/False/None)、JS 对象、Kubernetes 多文档 (---) 与 OpenAPI 规范，数据完全在浏览器端安全处理。"
+      "name": "在线 JSON 转 YAML 互转工具 – 免费支持 Swagger、Kubernetes 与 Docker 的智能格式化器",
+      "description": "基于 的免费在线 JSON 与 YAML 双向转换器。支持 Python 字典 (True/False/None)、JS 对象、Kubernetes 多文档 (---) 与 OpenAPI 规范，数据完全在浏览器端安全处理。"
     },
     "url-parser-and-query-string-extractor": {
-      "name": "AI URL 解析器与参数提取器 – 清理 UTM 参数、编辑与安全检测",
-      "description": "免费在线 AI URL 解析与 UTM 清理工具。一键拆解网址结构、清除追踪参数、检测安全风险、解码嵌套链接/Base64，并提供 JS、Python、.NET、PHP 与 Go 代码示例。"
+      "name": "URL 解析器与参数提取器 – 清理 UTM 参数、编辑与安全检测",
+      "description": "免费在线 URL 解析与 UTM 清理工具。一键拆解网址结构、清除追踪参数、检测安全风险、解码嵌套链接/Base64，并提供 JS、Python、.NET、PHP 与 Go 代码示例。"
     },
     "mime-type-lookup-and-extension-finder": {
-      "name": "AI MIME 类型检索与文件检测器 – Content-Type 标头与文件魔数校验",
-      "description": "免费在线 AI MIME 类型查询、扩展名检索与纯前端二进制魔数（Magic Bytes）检测工具。检索120+ IANA官方媒体格式，校验真实文件格式，防范伪装扩展名攻击，并生成 Nginx、Apache 与 S3 配置代码。"
+      "name": "MIME 类型检索与文件检测器 – Content-Type 标头与文件魔数校验",
+      "description": "免费在线 MIME 类型查询、扩展名检索与纯前端二进制魔数（Magic Bytes）检测工具。检索120+ IANA官方媒体格式，校验真实文件格式，防范伪装扩展名攻击，并生成 Nginx、Apache 与 S3 配置代码。"
     },
     "systemd-service-file-generator": {
-      "name": "AI 免费 Systemd 服务文件生成器 – Ubuntu 与 Debian 单元配置工具",
-      "description": "适用于 Ubuntu、Debian 与 Linux 的免费 AI Systemd 服务文件生成器。通过可视化表单或命令行一键创建加固的 .service 配置、浏览范例并复制 systemctl 启动命令。"
+      "name": "免费 Systemd 服务文件生成器 – Ubuntu 与 Debian 单元配置工具",
+      "description": "适用于 Ubuntu、Debian 与 Linux 的免费 Systemd 服务文件生成器。通过可视化表单或命令行一键创建加固的 .service 配置、浏览范例并复制 systemctl 启动命令。"
     },
     "regex-tester": {
-      "name": "AI在线正则表达式测试器 – 支持Python、Java、C#与JS",
-      "description": "使用AI自然语言生成正则表达式，支持Python、Java、C#和JS多语言代码片段、捕获组分解与实时替换。"
+      "name": "在线正则表达式测试器 – 支持Python、Java、C#与JS",
+      "description": "使用自然语言生成正则表达式，支持Python、Java、C#和JS多语言代码片段、捕获组分解与实时替换。"
     },
     "qr-code-generator": {
-      "name": "AI 二维码生成器带 Logo 与扫描器 – 免费 UPI 与批量制作工具",
+      "name": "二维码生成器带 Logo 与扫描器 – 免费 UPI 与批量制作工具",
       "description": "在线生成带有自定义 Logo 的二维码、UPI 支付扫码码、批量生成、WiFi、电子名片、扫描解析及高清 PNG/SVG 导出。"
     },
     "user-agent": {
-      "name": "AI User-Agent 解析器、爬虫检测与生成器 – JS、Python、Java 与 PHP",
+      "name": "User-Agent 解析器、爬虫检测与生成器 – JS、Python、Java 与 PHP",
       "description": "免费在线 AI User-Agent 解析、生成与爬虫识别工具。解码浏览器、渲染内核、操作系统、CPU架构、Client Hints 及 AI 爬虫 (GPTBot、ClaudeBot、Googlebot)，提供多语言代码。"
     },
     "unix-timestamp-converter": {
-      "name": "AI Unix 时间戳转换器与纪元日期计算器 – Python、Excel 与 Windows",
-      "description": "免费在线 AI Unix 时间戳与纪元时间转换器。支持自动识别秒、毫秒、17 位 Chrome 时间戳和 Windows FILETIME 转 UTC/本地时间，内置 Python 与 Excel 转换公式。"
+      "name": "Unix 时间戳转换器与纪元日期计算器 – Python、Excel 与 Windows",
+      "description": "免费在线 Unix 时间戳与纪元时间转换器。支持自动识别秒、毫秒、17 位 Chrome 时间戳和 Windows FILETIME 转 UTC/本地时间，内置 Python 与 Excel 转换公式。"
     },
     "markdown-to-html-live-converter": {
-      "name": "AI Markdown 转 HTML 实时转换器与 HTML 转 Markdown – 可视化预览与 GFM 表格支持",
-      "description": "免费在线 AI Markdown 转 HTML 实时转换器与反向 HTML 转 Markdown 工具。全面支持 GFM 表格、实时可视化预览、一键复制富文本至谷歌文档与 Gmail，并支持独立 HTML 导出。"
+      "name": "Markdown 转 HTML 实时转换器与 HTML 转 Markdown – 可视化预览与 GFM 表格支持",
+      "description": "免费在线 Markdown 转 HTML 实时转换器与反向 HTML 转 Markdown 工具。全面支持 GFM 表格、实时可视化预览、一键复制富文本至谷歌文档与 Gmail，并支持独立 HTML 导出。"
     },
     "url-encoder-decoder": {
-      "name": "AI 免费在线 URL 编码与解码器 – Python、Java、C# 与 JS",
-      "description": "免费在线 AI URL 百分号编码与解码工具。支持 encodeURIComponent 与 encodeURI 模式（%20 与 + 切换）、查询参数拆解，并附带 C#、Python、Java、JS 及 HTML 代码参考。"
+      "name": "免费在线 URL 编码与解码器 – Python、Java、C# 与 JS",
+      "description": "免费在线 URL 百分号编码与解码工具。支持 encodeURIComponent 与 encodeURI 模式（%20 与 + 切换）、查询参数拆解，并附带 C#、Python、Java、JS 及 HTML 代码参考。"
     },
     "uuid-generator": {
-      "name": "AI 在线免费 UUID v4 与 v7 生成器 – 校验器与短 UUID",
+      "name": "在线免费 UUID v4 与 v7 生成器 – 校验器与短 UUID",
       "description": "免费在线生成最多 1000 个符合 RFC 4122/9562 标准的 UUID v4 与时间有序 UUID v7，支持 22 位短 UUID 转换、格式校验、v7 时间戳解析与 TXT/JSON 导出。"
     },
     "hash-generator": {
-      "name": "AI 在线哈希值生成与校验器 (MD5, SHA256, Bcrypt 与文件校验)",
+      "name": "在线哈希值生成与校验器 (MD5, SHA256, Bcrypt 与文件校验)",
       "description": "免费在线哈希值生成器。即时在浏览器本地生成 SHA-256、MD5 及 SHA-512 加密散列摘要，零数据外泄风险。"
     },
     "secure-password-generator": {
-      "name": "AI 安全密码生成器 – 高强度密码制作器与免费保管库",
-      "description": "免费在线 AI 安全密码生成器。生成 12、14、16、18 位高强度密码、含名称的易记短语口令、数字 PIN 码与批量密码列表，客户端加密完全保障隐私。"
+      "name": "安全密码生成器 – 高强度密码制作器与免费保管库",
+      "description": "免费在线 安全密码生成器。生成 12、14、16、18 位高强度密码、含名称的易记短语口令、数字 PIN 码与批量密码列表，客户端加密完全保障隐私。"
     },
     "checksum-calculator": {
-      "name": "AI 在线校验和计算器（MD5、SHA256、16位、CRC32 与 Modbus）",
-      "description": "免费 AI 在线校验和工具，支持 MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32 及 16 位计算。在浏览器端即时验证文件与文本完整性。"
+      "name": "在线校验和计算器（MD5、SHA256、16位、CRC32 与 Modbus）",
+      "description": "免费 在线校验和工具，支持 MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32 及 16 位计算。在浏览器端即时验证文件与文本完整性。"
     },
     "hmac-generator": {
-      "name": "AI 在线 HMAC-SHA256 生成器 – 密钥生成与 PBKDF2 校验工具",
+      "name": "在线 HMAC-SHA256 生成器 – 密钥生成与 PBKDF2 校验工具",
       "description": "免费在线 HMAC-SHA256 签名生成器。即时计算 SHA256、SHA512 与 MD5 消息认证码，支持十六进制与 Base64 编码。"
     },
     "jwt-decoder-&-inspector": {
@@ -372,32 +372,32 @@
       "description": "免费在线 JWT 解码与安全审查工具，支持在浏览器中解码令牌、使用 Web Crypto 验证 HMAC 签名、审查 CVE 安全漏洞并检查过期状态，零数据追踪。"
     },
     "html-encoder-decoder": {
-      "name": "AI 在线 HTML 编码与解码器 – HTML 实体转换与纯文本提取",
+      "name": "在线 HTML 编码与解码器 – HTML 实体转换与纯文本提取",
       "description": "免费在线 HTML 实体编码与解码工具。在浏览器本地即时转义特殊保留字符或将实体符号还原为纯文本，毫秒级响应。"
     },
     "color-converter": {
-      "name": "免费在线 AI 颜色转换器 – HEX, RGB, CMYK, LAB, NCS 与 Pantone",
-      "description": "免费在线 AI 颜色转换器 (HEX, RGB, CMYK, LAB, NCS 与 Pantone)。支持 RGB 与 HEX 互转、HEX 转 CMYK、WCAG 对比度评估及图片取色提取调色板。"
+      "name": "免费在线 颜色转换器 – HEX, RGB, CMYK, LAB, NCS 与 Pantone",
+      "description": "免费在线 颜色转换器 (HEX, RGB, CMYK, LAB, NCS 与 Pantone)。支持 RGB 与 HEX 互转、HEX 转 CMYK、WCAG 对比度评估及图片取色提取调色板。"
     },
     "case-converter": {
-      "name": "AI 句首大写与标题大小写转换器 – 免费在线文本大小写工具",
-      "description": "免费在线 AI 句首大写与标题大小写转换工具。支持 Excel 小写转大写、Word 大写转小写，并可一键转换 12 种以上文本与编程命名格式。"
+      "name": "句首大写与标题大小写转换器 – 免费在线文本大小写工具",
+      "description": "免费在线 句首大写与标题大小写转换工具。支持 Excel 小写转大写、Word 大写转小写，并可一键转换 12 种以上文本与编程命名格式。"
     },
     "lorem-ipsum": {
-      "name": "AI Lorem Ipsum 占位文本生成器 (1000字符与字数) – 上下文假文与 HTML 标签",
-      "description": "免费在线 AI Lorem Ipsum 假文生成器 (支持1000字符及词数统计)。生成经典拉丁语占位符、现代科技商用文本及 HTML 格式标签。"
+      "name": "Lorem Ipsum 占位文本生成器 (1000字符与字数) – 上下文假文与 HTML 标签",
+      "description": "免费在线 Lorem Ipsum 假文生成器 (支持1000字符及词数统计)。生成经典拉丁语占位符、现代科技商用文本及 HTML 格式标签。"
     },
     "text-diff-checker": {
-      "name": "AI 免费在线文本差异对比器 – 代码比较与相似度检测",
-      "description": "免费在线 AI 文本差异对比器与 Diff 检测工具。支持源码比对、文本相似度百分比统计、本地文本文件上传并排对照，兼容 Windows 与 Mac 浏览器且隐私安全。"
+      "name": "免费在线文本差异对比器 – 代码比较与相似度检测",
+      "description": "免费在线 文本差异对比器与 Diff 检测工具。支持源码比对、文本相似度百分比统计、本地文本文件上传并排对照，兼容 Windows 与 Mac 浏览器且隐私安全。"
     },
     "name-combiner": {
-      "name": "AI 名字组合器 – 情侣配对、宝宝起名（男孩/女孩）与房屋命名（支持2/3/4个名字）",
-      "description": "免费在线 AI 名字组合器，适用于情侣配对、宝宝起名（男孩/女孩/中性）、住宅别墅命名、婚礼话题标签及好友群昵称。将2至4个名字智能融合成优美组合并支持一键导出。"
+      "name": "名字组合器 – 情侣配对、宝宝起名（男孩/女孩）与房屋命名（支持2/3/4个名字）",
+      "description": "免费在线 名字组合器，适用于情侣配对、宝宝起名（男孩/女孩/中性）、住宅别墅命名、婚礼话题标签及好友群昵称。将2至4个名字智能融合成优美组合并支持一键导出。"
     },
     "slug-generator": {
-      "name": "AI 免费 URL Slug 生成器 – 网址别名、批量与随机 Slug 制作工具",
-      "description": "免费在线 AI URL Slug 生成器，即刻将文本转为干净的 SEO 网址别名。支持批量网址别名生成、随机唯一 Slug、停用词剔除、Unicode 音译与代码参考。"
+      "name": "免费 URL Slug 生成器 – 网址别名、批量与随机 Slug 制作工具",
+      "description": "免费在线 URL Slug 生成器，即刻将文本转为干净的 SEO 网址别名。支持批量网址别名生成、随机唯一 Slug、停用词剔除、Unicode 音译与代码参考。"
     },
     "age-calculator": {
       "name": "出生日期年龄计算器 – 精确年、月、日与周岁计算",
@@ -471,12 +471,12 @@
       "suggestedToolsDescription": "探索更多免费且实用的日常与开发辅助工具。"
     },
     "tip-calculator": {
-      "name": "AI 免费小费计算器 – 餐厅、美发沙龙与 AA 分账助手",
-      "description": "免费在线 AI 小费计算器与账单分摊工具。支持税前或税后小费、餐厅用餐、美发沙龙与外卖推荐比例、固定金额小费、智能取整、各国礼仪及数学公式解析。"
+      "name": "免费小费计算器 – 餐厅、美发沙龙与 AA 分账助手",
+      "description": "免费在线 小费计算器与账单分摊工具。支持税前或税后小费、餐厅用餐、美发沙龙与外卖推荐比例、固定金额小费、智能取整、各国礼仪及数学公式解析。"
     },
     "percentage-calculator": {
-      "name": "成绩与商业百分比计算器 – 在线 AI 百分比计算工具",
-      "description": "使用智能 AI 在线计算考试成绩百分比、SSLC 分数、商业折扣与增值税、涨跌幅度、两数差异及 Excel 公式。"
+      "name": "成绩与商业百分比计算器 – 在线 百分比计算工具",
+      "description": "使用智能 在线计算考试成绩百分比、SSLC 分数、商业折扣与增值税、涨跌幅度、两数差异及 Excel 公式。"
     },
     "random-number-generator": {
       "name": "随机数生成器与大转盘 – 1-100 不重复、掷硬币与掷骰子",
@@ -491,40 +491,40 @@
       "description": "支持各类增值税与消费税率的折扣计算工具。精准测算零售标价打折、批发计税、多重叠加优惠券、买赠特惠以及实际净节省金额。"
     },
     "compound-interest-calculator": {
-      "name": "AI 复利计算器（日复利、月复利、年复利与定投理财）",
-      "description": "免费 AI 复利计算器。支持日复利、月复利定投、年复利计算，涵盖 72 法则、年金追加、通胀购买力折算与投资明细导出。"
+      "name": "复利计算器（日复利、月复利、年复利与定投理财）",
+      "description": "免费 复利计算器。支持日复利、月复利定投、年复利计算，涵盖 72 法则、年金追加、通胀购买力折算与投资明细导出。"
     },
     "loan-emi-calculator": {
-      "name": "AI 贷款等额本息计算器与提前还款优化器 – 房贷、车贷与个人借款 (月度还款计划表与利息优化)",
-      "description": "免费在线 AI 贷款还款计算器与提前还款优化器。支持房贷、车贷及商业借款。模拟每月提前还款、大额提前还贷与年递增计划，生成详细摊还日程表。"
+      "name": "贷款等额本息计算器与提前还款优化器 – 房贷、车贷与个人借款 (月度还款计划表与利息优化)",
+      "description": "免费在线 贷款还款计算器与提前还款优化器。支持房贷、车贷及商业借款。模拟每月提前还款、大额提前还贷与年递增计划，生成详细摊还日程表。"
     },
     "salary-to-hourly-calculator": {
-      "name": "AI薪资时薪转换计算器（年薪、月薪、双周薪与税后实发换算）",
-      "description": "支持年薪、月薪、双周薪、周薪与时薪双向换算，提供带薪年假折算、AI自由职业者报价顾问、税后到手收入测算及加班费模拟。"
+      "name": "薪资时薪转换计算器（年薪、月薪、双周薪与税后实发换算）",
+      "description": "支持年薪、月薪、双周薪、周薪与时薪双向换算，提供带薪年假折算、自由职业者报价顾问、税后到手收入测算及加班费模拟。"
     },
     "grade-calculator": {
-      "name": "AI 期末成绩计算器 – 成绩模拟测算与考试评分工具",
-      "description": "免费在线 AI 期末成绩计算器与成绩假设推演工具。精准计算大学加权 GPA、高中学期成绩与考试得分，提供交互式目标成绩矩阵，支持直接粘贴 Canvas 或课程大纲文本即时自动计算。"
+      "name": "期末成绩计算器 – 成绩模拟测算与考试评分工具",
+      "description": "免费在线 期末成绩计算器与成绩假设推演工具。精准计算大学加权 GPA、高中学期成绩与考试得分，提供交互式目标成绩矩阵，支持直接粘贴 Canvas 或课程大纲文本即时自动计算。"
     },
     "fix-my-speaker": {
       "name": "扬声器清理 – 手机排水与 10000 Hz 声波除尘工具",
       "description": "免费在线扬声器清理工具，支持声波排水、10000 Hz 高频除尘、100–12000 Hz 自定义扫频以及左右声道立体声测试。"
     },
     "image-compressor": {
-      "name": "AI图片压缩工具 智能压缩至20KB、50KB、100KB与1MB – 在线无损缩小",
-      "description": "免费AI智能图片压缩工具，支持将图片精确压缩至20KB、50KB、100KB、200KB与1MB。专为证件照、公务员考试、公文上传、JPG/PNG/WebP打造，浏览器本地运行，零画质损失。"
+      "name": "图片压缩工具 智能压缩至20KB、50KB、100KB与1MB – 在线无损缩小",
+      "description": "免费智能图片压缩工具，支持将图片精确压缩至20KB、50KB、100KB、200KB与1MB。专为证件照、公务员考试、公文上传、JPG/PNG/WebP打造，浏览器本地运行，零画质损失。"
     },
     "image-format-converter": {
-      "name": "AI图片转换器 转JPG与Word (.docx) – 免费在线转换 (支持50KB、20KB及PDF)",
-      "description": "免费AI在线图片格式转换工具，支持转JPG、Word文档 (.docx)、PDF、PNG及WebP。一键将图片生成Word报告、公考国考50KB/20KB JPG格式转换及ChatGPT AI配图转换，浏览器本地处理，100%隐私安全。"
+      "name": "图片转换器 转JPG与Word (.docx) – 免费在线转换 (支持50KB、20KB及PDF)",
+      "description": "免费在线图片格式转换工具，支持转JPG、Word文档 (.docx)、PDF、PNG及WebP。一键将图片生成Word报告、公考国考50KB/20KB JPG格式转换及ChatGPT AI配图转换，浏览器本地处理，100%隐私安全。"
     },
     "image-cropper": {
-      "name": "AI在线图片裁剪工具 (按像素、厘米与异形形状) – 智能自动裁剪与照片编辑",
-      "description": "免费AI在线图片裁剪器，支持按像素、厘米(cm)及300 DPI精确裁剪。具备AI自动去白边、智能主体对焦、圆形与星形/心形异形裁剪、证件照预设及Flutter/Angular代码导出。"
+      "name": "在线图片裁剪工具 (按像素、厘米与异形形状) – 智能自动裁剪与照片编辑",
+      "description": "免费在线图片裁剪器，支持按像素、厘米(cm)及300 DPI精确裁剪。具备自动去白边、智能主体对焦、圆形与星形/心形异形裁剪、证件照预设及Flutter/Angular代码导出。"
     },
     "image-to-pdf": {
-      "name": "AI图片转PDF转换器在线 – JPG、PNG转PDF (支持100KB与200KB压缩)",
-      "description": "免费AI在线图片转PDF工具。直接在浏览器本地将JPG、PNG、WebP及AI绘图合并并压缩为100KB或200KB以内的多页PDF文档，零上传、零泄露风险。"
+      "name": "图片转PDF转换器在线 – JPG、PNG转PDF (支持100KB与200KB压缩)",
+      "description": "免费在线图片转PDF工具。直接在浏览器本地将JPG、PNG、WebP及绘图合并并压缩为100KB或200KB以内的多页PDF文档，零上传、零泄露风险。"
     },
     "fancy-text-generator": {
       "name": "免费社交媒体字体生成器 – Instagram、Facebook 与 TikTok 花式字体",
@@ -535,16 +535,16 @@
       "description": "免费Emoji表情键盘，提供10000个表情符号一键批量复制、280多个国家与地区国旗、爆火𓆉象形符号、日系可爱颜文字及精致美学组合，完美适配iPhone、安卓与社交网络。"
     },
     "barcode-generator": {
-      "name": "免费AI条形码生成器 – Code 128、EAN-13与商品标签批量制作",
+      "name": "免费条形码生成器 – Code 128、EAN-13与商品标签批量制作",
       "description": "免费在线条形码生成器，支持Code 128、EAN-13、UPC-A等格式，具备校验位自动修复、商品名称与价格标签、透明背景PNG/SVG下载及批量ZIP导出功能。"
     },
     "http-header-inspector-parser": {
-      "name": "AI HTTP 标头解析与安全检测器 – OWASP 安全响应头审查工具",
+      "name": "HTTP 标头解析与安全检测器 – OWASP 安全响应头审查工具",
       "description": "使用在线 HTTP 标头分析器与安全标头检测，快速分解并分析 HTTP 请求与响应报文。即刻将标头整理为清晰的 JSON 映射并审查安全防护策略。"
     },
     "grams-to-cups-converter": {
-      "name": "AI 克与量杯转换器＆烘焙厨房计量工具 – 面粉、白糖、黄油换算",
-      "description": "优质免费在线 AI 克转量杯（Grams to Cups）与厨房烘焙计量计算器。支持将面粉、白糖、黄油、大米、意面等 150+ 种食材在克、量杯、盎司、汤匙、茶匙、毫升之间快速高精度双向换算。"
+      "name": "克与量杯转换器＆烘焙厨房计量工具 – 面粉、白糖、黄油换算",
+      "description": "优质免费在线 克转量杯（Grams to Cups）与厨房烘焙计量计算器。支持将面粉、白糖、黄油、大米、意面等 150+ 种食材在克、量杯、盎司、汤匙、茶匙、毫升之间快速高精度双向换算。"
     },
     "size-it-up-game": {
       "name": "Size It Up 无限版与每日挑战 – 视觉尺寸估算游戏",
@@ -583,8 +583,8 @@
       "description": "免费畅玩！猜猜重大发明、航天里程碑与历史事件发生的具体年份，支持每日挑战与无限模式。"
     },
     "wordle-unlimited-game": {
-      "name": "AI Wordle Unlimited 免费版 – 3/4/5/6字母无限猜词游戏",
-      "description": "免费在线畅玩 AI Wordle 无限版！支持 3、4、5、6 字母单词挑战、每日一词、智能 AI 提示与自定义挑战链接。"
+      "name": "Wordle Unlimited 免费版 – 3/4/5/6字母无限猜词游戏",
+      "description": "免费在线畅玩 Wordle 无限版！支持 3、4、5、6 字母单词挑战、每日一词、智能 提示与自定义挑战链接。"
     },
     "brain-games-online": {
       "name": "免费在线益智脑力游戏 – 每日大脑测验与记忆训练",
@@ -889,8 +889,8 @@
       "subtitle": "免费在线 Base64 编码与解码工具。支持文件转 Base64 编码、Base64 图像解码及 URL 安全编码，纯本地浏览器运行保障隐私。"
     },
     "curlToFetch": {
-      "title": "AI cURL 转 Fetch 与 Axios 转换器 – 在线将 cURL 转换为 Axios、JS、Python 与 JSON",
-      "subtitle": "免费 AI cURL 转 Fetch 与 Axios 在线转换器。一键将终端 cURL 命令转换为 JavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient 及格式化 JSON 代码。",
+      "title": "cURL 转 Fetch 与 Axios 转换器 – 在线将 cURL 转换为 Axios、JS、Python 与 JSON",
+      "subtitle": "免费 cURL 转 Fetch 与 Axios 在线转换器。一键将终端 cURL 命令转换为 JavaScript Fetch (ES6+)、Axios、Python requests、Java HttpClient 及格式化 JSON 代码。",
       "aboutText": "我们的在线 cURL 转 Fetch 与 Axios 转换器是一款专为现代 Web 开发者打造的高效浏览器端工具。作为专业的 cURL 代码生成器，它能精准解析终端命令中的自定义请求头、查询参数、身份验证令牌及 JSON 数据体，生成符合生产规范的代码。开发者可快速将来自 API 文档或 GitHub 开源项目的 cURL 示例转换为原生 window.fetch 或 Axios 语法。无论你需要转换包含参数的 Axios GET 请求，还是需要生成 Python 或 Java 代码示例，本工具均可在浏览器本地提供零延迟、高安全性的转换体验。",
       "feature1": "全面的 cURL 语法解析：精准解析请求头、查询参数、Cookie、Basic 认证及多段表单数据",
       "feature2": "多语言代码即时生成：一键切换原生 Fetch API、Axios、Python requests、Java HttpClient 及 JSON",
@@ -906,7 +906,7 @@
       "faq1A": "只需将 cURL 命令粘贴至输入框中。例如形如 `curl -X POST https://api.example.com/data -H 'Content-Type: application/json' -d '{\"key\":\"value\"}'` 的命令，即可瞬间生成基于 Promise 的 Axios 或 Fetch 代码。",
       "faq2Q": "如何将 cURL GET 命令转换为 Axios（Axios get curl）？",
       "faq2A": "包含查询参数和请求头的 cURL GET 请求可以秒级转换为 Axios。例如 `curl -X GET \"https://api.velnoxlabs.com/items?category=tools&limit=25\" -H \"Authorization: Bearer token\"` 会被自动转换为使用 `axios.get(url, { headers })` 的优雅代码，请求检查器还会自动提取并高亮所有参数与认证头。",
-      "faq3Q": "如何使用此 AI 转换工具生成 Python 和 Java 代码？",
+      "faq3Q": "如何使用此 转换工具生成 Python 和 Java 代码？",
       "faq3A": "除了 JavaScript 代码外，本工具还支持一键生成 Python（`requests`）以及 Java 11+（`HttpClient`）生产级代码。切换至对应标签页即可查看标准语法结构。",
       "faq4Q": "本工具是否支持复杂 JSON 数据载荷及 GitHub API？",
       "faq4A": "完全支持。转换器支持多层嵌套的 JSON 载荷、URL 查询参数、Bearer 令牌及 Basic 身份认证（-u）。解析过程 100% 在本地浏览器执行，无需担心 API 密钥泄露。",
@@ -924,8 +924,8 @@
       "headersCount": "请求头 ({count})"
     },
     "curlToPython": {
-      "title": "AI cURL 转 Python Requests 在线转换器 – cURL 转 Postman 与 Python 转 cURL",
-      "subtitle": "免费在线 AI cURL 转 Python Requests 与 Postman 集合转换器。瞬间将 cURL 终端命令转换至规范易读的 Python 脚本。",
+      "title": "cURL 转 Python Requests 在线转换器 – cURL 转 Postman 与 Python 转 cURL",
+      "subtitle": "免费在线 cURL 转 Python Requests 与 Postman 集合转换器。瞬间将 cURL 终端命令转换至规范易读的 Python 脚本。",
       "aboutText": "我们的 cURL 转 Python Requests 在线转换工具是一款专为开发者、数据工程师与接口联调人员打造的高效转换器。作为替代传统旧式工具的现代化纯前端方案，它能流畅地将 cURL 指令转化为结构清晰的标准 Python requests 代码。除生成 Python 脚本外，它还可充当实用的 Bash 指令转译器，将复杂的 Shell 单行命令梳理为易维护的程序。开发者常在 cURL 转 Postman 联调或排查 HTTP 原始协议时使用本工具，核验标头与查询参数。针对深层嵌套数据，它具备专业的数据归纳能力，能将 -d 和 --data 负载即时重组为 Python 原生字典，并在浏览器本地确保信息隐私安全。",
       "feature1": "地道的Python代码生成：自动将载荷与标头转化为原生Python字典，保留原始数据类型与嵌套结构",
       "feature2": "智能认证与JSON识别：自动将-u凭证转换为HTTPBasicAuth认证，并将JSON参数绑定至json=参数",
@@ -1077,8 +1077,8 @@
       "faq4A": "对于单价相同的两件商品，买一送一相当于整单五折 (优惠50%)。买二送一在三件同价商品中相当于优惠33.33%。"
     },
     "gradeCalculator": {
-      "title": "AI 期末成绩计算器 – 成绩模拟测算与考试评分工具",
-      "subtitle": "免费在线 AI 期末成绩计算器与成绩假设推演工具。精准计算大学加权 GPA、高中学期成绩与考试得分，提供交互式目标成绩矩阵。",
+      "title": "期末成绩计算器 – 成绩模拟测算与考试评分工具",
+      "subtitle": "免费在线 期末成绩计算器与成绩假设推演工具。精准计算大学加权 GPA、高中学期成绩与考试得分，提供交互式目标成绩矩阵。",
       "aboutText": "我们的期末成绩计算器与目标成绩推算工具是专为初高中生、大学生、教师及家长打造的一站式学业成绩评估利器。无论是需要一款功能全面的教师成绩核算助手来批改日常作业，还是需要精准的测验考试算分工具，本平台都能极大简化成绩追踪流程。学生可将其用作学期总评管理或季度阶段测验追踪，全面掌握各学习阶段的综合表现。它既是高中生计算平均绩点（GPA）与等级评定的得力助手，也是适用于总分制与加权百分比制的灵活评分工具。凭借内置的交互式目标成绩推演算法，它能精准算出若想达到理想等级，期末考试或剩余作业所必需考取的最低分数。",
       "feature1": "自定义加权分类：支持添加无限项平时作业、实验报告及各阶段考试，独立设置百分比权重",
       "feature2": "期末考试目标推算：智能根据预期的A、B等目标等级，倒推计算后续考核必须取得的分数",
@@ -1110,7 +1110,7 @@
       "testQuickPreset": "题目数量快速选择"
     },
     "hashGenerator": {
-      "title": "AI 在线哈希值生成与校验器 (MD5, SHA256, Bcrypt 与文件校验)",
+      "title": "在线哈希值生成与校验器 (MD5, SHA256, Bcrypt 与文件校验)",
       "subtitle": "免费在线哈希值生成器。即时在浏览器本地生成 SHA-256、MD5 及 SHA-512 加密散列摘要，零数据外泄风险。",
       "aboutText": "我们的在线哈希值计算工具是一款专为软件开发者、安全审计人员及系统管理员量身打造的浏览器端密码学实用程序。作为无需在本地安装任何独立软件的轻量化替代方案，它免去了繁琐的程序下载流程。无论您是需要极速 MD5 摘要校验工具以比对传统校验码、高强度的 SHA-256 计算引擎，还是用于数字证书与签名的可靠 SHA256 在线验证平台，本工具均可在浏览器内存中毫秒级输出运算结果。尽管像 Bcrypt 这类散列算法引入了随机加盐与多轮迭代机制以专门防御服务端密码爆破，但本系统在密码强度审计与本地文件校验码核验方面依然能够提供无缝支持，全程无需将任何字节上传至外部服务器。",
       "feature1": "多算法同步生成：在您键入字符的同时，实时并发计算出MD5、SHA-256与SHA-512多种散列摘要",
@@ -1139,7 +1139,7 @@
       "tabBcrypt": "Bcrypt 与密码加密",
       "tabMatcher": "哈希对比与校验",
       "tabCode": "多语言代码示例",
-      "tabHashtags": "AI 社交媒体标签生成",
+      "tabHashtags": "社交媒体标签生成",
       "uppercaseActive": "大写",
       "lowercaseActive": "小写",
       "hmacMode": "HMAC 模式（密钥签名）",
@@ -1170,14 +1170,14 @@
       "matchFailedTitle": "哈希校验码不匹配！",
       "matchFailedDesc": "两个哈希值不同。文件或字符串可能已被损坏、修改，或计算时使用了不同的算法。",
       "codeSnippetsTitle": "主流编程语言哈希计算代码示例 (PHP, Java, Python, Node.js 与 Go)",
-      "hashtagGeneratorTitle": "AI 社交媒体热门标签生成器 (Instagram, TikTok 与 X)",
+      "hashtagGeneratorTitle": "社交媒体热门标签生成器 (Instagram, TikTok 与 X)",
       "quickTopics": "快速热门分类",
-      "generateHashtagsBtn": "生成 AI 热门标签",
+      "generateHashtagsBtn": "生成 热门标签",
       "tagsGenerated": "个标签已生成",
       "copyAllHashtags": "复制全部热门标签"
     },
     "hmacGenerator": {
-      "title": "AI 在线 HMAC-SHA256 生成器 – 密钥生成与 PBKDF2 校验工具",
+      "title": "在线 HMAC-SHA256 生成器 – 密钥生成与 PBKDF2 校验工具",
       "subtitle": "免费在线 HMAC-SHA256 签名生成器。即时计算 SHA256、SHA512 与 MD5 消息认证码，支持十六进制与 Base64 编码。",
       "aboutText": "我们的在线 HMAC-SHA256 签名计算工具是专为后端工程师、云架构师及安全审计人员打造的高效密码学实用程序。作为一款在浏览器本地快速运行、免除网络延迟的免费认证码生成助手，它严格遵循 RFC 2104 与 FIPS PUB 198 国际标准。无论您是需要高性能的 SHA256 算法生成网络钩子（Webhook）认证凭证，还是需要 Base64 编码适配 AWS、Stripe 和 GitHub 的 API 签名规范，本工具均能在本地内存中毫秒级完成运算。作为哈希密钥认证的直观参考环境，它极大方便了开发者核验鉴权请求头。对于使用 Python `hmac.new()` 脚本或基于 Java `Mac.getInstance(\"HmacSHA256\")` 框架的开发者而言，这是验证跨平台数据一致性不可或缺的测试工具。",
       "feature1": "支持核心加密算法：精准提供工业界标准的HMAC-SHA256、HMAC-SHA512及HMAC-MD5签名计算",
@@ -1246,7 +1246,7 @@
       "codeSnippetsSubtitle": "开箱即用、经过生产验证的代码片段，用于服务端 Webhook 请求签名与安全校验。"
     },
     "htmlEncoderDecoder": {
-      "title": "AI 在线 HTML 编码与解码器 – HTML 实体转换与纯文本提取",
+      "title": "在线 HTML 编码与解码器 – HTML 实体转换与纯文本提取",
       "subtitle": "免费在线 HTML 实体编码与解码工具。在浏览器本地即时转义特殊保留字符或将实体符号还原为纯文本，毫秒级响应。",
       "aboutText": "我们的在线 HTML 实体编码与解码工具是一款专为网页开发者打造的高性能浏览器端实用程序。作为一款极速运行且免除服务器延迟的免费转义与解码利器，它可将保留字符（如 &lt;, &gt;, &amp;, &quot;, &#39;）转换为安全标准的实体代码，并能将编码标记还原为纯文本。许多开发者将其作为传统 W3Schools 参考手册及静态 PDF 速查表的现代化替代工具。无论是需要对用户输入内容进行转义以防御跨站脚本漏洞（XSS）、为技术文档编制实体文本，还是需要处理 JavaScript 开发中常见的 DOM 实体解析流程，本平台均可在本地内存中提供万无一失的即时处理。",
       "feature1": "双向极速转换：无缝在“编码”（普通文本转实体）与“解码”（实体还原为文本）之间一键切换",
@@ -1298,7 +1298,7 @@
       "searchEntitiesPlaceholder": "搜索字符、名称、实体或代码..."
     },
     "httpHeaderInspector": {
-      "title": "AI HTTP 标头解析与安全检测器 – OWASP 安全响应头审查工具",
+      "title": "HTTP 标头解析与安全检测器 – OWASP 安全响应头审查工具",
       "subtitle": "使用在线 HTTP 标头分析器与安全标头检测，快速分解并分析 HTTP 请求与响应报文。即刻将标头整理为清晰的 JSON 映射并审查安全防护策略。",
       "aboutText": "我们的 HTTP 标头分析器是一款功能强大的客户端 HTTP 标头查看与诊断套件，专为前端开发者、DevSecOps 工程师与系统管理员打造。无论您需要针对行业最佳实践执行自动化安全标头检测，还是希望在 JavaScript 业务流中解析标头，本工具都能将原始多行报文快速转化为结构化的键值对表格。开发者经常需要审查 Chrome 浏览器在网络调试期间捕获的 HTTP 标头，或运行安全标头检测以对照 Snyk 等权威机构制定的安全基准评估服务器配置。无论是审查来自 API 响应的 HTTP 标头示例、验证浏览器缓存指令，还是使用自定义元数据测试标头分析范例，我们的客户端 JavaScript 工具都能在本地以零延迟和完整隐私保障完成分析。",
       "feature1": "多行报文即时拆解：自动去除状态行，将多行原始标头转化为整齐的键值映射",
@@ -1351,7 +1351,7 @@
       "searchDictPlaceholder": "搜索标头（例如 Cache-Control、HSTS、CORS）..."
     },
     "invoiceGenerator": {
-      "title": "免费AI发票生成器 – 无水印PDF导出与税务模板",
+      "title": "免费发票生成器 – 无水印PDF导出与税务模板",
       "subtitle": "秒级生成专业规范的商业发票——支持多币种核算、无水印PDF即时下载、零门槛使用。",
       "aboutText": "免费发票生成器是一款专为自由职业者、独立开发者及初创团队打造的纯前端商业账单工具。支持自定义添加多行商品或服务项目、自动计算增值税额、折扣优惠、运费附加项与应付款项，支持添加付款条款与个性化备注。在浏览器内提供高保真实时预览，并支持一键将账单渲染导出为清晰的高质量矢量PDF文件，无需注册账户，无数量限制，完全免费。",
       "feature1": "自动联动数学计算：实时自动计算各行小计、税额税费、折扣让利及最终应付净额",
@@ -1374,9 +1374,9 @@
       "faq4A": "点击“下载PDF”后，系统会将发票文件保存至您的电脑或手机下载目录中，您可以直接通过电子邮件附件发送给客户或打印成纸质单据。"
     },
     "jsonToGoStruct": {
-      "title": "AI JSON转Go结构体在线生成器",
+      "title": "JSON转Go结构体在线生成器",
       "subtitle": "在线将JSON、Python字典和JS对象转换为符合Go规范的结构体，支持Go 1.18+ any、time.Time、指针类型、omitempty标签及json.Unmarshal文件解析助手。",
-      "aboutText": "AI JSON转Go结构体生成器是一款高效的开发者工具，可将JSON数据、Python字典和JavaScript对象字面量转换为干净且符合Golang习惯的结构体。支持现代Go 1.18+ any、空值指针类型(*string, *int64)、ISO时间戳推断(time.Time)以及丰富的标签配置(json, bson, yaml, gorm)。",
+      "aboutText": "JSON转Go结构体生成器是一款高效的开发者工具，可将JSON数据、Python字典和JavaScript对象字面量转换为干净且符合Golang习惯的结构体。支持现代Go 1.18+ any、空值指针类型(*string, *int64)、ISO时间戳推断(time.Time)以及丰富的标签配置(json, bson, yaml, gorm)。",
       "feature1": "规范的首字母缩写转换: 按照Go官方规范将ID、URL、API、UUID、IP和HTTP等缩写统一转为大写",
       "feature2": "支持现代Go 1.18+: 使用现代化的'any'代替已废弃的'interface{}'，并为可选字段生成指针类型",
       "feature3": "多标签生成: 支持自定义JSON、BSON(MongoDB)、YAML、XML、GORM及SQL标签，并可开启omitempty",
@@ -1436,7 +1436,7 @@
       "faq5A": "可以。我们的宽松解析器可自动识别并转换包含True、False、None的Python字典，以及键名未加引号的JavaScript对象。"
     },
     "jsonToPydantic": {
-      "title": "AI 在线 JSON 转 Pydantic 模型与 Python 数据类生成器",
+      "title": "在线 JSON 转 Pydantic 模型与 Python 数据类生成器",
       "subtitle": "将任意 JSON、Python 字典或 JS 对象快速生成 Pydantic V2 数据模型与标准 Python 数据类，完美支持 model_validate_json 与 JsonValue 动态数据类型。",
       "aboutText": "JSON转Pydantic与Python Dataclass生成器是一款专为现代Python及FastAPI开发者量身定制的强类型代码生成工具。它支持将复杂的JSON数据结构自动转换为Pydantic V2（BaseModel）模型类或Python 3.10+标准库@dataclass类。智能识别标量类型、提取嵌套模型、生成List[T]与Optional[T]类型注解，并针对非Python合法变量名自动配置Field(alias=\"...\")映射。",
       "feature1": "支持Pydantic与Dataclass双模式：一键在Pydantic V2声明式模型与标准库@dataclass类之间灵活切换",
@@ -1543,8 +1543,8 @@
       "faq3A": "命令行工具往往需要安装 node_modules 依赖，而本在线工具无需安装任何软件包，打开网页即可获得可视化的构建体验，且计算完全在本地内存中完成。",
       "faq4Q": "它对 Python、Java 或 C++ 开发者有什么参考价值？",
       "faq4A": "虽然 Zod 属于 TypeScript 专用库，但在混合技术栈团队中，开发者可将生成的模式结构与 JSON Schema 结合，快速在 Python（Pydantic）、Java 或 C++ 微服务之间同步数据契约。",
-      "title": "AI JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
-      "subtitle": "优质免费在线 AI JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。",
+      "title": "JSON 转 Zod 模式生成器在线免费版 – 智能类型推断与 TypeScript 构建工具 (Transform.tools 替代方案)",
+      "subtitle": "优质免费在线 JSON 转 Zod 模式生成器。支持将 JSON 转换为 Zod 模式、标准 JSON Schema (Draft-07)、Python Pydantic 模型及 Java DTO，具备智能格式检测与模块化子模式生成，纯客户端运行。",
       "clientSideNotice": "100% 浏览器本地运算（绝无服务器传输）",
       "aiInferenceBadge": "智能启发式语义推断引擎",
       "presets": "预设样例",
@@ -1599,8 +1599,8 @@
       "faq3A": "可以。用分隔线隔开的各个独立文档会被整齐地归整为 JSON 数组对象输出。",
       "faq4Q": "我粘贴的商业服务器凭证是否安全？",
       "faq4A": "绝对安全。全部词法解析和生成动作均在您本机浏览器的内存中独立完成，没有任何网络上传行为。",
-      "title": "AI 在线 JSON 转 YAML 互转工具 – 免费支持 Swagger、Kubernetes 与 Docker 的智能格式化器",
-      "subtitle": "智能 AI 互转工具，支持 Python 字典 (True/None)、JavaScript 对象、Kubernetes 多文档分隔符 (---)、Swagger 及 Spring YAML 本地极速转换。",
+      "title": "在线 JSON 转 YAML 互转工具 – 免费支持 Swagger、Kubernetes 与 Docker 的智能格式化器",
+      "subtitle": "智能 互转工具，支持 Python 字典 (True/None)、JavaScript 对象、Kubernetes 多文档分隔符 (---)、Swagger 及 Spring YAML 本地极速转换。",
       "clientSideNotice": "100% 浏览器本地运算（绝无服务器日志）",
       "presets": "预设样例",
       "presetOpenApi": "Swagger / OpenAPI 3.0",
@@ -1697,7 +1697,7 @@
       "securityScore": "安全健康评分"
     },
     "loanEmiCalculator": {
-      "title": "AI 贷款还款计算器与提前还款优化器",
+      "title": "贷款还款计算器与提前还款优化器",
       "subtitle": "精准计算每月还款额，模拟提前还贷与递增还款方案，直观对比利息节省额并查看本息摊还日程表。",
       "homeLoan": "房屋按揭贷款",
       "carLoan": "汽车消费贷款",
@@ -1722,7 +1722,7 @@
       "payoffBy": "预计结清日期: {date}",
       "prepaymentSuccessTitle": "利息优化方案已生效",
       "prepaymentSavingsNotice": "您将累计节省 {savedInterest} 的利息支出，并提前 {months} 个月完全结清！",
-      "aiInsightsTitle": "AI 财务智能诊断",
+      "aiInsightsTitle": "财务智能诊断",
       "totalPrincipal": "贷款本金",
       "totalInterest": "支付利息总额",
       "totalPaid": "累计还款总额",
@@ -1742,7 +1742,7 @@
       "compareRow1Velnox": "提供3种方案 (按月多还、单笔大额、逐年递增)",
       "compareRow1Bank": "功能简陋或完全不支持",
       "compareRow1Excel": "需自行编写繁琐公式",
-      "compareRow2Feature": "AI 利息减负建议",
+      "compareRow2Feature": "利息减负建议",
       "compareRow2Velnox": "实时评估利息占本金比例并给出预警建议",
       "compareRow2Bank": "不支持",
       "compareRow2Excel": "不支持",
@@ -1754,10 +1754,10 @@
       "compareRow4Velnox": "100% 浏览器本地运算 (数据绝不上报服务器)",
       "compareRow4Bank": "常用于收集手机号推销信贷",
       "compareRow4Excel": "需依赖本地表格文件",
-      "aboutText": "AI 贷款计算器与提前还款优化器是一款面向房贷置业者、车贷购车族与信贷规划者的专业金融精算工具。依据标准等额本息余额递减精算模型，直观展示日常小额多还、单笔结清与逐年增额还贷对大幅压降利息支出、提前重获财务自由的显著成效。",
+      "aboutText": "贷款计算器与提前还款优化器是一款面向房贷置业者、车贷购车族与信贷规划者的专业金融精算工具。依据标准等额本息余额递减精算模型，直观展示日常小额多还、单笔结清与逐年增额还贷对大幅压降利息支出、提前重获财务自由的显著成效。",
       "feature1": "精算级等额本息算法：严格按照金融复利模型计算月供与利息拆解，精确至最小货币单位。",
       "feature2": "三大提前还贷模拟器：支持每月多还、指定年份单笔大额偿付或随收入增长逐年递增还款。",
-      "feature3": "AI 智能利息诊断：实时检测利息总额是否过高，并计算性价比最高的提前减负拐点。",
+      "feature3": "智能利息诊断：实时检测利息总额是否过高，并计算性价比最高的提前减负拐点。",
       "feature4": "年度与月度双重明细表：按年或按月细致拆解本金、利息与剩余本金走势，支持一键导出 CSV 表格。",
       "step1Title": "设定贷款类型与本金金额",
       "step1Body": "点击选择房贷、车贷或经营贷款等内置模板，或手动输入您的借款本金。",
@@ -1775,9 +1775,9 @@
       "faq4A": "绝对不会。所有计算均在您本地设备的浏览器内存中即时完成，没有任何财务数据会被上传至外部云端服务器。"
     },
     "loremIpsum": {
-      "title": "AI Lorem Ipsum 占位文本生成器 (1000字符与字数)",
+      "title": "Lorem Ipsum 占位文本生成器 (1000字符与字数)",
       "subtitle": "精确生成指定字符数（如1000字符）、词数、HTML标签以及面向UI/UX界面的上下文智能占位文本。",
-      "aboutText": "AI Lorem Ipsum 占位文本生成器是专为设计师、前端开发人员与内容策划打造的高效排版模拟工具。它不仅支持传统拉丁语，更能根据排版容器需求精确生成固定字符数（如测试截断时所需的整1000字符）、指定字数，并支持导出为带有 HTML 标签、Markdown 或 JSON 格式的结构化数据。内置科技、电商与金融等行业场景文本，助您呈现高度拟真的产品设计效果。",
+      "aboutText": "Lorem Ipsum 占位文本生成器是专为设计师、前端开发人员与内容策划打造的高效排版模拟工具。它不仅支持传统拉丁语，更能根据排版容器需求精确生成固定字符数（如测试截断时所需的整1000字符）、指定字数，并支持导出为带有 HTML 标签、Markdown 或 JSON 格式的结构化数据。内置科技、电商与金融等行业场景文本，助您呈现高度拟真的产品设计效果。",
       "feature1": "精确字符与字数控制：精准生成整1000字符、500词或自定义长度，配备实时数据统计栏。",
       "feature2": "智能行业场景文本：自由切换经典拉丁文、现代云计算、电商零售、企业金融及医疗健康等丰富语料。",
       "feature3": "HTML 与 Markdown 结构化输出：一键为段落包裹 <p> 标签，为列表添加 <ul><li>，或生成 Markdown 章节标题。",
@@ -1798,9 +1798,9 @@
       "faq4A": "是的。所有输出的古典文本与智能拟真语料均完全免费且无版权限制，可广泛应用于商业原型、教育及正式项目中。"
     },
     "markdownToHtml": {
-      "title": "AI Markdown 转 HTML 实时转换器与 HTML 转 Markdown",
+      "title": "Markdown 转 HTML 实时转换器与 HTML 转 Markdown",
       "subtitle": "实时将 GitHub 规范 Markdown (GFM) 转换为规范 HTML，一键复制带格式富文本至谷歌文档与 Gmail，或将现有 HTML 还原为纯净 Markdown。",
-      "aboutText": "AI Markdown 转 HTML 实时转换器是一款高效的即时解析引擎，能够将 GitHub Flavored Markdown (GFM) 和 CommonMark 标记转换为结构清晰的语义化 HTML 或富文本格式。它可将标题（# 至 h1-h6）、文字样式、引用块、任务清单（- [x]）、代码块、GFM 表格和超链接准确映射为标准元素。同时提供 HTML 反向转 Markdown 功能，是博主、技术写作者和文档创作者免安装的理想 Pandoc 替代利器。",
+      "aboutText": "Markdown 转 HTML 实时转换器是一款高效的即时解析引擎，能够将 GitHub Flavored Markdown (GFM) 和 CommonMark 标记转换为结构清晰的语义化 HTML 或富文本格式。它可将标题（# 至 h1-h6）、文字样式、引用块、任务清单（- [x]）、代码块、GFM 表格和超链接准确映射为标准元素。同时提供 HTML 反向转 Markdown 功能，是博主、技术写作者和文档创作者免安装的理想 Pandoc 替代利器。",
       "feature1": "实时可视化与源码双预览：输入时即可即时查看排版渲染效果或清晰格式化的 HTML 源码。",
       "feature2": "一键复制至谷歌文档与 Gmail：利用浏览器原生剪贴板接口将富文本直接复制，粘贴时自动保留排版且无原生标签残留。",
       "feature3": "全面支持 GFM 表格与任务复选框：原生解析对齐表格（| 列 |）、交互式复选框并支持自动生成目录。",
@@ -1821,7 +1821,7 @@
       "faq4A": "绝对不会。所有解析与转换计算均在您本地浏览器的内存中独立运行，确保文章草稿与敏感资料 100% 安全私密。"
     },
     "mimeTypeLookup": {
-      "aboutText": "AI MIME 类型检索与文件检测器是一款专为网络工程、前端开发和网络安全审计打造的综合技术手册。工具将文件扩展名精准映射到 IANA 官方媒体类型和十六进制文件头签名（Magic Bytes）。支持涵盖文档（PDF、DOCX）、图像（PNG、WebP、AVIF）、多媒体（MP4、WebM）、字体（WOFF2）和代码（JS、TS、WASM）在内的120多种格式。内置纯前端文件检测器，零服务器上传，基于浏览器 FileReader 毫秒级分析文件头部字节，及时警示伪装成图片或文档的潜在可执行文件风险。",
+      "aboutText": "MIME 类型检索与文件检测器是一款专为网络工程、前端开发和网络安全审计打造的综合技术手册。工具将文件扩展名精准映射到 IANA 官方媒体类型和十六进制文件头签名（Magic Bytes）。支持涵盖文档（PDF、DOCX）、图像（PNG、WebP、AVIF）、多媒体（MP4、WebM）、字体（WOFF2）和代码（JS、TS、WASM）在内的120多种格式。内置纯前端文件检测器，零服务器上传，基于浏览器 FileReader 毫秒级分析文件头部字节，及时警示伪装成图片或文档的潜在可执行文件风险。",
       "feature1": "双向智能检索与120+ IANA标准格式: 支持按文件后缀名、MIME标准标识符或中文格式描述双向速查。",
       "feature2": "二进制魔数与十六进制文件头: 完整展示规范的 Magic Bytes（如 PNG 的 89 50 4E 47），辅助深度二进制特征比对。",
       "feature3": "纯前端本地文件嗅探与格式伪装告警: 拖拽任意文件即可秒级检测其底层真实格式，排查改名伪装风险。",
@@ -1840,12 +1840,12 @@
       "faq3A": "是的。数据字典包含最新的下一代图像格式（image/webp、image/avif）、现代网页字体（font/woff2）以及常用音视频封装类型。",
       "faq4Q": "该数据表是否符合官方IANA标准？",
       "faq4A": "是的。所有MIME媒体类型均严格对照互联网号码分配局（IANA）及对应RFC官方技术文档进行校订。",
-      "title": "AI MIME 类型检索与文件检测器 – Content-Type 标头与文件魔数校验",
+      "title": "MIME 类型检索与文件检测器 – Content-Type 标头与文件魔数校验",
       "subtitle": "检索120+ IANA官方标准媒体格式，分析二进制魔数（Hex签名），排查扩展名篡改伪装，并生成 Nginx、Apache、Express 及 S3 生产级配置代码。"
     },
     "nameCombiner": {
-      "title": "AI 名字组合器 – 情侣配对、宝宝起名（男孩/女孩）与房屋命名（支持2/3/4个名字）",
-      "subtitle": "免费在线 AI 名字融合工具，专为情侣、新生儿起名、房产雅称及好友团队打造。基于语音学自然融合2至4个名字，提供婚礼标签与微信/WhatsApp分享。",
+      "title": "名字组合器 – 情侣配对、宝宝起名（男孩/女孩）与房屋命名（支持2/3/4个名字）",
+      "subtitle": "免费在线 名字融合工具，专为情侣、新生儿起名、房产雅称及好友团队打造。基于语音学自然融合2至4个名字，提供婚礼标签与微信/WhatsApp分享。",
       "firstName": "名字 1：",
       "firstNamePlaceholder": "例如：李雷",
       "secondName": "名字 2：",
@@ -1873,8 +1873,8 @@
       "noFavorites": "暂无收藏的名字。点击心形图标即可收藏。",
       "clearFavorites": "清空收藏",
       "weddingHashtag": "婚礼标签",
-      "aboutText": "我们的免费在线 AI 名字组合器是一款专为情侣纪念、新生儿家庭和创意命名设计的自然语言音韵合成工具。无论您需要生成浪漫的情侣合称与婚礼专属话题标签，还是希望提取父母双方名字的音节为新生宝宝起出悦耳动听的名字（男孩、女孩或中性名），亦或是为新居、家庭别墅挑选温馨寓意的雅号，AI 音律引擎都能根据发音流畅度（音律评分）实时生成数十种精选方案。支持最多4个名字复合融合，浏览器本地运算保障完全私密。",
-      "feature1": "AI 音韵与流畅度评估引擎: 智能分解音节结构，自动避开拗口辅音冲突，提供 82%-99% 的音律流畅度分值。",
+      "aboutText": "我们的免费在线 名字组合器是一款专为情侣纪念、新生儿家庭和创意命名设计的自然语言音韵合成工具。无论您需要生成浪漫的情侣合称与婚礼专属话题标签，还是希望提取父母双方名字的音节为新生宝宝起出悦耳动听的名字（男孩、女孩或中性名），亦或是为新居、家庭别墅挑选温馨寓意的雅号，音律引擎都能根据发音流畅度（音律评分）实时生成数十种精选方案。支持最多4个名字复合融合，浏览器本地运算保障完全私密。",
+      "feature1": "音韵与流畅度评估引擎: 智能分解音节结构，自动避开拗口辅音冲突，提供 82%-99% 的音律流畅度分值。",
       "feature2": "宝宝性别专属筛选（男孩 / 女孩 / 通用）: 精准筛选适合男宝的轩昂读音、女宝的柔美韵尾以及现代中性起名灵感。",
       "feature3": "婚礼话题标签与社交账号建议: 自动为情侣打造婚礼社交话题标签，以及适合 Instagram、小红书的情侣账号昵称。",
       "feature4": "快速分享与多格式导出: 一键收藏心仪名字，支持直接生成清单分享给亲友，或导出为 TXT 与 CSV 表格。",
@@ -1894,8 +1894,8 @@
       "faq4A": "完全免费。无使用次数限制，无需登录或订阅，所有词汇合成均在您的浏览器本地极速完成。"
     },
     "nanoidGenerator": {
-      "title": "AI NanoID 在线生成器 – 自定义字符集与碰撞概率计算器",
-      "subtitle": "免费在线 AI NanoID 生成器，提供碰撞概率计算、自定义字符集、Stripe 风格实体前缀与批量导出，是面向 npm、Python、Rust、Go 及 C# 的超轻量高性能 UUID 替代方案。",
+      "title": "NanoID 在线生成器 – 自定义字符集与碰撞概率计算器",
+      "subtitle": "免费在线 NanoID 生成器，提供碰撞概率计算、自定义字符集、Stripe 风格实体前缀与批量导出，是面向 npm、Python、Rust、Go 及 C# 的超轻量高性能 UUID 替代方案。",
       "length": "标识长度：",
       "lengthPlaceholder": "输入长度（默认 21）",
       "batchCount": "批量数量：",
@@ -1919,9 +1919,9 @@
       "outputPlaceholder": "生成的 NanoID 将显示在此处...",
       "comparisonTitle": "NanoID 与 UUID v4 对比",
       "codeSnippetsTitle": "开发者代码集成范例",
-      "aboutText": "本在线 AI NanoID 生成器是一款免安装的高性能纯前端加密实用工具，专为寻找 Yuuniworks 替代工具及更现代化唯一标识符方案的开发者打造。工具严格遵循 Andrey Sitnik 官方 NanoID 算法规范，采用位掩码拒绝采样彻底消除取模偏差（Modulo Bias）。与传统的 UUID v4 相比，NanoID 缩短了 40% 的字符长度（21 字符对比 36 字符），并借助 64 字符的 URL 安全字符集实现了相当的抗碰撞强度。平台还集成了多频次碰撞几率测算器、面向数据库存储优化的 AI 长度推荐器、Stripe 风格类型前缀、最高 500 个标识符批量生成、JSON/CSV/TXT 导出以及香农信息熵分析器，所有计算均在浏览器本地完成，保障 100% 数据私密性。",
+      "aboutText": "本在线 NanoID 生成器是一款免安装的高性能纯前端加密实用工具，专为寻找 Yuuniworks 替代工具及更现代化唯一标识符方案的开发者打造。工具严格遵循 Andrey Sitnik 官方 NanoID 算法规范，采用位掩码拒绝采样彻底消除取模偏差（Modulo Bias）。与传统的 UUID v4 相比，NanoID 缩短了 40% 的字符长度（21 字符对比 36 字符），并借助 64 字符的 URL 安全字符集实现了相当的抗碰撞强度。平台还集成了多频次碰撞几率测算器、面向数据库存储优化的 长度推荐器、Stripe 风格类型前缀、最高 500 个标识符批量生成、JSON/CSV/TXT 导出以及香农信息熵分析器，所有计算均在浏览器本地完成，保障 100% 数据私密性。",
       "feature1": "CSPRNG 加密级安全保障: 结合 Web Crypto API 与位掩码拒绝采样算法，实现真正均匀分布且无取模偏差。",
-      "feature2": "实时碰撞概率推算器: 支持自定义生成频率（100次/小时至10万次/秒），并提供智能 AI 数据库长度估算建议。",
+      "feature2": "实时碰撞概率推算器: 支持自定义生成频率（100次/小时至10万次/秒），并提供智能 数据库长度估算建议。",
       "feature3": "多字符集预设与 Stripe 前缀: 支持 URL 安全字符、纯数字、优惠券防混淆字符集及实体前缀（usr_, ord_, txn_）。",
       "feature4": "批量生成与多格式导出: 一键快速生成多达 500 个 NanoID，直接导出为 JSON 数组、CSV 或纯文本文件。",
       "step1Title": "选择标识长度与批量生成数量",
@@ -1940,12 +1940,12 @@
       "faq4A": "100% 免费且不限生成次数。所有随机数完全在您的浏览器本地硬件熵池中生成，绝不上传服务器。"
     },
     "percentageCalculator": {
-      "title": "成绩与商业百分比计算器 – 在线 AI 百分比计算工具",
-      "subtitle": "使用智能 AI 在线计算考试成绩百分比、SSLC 分数、商业折扣与增值税、涨跌幅度、两数差异及 Excel 公式。",
+      "title": "成绩与商业百分比计算器 – 在线 百分比计算工具",
+      "subtitle": "使用智能 在线计算考试成绩百分比、SSLC 分数、商业折扣与增值税、涨跌幅度、两数差异及 Excel 公式。",
       "tabGeneral": "常规与双数计算",
       "tabMarks": "成绩与 SSLC 考试",
       "tabMoney": "商业与财务计算",
-      "tabAi": "AI 智能解析器",
+      "tabAi": "智能解析器",
       "modeOf": "Y 的 X%",
       "modeIsWhatPercent": "X 占 Y 的百分比",
       "modeIncrease": "增长率 (%)",
@@ -2027,10 +2027,10 @@
       "profitAmount": "毛利润总额",
       "profitMargin": "净毛利率 (%)",
       "markupPercent": "成本加成率 (%)",
-      "aiTitle": "AI 自然语言百分比运算器",
+      "aiTitle": "自然语言百分比运算器",
       "aiSubtitle": "直接输入日常用语或实际数学问题，由智能系统自动解析运算。",
       "aiPlaceholder": "例如：4500元包含18%增值税是多少？或 SSLC考试600分考了520分",
-      "aiSolveButton": "AI 智能求解",
+      "aiSolveButton": "智能求解",
       "aiDetectedIntent": "识别题目类型：",
       "aiPrompt1": "2500元计算18%税金",
       "aiPrompt2": "SSLC总分600获得540分",
@@ -2038,13 +2038,13 @@
       "aiPrompt4": "薪资从50000提升至65000",
       "aiPrompt5": "80与120之间的百分比差异",
       "aiUnrecognized": "未匹配到明确的百分比题意，请尝试下方推荐范例。",
-      "aboutText": "全功能百分比计算器与 AI 智能解题系统是专为学生、教师、财务分析师及办公人员打造的高精度数学辅助工具。无论您需要核算 10年级 SSLC 或 CBSE 考试成绩百分比与等级评定、获取 Excel 电子表格函数、核算增值税与购物折扣，还是分析两组数据间的增长率与相对差值，本工具均能即时呈现精准数值。内置本地 AI 自然语言解析模块，用户仅需输入自然语句即可即时获得分步推导演算与表格公式，无需等待云端回传。",
-      "feature1": "全场景计算引擎：内置常规数学、考试成绩与 SSLC 专用表格、商业财会及 AI 语句智能识别四大专业模块。",
+      "aboutText": "全功能百分比计算器与 智能解题系统是专为学生、教师、财务分析师及办公人员打造的高精度数学辅助工具。无论您需要核算 10年级 SSLC 或 CBSE 考试成绩百分比与等级评定、获取 Excel 电子表格函数、核算增值税与购物折扣，还是分析两组数据间的增长率与相对差值，本工具均能即时呈现精准数值。内置本地 自然语言解析模块，用户仅需输入自然语句即可即时获得分步推导演算与表格公式，无需等待云端回传。",
+      "feature1": "全场景计算引擎：内置常规数学、考试成绩与 SSLC 专用表格、商业财会及 语句智能识别四大专业模块。",
       "feature2": "透明分步代数演算：清晰展示数学定理公式、代入数值与分步化简步骤，便于教学与复核。",
       "feature3": "电子表格公式即时生成：实时根据当前计算规则构建可直接套用的 Excel 和 Google Sheets 运算公式。",
       "feature4": "本地隐私与绝对安全：完全在本地浏览器沙箱中采用高精度算法执行，绝不向远程服务器上传任何个人数据。",
       "step1Title": "选择运算类型或输入提示词",
-      "step1Body": "在常规计算、考试成绩、商业财税或 AI 智能输入框中任选所需分析模型。",
+      "step1Body": "在常规计算、考试成绩、商业财税或 智能输入框中任选所需分析模型。",
       "step2Title": "填入运算数据或考试得分",
       "step2Body": "输入您的基准数字、考卷得分、折扣比例或对比参数。",
       "step3Title": "查看分步推导与表格公式",
@@ -2055,17 +2055,17 @@
       "faq2A": "在 Excel 中，基础占比可输入 =A1/B1 并将单元格格式设为百分比 (%)；计算增长率或相对变动使用 =(B1-A1)/A1；折扣计算使用 =A1*(1-B1)；税额上浮计算使用 =A1*(1+B1)。",
       "faq3Q": "增长百分比与两数差异百分比有何区别？",
       "faq3A": "增长百分比（Percentage Increase）具备方向性，以初始基准值为分母计算：((新值 - 旧值) / 旧值) × 100；而两数百分比差异（Percentage Difference）无基准偏向，以两数平均值为基底：(|A - B| / ((A + B) / 2)) × 100。",
-      "faq4Q": "免费在线 AI 百分比解析器的工作原理是什么？",
-      "faq4A": "本 AI 运算系统利用内置的高效轻量词法引擎解析输入的语句（如“2500元18%税率”或“600分考了510分”），自动甄别数字和业务语义，在浏览器本地执行分步推演，安全极速且免注册。"
+      "faq4Q": "免费在线 百分比解析器的工作原理是什么？",
+      "faq4A": "本 运算系统利用内置的高效轻量词法引擎解析输入的语句（如“2500元18%税率”或“600分考了510分”），自动甄别数字和业务语义，在浏览器本地执行分步推演，安全极速且免注册。"
     },
     "qrCodeGenerator": {
-      "title": "AI 二维码生成器带 Logo 与扫描器 – 免费 UPI 与批量制作工具",
+      "title": "二维码生成器带 Logo 与扫描器 – 免费 UPI 与批量制作工具",
       "subtitle": "在线生成带有自定义 Logo 的二维码、UPI 支付扫码码、批量生成、WiFi、电子名片、扫描解析及高清 PNG/SVG 导出。",
       "tabCreate": "创建二维码",
       "tabUpi": "UPI 支付码",
       "tabBulk": "批量制作",
       "tabScanner": "扫描解析",
-      "tabAi": "AI 智能辅助",
+      "tabAi": "智能辅助",
       "typeUrl": "网页网址",
       "typeText": "纯文本内容",
       "typeWifi": "WiFi 无线网络",
@@ -2124,7 +2124,7 @@
       "scannerNoResult": "未能在此图片中识别出有效二维码，请确认图片清晰度。",
       "openLink": "🔗 打开此链接",
       "copyDecoded": "📋 提取内容",
-      "aiTitle": "AI 语义生成与艺术二维码制作指导",
+      "aiTitle": "语义生成与艺术二维码制作指导",
       "aiSubtitle": "直接输入日常用语自动填充，或参考 Stable Diffusion ControlNet 艺术码参数。",
       "aiInputPlaceholder": "例如：向 shop@okaxis 转账 450 卢比 或 连接无线网 CafeWiFi 密码 Coffee2026",
       "aiApplyButton": "智能识别并填充",
@@ -2142,13 +2142,13 @@
       "resolutionLabel": "导出分辨率：",
       "emptyPrompt": "请在上方输入需要编码的文字或网址",
       "charactersCount": "已编码 {count} 个字符",
-      "aboutText": "全功能 AI 二维码生成与扫描平台是一款符合 ISO/IEC 18004 国际工业标准的综合型图像编码工具。专为企业品牌、开发者、商户与个人打造，具备居中 Logo 嵌入、印度 UPI 快速支付扫码、批量 ZIP 压缩导出、WiFi 免密连接、vCard 个人名片与 AI 艺术配色方案。所有解析与图像绘制完全在浏览器前端本地沙箱运行，保障私密安全，无任何第三方追踪。",
+      "aboutText": "全功能 二维码生成与扫描平台是一款符合 ISO/IEC 18004 国际工业标准的综合型图像编码工具。专为企业品牌、开发者、商户与个人打造，具备居中 Logo 嵌入、印度 UPI 快速支付扫码、批量 ZIP 压缩导出、WiFi 免密连接、vCard 个人名片与 艺术配色方案。所有解析与图像绘制完全在浏览器前端本地沙箱运行，保障私密安全，无任何第三方追踪。",
       "feature1": "全协议多场景支持：原生编码普通网址、UPI 收款协议、WiFi 自动配置、电子名片、短信及长文本，永久有效。",
       "feature2": "中心 Logo 无损嵌入：支持上传企业标志并智能开启 Level H (30%) 高容错机制，确保附带图标时依然 100% 灵敏扫码。",
       "feature3": "批量条目极速打包：支持多达 50 条链接并行生成，一键打包为命名规范的矢量 SVG 与超清 PNG 压缩包。",
       "feature4": "内置本地扫码解码器：拖放图片即可离线解码读取，无需通过任何外网服务器，全面保护密码与隐私数据。",
       "step1Title": "挑选编码模式或数据协议",
-      "step1Body": "选择网址、UPI 扫码支付、WiFi 凭证、批量列表或输入 AI 提示词。",
+      "step1Body": "选择网址、UPI 扫码支付、WiFi 凭证、批量列表或输入 提示词。",
       "step2Title": "定制外观、配色与中心徽标",
       "step2Body": "选取品牌前景色，上传中心 Logo 图标，并查看自动对比度校验。",
       "step3Title": "导出高清位图或矢量文件",
@@ -2230,7 +2230,7 @@
       "teamAHeading": "A 队伍",
       "teamBHeading": "B 队伍",
       "oddWarning": "（提示：总人数为奇数，其中一人将独自轮空）",
-      "lotteryTitle": "AI 幸运彩票号码选号器",
+      "lotteryTitle": "幸运彩票号码选号器",
       "lotterySubtitle": "为全球主流乐透与双色球彩票提供不重复的高熵选号方案。",
       "lotteryPowerball": "强力球 Powerball (5个正码 1-69 + 1个特别码 1-26)",
       "lotteryMegaMillions": "超级百万 Mega Millions (5个正码 1-70 + 1个特别码 1-25)",
@@ -2394,10 +2394,10 @@
       "faq3Q": "计算出的金额是否扣除了税费与社保？",
       "faq3A": "计算数值为税前毛收入（Gross Pay）；实际到手净收入取决于当地个人所得税率及各项社会保险代扣方案。",
       "faq4Q": "自由职业者可以用此工具计算日薪或咨询报价吗？",
-      "faq4A": "可以，请切换至“AI自由职业者时薪顾问”标签页，自动根据非计费工时和运营成本计算具有可持续性的建议计费时薪。",
-      "title": "AI薪资时薪转换计算器（年薪、月薪、双周薪与税后实发换算）",
-      "subtitle": "支持年薪、月薪、双周薪、周薪与时薪双向换算，提供带薪年假折算、AI自由职业者报价顾问、税后到手收入测算及加班费模拟。",
-      "tabFreelance": "AI自由职业者时薪顾问",
+      "faq4A": "可以，请切换至“自由职业者时薪顾问”标签页，自动根据非计费工时和运营成本计算具有可持续性的建议计费时薪。",
+      "title": "薪资时薪转换计算器（年薪、月薪、双周薪与税后实发换算）",
+      "subtitle": "支持年薪、月薪、双周薪、周薪与时薪双向换算，提供带薪年假折算、自由职业者报价顾问、税后到手收入测算及加班费模拟。",
+      "tabFreelance": "自由职业者时薪顾问",
       "ptoToggleLabel": "带薪休假与法定节假日折算"
     },
     "securePasswordGenerator": {
@@ -2742,7 +2742,7 @@
       "formatJpeg": "JPEG (标准压缩)",
       "formatWebp": "WebP (高效高压缩比)",
       "downloadFilename": "cropped-image",
-      "aboutText": "我们的免费在线图片裁切工具是一款基于浏览器的高精度图像编辑套件，专为取代各种需要繁琐安装的离线照片编辑软件而设计。无论您需要按精确像素调整网站横幅图、按厘米尺寸制作证件照与打印物料，还是为社交媒体裁切圆形头像，内置的 Canvas 引擎都能保障极高精度。前端与移动端开发者经常在开发 Angular 或 Flutter 应用时，借助本工具快速验证图片的长宽比例与裁切坐标。相比容易误切人脸或主体的自动化 AI 裁切，本工具提供完全由您掌控的手动微调把手、常用比例锁定（1:1、4:3、16:9）、圆形路径遮罩以及无损旋转，所有操作均在本地完成，确保照片隐私。",
+      "aboutText": "我们的免费在线图片裁切工具是一款基于浏览器的高精度图像编辑套件，专为取代各种需要繁琐安装的离线照片编辑软件而设计。无论您需要按精确像素调整网站横幅图、按厘米尺寸制作证件照与打印物料，还是为社交媒体裁切圆形头像，内置的 Canvas 引擎都能保障极高精度。前端与移动端开发者经常在开发 Angular 或 Flutter 应用时，借助本工具快速验证图片的长宽比例与裁切坐标。相比容易误切人脸或主体的自动化 裁切，本工具提供完全由您掌控的手动微调把手、常用比例锁定（1:1、4:3、16:9）、圆形路径遮罩以及无损旋转，所有操作均在本地完成，确保照片隐私。",
       "feature1": "高分辨率子像素提取：利用浮点矩阵将画布坐标精准映射回原始大图，避免插值模糊，保留原始细节",
       "feature2": "标准比例与圆形遮罩：一键锁定自由比例、1:1 正方形、4:3、16:9 或用于社交头像的真正圆形路径裁切",
       "feature3": "透明通道与多类型支持：完整保留透明 PNG 和 WebP 的 Alpha 透明通道，亦可选择将 JPEG 自动置于纯白底色",
@@ -2759,8 +2759,8 @@
       "faq2A": "是的！无需承担下载第三方桌面软件附带的捆绑插件或扣费风险，我们的在线工具在浏览器中即可提供专业级裁切体验。包含比例锁定、圆形头像剪裁、90度旋转、水平/垂直翻转以及主流图片类型导出，零安装、免注册且完全保障隐私。",
       "faq3Q": "可以用本工具为 Angular 或 Flutter 应用测试图片尺寸吗？",
       "faq3A": "当然可以！在 Angular 中集成 ngx-image-cropper 或在 Flutter 中使用 image_cropper 插件的工程师，经常将本工具作为可视化参照工具。您可以在编码前直观测试源图片的纵横比、查看坐标范围、检验圆形遮罩效果，并在 WebP、PNG 或 JPEG 之间比对画质，助力前端及移动端开发。",
-      "faq4Q": "这是一个 AI 自动图片裁切工具吗？",
-      "faq4A": "市面上的 AI 自动裁切往往依靠算法猜测画面焦点，容易意外切除重要文字、边缘背景或主体细节。我们的在线工具专注于高精度的手动掌控：提供像素级精准的拖拽控制点、常用比例预设和圆形裁剪路径，确保您始终能获得完全符合心意的取景构图与高清画质。"
+      "faq4Q": "这是一个 自动图片裁切工具吗？",
+      "faq4A": "市面上的 自动裁切往往依靠算法猜测画面焦点，容易意外切除重要文字、边缘背景或主体细节。我们的在线工具专注于高精度的手动掌控：提供像素级精准的拖拽控制点、常用比例预设和圆形裁剪路径，确保您始终能获得完全符合心意的取景构图与高清画质。"
     },
     "fancyTextGenerator": {
       "title": "Instagram 及全平台免费花式字体生成器",
@@ -3059,8 +3059,8 @@
       "formatReference": "Cron 格式参考",
       "range": "范围：{range}",
       "rangeSunSat": "0-6 (周日-周六)",
-      "title": "AI Cron 表达式生成与校验器在线免费版 – 定时任务格式化排版工具",
-      "subtitle": "优质免费在线 AI Cron 表达式生成与校验器。轻松创建、校验并解析 AWS、Spring、Quartz、Python 及 Linux 定时调度指令，具备自然语言 AI 转换、时区预览及一键导出功能。",
+      "title": "Cron 表达式生成与校验器在线免费版 – 定时任务格式化排版工具",
+      "subtitle": "优质免费在线 Cron 表达式生成与校验器。轻松创建、校验并解析 AWS、Spring、Quartz、Python 及 Linux 定时调度指令，具备自然语言 转换、时区预览及一键导出功能。",
       "aboutText": "我们的优质免费 Cron 表达式生成与校验器是一款专为 DevOps 工程师与后端开发人员打造的专业定时任务调度工具。作为一款毫秒级响应的 Cron 表达式校验利器，它无需向后端服务器传输数据，便能在浏览器本地直接解析标准的 Linux 5 段式 crontab 规则与云端原生定时规范。无论您是需要为 AWS EventBridge 和 CloudWatch Events 编写带年份支持的 6 段式 AWS 定时规则、为 Java 微服务配置 Spring 定时注解，还是为企业级调度任务编写 Quartz 表达式，本工具都能将晦涩的星号与斜杠转换为通俗易懂的自然语言时间表。此外，它还可作为 Salesforce Apex 定时任务的可靠生成辅助，并提供清晰直观的语法美化与结构拆解功能。作为 Java 开发者值得信赖的免费工具，它完全在本地内存运行，支持实时语法纠错与未来执行周期预览，全方位保障数据隐私安全。",
       "feature1": "可视化图形配置面板：通过下拉菜单与勾选项直观构建定时规则，无需死记硬背符号语法",
       "feature2": "自然语言即时反向解析：将晦涩的 Cron 表达式（如 */15 0-6 * * 1-5）即刻转译为清晰中文叙述",
@@ -3080,7 +3080,7 @@
       "faq3A": "本工具能将晦涩抽象的特殊字符自动解析并翻译为结构清晰、易于理解的自然语言短句。例如将 '*/15 9-17 * * 1-5' 即时翻译为'每周一至周五，上午 9:00 至下午 5:59 期间每隔 15 分钟执行一次'。同时将时间单元分列呈现，让定时逻辑清晰明了。",
       "faq4Q": "本工具是否完美支持 Java、Spring 和 Quartz 框架语法？",
       "faq4A": "完全支持。本工具针对企业级 Java 生态进行了深度适配，不仅支持 Spring 框架 @Scheduled 注解所需的含秒级 6 字段语法，还完美兼容 Quartz 调度引擎及 Salesforce Apex 异步定时任务，助您快速完成跨平台调度规则的生成与验证。",
-      "aiPromptTitle": "AI 自然语言转 Cron（英文描述转换）",
+      "aiPromptTitle": "自然语言转 Cron（英文描述转换）",
       "aiPromptPlaceholder": "输入英文调度描述（例如 Every weekday at 9:30 AM）...",
       "aiGenerateBtn": "创建 Cron",
       "aiUnrecognizedHint": "未能识别该短语，请尝试 \"Every 5 minutes\" 或直接使用下方字段构建器。",
@@ -3149,8 +3149,8 @@
       "faq4A": "当然可以。由于 Excel 本身没有内置专属的句首大写公式（仅提供 UPPER、LOWER 和 PROPER），许多用户将本工具用作 Excel 数据的句首排版助手。只需复制列数据，进行转换并获取排版后的结果，即可轻松贴回表格。"
     },
     "checksumCalculator": {
-      "title": "AI 在线校验和计算器（MD5、SHA256、16位、CRC32 与 Modbus）",
-      "subtitle": "免费 AI 在线校验和工具，支持 MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32 及 16 位计算。在浏览器端即时验证文件与文本完整性。",
+      "title": "在线校验和计算器（MD5、SHA256、16位、CRC32 与 Modbus）",
+      "subtitle": "免费 在线校验和工具，支持 MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32 及 16 位计算。在浏览器端即时验证文件与文本完整性。",
       "selectAlgorithm": "选择算法",
       "simpleChecksum": "简易校验和",
       "inputText": "输入文本",
@@ -3159,10 +3159,10 @@
       "hashPlaceholder": "计算结果将显示在此...",
       "copy": "复制",
       "copied": "已复制！",
-      "aboutText": "AI 在线校验和计算器是一款高效的客户端数据完整性校验工具，利用原生 Web Crypto API 在浏览器内存中直接运算，涵盖 SHA-256、SHA-512、MD5 等密码学哈希，以及 CRC-16 Modbus、CRC-32、Adler-32、Fletcher-16 等工业协议校验和。",
+      "aboutText": "在线校验和计算器是一款高效的客户端数据完整性校验工具，利用原生 Web Crypto API 在浏览器内存中直接运算，涵盖 SHA-256、SHA-512、MD5 等密码学哈希，以及 CRC-16 Modbus、CRC-32、Adler-32、Fletcher-16 等工业协议校验和。",
       "feature1": "原生 Web Crypto API 加速: 依托硬件加速毫秒级生成 SHA-256 和 SHA-512 哈希",
       "feature2": "工业与嵌入式标准支持: 完美支持 CRC-16 Modbus、CCITT、Adler-32 与 8 位累加求和",
-      "feature3": "AI 不匹配诊断分析: 自动检测 Windows CRLF 与 Linux LF 换行符导致的哈希差异",
+      "feature3": "不匹配诊断分析: 自动检测 Windows CRLF 与 Linux LF 换行符导致的哈希差异",
       "feature4": "拖拽校验与一键导出: 本地私密检测文件，并一键生成并下载 .sha256 校验清单文件",
       "step1Title": "选择输入模式或文件",
       "step1Body": "选择纯文本、十六进制字节、二进制位流，或直接拖拽文件。",
@@ -3185,7 +3185,7 @@
       "clearFile": "清除文件",
       "invalidHexHint": "请输入有效的偶数长度十六进制字节（例如：48 65 6C 6C 6F）。",
       "invalidBinaryHint": "请输入 8 位倍数的有效二进制（例如：01001000）。",
-      "verifyTitle": "AI 校验码比对与格式智能识别",
+      "verifyTitle": "校验码比对与格式智能识别",
       "verifyPlaceholder": "粘贴预期校验码（MD5、SHA-256、CRC-32、Modbus 等）...",
       "detectedFormat": "识别格式: {format}",
       "matchFound": "完全匹配！已通过 {algo} 校验。",
@@ -3202,8 +3202,8 @@
       "fileSize": "文件大小",
       "dragDropText": "拖拽文件至此，或点击浏览选择",
       "dragDropActive": "释放文件以开始计算校验和...",
-      "diagLineEnding": "AI 诊断: 字符长度与 {algo} 相符。文本包含换行符，请尝试切换 LF 与 CRLF。",
-      "diagTruncated": "AI 诊断: 输入字符长度为 {len}。标准长度一般为 32 (MD5)、40 (SHA-1)、64 (SHA-256) 或 128 (SHA-512)。",
+      "diagLineEnding": "诊断: 字符长度与 {algo} 相符。文本包含换行符，请尝试切换 LF 与 CRLF。",
+      "diagTruncated": "诊断: 输入字符长度为 {len}。标准长度一般为 32 (MD5)、40 (SHA-1)、64 (SHA-256) 或 128 (SHA-512)。",
       "exportTitle": "一键校验清单导出:",
       "exportSha256": "导出 .sha256",
       "exportMd5": "导出 .md5",
@@ -3219,13 +3219,13 @@
       "algoFletcher16": "Fletcher-16"
     },
     "colorConverter": {
-      "title": "免费在线 AI 颜色转换器 – HEX, RGB, CMYK, LAB, NCS 与 Pantone",
-      "subtitle": "免费在线 AI 颜色转换器 (HEX, RGB, CMYK, LAB, NCS 与 Pantone)。支持 RGB 与 HEX 互转、HEX 转 CMYK、WCAG 对比度评估及图片取色提取调色板。",
-      "aboutText": "我们的免费在线 AI 颜色转换器是一款专为网页设计师、前端开发工程师及印刷专业人员打造的色彩互转与配色提取工具。作为兼具图片取色分析与专业 Hex 转换功能的色彩工作站，它能精准处理数字 RGB、HEX、HSL、印刷级 CMYK、感知 CIE-LAB、NCS 自然色彩系统及 Pantone 近似比对。无论你是想找 Google 颜色转换器的全功能增强版、提取黑白或彩色照片的色彩主调以辅助上色创作，还是需要快速计算包装物料的 CMYK 色值，本工具均可在浏览器本地即时完成，完全保障隐私与零延迟。",
+      "title": "免费在线 颜色转换器 – HEX, RGB, CMYK, LAB, NCS 与 Pantone",
+      "subtitle": "免费在线 颜色转换器 (HEX, RGB, CMYK, LAB, NCS 与 Pantone)。支持 RGB 与 HEX 互转、HEX 转 CMYK、WCAG 对比度评估及图片取色提取调色板。",
+      "aboutText": "我们的免费在线 颜色转换器是一款专为网页设计师、前端开发工程师及印刷专业人员打造的色彩互转与配色提取工具。作为兼具图片取色分析与专业 Hex 转换功能的色彩工作站，它能精准处理数字 RGB、HEX、HSL、印刷级 CMYK、感知 CIE-LAB、NCS 自然色彩系统及 Pantone 近似比对。无论你是想找 Google 颜色转换器的全功能增强版、提取黑白或彩色照片的色彩主调以辅助上色创作，还是需要快速计算包装物料的 CMYK 色值，本工具均可在浏览器本地即时完成，完全保障隐私与零延迟。",
       "feature1": "多格式色彩互转：即时转换 HEX、RGB、HSL、CMYK、CIE LAB、NCS 及最接近的 Pantone 色值",
       "feature2": "交互式拾色面板：通过取色轮与滑块微调色相、饱和度与亮度，实时查看同步色卡",
       "feature3": "WCAG 2.1 无障碍对比度测试：即时评估在白底与黑底背景下的文字可读性（AA 与 AAA 级别）",
-      "feature4": "AI 调和色彩与图片取色：自动生成互补与类似调和色，并支持从任意图片中抽取前 5 种主色调",
+      "feature4": "调和色彩与图片取色：自动生成互补与类似调和色，并支持从任意图片中抽取前 5 种主色调",
       "step1Title": "输入或选择颜色",
       "step1Body": "输入 HEX 代码（如 #3B82F6）、RGB 数值，或直接在拾色轮中选择目标色相。",
       "step2Title": "比对多色系坐标",
@@ -3237,7 +3237,7 @@
       "faq2Q": "本工具是否支持 LAB、NCS 及 Pantone 配色查找？",
       "faq2A": "支持！CIE-LAB 模块能够准确计算感知明度与色度，系统支持 NCS（Natural Colour System）标准记号估算，并通过 Delta-E 色差公式为你匹配最接近的 Pantone（PMS）专色指南编号。",
       "faq3Q": "我可以用它提取黑白或彩色照片的色彩以辅助图片上色吗？",
-      "faq3A": "完全可以。上传任意图片后，系统将解析其明暗与色调层级，提取出 5 个代表性核心主色及对应的 HEX 和 RGB 代码。配合 AI 配色调和功能，可以为绘画、黑白照片上色提供精准客观的色彩参考。",
+      "faq3A": "完全可以。上传任意图片后，系统将解析其明暗与色调层级，提取出 5 个代表性核心主色及对应的 HEX 和 RGB 代码。配合 配色调和功能，可以为绘画、黑白照片上色提供精准客观的色彩参考。",
       "faq4Q": "本工具相比 Google 搜索自带的拾色器有何优势？",
       "faq4A": "相较于 Google 的基础颜色挂件，本工具提供了 NCS 和 Pantone 对照、CIE-LAB 空间坐标，并整合了 WCAG 2.1 网页无障碍对比度等级检测，所有计算均在本地浏览器中进行，安全无广告。",
       "colorPreview": "颜色预览：",
@@ -3254,18 +3254,18 @@
       "wcagTitle": "WCAG 2.1 对比度评分",
       "onWhiteText": "白色文字",
       "onBlackText": "黑色文字",
-      "aiHarmonyTitle": "AI 调和色彩",
+      "aiHarmonyTitle": "调和色彩",
       "harmonyComp": "互补色",
       "harmonyAnalog1": "类似色 -30°",
       "harmonyAnalog2": "类似色 +30°",
       "harmonyTriad1": "三角色 +120°",
       "harmonyTriad2": "三角色 +240°",
-      "imageExtractTitle": "AI 图片主色提取",
+      "imageExtractTitle": "图片主色提取",
       "uploadImageBtn": "上传图片"
     },
     "compoundInterestCalculator": {
-      "title": "AI 复利计算器（日复利、月复利、年复利与定投理财）",
-      "subtitle": "免费 AI 复利计算器。支持日复利、月复利定投、年复利计算，涵盖 72 法则、年金追加、通胀购买力折算与投资明细导出。",
+      "title": "复利计算器（日复利、月复利、年复利与定投理财）",
+      "subtitle": "免费 复利计算器。支持日复利、月复利定投、年复利计算，涵盖 72 法则、年金追加、通胀购买力折算与投资明细导出。",
       "initialPrincipal": "起始本金",
       "annualRate": "年化收益率 (%):",
       "yearsLabel": "投资年限:",
@@ -3306,13 +3306,13 @@
       "currencyLabel": "币种选择",
       "ltcgTaxToggle": "资本利得税金预估",
       "doublingTitle": "资产翻倍时间 (72 法则)",
-      "milestoneTitle": "AI 财富目标里程碑时间轴",
+      "milestoneTitle": "财富目标里程碑时间轴",
       "compareTitle": "复利计算工具核心功能对比",
       "compareColFeature": "计算功能 / 特性",
-      "aboutText": "AI 复利计算器是一款兼具高精度与专业性的财富预测工具，支持日复利、月定投复利、季复利及年复利运算，可智能模拟每年定投逐级递增（Step-Up）以及结合通胀率计算真实的未来购买力。",
+      "aboutText": "复利计算器是一款兼具高精度与专业性的财富预测工具，支持日复利、月定投复利、季复利及年复利运算，可智能模拟每年定投逐级递增（Step-Up）以及结合通胀率计算真实的未来购买力。",
       "feature1": "全周期复利计息模型: 支持日复利、月定投、季度结算以及年复利等不同金融产品形态",
       "feature2": "逐年追加递增与通胀折算: 灵活设定每年定投递增比例，还原扣除物价通胀后的实际购买力",
-      "feature3": "AI 财富里程碑与 72 法则: 精确推算资金翻倍年限以及达成百万或千万资产目标的节点",
+      "feature3": "财富里程碑与 72 法则: 精确推算资金翻倍年限以及达成百万或千万资产目标的节点",
       "feature4": "月度与年度明细表一键导出: 随时切换逐月或逐年推演流水，并免费下载 CSV 表格",
       "step1Title": "输入投资本金",
       "step1Body": "设置期初投入本金，以及每月或每年的定期追加定投金额。",
@@ -3330,9 +3330,9 @@
       "faq4A": "因为随着物价上涨，未来的名义货币购买力会有所稀释。本工具同时提供扣除通胀后的现值折算，帮助您进行客观理性的财务规划。"
     },
     "cspHeaderBuilder": {
-      "title": "AI CSP 策略生成与排版器 – CSP 语法检测、安全评估与标头校验工具",
-      "subtitle": "免费在线 AI CSP 生成、排版与检测工具。借助 Google CSP Evaluator 评估机制、Paragonie 规则预设与 Nginx/Apache/Next.js 导出功能，快速构建并测试内容安全策略。",
-      "aboutText": "我们的免费 CSP 生成与排版器是一款专为抵御跨站脚本攻击（XSS）、点击劫持及数据注入打造的浏览器端安全辅助工具。作为高效的 CSP 规则检索与语法整理引擎，本工具严格按照 W3C 规范和官方 Google CSP Evaluator 评测标准对各指令进行校验。无论是日常的 CSP 标头核验、参考 Paragonie CSP builder 与 GitHub 开源规则构建策略，还是执行全面的 Content-Security-Policy 测试，AI 引擎均可实时评估安全等级，拦截不安全的通配符，并一键输出适用于 Nginx、Apache 与 HTML meta 标签的配置代码。",
+      "title": "CSP 策略生成与排版器 – CSP 语法检测、安全评估与标头校验工具",
+      "subtitle": "免费在线 CSP 生成、排版与检测工具。借助 Google CSP Evaluator 评估机制、Paragonie 规则预设与 Nginx/Apache/Next.js 导出功能，快速构建并测试内容安全策略。",
+      "aboutText": "我们的免费 CSP 生成与排版器是一款专为抵御跨站脚本攻击（XSS）、点击劫持及数据注入打造的浏览器端安全辅助工具。作为高效的 CSP 规则检索与语法整理引擎，本工具严格按照 W3C 规范和官方 Google CSP Evaluator 评测标准对各指令进行校验。无论是日常的 CSP 标头核验、参考 Paragonie CSP builder 与 GitHub 开源规则构建策略，还是执行全面的 Content-Security-Policy 测试，引擎均可实时评估安全等级，拦截不安全的通配符，并一键输出适用于 Nginx、Apache 与 HTML meta 标签的配置代码。",
       "feature1": "全面覆盖常用指令：支持配置 default-src、script-src、style-src、img-src、connect-src、frame-ancestors 及 object-src",
       "feature2": "深度安全风险剖析：自动检测 \"unsafe-inline\" 和 \"unsafe-eval\" 等高危指令，并提供 Google CSP Evaluator 加固建议",
       "feature3": "Nginx、Apache 与 Next.js 导出：自动生成可直接复用的 Nginx 配置文件、Apache .htaccess、Next.js 标头及 HTML meta 标签",
@@ -3359,7 +3359,7 @@
       "formatBtn": "格式化",
       "minifyBtn": "压缩",
       "hardenBtn": "一键加固",
-      "evaluatorTitle": "AI CSP 安全评估与评分",
+      "evaluatorTitle": "CSP 安全评估与评分",
       "tipDefaultSrc": "建议添加 default-src 'self' 或 'none' 作为兜底指令。",
       "tipObjectSrc": "建议添加 object-src 'none' 以封堵插件及 Flash XSS 漏洞。",
       "tipFrameAncestors": "建议添加 frame-ancestors 'none' 以防御点击劫持攻击。",
@@ -3440,7 +3440,7 @@
       "faq4A": "Code 128 能够完整编码全部 128 个 ASCII 字符（包含大小写字母、数字与符号），并且拥有极高的数据密度与容错冗余度，是现代全球航运面单、资产追踪与企业内控系统的通用基石。"
     },
     "csvToJson": {
-      "title": "AI 大文件 CSV 转 JSON 与 JSON 转 CSV 转换器",
+      "title": "大文件 CSV 转 JSON 与 JSON 转 CSV 转换器",
       "subtitle": "精准转换超大 CSV 与 JSON 数据，支持数值与布尔智能类型推断、自动识别分隔符、点号路径多层嵌套及 NDJSON 换行流式导出。",
       "modeCsvToJson": "CSV → JSON",
       "modeJsonToCsv": "JSON → CSV",
@@ -3467,7 +3467,7 @@
       "copy": "复制转换结果",
       "copied": "已成功复制到剪贴板！",
       "outputPlaceholder": "转换后的数据将实时在此处呈现...",
-      "aboutText": "AI 大文件 CSV 转 JSON 转换器是专为工程师与数据分析师打造的专业级格式解析引擎。它能高效将表格数据转换为语义规范的现代 JSON，自动判别各种分隔符，将数字和布尔值转为原生类型，并支持点号层级还原与 NDJSON 导出。",
+      "aboutText": "大文件 CSV 转 JSON 转换器是专为工程师与数据分析师打造的专业级格式解析引擎。它能高效将表格数据转换为语义规范的现代 JSON，自动判别各种分隔符，将数字和布尔值转为原生类型，并支持点号层级还原与 NDJSON 导出。",
       "feature1": "智能原生类型推断：准确识别整数、浮点数和布尔状态，告别所有数值全被转为纯文本字符串的困扰。",
       "feature2": "自适应分隔符解析：精准识别逗号、分号、制表符与竖线，完美支持包含换行与转义引号的单元格。",
       "feature3": "点号路径深层嵌套：自动将形如 customer.address.city 的扁平表头映射为规整的层级嵌套对象。",
@@ -3488,8 +3488,8 @@
       "faq4A": "NDJSON 指每行独立存放一个 JSON 对象且无外层数组中括号的格式。它是向 Elasticsearch、MongoDB 或 BigQuery 批量流式写入海量数据的通用标准。"
     },
     "jsonFormatter": {
-      "title": "AI JSON格式化、验证与树形查看器",
-      "subtitle": "格式化、验证、压缩与分析JSON数据，提供可折叠的交互式树形图及针对AI破损输出的一键智能修复功能。",
+      "title": "JSON格式化、验证与树形查看器",
+      "subtitle": "格式化、验证、压缩与分析JSON数据，提供可折叠的交互式树形图及针对破损输出的一键智能修复功能。",
       "presetsLabel": "预设范例",
       "presetCleanApi": "标准API返回数据",
       "presetBrokenLlm": "破损大模型输出（演示）",
@@ -3502,10 +3502,10 @@
       "indentTabs": "制表符 (Tab)",
       "indentMinified": "单行压缩 (Minified)",
       "sortKeysLabel": "键名按字母排序 (A-Z)",
-      "autoRepairBtn": "AI智能自动修复",
+      "autoRepairBtn": "智能自动修复",
       "viewCode": "代码视图",
       "viewTree": "树形视图",
-      "repairSuccessHeading": "AI修复已成功应用",
+      "repairSuccessHeading": "修复已成功应用",
       "inputLabel": "JSON 输入",
       "inputPlaceholder": "在此粘贴原始JSON、大模型破损输出或Python字典...",
       "outputLabel": "格式化输出",
@@ -3514,25 +3514,25 @@
       "filterPlaceholder": "过滤键名和数值...",
       "expandAll": "展开全部",
       "collapseAll": "折叠全部",
-      "treeFixSyntaxFirst": "JSON语法无效。请先修复语法或点击“AI智能自动修复”。",
+      "treeFixSyntaxFirst": "JSON语法无效。请先修复语法或点击“智能自动修复”。",
       "treeEmptyState": "粘贴或上传JSON后即可在此探索层级树形结构。",
       "copyBtn": "复制",
       "copied": "已复制！",
       "downloadBtn": "下载 .json",
       "syntaxErrorHeading": "JSON语法错误：第 {line} 行，第 {column} 列",
-      "repairNowBtn": "使用AI自动修复",
-      "aboutText": "AI JSON格式化、验证与树形查看器专为开发者和数据工程师打造。它将灵活的缩进美化、交互式折叠树形浏览，与专为大语言模型（ChatGPT、Claude、Gemini、DeepSeek等）打造的代码修复引擎完美结合，纯本地运行，极速安全。",
-      "feature1": "AI智能自动修复: 自动剔除markdown代码块包裹、修复末尾多余逗号、修正单引号并标准化Python常量",
+      "repairNowBtn": "使用自动修复",
+      "aboutText": "JSON格式化、验证与树形查看器专为开发者和数据工程师打造。它将灵活的缩进美化、交互式折叠树形浏览，与专为大语言模型（ChatGPT、Claude、Gemini、DeepSeek等）打造的代码修复引擎完美结合，纯本地运行，极速安全。",
+      "feature1": "智能自动修复: 自动剔除markdown代码块包裹、修复末尾多余逗号、修正单引号并标准化Python常量",
       "feature2": "交互式折叠树形图: 区分数据类型高亮着色，支持一键复制节点对应的JSONPath路径",
       "feature3": "多样化缩进与排序: 支持2、3、4空格、Tab及单行压缩，提供键名按字母A-Z自动排序功能",
       "feature4": "精确定位语法错误: 明确标示出错行号、列号并附带代码上下文对比，快速排查定位",
       "step1Title": "粘贴或上传JSON",
       "step1Body": "将内容贴入编辑器或直接上传.json文件。兼容标准JSON、大模型生成文本及Python字典。",
       "step2Title": "美化、修复或排序",
-      "step2Body": "一键点击“AI智能自动修复”解决语法问题，按需设定缩进规则或对键名进行排序。",
+      "step2Body": "一键点击“智能自动修复”解决语法问题，按需设定缩进规则或对键名进行排序。",
       "step3Title": "探索树形图或导出文件",
       "step3Body": "切换至树形视图查看嵌套结构与JSONPath，或直接将规范的JSON文件下载到本地。",
-      "faq1Q": "AI智能修复功能是如何修正破损JSON的？",
+      "faq1Q": "智能修复功能是如何修正破损JSON的？",
       "faq1A": "浏览器本地修复引擎会自动识别大模型常见错误：剥离```json包裹标记、清理闭合括号前的多余逗号、将单引号和无引号键转为规范双引号，并将Python的True、False、None转换为合法的JSON布尔与null值。",
       "faq2Q": "代码视图与树形视图有什么区别？",
       "faq2A": "代码视图便于快速阅读、修改和复制纯文本；树形视图则以可视化层级呈现大型数据结构，方便逐级展开并复制JSONPath节点。",
@@ -3544,12 +3544,12 @@
       "faq5A": "可以。引擎针对大体量数据进行了性能优化，数兆字节的数据亦可流畅处理并实时统计字节数与行数。"
     },
     "gramsToCups": {
-      "title": "AI 克与量杯双向转换器＆厨房烘焙计量计算工具",
+      "title": "克与量杯双向转换器＆厨房烘焙计量计算工具",
       "subtitle": "将烘焙食谱中的克数即时换算为杯、盎司、汤匙、茶匙与毫升，支持40多种认证食材比重。",
       "cupStandardLabel": "量杯规格",
       "popularPresets": "常用预设换算",
       "tabConverter": "全能双向换算",
-      "tabRecipeParser": "AI 食谱智能解析",
+      "tabRecipeParser": "食谱智能解析",
       "tabScaler": "食谱分量倍增器",
       "tabTables": "快速速查表与打印",
       "selectIngredientLabel": "选择食材",
@@ -3570,7 +3570,7 @@
       "resultAnswerHeadline": "精确计量结果",
       "copyConversion": "复制换算结果",
       "copied": "✓ 已复制",
-      "recipeParserTitle": "AI 食谱文本智能解析器",
+      "recipeParserTitle": "食谱文本智能解析器",
       "recipeParserDesc": "直接粘贴整段食谱文字，系统自动将克重识别并换算为标准烘焙量杯分量。",
       "pasteRecipeLabel": "粘贴食谱内容",
       "convertRecipeBtn": "转换食谱",
@@ -3581,11 +3581,11 @@
       "scalerDesc": "快速将食谱分量调整为 0.5倍、1.5倍、2倍、3倍或 4倍，烘焙无需心算。",
       "tablesTitle": "常用烘焙换算速查表",
       "printChartBtn": "打印厨房备忘表",
-      "aboutText": "我们的 AI 克与量杯转换器专为烘焙爱好者与厨师打造，基于美国农业部 USDA 及知名烘焙机构 King Arthur 的公认密度数据，告别传统计算器以水代物的巨大误差。",
+      "aboutText": "我们的 克与量杯转换器专为烘焙爱好者与厨师打造，基于美国农业部 USDA 及知名烘焙机构 King Arthur 的公认密度数据，告别传统计算器以水代物的巨大误差。",
       "feature1": "6合1全向实时互转: 任意输入克、杯、盎司、汤匙、茶匙或毫升，其余 5 项数值立即同步计算。",
       "feature2": "收录40多种USDA认证食材比重: 面粉、细砂糖、黄油、大米、意面与乳酪。",
       "feature3": "全球多国量杯规格随意切换: 支持美制标准杯(236.6ml)、公制标准杯(250ml)、英制杯(284ml)及日本杯(200ml)。",
-      "feature4": "AI 食谱整段转换: 一键解析长篇配方文本并换算为常用量勺单位。",
+      "feature4": "食谱整段转换: 一键解析长篇配方文本并换算为常用量勺单位。",
       "step1Title": "挑选食材与量杯标准",
       "step1Body": "从分类中选择烹饪食材，并选择所需国家的量杯标准规格。",
       "step2Title": "输入任意分量数值",
@@ -4098,12 +4098,12 @@
       "faq5A": "会自动保存在本地浏览器中。"
     },
     "wordleUnlimitedGame": {
-      "title": "AI Wordle Unlimited 免费版 – 3/4/5/6字母猜词",
-      "subtitle": "免费无限畅玩 Wordle！支持 3、4、5、6 字母单词，内置智能 AI 提示、困难模式及自定义出题链接。",
+      "title": "Wordle Unlimited 免费版 – 3/4/5/6字母猜词",
+      "subtitle": "免费无限畅玩 Wordle！支持 3、4、5、6 字母单词，内置智能 提示、困难模式及自定义出题链接。",
       "notEnoughLetters": "字母数量不足！",
       "hardModeError": "困难模式：第 {pos} 位必须是 {letter}",
       "hardModeMissing": "困难模式：必须包含字母 {letter}",
-      "hintRevealedMsg": "AI 提示：第 {pos} 个字母是 {letter}！",
+      "hintRevealedMsg": "提示：第 {pos} 个字母是 {letter}！",
       "modeUnlimited": "无限模式",
       "modeDaily": "每日一词",
       "customWordBtn": "自定义出题",
@@ -4111,11 +4111,11 @@
       "hardModeLabel": "困难模式",
       "howToPlayBtn": "玩法说明",
       "lettersOption": "{count} 字母",
-      "aiHintBtn": "AI 提示",
+      "aiHintBtn": "提示",
       "newWordBtn": "换一词",
       "quickGuideTitle": "玩法规则",
       "quickGuideBody": "6次机会猜出隐藏单词。绿色=位置正确，黄色=位置不对，灰色=不包含。",
-      "aiHintActiveLabel": "AI 提示",
+      "aiHintActiveLabel": "提示",
       "winTitle": "太棒了！猜对了！",
       "loseTitle": "次数用尽！",
       "secretWordLabel": "正确答案是",
@@ -4126,23 +4126,23 @@
       "customModalDesc": "输入任意 3 到 6 个字母的英文单词，复制专属链接挑战好友！",
       "customInputPlaceholder": "输入单词...",
       "copyCustomLinkBtn": "复制挑战链接",
-      "aboutText": "VelnoxLabs AI Wordle 无限版支持 3、4、5、6 字母单词、每日挑战、智能 AI 提示和自定义出题。",
+      "aboutText": "VelnoxLabs Wordle 无限版支持 3、4、5、6 字母单词、每日挑战、智能 提示和自定义出题。",
       "feature1": "无限畅玩模式 + 每日一词连胜记录。",
       "feature2": "支持 3 字母、4 字母、5 字母和 6 字母词库。",
-      "feature3": "智能 AI 提示揭示准确字母位置 + 困难模式。",
+      "feature3": "智能 提示揭示准确字母位置 + 困难模式。",
       "feature4": "支持生成好友挑战链接与一键分享表情网格。",
       "step1Title": "选择单词长度",
       "step1Body": "在上方选择 3、4、5 或 6 字母。",
       "step2Title": "输入猜测单词",
       "step2Body": "使用实体键盘或屏幕键盘输入并按回车。",
-      "step3Title": "结合颜色与 AI 提示",
+      "step3Title": "结合颜色与 提示",
       "step3Body": "绿色代表完全正确，黄色代表字母存在但位置不同。",
       "faq1Q": "与原版 Wordle 有什么区别？",
-      "faq1A": "无需等待24小时，支持3–6字母切换和AI提示。",
+      "faq1A": "无需等待24小时，支持3–6字母切换和提示。",
       "faq2Q": "可以玩4字母或6字母吗？",
       "faq2A": "可以，点击棋盘上方的字母长度按钮即可切换。",
-      "faq3Q": "AI 提示怎么用？",
-      "faq3A": "点击 AI 提示可直接揭晓一个未猜出字母的准确位置。",
+      "faq3Q": "提示怎么用？",
+      "faq3A": "点击 提示可直接揭晓一个未猜出字母的准确位置。",
       "faq4Q": "什么是困难模式？",
       "faq4A": "开启后，后续猜测必须继续使用已揭示的绿色和黄色字母。",
       "faq5Q": "可以自己出题给朋友猜吗？",
@@ -4183,7 +4183,7 @@
       "playUnlimited": "无限练习",
       "retry": "重玩",
       "crossPromoText": "也喜欢猜词游戏？试试无限版 Wordle。",
-      "crossPromoCta": "玩 AI Wordle Unlimited",
+      "crossPromoCta": "玩 Wordle Unlimited",
       "guide1": "专注力（斯特鲁普测试）：选择文字的显示颜色，忽略文字内容。",
       "guide2": "记忆力：记住闪烁的蓝色方块位置并点击还原。",
       "guide3": "逻辑力：观察数字规律，选出问号处的数字。",
@@ -4379,7 +4379,7 @@
       "fontStars": "罪城星耀标签",
       "fontBoxed": "帮派方框标签",
       "crossPromoText": "还需要 21+ 种花样字体和游戏符号吗？",
-      "crossPromoCta": "打开 AI 花样字体生成器",
+      "crossPromoCta": "打开 花样字体生成器",
       "aboutText": "免费一体化 GTA 6 名字与字体生成工具，支持莱昂尼达 RP 角色卡及一键复制 Unicode 字体。",
       "feature1": "支持男生、女生、帮派及掩护公司分类，覆盖三大经典城市。",
       "feature2": "支持单项锁定与重随，自由组合角色设定。",
@@ -7270,7 +7270,7 @@
     },
     "socialMediaTrendsExplorer": {
       "title": "社交媒体趋势探索器 – Instagram、TikTok 与 YouTube 趋势",
-      "subtitle": "按国家直达 Instagram、TikTok 与 YouTube 官方趋势中心，打开 YouTube 搜索专属 Google Trends，并在本地生成无 AI 创意 —— 零 API、零爬取、零虚假排行。",
+      "subtitle": "按国家直达 Instagram、TikTok 与 YouTube 官方趋势中心，打开 YouTube 搜索专属 Google Trends，并在本地生成无 创意 —— 零 API、零爬取、零虚假排行。",
       "breadcrumbTools": "工具",
       "noApiBadge": "免 API • 无爬取 • 无虚假实时数据",
       "curatedDateLabel": "官方来源核验日期：{date}",
@@ -7362,7 +7362,7 @@
       "sec_topics_title": "热门话题与搜索热度",
       "sec_topics_desc": "分开查看实时飙升、网页搜索、新闻搜索和 YouTube 搜索热度。",
       "sec_ideas_title": "本地内容创意生成器",
-      "sec_ideas_desc": "无 AI 规则模板，即时生成标题、Reels、Shorts、文案、开头钩子与起始标签。",
+      "sec_ideas_desc": "无 规则模板，即时生成标题、Reels、Shorts、文案、开头钩子与起始标签。",
       "res_ig_creators_title": "Instagram @creators",
       "res_ig_creators_desc": "Meta 官方发布的 Reels 趋势动态。",
       "res_ig_hashtag_title": "Instagram 标签页",
@@ -7402,7 +7402,7 @@
       "res_tp_yt_title": "YouTube 搜索趋势",
       "res_tp_yt_desc": "gprop=youtube 视频搜索需求。",
       "suggestedHashtagsTitle": "为“{topic}”推荐的起始标签",
-      "hashtagDisclaimer": "提示：本地无 AI 规则建议，非实时验证热门榜。",
+      "hashtagDisclaimer": "提示：本地无 规则建议，非实时验证热门榜。",
       "ideasHeading": "为“{topic}”生成的内容创意",
       "ideaGroup_titles": "视频标题创意",
       "ideaGroup_reels": "Reels 创意",
@@ -7441,11 +7441,11 @@
       "linkEmoji": "Emoji 与符号复制",
       "linkWordCounter": "字数统计",
       "linkSlug": "URL Slug 生成器",
-      "aboutText": "VelnoxLabs 社交媒体趋势探索器整合官方公开趋势入口与本地无 AI 创意模板，坚持透明、零伪造、免 API 原则。",
+      "aboutText": "VelnoxLabs 社交媒体趋势探索器整合官方公开趋势入口与本地无 创意模板，坚持透明、零伪造、免 API 原则。",
       "feature1": "提供 Instagram、TikTok Creative Center、YouTube Charts 与 Google Trends (gprop=youtube) 官方链接。",
       "feature2": "支持 18 个国际市场并标明平台覆盖差异。",
       "feature3": "清晰区分官方平台、搜索热度与规则生成创意。",
-      "feature4": "内置无 AI 创意生成器，一键复制。",
+      "feature4": "内置无 创意生成器，一键复制。",
       "step1Title": "选择主题与国家",
       "step1Body": "输入关键词，设置目标国家、垂类与时间段。",
       "step2Title": "打开官方中心",
@@ -7459,14 +7459,14 @@
       "faq3Q": "网页搜索和 YouTube 搜索趋势一样吗？",
       "faq3A": "不一样，YouTube 链接专门加上了 gprop=youtube。",
       "faq4Q": "生成的标签是实时热门吗？",
-      "faq4A": "不是，它们只是本地无 AI 规则建议。",
+      "faq4A": "不是，它们只是本地无 规则建议。",
       "faq5Q": "需要 API 密钥或账号吗？",
       "faq5A": "不需要，100% 免费本地运行。",
       "faq6Q": "支持哪些国家？",
       "faq6A": "覆盖美、英、加、澳、德、法、西、意、巴、葡、日、韩、墨、荷、瑞、新、阿联酋及全球共 18 个市场。",
       "faq7Q": "为什么不采用爬虫抓取？",
       "faq7A": "爬虫违反平台条款且数据不稳定，直连官方更可靠。",
-      "faq8Q": "无 AI 创意生成如何工作？",
+      "faq8Q": "无 创意生成如何工作？",
       "faq8A": "通过本地确定性模板结合主题和垂类生成。",
       "faq9Q": "哪些功能必须依靠官方 API？",
       "faq9A": "内嵌的实时标签热度表、私密音频排行与实时播放量统计。",

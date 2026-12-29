@@ -6,12 +6,12 @@
     "statsTools": "TOOLS",
     "statsCategories": "KATEGORIEN",
     "statsPrivacy": "PRIVATSPHÄRE",
-    "popularTitle": "🔥 Beliebte Tools",
+    "popularTitle": "Beliebte Tools",
     "popularSubtitle": "Die am häufigsten genutzten Tools unserer Community.",
-    "latestTitle": "🆕 Neueste Tools",
+    "latestTitle": "Neu hinzugefügt",
     "latestSubtitle": "Neu hinzugefügte Tools — probieren Sie sie aus!",
     "allToolsTitle": "Alle Tools",
-    "allToolsSubtitle": "Entdecken Sie alle einsatzbereiten Entwickler-Tools.",
+    "allToolsSubtitle": "Tools für Business, Finanzen, PDF, Bild, Entwicklung, Studium und Alltag.",
     "openTool": "Tool öffnen →"
   },
   "Header": {
@@ -24,7 +24,7 @@
     "navBrowse": "DURCHSUCHEN",
     "allTools": "Alle Tools",
     "allCategories": "Alle Kategorien",
-    "allToolsDesc": "Alle 51+ Tools durchsuchen",
+    "allToolsDesc": "Alle 130+ Tools durchsuchen",
     "allCategoriesDesc": "Nach Kategorie durchsuchen",
     "noToolsFound": "Keine Tools gefunden für",
     "pricing": "Preise",
@@ -42,7 +42,7 @@
       },
       "security": {
         "name": "Sicherheit & Datenschutz",
-        "description": "Hashing-, Kodierungs- und Datenschutz-Tools."
+        "description": "Hashing, Encoding und lokale Datenschutz-Tools."
       },
       "text": {
         "name": "Text & Inhalt",
@@ -111,32 +111,32 @@
     }
   },
   "AboutPage": {
-    "metaTitle": "Über VelnoxLabs - 51+ kostenlose browserbasierte Tools",
-    "metaDescription": "Erfahren Sie mehr über VelnoxLabs. 51+ kostenlose, schnelle und private browserbasierte Tools für Entwickler und den Arbeitsalltag. Keine Anmeldung. 100% Datenschutz.",
+    "metaTitle": "Über VelnoxLabs - Über 130 kostenlose Browser-Tools",
+    "metaDescription": "Mehr über VelnoxLabs: über 130 kostenlose Browser-Tools für Entwicklung, Business, Studium, PDF, Bilder und Alltag. Ohne Anmeldung.",
     "title": "Über VelnoxLabs",
-    "heroText": "VelnoxLabs ist eine Sammlung von über 51 kostenlosen, browserbasierten Tools für Entwickler und den Arbeitsalltag. Keine Anmeldung. Kein Tracking. Keine versteckten Kosten. Nur schnelle, private Werkzeuge, die zu 100% in Ihrem Browser laufen.",
+    "heroText": "VelnoxLabs vereint über 130 kostenlose Browser-Tools: Entwickler-Helfer, PDF- und Bildwerkzeuge, Business- und Finanzrechner, Lern-Tools und kleine Spiele. Ohne Konto oder Bezahlschranke.",
     "features": {
-      "privateTitle": "🔒 Standardmäßig privat",
+      "privateTitle": "Läuft direkt im Browser",
       "privateDesc": "Alle Tools werden ausschließlich clientseitig ausgeführt. Ihre Daten verlassen niemals Ihr Gerät, und wir laden oder speichern Ihre Daten auf keinem Server.",
-      "frictionTitle": "⚡ Null Reibung",
+      "frictionTitle": "Ohne Anmeldung",
       "frictionDesc": "Keine Kontoerstellung, Anmeldeformulare oder Paywalls. Öffnen Sie das gewünschte Tool und erledigen Sie Ihre Aufgabe sofort.",
-      "devTitle": "🛠️ Für Entwickler gemacht",
+      "devTitle": "Für echte Aufgaben gebaut",
       "devDesc": "Von JSON-Formatierung bis cURL-Konvertierung und Cron-Generierung optimieren unsere Tools Ihren Arbeitsablauf.",
-      "freeTitle": "🌍 Für immer kostenlos",
-      "freeDesc": "Wir glauben, dass grundlegende Werkzeuge für alle zugänglich sein sollten. Alle 51+ Tools sind zu 100% kostenlos."
+      "freeTitle": "Kostenlos nutzbar",
+      "freeDesc": "Alle über 130 Tools auf VelnoxLabs sind frei und kostenlos nutzbar."
     },
     "storyTitle": "Warum ich VelnoxLabs entwickelt habe",
     "storyText": "Ich hatte genug von langsamen, werbefinanzierten Tool-Websites, die Ihre Daten auf ihre Server hochladen, nur um eine einfache JSON-Datei zu formatieren oder ein Bild zu skalieren. Also entwickelte ich VelnoxLabs — einen Ort, an dem Sie alltägliche Entwickler- und Utility-Tools ohne Reibung nutzen können. Alles läuft in Ihrem Browser, sodass Ihre Privatsphäre immer geschützt ist.",
     "contactTitle": "Kontakt aufnehmen",
     "contactText": "Haben Sie Feedback, einen Tool-Vorschlag oder möchten Sie einfach Hallo sagen? Melden Sie sich gerne.",
-    "ctaButton": "Alle 51+ Tools durchsuchen"
+    "ctaButton": "Alle 130+ Tools ansehen"
   },
   "ContactPage": {
     "metaTitle": "VelnoxLabs kontaktieren - Kontakt aufnehmen",
     "metaDescription": "Haben Sie eine Frage, Feedback oder einen Tool-Vorschlag? Kontaktieren Sie das VelnoxLabs-Team. Wir antworten innerhalb von 24 Stunden.",
     "title": "Kontaktieren Sie uns",
     "subtitle": "Haben Sie eine Frage, Feedback oder einen Tool-Vorschlag? Wir freuen uns, von Ihnen zu hören.",
-    "emailTitle": "📧 E-Mail senden",
+    "emailTitle": "E-Mail senden",
     "replyTime": "Wir antworten in der Regel innerhalb von 24 Stunden.",
     "suggestionNote": "Für Tool-Vorschläge geben Sie bitte den Tool-Namen und die gewünschte Funktion an."
   },
@@ -154,7 +154,7 @@
     "title": "Preise",
     "subtitle": "Alle VelnoxLabs-Tools sind zu 100% kostenlos. Keine Anmeldung, keine versteckten Kosten, keine Paywalls.",
     "freeForever": "✨ Für immer kostenlos",
-    "freeForeverText": "Genießen Sie unbegrenzten Zugang zu allen 51+ Tools, für immer.",
+    "freeForeverText": "Genießen Sie unbegrenzten Zugang zu allen 130+ Tools, für immer.",
     "belief": "Wir glauben, dass grundlegende Werkzeuge für alle zugänglich sein sollten."
   },
   "PrivacyPage": {
@@ -225,26 +225,26 @@
   },
   "Tools": {
     "user-agent-parser": {
-      "name": "KI User-Agent Parser Online (Erweitert) – ua-parser-js, Python, Java & PHP",
+      "name": "User-Agent Parser Online (Erweitert) – ua-parser-js, Python, Java & PHP",
       "description": "Kostenloser KI User-Agent Parser online. Dekodiert Browser, Engine, Betriebssystem, Client Hints und KI-Crawler mit Vanilla JS, ua-parser-js (npm), Python, Java & PHP."
     },
     "ulid-generator-and-parser": {
-      "name": "KI ULID-Generator, Decoder & Validator – ULID-zu-UUID-Umwandler",
-      "description": "Kostenloser KI ULID-Generator, Decoder und Prüfer im Browser. Monotone sortierbare ULIDs erzeugen, Zeitstempel auslesen, ULID in UUID wandeln, ULID vs UUID vergleichen und Java/npm-Snippets nutzen."
+      "name": "ULID-Generator, Decoder & Validator – ULID-zu-UUID-Umwandler",
+      "description": "Kostenloser ULID-Generator, Decoder und Prüfer im Browser. Monotone sortierbare ULIDs erzeugen, Zeitstempel auslesen, ULID in UUID wandeln, ULID vs UUID vergleichen und Java/npm-Snippets nutzen."
     },
     "nanoid-generator": {
-      "name": "KI NanoID Generator Online – Benutzerdefiniertes Alphabet & Kollisions-Rechner",
-      "description": "Kostenloser KI-NanoID-Generator online mit Kollisionsrechner, benutzerdefinierten Alphabeten, Präfixen im Stripe-Stil, Batch-Export (JSON/CSV/TXT) und Code-Beispielen für Node.js, Python, Rust, Go und C#."
+      "name": "NanoID Generator Online – Benutzerdefiniertes Alphabet & Kollisions-Rechner",
+      "description": "Kostenloser NanoID-Generator online mit Kollisionsrechner, benutzerdefinierten Alphabeten, Präfixen im Stripe-Stil, Batch-Export (JSON/CSV/TXT) und Code-Beispielen für Node.js, Python, Rust, Go und C#."
     },
     "csp-header-builder-and-validator": {
-      "name": "KI CSP-Generator & Formatierer – CSP-Scanner, Evaluator & Header-Prüfer",
-      "description": "Kostenloser Online KI CSP-Generator, Formatierer und Scanner. Erstellen, formatieren, evaluieren und testen Sie Content-Security-Policy-Header mit Google CSP Evaluator Checks, Paragonie-Vorlagen und Nginx/Apache/Next.js-Export."
+      "name": "CSP-Generator & Formatierer – CSP-Scanner, Evaluator & Header-Prüfer",
+      "description": "Kostenloser Online CSP-Generator, Formatierer und Scanner. Erstellen, formatieren, evaluieren und testen Sie Content-Security-Policy-Header mit Google CSP Evaluator Checks, Paragonie-Vorlagen und Nginx/Apache/Next.js-Export."
     },
     "json-formatter": {
-      "name": "KI JSON Formatter, Validator & Baum-Viewer – Defekten JSON-Code Online Reparieren",
-      "description": "Kostenloser KI-gestützter JSON Formatter, Validator und interaktiver Baum-Viewer. JSON verschönern, komprimieren, Schlüssel sortieren und fehlerhafte KI-Ausgaben reparieren.",
-      "title": "KI JSON Formatter, Validator & Baum-Viewer – Defekten JSON-Code Online Reparieren",
-      "subtitle": "Kostenloser KI-gestützter JSON Formatter, Validator und interaktiver Baum-Viewer. JSON verschönern, komprimieren, Schlüssel sortieren und fehlerhafte KI-Ausgaben reparieren.",
+      "name": "JSON Formatter, Validator & Baum-Viewer – Defekten JSON-Code Online Reparieren",
+      "description": "Kostenloser JSON Formatter, Validator und interaktiver Baum-Viewer. JSON verschönern, komprimieren, Schlüssel sortieren und fehlerhafte Ausgaben reparieren.",
+      "title": "JSON Formatter, Validator & Baum-Viewer – Defekten JSON-Code Online Reparieren",
+      "subtitle": "Kostenloser JSON Formatter, Validator und interaktiver Baum-Viewer. JSON verschönern, komprimieren, Schlüssel sortieren und fehlerhafte Ausgaben reparieren.",
       "inputLabel": "JSON-Eingabe:",
       "outputLabel": "Formatierte Ausgabe:",
       "formatBtn": "Formatieren / Verschönern",
@@ -267,43 +267,43 @@
       "faq3A": "Ja, dieses Tool ist vollständig responsive und funktioniert auf Desktop-, Tablet- und mobilen Browsern."
     },
     "image-resizer": {
-      "name": "KI-Bildgrößenänderer in KB, MB & CM – Auf 20KB, 50KB, 100KB ohne Zuschneiden",
-      "description": "Kostenloser KI-Online-Bildgrößenänderer in KB, MB & CM. Bilder auf 20KB, 50KB, 100KB oder 200KB verkleinern, cm bei 300 DPI für Reisepässe umrechnen und für Instagram ohne Zuschneiden mit KI-Weichzeichner anpassen."
+      "name": "Bildgrößenänderer in KB, MB & CM – Auf 20KB, 50KB, 100KB ohne Zuschneiden",
+      "description": "Kostenloser Online-Bildgrößenänderer in KB, MB & CM. Bilder auf 20KB, 50KB, 100KB oder 200KB verkleinern, cm bei 300 DPI für Reisepässe umrechnen und für Instagram ohne Zuschneiden-Weichzeichner anpassen."
     },
     "invoice-generator": {
-      "name": "Kostenloser KI-Rechnungsgenerator – Wasserzeichenfreies PDF & Vorlagen",
+      "name": "Kostenloser Rechnungsgenerator – Wasserzeichenfreies PDF & Vorlagen",
       "description": "Professionelle PDF-Rechnungen in INR, Euro und USD erstellen. Kostenlose Alternative ohne Anmeldung zu Zoho und Invoice-Generator.com."
     },
     "base64-encoder": {
-      "name": "KI Base64 Encoder & Decoder Online – Datei zu Base64 & Base64 zu PDF",
-      "description": "Kostenloses KI-Online-Tool für Base64-Kodierung und Dekodierung. Dateien und Bilder in Base64 umwandeln, Base64 als PDF, Audio, Video oder Bild mit Auto-Reparatur dekodieren."
+      "name": "Base64 Encoder & Decoder Online – Datei zu Base64 & Base64 zu PDF",
+      "description": "Kostenloses Online-Tool für Base64-Kodierung und Dekodierung. Dateien und Bilder in Base64 umwandeln, Base64 als PDF, Audio, Video oder Bild mit Auto-Reparatur dekodieren."
     },
     "cron-expression-generator": {
-      "name": "KI-Cron-Ausdruck-Generator & Validator Online Gratis – Cron-Formatierer",
-      "description": "Der beste kostenlose KI-Cron-Ausdruck-Generator & Validator online. Erstelle, prüfe und entschlüssele AWS-, Spring-, Quartz-, Python- und Linux-Zeitpläne mit nativer KI, Zeitzonenvorschau und 1-Klick-Export."
+      "name": "Cron-Ausdruck-Generator & Validator Online Gratis – Cron-Formatierer",
+      "description": "Der beste kostenlose Cron-Ausdruck-Generator & Validator online. Erstelle, prüfe und entschlüssele AWS-, Spring-, Quartz-, Python- und Linux-Zeitpläne mit nativer, Zeitzonenvorschau und 1-Klick-Export."
     },
     "word-counter": {
-      "name": "Kostenloser AI Wortzähler & Textanalyse-Tool – PDF, Essay & A-Z Analyse",
+      "name": "Kostenloser Wortzähler & Textanalyse-Tool – PDF, Essay & A-Z Analyse",
       "description": "Kostenloser Online-Wortzähler. Zählen Sie Wörter, Zeichen, Seiten, Lesbarkeitsindex, A-Z Keyword-Dichte, Social-Media-Limits sowie Word- und Google Docs-Shortcuts in Echtzeit."
     },
     "csv-to-json": {
-      "name": "KI CSV zu JSON & JSON zu CSV Konverter für Große Dateien – Typenerkennung & Verschachtelte Objekte",
-      "description": "Kostenloser KI CSV zu JSON und JSON zu CSV Konverter. Automatische Erkennung von Zahlen und Wahrheitswerten, Trennzeichen-Automatik und Drag-and-Drop-Dateiupload."
+      "name": "CSV zu JSON & JSON zu CSV Konverter für Große Dateien – Typenerkennung & Verschachtelte Objekte",
+      "description": "Kostenloser CSV zu JSON und JSON zu CSV Konverter. Automatische Erkennung von Zahlen und Wahrheitswerten, Trennzeichen-Automatik und Drag-and-Drop-Dateiupload."
     },
     "curl-to-python-requests-converter": {
-      "name": "KI-cURL-zu-Python-Requests-Konverter Online – cURL zu Postman, Python zu cURL & HTTP",
-      "description": "Kostenloser Online-KI-cURL-zu-Python-Requests-Konverter, Postman-Sammlungsgenerator und Python-zu-cURL-Tool. Konvertieren Sie cURL-Befehle in Python (Requests & HTTPX), Postman v2.1 und Java."
+      "name": "cURL-zu-Python-Requests-Konverter Online – cURL zu Postman, Python zu cURL & HTTP",
+      "description": "Kostenloser Online-cURL-zu-Python-Requests-Konverter, Postman-Sammlungsgenerator und Python-zu-cURL-Tool. Konvertieren Sie cURL-Befehle in Python (Requests & HTTPX), Postman v2.1 und Java."
     },
     "curl-to-fetch-and-axios-converter": {
-      "name": "KI cURL zu Fetch & Axios Konverter – cURL in Axios Online, JS, Python & JSON umwandeln",
-      "description": "Kostenloser KI cURL zu Fetch & Axios Konverter. Terminal cURL-Befehle per 1-Klick in JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient und JSON umwandeln."
+      "name": "cURL zu Fetch & Axios Konverter – cURL in Axios Online, JS, Python & JSON umwandeln",
+      "description": "Kostenloser cURL zu Fetch & Axios Konverter. Terminal cURL-Befehle per 1-Klick in JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient und JSON umwandeln."
     },
     "json-to-go-struct-generator": {
-      "name": "KI JSON zu Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal",
+      "name": "JSON zu Go Struct Generator Online – Golang Struct Tags, omitempty & json.Unmarshal",
       "description": "Konvertieren Sie JSON, Python-Wörterbücher und JS-Objekte online in idiomatische Go-Strukturen. Unterstützt Go 1.18+ any, time.Time, Zeigertypen und json.Unmarshal Hilfscode."
     },
     "json-to-pydantic-&-python-dataclass-generator": {
-      "name": "KI JSON zu Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue",
+      "name": "JSON zu Pydantic & Python Dataclass Generator – Pydantic V2, model_validate_json & JsonValue",
       "description": "Konvertieren Sie JSON, Python-Wörterbücher und JS-Objekte online in Pydantic V2 Modelle und Python-Datenklassen mit model_validate_json Beispielen."
     },
     "json-to-typescript-interface-generator": {
@@ -311,67 +311,67 @@
       "description": "Konvertieren Sie JSON, Python-Wörterbücher, JS-Objekte und JSON-Schemas online in TypeScript-Schnittstellen mit Mehrfachstichproben (?) direkt im Browser."
     },
     "json-to-zod-schema-generator": {
-      "name": "KI-JSON-zu-Zod-Schema-Generator Online – Intelligente Typableitung & TypeScript-Builder (Transform.tools Alternative)",
-      "description": "Der beste kostenlose KI-JSON-zu-Zod-Schema-Generator online. Konvertiere JSON in Zod-Schema, JSON-Schema (Draft-07), Python Pydantic und Java-DTOs mit intelligenter Typableitung (E-Mail, URL, UUID, ISO-Datum) 100% clientseitig."
+      "name": "JSON-zu-Zod-Schema-Generator Online – Intelligente Typableitung & TypeScript-Builder (Transform.tools Alternative)",
+      "description": "Der beste kostenlose JSON-zu-Zod-Schema-Generator online. Konvertiere JSON in Zod-Schema, JSON-Schema (Draft-07), Python Pydantic und Java-DTOs mit intelligenter Typableitung (E-Mail, URL, UUID, ISO-Datum) 100% clientseitig."
     },
     "json-yaml-converter": {
-      "name": "KI JSON zu YAML Konverter Online – Kostenloser intelligenter Formatierer für Swagger, Kubernetes & Docker",
-      "description": "Kostenloser KI-gestützter JSON-zu-YAML- und YAML-zu-JSON-Konverter online. Unterstützt Python-Wörterbücher (True/False/None), JS-Objekte, Kubernetes-Multi-Dokumente (---) und OpenAPI-Schemata."
+      "name": "JSON zu YAML Konverter Online – Kostenloser intelligenter Formatierer für Swagger, Kubernetes & Docker",
+      "description": "Kostenloser JSON-zu-YAML- und YAML-zu-JSON-Konverter online. Unterstützt Python-Wörterbücher (True/False/None), JS-Objekte, Kubernetes-Multi-Dokumente (---) und OpenAPI-Schemata."
     },
     "url-parser-and-query-string-extractor": {
-      "name": "KI URL-Parser & Query-String-Extraktor – UTM bereinigen, Parameter & Sicherheit prüfen",
-      "description": "Kostenloser KI URL-Parser, UTM-Bereiniger und Query-String-Extraktor online. Zerlegt URLs, entfernt Tracking-Parameter, prüft Sicherheitsrisiken und liefert JS-, Python-, .NET-, PHP- & Go-Code."
+      "name": "URL-Parser & Query-String-Extraktor – UTM bereinigen, Parameter & Sicherheit prüfen",
+      "description": "Kostenloser URL-Parser, UTM-Bereiniger und Query-String-Extraktor online. Zerlegt URLs, entfernt Tracking-Parameter, prüft Sicherheitsrisiken und liefert JS-, Python-, .NET-, PHP- & Go-Code."
     },
     "mime-type-lookup-and-extension-finder": {
-      "name": "KI-MIME-Typ-Suche & Datei-Inspektor – Content-Type- & Magic-Bytes-Prüfer",
-      "description": "Kostenlose Online-KI-MIME-Typ-Suche, Endungs-Finder und clientseitiger Magic-Bytes-Prüfer. Über 120 IANA-Formate prüfen, Dateisignaturen verifizieren, MIME-Spoofing aufdecken und Server-Configs für Nginx, Apache und S3 generieren."
+      "name": "MIME-Typ-Suche & Datei-Inspektor – Content-Type- & Magic-Bytes-Prüfer",
+      "description": "Kostenlose Online-MIME-Typ-Suche, Endungs-Finder und clientseitiger Magic-Bytes-Prüfer. Über 120 IANA-Formate prüfen, Dateisignaturen verifizieren, MIME-Spoofing aufdecken und Server-Configs für Nginx, Apache und S3 generieren."
     },
     "systemd-service-file-generator": {
-      "name": "KI Systemd-Service-Generator Kostenlos – Ubuntu & Debian Unit-Editor",
-      "description": "Kostenloser KI-Generator für Systemd-Service-Dateien unter Ubuntu, Debian und Linux. Erstellen Sie gehärtete .service-Dateien visuell oder per Befehlszeile inklusive systemctl-Startbefehlen."
+      "name": "Systemd-Service-Generator Kostenlos – Ubuntu & Debian Unit-Editor",
+      "description": "Kostenloser Generator für Systemd-Service-Dateien unter Ubuntu, Debian und Linux. Erstellen Sie gehärtete .service-Dateien visuell oder per Befehlszeile inklusive systemctl-Startbefehlen."
     },
     "regex-tester": {
-      "name": "KI RegEx-Tester – Python, Java, C# und JS",
-      "description": "Reguläre Ausdrücke prüfen und mit KI erstellen, Code-Beispiele für Python, Java, C# und JS, Erfassungsgruppen und Ersetzungen."
+      "name": "RegEx-Tester – Python, Java, C# und JS",
+      "description": "Reguläre Ausdrücke prüfen und erstellen, Code-Beispiele für Python, Java, C# und JS, Erfassungsgruppen und Ersetzungen."
     },
     "qr-code-generator": {
-      "name": "KI-QR-Code-Generator mit Logo und Scanner – Kostenloser UPI- & Stapel-Ersteller",
+      "name": "QR-Code-Generator mit Logo und Scanner – Kostenloser UPI- & Stapel-Ersteller",
       "description": "Erstellen Sie individuelle QR-Codes mit Logo, UPI-Zahlungscodes, Stapelerstellung, WLAN, vCard, Scanner und hochauflösendem PNG/SVG-Export."
     },
     "user-agent": {
-      "name": "KI User-Agent Parser, Bot-Erkennung & Generator – JS, Python, Java & PHP",
+      "name": "User-Agent Parser, Bot-Erkennung & Generator – JS, Python, Java & PHP",
       "description": "Kostenloser KI User-Agent Parser, Generator und Bot-Detektor online. Dekodiert Browser, Engine, Betriebssystem, CPU-Architektur, Client Hints und KI-Crawler (GPTBot, ClaudeBot, Googlebot) mit Code-Beispielen."
     },
     "unix-timestamp-converter": {
-      "name": "KI Unix-Zeitstempel-Umwandler & Epoche-Rechner – Python, Excel & Windows",
-      "description": "Kostenloser KI Unix-Zeitstempel- & Epoche-Umwandler online. Wandelt Sekunden, Millisekunden, 17-stellige Chrome- und Windows-FILETIME-Werte samt Python- & Excel-Formeln."
+      "name": "Unix-Zeitstempel-Umwandler & Epoche-Rechner – Python, Excel & Windows",
+      "description": "Kostenloser Unix-Zeitstempel- & Epoche-Umwandler online. Wandelt Sekunden, Millisekunden, 17-stellige Chrome- und Windows-FILETIME-Werte samt Python- & Excel-Formeln."
     },
     "markdown-to-html-live-converter": {
-      "name": "KI Markdown zu HTML Live-Konverter & HTML zu Markdown – Visuelle Vorschau & GFM-Tabellen",
-      "description": "Kostenloser KI Markdown zu HTML Live-Konverter und umgekehrter HTML zu Markdown Konverter. Volle GFM-Tabellenunterstützung, visuelle Vorschau, Rich-Text-Kopie für Google Docs/Gmail und HTML-Download."
+      "name": "Markdown zu HTML Live-Konverter & HTML zu Markdown – Visuelle Vorschau & GFM-Tabellen",
+      "description": "Kostenloser Markdown zu HTML Live-Konverter und umgekehrter HTML zu Markdown Konverter. Volle GFM-Tabellenunterstützung, visuelle Vorschau, Rich-Text-Kopie für Google Docs/Gmail und HTML-Download."
     },
     "url-encoder-decoder": {
-      "name": "KI URL-Encoder & Decoder Kostenlos – Python, Java, C# & JS",
-      "description": "Kostenloser KI URL-Encoder & Decoder im Browser. Unterstützt encodeURIComponent vs. encodeURI (%20 vs. +), Parameter-Ansicht sowie Code-Vorlagen für C#, Python, Java, JS und HTML."
+      "name": "URL-Encoder & Decoder Kostenlos – Python, Java, C# & JS",
+      "description": "Kostenloser URL-Encoder & Decoder im Browser. Unterstützt encodeURIComponent vs. encodeURI (%20 vs. +), Parameter-Ansicht sowie Code-Vorlagen für C#, Python, Java, JS und HTML."
     },
     "uuid-generator": {
-      "name": "Kostenloser AI UUID v4 & v7 Generator Online – Validator & Short UUID",
+      "name": "Kostenloser UUID v4 & v7 Generator Online – Validator & Short UUID",
       "description": "Erzeugen Sie bis zu 1.000 RFC 4122/9562 UUID v4 & v7 IDs, 22-stellige Short UUIDs, prüfen Sie UUID-Formate inkl. v7-Zeitstempel und exportieren Sie als TXT oder JSON."
     },
     "hash-generator": {
-      "name": "KI-Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei-Prüfsummen)",
+      "name": "Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei-Prüfsummen)",
       "description": "Kostenloser Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei). Berechne SHA-256-, MD5- und SHA-512-Prüfsummen sofort im Browser mit lückenloser Sicherheit."
     },
     "secure-password-generator": {
-      "name": "KI Sicherer Passwort-Generator – Tresor für sehr starke Passwörter",
-      "description": "Kostenloser sicherer KI-Passwort-Generator online. Erstellen Sie sehr starke Passwörter (12, 14, 16, 18 Zeichen), einprägsame Passphrasen mit Namen, PINs und Massenlisten mit vollständiger clientseitiger Sicherheit."
+      "name": "Sicherer Passwort-Generator – Tresor für sehr starke Passwörter",
+      "description": "Kostenloser sicherer Passwort-Generator online. Erstellen Sie sehr starke Passwörter (12, 14, 16, 18 Zeichen), einprägsame Passphrasen mit Namen, PINs und Massenlisten mit vollständiger clientseitiger Sicherheit."
     },
     "checksum-calculator": {
-      "name": "KI Prüfsummenrechner Online (MD5, SHA256, 16-Bit, CRC32, Modbus & Datei-Prüfung)",
-      "description": "Kostenloser KI Prüfsummenrechner für MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 und 16-Bit. Berechnen und verifizieren Sie Dateien und Text direkt im Browser."
+      "name": "Prüfsummenrechner Online (MD5, SHA256, 16-Bit, CRC32, Modbus & Datei-Prüfung)",
+      "description": "Kostenloser Prüfsummenrechner für MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 und 16-Bit. Berechnen und verifizieren Sie Dateien und Text direkt im Browser."
     },
     "hmac-generator": {
-      "name": "KI-HMAC-SHA256-Ersteller Online – Geheimer Schlüssel Generator & PBKDF2-Prüfer",
+      "name": "HMAC-SHA256-Ersteller Online – Geheimer Schlüssel Generator & PBKDF2-Prüfer",
       "description": "Kostenloser Online-HMAC-SHA256-Ersteller. Sichere SHA256-, SHA512- und MD5-Signaturen sofort im Browser berechnen mit Hexadezimal- und Base64-Unterstützung."
     },
     "jwt-decoder-&-inspector": {
@@ -379,32 +379,32 @@
       "description": "Kostenloser Online-JWT-Dekodierer und Sicherheitsprüfer zum Dekodieren von Token, Prüfen von HMAC-Signaturen mit Web Crypto und Prüfen von Ablaufzeiten im Browser ohne Nachverfolgung."
     },
     "html-encoder-decoder": {
-      "name": "KI-HTML-Encoder & -Decoder Online – HTML-Entitäten in Klartext decodieren",
+      "name": "HTML-Encoder & -Decoder Online – HTML-Entitäten in Klartext decodieren",
       "description": "Kostenloser Online-HTML-Encoder und Decoder. Dekodiere HTML-Entitäten in Klartext oder maskiere reservierte Sonderzeichen sofort im Browser ohne Wartezeit."
     },
     "color-converter": {
-      "name": "KI Farbkonverter Kostenlos Online – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "description": "Kostenloser KI Farbkonverter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Konvertieren Sie RGB in HEX, HEX in CMYK, prüfen Sie WCAG-Kontraste und extrahieren Sie Fotopaletten."
+      "name": "Farbkonverter Kostenlos Online – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "description": "Kostenloser Farbkonverter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Konvertieren Sie RGB in HEX, HEX in CMYK, prüfen Sie WCAG-Kontraste und extrahieren Sie Fotopaletten."
     },
     "case-converter": {
-      "name": "KI Satzanfang- & Titel-Großschreibung – Kostenloser Textumwandler",
-      "description": "Kostenloses KI-Textwerkzeug online für Satzanfang, Titel-Schreibweise, Großbuchstaben in Excel oder Kleinbuchstaben in Word mit über 12 Textstilen."
+      "name": "Satzanfang- & Titel-Großschreibung – Kostenloser Textumwandler",
+      "description": "Kostenloses Textwerkzeug online für Satzanfang, Titel-Schreibweise, Großbuchstaben in Excel oder Kleinbuchstaben in Word mit über 12 Textstilen."
     },
     "lorem-ipsum": {
-      "name": "KI Lorem-Ipsum-Generator (1000 Zeichen & Wörter) – Kontextueller Blindtext & HTML-Tags",
-      "description": "Kostenloser KI Lorem-Ipsum-Generator (1000 Zeichen & Wortanzahl). Erstellen Sie klassischen lateinischen Blindtext, moderne Fülltexte und HTML-Tags für Layouts."
+      "name": "Lorem-Ipsum-Generator (1000 Zeichen & Wörter) – Kontextueller Blindtext & HTML-Tags",
+      "description": "Kostenloser Lorem-Ipsum-Generator (1000 Zeichen & Wortanzahl). Erstellen Sie klassischen lateinischen Blindtext, moderne Fülltexte und HTML-Tags für Layouts."
     },
     "text-diff-checker": {
-      "name": "KI Textvergleich Online Kostenlos – Diff-Checker & Ähnlichkeitsprüfung",
-      "description": "Kostenloser KI-Textvergleich und Diff-Checker im Browser. Code vergleichen, Textähnlichkeit in Prozent messen und lokale Textdateien unter Windows oder Mac direkt nebeneinander abgleichen."
+      "name": "Textvergleich Online Kostenlos – Diff-Checker & Ähnlichkeitsprüfung",
+      "description": "Kostenloser Textvergleich und Diff-Checker im Browser. Code vergleichen, Textähnlichkeit in Prozent messen und lokale Textdateien unter Windows oder Mac direkt nebeneinander abgleichen."
     },
     "name-combiner": {
-      "name": "KI-Namen-Kombinierer – Paare, Babynamen (Junge/Mädchen) & Häuser (2, 3 oder 4 Namen)",
-      "description": "Kostenloser Online-KI-Namen-Kombinierer für Paare, Babynamen (Junge/Mädchen/Unisex), Haus- und Villennamen sowie Freundesgruppen. Verbinden Sie 2, 3 oder 4 Namen zu harmonischen Wortschöpfungen, Hochzeits-Hashtags und Instagram-Namen."
+      "name": "Namen-Kombinierer – Paare, Babynamen (Junge/Mädchen) & Häuser (2, 3 oder 4 Namen)",
+      "description": "Kostenloser Online-Namen-Kombinierer für Paare, Babynamen (Junge/Mädchen/Unisex), Haus- und Villennamen sowie Freundesgruppen. Verbinden Sie 2, 3 oder 4 Namen zu harmonischen Wortschöpfungen, Hochzeits-Hashtags und Instagram-Namen."
     },
     "slug-generator": {
-      "name": "KI Slug-Generator Kostenlos – URL-Slugify, Massen- & Zufalls-Slugs",
-      "description": "Kostenloser KI-Slug-Generator online für saubere SEO-URL-Slugs aus Text. Bietet Massenverarbeitung, zufällige eindeutige Slugs, Stoppwort-Filter, Unicode-Normalisierung und Code-Vorlagen."
+      "name": "Slug-Generator Kostenlos – URL-Slugify, Massen- & Zufalls-Slugs",
+      "description": "Kostenloser Slug-Generator online für saubere SEO-URL-Slugs aus Text. Bietet Massenverarbeitung, zufällige eindeutige Slugs, Stoppwort-Filter, Unicode-Normalisierung und Code-Vorlagen."
     },
     "age-calculator": {
       "name": "Altersrechner nach Geburtsdatum – Jahr, Monat und Tag",
@@ -478,12 +478,12 @@
       "suggestedToolsDescription": "Entdecke weitere kostenlose Tools, die dir im Alltag helfen können."
     },
     "tip-calculator": {
-      "name": "KI Trinkgeldrechner Kostenlos – Restaurant, Friseur & Rechnungsaufteilung",
-      "description": "Kostenloser KI-Trinkgeldrechner online für Restaurant, Friseur und Lieferdienste. Berechnen Sie vor oder nach Steuern mit Festbetrag, Rundung, Länder-Etikette und Formel."
+      "name": "Trinkgeldrechner Kostenlos – Restaurant, Friseur & Rechnungsaufteilung",
+      "description": "Kostenloser Trinkgeldrechner online für Restaurant, Friseur und Lieferdienste. Berechnen Sie vor oder nach Steuern mit Festbetrag, Rundung, Länder-Etikette und Formel."
     },
     "percentage-calculator": {
-      "name": "Prozentrechner für Noten und Finanzen – Online KI-Prozentrechner",
-      "description": "Berechnen Sie Schulnoten, SSLC-Prüfungsergebnisse, Rabatte, Steuern, prozentuale Steigerungen, Differenzen und Excel-Formeln mit KI."
+      "name": "Prozentrechner für Noten und Finanzen – Online Prozentrechner",
+      "description": "Berechnen Sie Schulnoten, SSLC-Prüfungsergebnisse, Rabatte, Steuern, prozentuale Steigerungen, Differenzen und Excel-Formeln."
     },
     "random-number-generator": {
       "name": "Zufallszahlengenerator & Glücksrad – 1-100 ohne Wiederholungen, Münzwurf & Würfel",
@@ -498,40 +498,40 @@
       "description": "Kostenloser Rabattrechner mit Mehrwertsteuer. Berechnen Sie Preisnachlässe auf unverbindliche Preisempfehlungen, gestaffelte Gutscheine, Mengenangebote und Nettoersparnisse in jeder Währung."
     },
     "compound-interest-calculator": {
-      "name": "KI Zinseszinsrechner (Täglich, Monatlich, Jährlich & Sparplan)",
-      "description": "Kostenloser KI-Zinseszinsrechner für Sparpläne, Festgelder und Wertpapiere mit täglicher, monatlicher und jährlicher Verzinsung, 72er-Regel und Inflationsbereinigung."
+      "name": "Zinseszinsrechner (Täglich, Monatlich, Jährlich & Sparplan)",
+      "description": "Kostenloser Zinseszinsrechner für Sparpläne, Festgelder und Wertpapiere mit täglicher, monatlicher und jährlicher Verzinsung, 72er-Regel und Inflationsbereinigung."
     },
     "loan-emi-calculator": {
-      "name": "KI Darlehensrechner & Tilgungsoptimierer – Baufinanzierung, Autokredit & Ratenkredit (Tilgungsplan & Sondertilgung)",
-      "description": "Kostenloser KI Darlehensrechner und Tilgungsoptimierer für Baufinanzierung, Ratenkredit und Autokredit. Berechnen Sie Monatsraten, Zinsersparnis und Tilgungspläne."
+      "name": "Darlehensrechner & Tilgungsoptimierer – Baufinanzierung, Autokredit & Ratenkredit (Tilgungsplan & Sondertilgung)",
+      "description": "Kostenloser Darlehensrechner und Tilgungsoptimierer für Baufinanzierung, Ratenkredit und Autokredit. Berechnen Sie Monatsraten, Zinsersparnis und Tilgungspläne."
     },
     "salary-to-hourly-calculator": {
-      "name": "KI-Gehalt-zu-Stundenlohn-Rechner (Jahres-, Monats-, Zweiwochen- & Nettolohn)",
-      "description": "Rechnen Sie Jahresgehalt, Monatslohn, zweiwöchentliche und stündliche Vergütung um – mit Urlaubsabzug, KI-Freiberufler-Beratung und Nettolohnschätzung."
+      "name": "Gehalt-zu-Stundenlohn-Rechner (Jahres-, Monats-, Zweiwochen- & Nettolohn)",
+      "description": "Rechnen Sie Jahresgehalt, Monatslohn, zweiwöchentliche und stündliche Vergütung um – mit Urlaubsabzug, Freiberufler-Beratung und Nettolohnschätzung."
     },
     "grade-calculator": {
-      "name": "KI-Endnotenrechner – Was-wäre-wenn-Notenrechner & Prüfungstester",
-      "description": "Kostenloser Online-KI-Endnotenrechner und Was-wäre-wenn-Notenrechner. Berechnen Sie gewichtete Hochschulnoten, Schulhalbjahresnoten und Testergebnisse mit interaktiver Zielmatrix und fügen Sie Canvas- oder Lehrplantexte zur sofortigen automatischen Berechnung ein."
+      "name": "Endnotenrechner – Was-wäre-wenn-Notenrechner & Prüfungstester",
+      "description": "Kostenloser Online-Endnotenrechner und Was-wäre-wenn-Notenrechner. Berechnen Sie gewichtete Hochschulnoten, Schulhalbjahresnoten und Testergebnisse mit interaktiver Zielmatrix und fügen Sie Canvas- oder Lehrplantexte zur sofortigen automatischen Berechnung ein."
     },
     "fix-my-speaker": {
       "name": "Lautsprecher-Reiniger – Wasser auswerfen & 10000 Hz Staub-Ton",
       "description": "Kostenloser Online-Lautsprecher-Reiniger mit Wasserauswurf, 10000 Hz Staubentfernung, benutzerdefiniertem Frequenz-Durchlauf (100–12000 Hz) und Links/Rechts-Stereotest."
     },
     "image-compressor": {
-      "name": "KI-Bildkompressor auf 20KB, 50KB, 100KB & 1MB – Intelligenter Online-Fotoverkleinerer",
-      "description": "Kostenloser Online-KI-Bildkompressor auf 20KB, 50KB, 100KB, 200KB & 1MB. Intelligente Fotoverkleinerung im Browser für Reisepässe, Anträge, JPG, PNG & WebP ohne Qualitätsverlust."
+      "name": "Bildkompressor auf 20KB, 50KB, 100KB & 1MB – Intelligenter Online-Fotoverkleinerer",
+      "description": "Kostenloser Online-Bildkompressor auf 20KB, 50KB, 100KB, 200KB & 1MB. Intelligente Fotoverkleinerung im Browser für Reisepässe, Anträge, JPG, PNG & WebP ohne Qualitätsverlust."
     },
     "image-format-converter": {
-      "name": "KI-Bildkonverter in JPG & Word (.docx) – Kostenloser Online-Konverter (50KB, 20KB & PDF)",
-      "description": "Kostenloser Online-KI-Bildkonverter in JPG, Word (.docx), PDF, PNG & WebP. Fotos in Word-Dokumente umwandeln, JPG unter 50KB/20KB für Behördenformulare und KI-Bilder mit absolutem Datenschutz."
+      "name": "Bildkonverter in JPG & Word (.docx) – Kostenloser Online-Konverter (50KB, 20KB & PDF)",
+      "description": "Kostenloser Online-Bildkonverter in JPG, Word (.docx), PDF, PNG & WebP. Fotos in Word-Dokumente umwandeln, JPG unter 50KB/20KB für Behördenformulare und Bilder mit absolutem Datenschutz."
     },
     "image-cropper": {
-      "name": "KI-Bildzuschneider Online (Nach Pixel, CM & Form) – Auto-Zuschnitt & Foto-Editor",
-      "description": "Kostenloser Online-KI-Bildzuschneider nach Pixel, cm und 300 DPI. Mit KI-Randentfernung, Fokus-Zuschnitt, Kreis- & Sonderformen, Passfoto-Vorgaben sowie Flutter/Angular-Code-Export."
+      "name": "Bildzuschneider Online (Nach Pixel, CM & Form) – Auto-Zuschnitt & Foto-Editor",
+      "description": "Kostenloser Online-Bildzuschneider nach Pixel, cm und 300 DPI. Mit Randentfernung, Fokus-Zuschnitt, Kreis- & Sonderformen, Passfoto-Vorgaben sowie Flutter/Angular-Code-Export."
     },
     "image-to-pdf": {
-      "name": "KI-Bild-zu-PDF-Konverter Online – JPG, PNG in PDF (100KB & 200KB)",
-      "description": "Kostenloser KI-Bild-zu-PDF-Konverter. Wandeln Sie JPG, PNG, WebP und KI-Bilder direkt im Browser in komprimierte 100KB- oder 200KB-PDF-Dokumente um – ohne Upload."
+      "name": "Bild-zu-PDF-Konverter Online – JPG, PNG in PDF (100KB & 200KB)",
+      "description": "Kostenloser Bild-zu-PDF-Konverter. Wandeln Sie JPG, PNG, WebP und Bilder direkt im Browser in komprimierte 100KB- oder 200KB-PDF-Dokumente um – ohne Upload."
     },
     "fancy-text-generator": {
       "name": "Social Media Schriftgenerator – Instagram, Facebook & TikTok Schriften",
@@ -542,16 +542,16 @@
       "description": "Kostenlose Emoji-Tastatur mit 10000 Emojis Multiplikator, über 280 Länderflaggen, viralen 𓆉 Symbolen, japanischen Kaomojis und ästhetischen Kombinationen mit Ein-Klick-Kopieren für iPhone, Android und soziale Netzwerke."
     },
     "barcode-generator": {
-      "name": "KI Barcode Generator Kostenlos – Code 128, EAN-13 & Etiketten-Ersteller",
+      "name": "Barcode Generator Kostenlos – Code 128, EAN-13 & Etiketten-Ersteller",
       "description": "Kostenloser Online-Barcode-Generator für Code 128, EAN-13, UPC-A mit automatischer Prüfziffer, Preisetiketten, transparentem PNG/SVG-Export und Stapel-ZIP-Archiv."
     },
     "http-header-inspector-parser": {
-      "name": "KI-HTTP-Header-Inspektor & -Parser – Sicherheits-Header-Analyse & OWASP-Prüfung",
+      "name": "HTTP-Header-Inspektor & -Parser – Sicherheits-Header-Analyse & OWASP-Prüfung",
       "description": "Untersuchen und bewerten Sie HTTP-Anfrage- und Antwort-Header mit unserem HTTP-Header-Analysator und der Sicherheitsheader-Prüfung. Strukturieren Sie Header in JSON und prüfen Sie Sicherheitskonfigurationen sofort."
     },
     "grams-to-cups-converter": {
-      "name": "KI-Gramm-in-Tassen-Umrechner & Küchenrechner – Mehl, Zucker, Butter",
-      "description": "Bester kostenloser KI-Gramm-in-Tassen-Umrechner und Backrechner online. Berechne Gramm in Tassen (Cups), Unzen, Esslöffel, Teelöffel und Milliliter für über 150 Backzutaten mit US-, metrischen und britischen Tassenstandards."
+      "name": "Gramm-in-Tassen-Umrechner & Küchenrechner – Mehl, Zucker, Butter",
+      "description": "Bester kostenloser Gramm-in-Tassen-Umrechner und Backrechner online. Berechne Gramm in Tassen (Cups), Unzen, Esslöffel, Teelöffel und Milliliter für über 150 Backzutaten mit US-, metrischen und britischen Tassenstandards."
     },
     "size-it-up-game": {
       "name": "Size It Up Unlimited & Täglich – Visuelles Größenschätzspiel",
@@ -590,8 +590,8 @@
       "description": "Spiele kostenlos! Errate das genaue Jahr berühmter Erfindungen, Raumfahrt-Meilensteine und historischer Ereignisse."
     },
     "wordle-unlimited-game": {
-      "name": "AI Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben Wortspiel",
-      "description": "Spiele AI Wordle Unlimited kostenlos online! Errate Wörter mit 3, 4, 5 oder 6 Buchstaben ohne Tageslimit mit KI-Hinweisen."
+      "name": "Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben Wortspiel",
+      "description": "Spiele Wordle Unlimited kostenlos online! Errate Wörter mit 3, 4, 5 oder 6 Buchstaben ohne Tageslimit-Hinweisen."
     },
     "brain-games-online": {
       "name": "Gehirnjogging Online Kostenlos – Tägliches Gehirn-Quiz & Gedächtnis",
@@ -896,8 +896,8 @@
       "subtitle": "Kostenloser Online-Base64-Encoder und Decoder. Dateien in Base64 kodieren, Base64-Bilder decodieren und URL-sichere Daten im Browser verarbeiten."
     },
     "curlToFetch": {
-      "title": "KI cURL zu Fetch & Axios Konverter – cURL in Axios Online, JS, Python & JSON umwandeln",
-      "subtitle": "Kostenloser KI cURL zu Fetch & Axios Konverter. Terminal cURL-Befehle per 1-Klick in JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient und JSON umwandeln.",
+      "title": "cURL zu Fetch & Axios Konverter – cURL in Axios Online, JS, Python & JSON umwandeln",
+      "subtitle": "Kostenloser cURL zu Fetch & Axios Konverter. Terminal cURL-Befehle per 1-Klick in JavaScript Fetch (ES6+), Axios, Python requests, Java HttpClient und JSON umwandeln.",
       "aboutText": "Unser Online-Konverter von cURL zu Fetch & Axios ist ein browserbasiertes Konvertierungswerkzeug zur Vereinfachung moderner Softwareentwicklung. Spezialisiert auf die Übersetzung von Befehlen zu JavaScript Fetch und Axios, verarbeitet das Tool Terminal-Befehle, benutzerdefinierte Header, Autorisierungstoken und JSON-Nutzlasten fehlerfrei in produktionsreifen Code. Entwickler importieren regelmäßig Fragmente aus Dokumentationen oder GitHub-Repositories, um cURL-Befehle in native Fetch- und Axios-Aufrufe zu transformieren. Ob Sie einen Axios-GET-Aufruf mit Parametern oder Beispielcode für Python oder Java benötigen: Dieses Werkzeug liefert sofortige Ergebnisse mit vollständiger clientseitiger Privatsphäre.",
       "feature1": "Umfassende cURL-Syntax-Analyse: Verarbeitet Header, URL-Parameter, Cookies, Basic-Auth und mehrteilige Formulardaten präzise",
       "feature2": "Mehrsprachige Code-Generierung: Sofortige Konvertierung in Fetch API, Axios-Client, Python requests, Java HttpClient und JSON",
@@ -931,7 +931,7 @@
       "headersCount": "Header ({count})"
     },
     "curlToPython": {
-      "title": "KI-cURL-zu-Python-Requests-Konverter Online – cURL zu Postman & Python zu cURL",
+      "title": "cURL-zu-Python-Requests-Konverter Online – cURL zu Postman & Python zu cURL",
       "subtitle": "Kostenloser Online-cURL-zu-Python-Requests-Konverter und Postman-Sammlungsgenerator. Wandeln Sie cURL-Befehle blitzschnell in sauberen Python-Code um.",
       "aboutText": "Unser webbasierter cURL-zu-Python-Requests-Konverter ist ein performantes Hilfsmittel für Softwareentwickler und Datenanalysten. Als zeitgemäße, datenschutzfreundliche Alternative zu älteren Portalen überträgt dieses Werkzeug Befehlszeilenaufrufe in sauberen Python-Requests-Code mit übersichtlichen Wörterbüchern. Neben der Skripterstellung fungiert die Anwendung als praktischer Helfer für Bash-Terminalbefehle, um unübersichtliche Einzeiler in wartungsfreundliche Abläufe zu überführen. Entwickler nutzen das Werkzeug häufig bei der Vorbereitung für Postman oder zur Analyse von HTTP-Headern. Durch die Erkennung von JSON-Strukturen werden -d- und --data-Nutzlasten direkt in native Python-Objekte umgewandelt.",
       "feature1": "Idiomatische Python-Ausgabe: Strukturiert Header und Payloads als native Python-Dictionaries unter Erhalt der Datentypen",
@@ -1084,8 +1084,8 @@
       "faq4A": "Erhält man zwei gleichartige Produkte zum Preis von einem, beläuft sich der Nachlass exakt auf 50%. Bezahlt man bei drei Artikeln lediglich zwei, entspricht dies einer Ersparnis von 33,33%."
     },
     "gradeCalculator": {
-      "title": "KI-Endnotenrechner – Was-wäre-wenn-Notenrechner & Prüfungstester",
-      "subtitle": "Kostenloser Online-KI-Endnotenrechner und Was-wäre-wenn-Notenrechner. Berechnen Sie gewichtete Hochschulnoten, Schulhalbjahresnoten und Testergebnisse mit interaktiver Zielmatrix.",
+      "title": "Endnotenrechner – Was-wäre-wenn-Notenrechner & Prüfungstester",
+      "subtitle": "Kostenloser Online-Endnotenrechner und Was-wäre-wenn-Notenrechner. Berechnen Sie gewichtete Hochschulnoten, Schulhalbjahresnoten und Testergebnisse mit interaktiver Zielmatrix.",
       "aboutText": "Unser Endnoten-Rechner und Notenprognose-Werkzeug ist ein vielseitiger Studien- und Schulbegleiter für Gymnasiasten, Studierende, Lehrkräfte und Eltern. Ganz gleich, ob Lehrpersonen eine zuverlässige Hilfe zur Benotung von Unterrichtsleistungen suchen oder Schüler eine präzise Notenermittlung für Klausuren benötigen: Dieses System erleichtert die schulische Notenverwaltung erheblich. Lernende können ihre Leistungen über volle Semester oder einzelne Quartale lückenlos überwachen. Der Rechner eignet sich ideal für das Notensystem an weiterführenden Schulen sowie für Studienfächer mit Gesamtpunktzahlen oder gewichteten Prozentanteilen. Dank der integrierten Zielnoten-Prognose lässt sich exakt bestimmen, welche Punktzahl in der Abschlussprüfung erforderlich ist, um die Wunschzensur zu sichern.",
       "feature1": "Flexible Prüfungskategorien: Fügen Sie beliebig viele Aufgaben und Klausuren mit individuellen Prozentgewichtungen hinzu",
       "feature2": "Zielnoten-Hochrechnung: Berechnet automatisch die erforderliche Prüfungsnote für eine 1,0 oder einen Zielprozentsatz",
@@ -1117,7 +1117,7 @@
       "testQuickPreset": "Schnellwahl für Fragenanzahl"
     },
     "hashGenerator": {
-      "title": "KI-Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei-Prüfsummen)",
+      "title": "Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei-Prüfsummen)",
       "subtitle": "Kostenloser Online-Hash-Ersteller (MD5, SHA256, Bcrypt & Datei). Berechne SHA-256-, MD5- und SHA-512-Prüfsummen sofort im Browser mit lückenloser Sicherheit.",
       "aboutText": "Unser Online-Hash-Ersteller ist ein leistungsfähiges kryptographisches Werkzeug für Softwareentwickler, Sicherheitsexperten und Systemadministratoren. Als schnelle, browserbasierte Lösung macht er die Installation separater Desktop-Programme überflüssig. Ob du veraltete MD5-Prüfsummen abgleichen willst, eine hochsichere SHA-256-Prüfung vornimmst oder eine zuverlässige Online-Lösung für digitale Fingerabdrücke suchst: Diese Anwendung liefert die Prüfwerte in Millisekunden direkt im lokalen Speicher. Während Algorithmen wie Bcrypt auf wiederholtes Hashing mit Zufallssalz zur serverseitigen Absicherung von Passwörtern setzen, bietet dieses Werkzeug eine ideale Referenz zur Integritätsprüfung von Passwörtern und Dateien, ohne sensible Inhalte an externe Server zu übermitteln.",
       "feature1": "Parallele Hash-Erzeugung: Berechnet MD5, SHA-256 und SHA-512 synchron in Echtzeit direkt während der Texteingabe",
@@ -1146,7 +1146,7 @@
       "tabBcrypt": "Bcrypt & Passwörter",
       "tabMatcher": "Prüfsummen-Vergleich",
       "tabCode": "Programmcode-Beispiele",
-      "tabHashtags": "KI-Hashtags für Soziale Medien",
+      "tabHashtags": "Hashtags für Soziale Medien",
       "uppercaseActive": "GROSSBUCHSTABEN",
       "lowercaseActive": "kleinbuchstaben",
       "hmacMode": "HMAC-Modus (Geheimer Schlüssel)",
@@ -1177,14 +1177,14 @@
       "matchFailedTitle": "Prüfsummen stimmen nicht überein!",
       "matchFailedDesc": "Die beiden Hashes weichen voneinander ab. Die Datei oder der Text ist möglicherweise beschädigt, verändert oder nutzt einen anderen Algorithmus.",
       "codeSnippetsTitle": "Mehrsprachige Verschlüsselungs-Codebeispiele (PHP, Java, Python, Node.js & Go)",
-      "hashtagGeneratorTitle": "KI-Hashtag-Generator für Soziale Netzwerke (Instagram, TikTok & X)",
+      "hashtagGeneratorTitle": "Hashtag-Generator für Soziale Netzwerke (Instagram, TikTok & X)",
       "quickTopics": "Schnellkategorien",
-      "generateHashtagsBtn": "KI-Hashtags erstellen",
+      "generateHashtagsBtn": "Hashtags erstellen",
       "tagsGenerated": "Hashtags generiert",
       "copyAllHashtags": "Alle Hashtags kopieren"
     },
     "hmacGenerator": {
-      "title": "KI-HMAC-SHA256-Ersteller Online – Geheimer Schlüssel Generator & PBKDF2-Prüfer",
+      "title": "HMAC-SHA256-Ersteller Online – Geheimer Schlüssel Generator & PBKDF2-Prüfer",
       "subtitle": "Kostenloser Online-HMAC-SHA256-Ersteller. Sichere SHA256-, SHA512- und MD5-Signaturen sofort im Browser berechnen mit Hexadezimal- und Base64-Unterstützung.",
       "aboutText": "Unser Online-HMAC-SHA256-Ersteller ist ein hochpräzises kryptographisches Hilfsmittel für Backend-Entwickler, Cloud-Architekten und IT-Sicherheitsprüfer. Als schnelle Lösung ohne Server-Latenzen erzeugt er nach den Standards RFC 2104 und FIPS PUB 198 genormte Nachrichtenauthentifizierungscodes. Ganz gleich, ob du Webhooks mit SHA256 absichern willst oder Signaturen für AWS-, Stripe- oder GitHub-Schnittstellen benötigst: Diese Anwendung verarbeitet Nachrichten direkt im lokalen Browserspeicher. Sie dient Entwicklern als unverzichtbare Referenz zum Abgleich von Autorisierungs-Headern mit Python-Skripten via `hmac.new()` oder Java-Programmen via `Mac.getInstance(\"HmacSHA256\")`.",
       "feature1": "Führende Standardalgorithmen: Berechnet HMAC-SHA256, HMAC-SHA512 und HMAC-MD5 exakt nach Spezifikation",
@@ -1253,7 +1253,7 @@
       "codeSnippetsSubtitle": "Produktionsbereite kryptografische Codebeispiele zum Signieren und Prüfen von Webhooks."
     },
     "htmlEncoderDecoder": {
-      "title": "KI-HTML-Encoder & -Decoder Online – HTML-Entitäten in Klartext decodieren",
+      "title": "HTML-Encoder & -Decoder Online – HTML-Entitäten in Klartext decodieren",
       "subtitle": "Kostenloser Online-HTML-Encoder und Decoder. Dekodiere HTML-Entitäten in Klartext oder maskiere reservierte Sonderzeichen sofort im Browser ohne Wartezeit.",
       "aboutText": "Unser Online-HTML-Encoder und Decoder ist ein vielseitiges Werkzeug für Webentwickler zum Maskieren reservierter Sonderzeichen und Entschlüsseln kodierter Markup-Strings. Als schnelle browserbasierte Lösung wandelt er Zeichen wie &lt;, &gt;, &amp;, &quot; und &#39; in sichere HTML-Entitäten um und stellt ursprüngliche Texte originalgetreu wieder her. Das Werkzeug dient als zeitgemäßer Ersatz für unhandliche Tabellen auf W3Schools oder statische PDF-Übersichten. Ob du Benutzereingaben zur Vermeidung von Cross-Site-Scripting (XSS) absichern, Quellcode in technischen Dokumentationen darstellen oder JavaScript-Aufrufe beim Verarbeiten von DOM-Daten analysieren willst: Dieses Werkzeug arbeitet ohne Server-Umwege direkt im lokalen Speicher.",
       "feature1": "Reibungslose Zwei-Wege-Umwandlung: Wechseln Sie einfach zwischen Kodieren (Text zu Entitäten) und Dekodieren (Entitäten zu Text)",
@@ -1305,7 +1305,7 @@
       "searchEntitiesPlaceholder": "Symbol, Name, Entität oder Code suchen..."
     },
     "httpHeaderInspector": {
-      "title": "KI-HTTP-Header-Inspektor & -Parser – Sicherheits-Header-Analyse & OWASP-Prüfung",
+      "title": "HTTP-Header-Inspektor & -Parser – Sicherheits-Header-Analyse & OWASP-Prüfung",
       "subtitle": "Untersuchen und bewerten Sie HTTP-Anfrage- und Antwort-Header mit unserem HTTP-Header-Analysator und der Sicherheitsheader-Prüfung. Strukturieren Sie Header in JSON und prüfen Sie Sicherheitskonfigurationen sofort.",
       "aboutText": "Unser HTTP-Header-Analysator ist eine leistungsstarke browserbasierte Suite zur Visualisierung und Diagnose von Headern, entwickelt für Webentwickler, DevSecOps-Teams und Systemadministratoren. Ob Sie eine automatisierte Sicherheitsheader-Prüfung nach Best Practices durchführen oder Header-Daten in JavaScript-Abläufen untersuchen möchten: Dieses Werkzeug zerlegt unformatierte Zeilen in übersichtliche Schlüssel-Wert-Tabellen. Entwickler müssen regelmäßig HTTP-Header prüfen, die Chrome bei Netzwerktests erfasst, oder eine Sicherheitsheader-Prüfung durchführen, um Serverkonfigurationen mit Empfehlungen von Sicherheitsanbietern wie Snyk abzugleichen. Ob Sie ein HTTP-Header-Beispiel aus API-Antworten auswerten, Caching-Anweisungen überprüfen oder eigene Metadaten testen – unser JavaScript-Werkzeug verarbeitet alles lokal bei vollständiger Privatsphäre und ohne externe Serververzögerung.",
       "feature1": "Sofortige Zeilenzerlegung: Entfernt Statuszeilen automatisch und ordnet Header in saubere Schlüssel-Wert-Paare",
@@ -1358,7 +1358,7 @@
       "searchDictPlaceholder": "Header suchen (z. B. Cache-Control, HSTS, CORS)..."
     },
     "invoiceGenerator": {
-      "title": "Kostenloser KI-Rechnungsgenerator – Wasserzeichenfreies PDF & Vorlagen",
+      "title": "Kostenloser Rechnungsgenerator – Wasserzeichenfreies PDF & Vorlagen",
       "subtitle": "Erstellen Sie professionelle Rechnungen in wenigen Sekunden — PDF-Download ohne Wasserzeichen, Währungsanpassung, ohne Limits.",
       "aboutText": "Der Kostenlose Rechnungs-Generator ist ein umfassendes browserbasiertes Tool für Freiberufler, Dienstleister und kleine Unternehmen zur unkomplizierten Erstellung ansprechender Rechnungen. Mit automatischer Berechnung einzelner Rechnungsposten, flexiblen Steuersätzen, Rabatten, Versandkosten, Zahlungszielen und Notizfeldern ermöglicht er eine direkte Live-Vorschau und den Download als saubere Vektor-PDF. Ohne Registrierung, ohne versteckte Kosten und ohne Speicherung auf fremden Servern.",
       "feature1": "Automatische Rechenlogik: Ermittelt Zwischensummen, Steuerbeträge, gewährte Rabatte und den fälligen Endbetrag in Echtzeit",
@@ -1381,9 +1381,9 @@
       "faq4A": "Nach dem Klick auf Herunterladen wird eine saubere PDF-Datei auf Ihrem Gerät gespeichert, die Sie bequem per E-Mail versenden oder ausdrucken können."
     },
     "jsonToGoStruct": {
-      "title": "KI JSON zu Go Struct Generator Online",
+      "title": "JSON zu Go Struct Generator Online",
       "subtitle": "Konvertieren Sie JSON, Python-Wörterbücher und JS-Objekte online in idiomatische Go-Strukturen mit modernem Go 1.18+ any, time.Time, Zeigertypen, omitempty-Tags und json.Unmarshal-Hilfsfunktionen.",
-      "aboutText": "Der KI JSON zu Go Struct Generator ist ein professionelles Entwicklerwerkzeug, das JSON-Daten, Python-Wörterbücher und JavaScript-Objekte in saubere, idiomatische Go-Strukturen übersetzt. Mit Unterstützung für Go 1.18+ any, Zeigertypen für Nullwerte (*string, *int64), automatischer ISO-Zeitstempelerkennung (time.Time) und konfigurierbaren Tags (json, bson, yaml, gorm).",
+      "aboutText": "Der JSON zu Go Struct Generator ist ein professionelles Entwicklerwerkzeug, das JSON-Daten, Python-Wörterbücher und JavaScript-Objekte in saubere, idiomatische Go-Strukturen übersetzt. Mit Unterstützung für Go 1.18+ any, Zeigertypen für Nullwerte (*string, *int64), automatischer ISO-Zeitstempelerkennung (time.Time) und konfigurierbaren Tags (json, bson, yaml, gorm).",
       "feature1": "Idiomatische Go-Schreibweise: Formatiert Abkürzungen wie ID, URL, API, UUID, IP und HTTP einheitlich in Großbuchstaben",
       "feature2": "Unterstützung für modernes Go 1.18+: Erzeugt modernes 'any' statt 'interface{}' sowie Zeigertypen für optionale Felder",
       "feature3": "Vielseitige Tags: Konfigurierbare Struktur-Tags für JSON, BSON (MongoDB), YAML, XML, GORM und SQL mit omitempty",
@@ -1443,7 +1443,7 @@
       "faq5A": "Ja. Unser toleranter Parser erkennt und bereinigt Python-Wörterbücher mit True, False und None sowie JavaScript-Objekte ohne Anführungszeichen um Eigenschaftsnamen."
     },
     "jsonToPydantic": {
-      "title": "KI JSON zu Pydantic & Python Dataclass Generator",
+      "title": "JSON zu Pydantic & Python Dataclass Generator",
       "subtitle": "Konvertieren Sie JSON, Python-Wörterbücher oder JS-Objekte in typsichere Pydantic V2 Modelle und Standard-Python-Datenklassen mit model_validate_json Unterstützung.",
       "aboutText": "Der JSON zu Pydantic & Python Dataclass Konverter überträgt JSON-Datenstrukturen in stark typisierte Python-Klassen. Mit Unterstützung für Pydantic V2 (BaseModel) und die native Python 3.10+ @dataclass leitet er primitive Typen ab, modularisiert verschachtelte Modelle, generiert Typ-Hinweise wie Optional und List und konfiguriert Field(alias=\"...\") für Schlüssel, die nicht mit der Python-Syntax harmonieren. Hervorragend geeignet für FastAPI-Services und Daten-Pipelines.",
       "feature1": "Unterstützung zweier Modellarten: Wechseln Sie flexibel zwischen Pydantic V2 BaseModel und der Standardbibliothek @dataclass",
@@ -1550,8 +1550,8 @@
       "step2Body": "Der Builder analysiert die Typen unmittelbar und ordnet die Werte in saubere Zod-Validierungsregeln an.",
       "step3Title": "Schema-Code übernehmen",
       "step3Body": "Klicken Sie auf Duplizieren, um das Schema direkt in Ihr TypeScript-Projekt einzufügen.",
-      "title": "KI-JSON-zu-Zod-Schema-Generator Online – Intelligente Typableitung & TypeScript-Builder (Transform.tools Alternative)",
-      "subtitle": "Der beste kostenlose KI-JSON-zu-Zod-Schema-Generator online. Konvertiere JSON in Zod-Schema, JSON-Schema (Draft-07), Python Pydantic und Java-DTOs mit intelligenter Typableitung (E-Mail, URL, UUID, ISO-Datum) 100% clientseitig.",
+      "title": "JSON-zu-Zod-Schema-Generator Online – Intelligente Typableitung & TypeScript-Builder (Transform.tools Alternative)",
+      "subtitle": "Der beste kostenlose JSON-zu-Zod-Schema-Generator online. Konvertiere JSON in Zod-Schema, JSON-Schema (Draft-07), Python Pydantic und Java-DTOs mit intelligenter Typableitung (E-Mail, URL, UUID, ISO-Datum) 100% clientseitig.",
       "clientSideNotice": "100% Lokale Ausführung im Browser (Keine Server-Übertragung)",
       "aiInferenceBadge": "Intelligenter Heuristischer Typableitungs-Mechanismus",
       "presets": "Vorlagen",
@@ -1609,8 +1609,8 @@
       "step2Body": "Wählen Sie Zwei-Zeichen-Einrückung oder aktivieren Sie die sichere Zeichenkettensetzung.",
       "step3Title": "Kopieren oder Speichern",
       "step3Body": "Prüfen Sie das Ergebnis und laden Sie die Datei direkt für Ihr Projekt herunter.",
-      "title": "KI JSON zu YAML Konverter Online – Kostenloser intelligenter Formatierer für Swagger, Kubernetes & Docker",
-      "subtitle": "Intelligenter KI-Konverter mit Unterstützung für Python-Wörterbücher (True/None), JavaScript-Objekte, Kubernetes-Mehrfachdokumente (---), Swagger und Spring YAML mit vollständiger Datensicherheit.",
+      "title": "JSON zu YAML Konverter Online – Kostenloser intelligenter Formatierer für Swagger, Kubernetes & Docker",
+      "subtitle": "Intelligenter Konverter mit Unterstützung für Python-Wörterbücher (True/None), JavaScript-Objekte, Kubernetes-Mehrfachdokumente (---), Swagger und Spring YAML mit vollständiger Datensicherheit.",
       "clientSideNotice": "100% Lokale Ausführung im Browser (Keine Server-Übertragung)",
       "presets": "Vorlagen",
       "presetOpenApi": "Swagger / OpenAPI 3.0",
@@ -1710,7 +1710,7 @@
       "securityScore": "Sicherheits-Gesamtwert"
     },
     "loanEmiCalculator": {
-      "title": "KI Darlehensrechner & Tilgungsoptimierer",
+      "title": "Darlehensrechner & Tilgungsoptimierer",
       "subtitle": "Berechnen Sie monatliche Raten, simulieren Sie Sondertilgungen und Zinsersparnisse und prüfen Sie den Tilgungsplan.",
       "homeLoan": "Baufinanzierung",
       "carLoan": "Autokredit",
@@ -1735,7 +1735,7 @@
       "payoffBy": "Voraussichtlich schuldenfrei: {date}",
       "prepaymentSuccessTitle": "Zinsersparnis aktiviert",
       "prepaymentSavingsNotice": "Sie sparen {savedInterest} an Zinskosten und sind {months} Monate früher schuldenfrei!",
-      "aiInsightsTitle": "KI-Finanzanalyse",
+      "aiInsightsTitle": "Finanzanalyse",
       "totalPrincipal": "Nettodarlehen",
       "totalInterest": "Gesamtzinsen",
       "totalPaid": "Gesamtbetrag",
@@ -1755,7 +1755,7 @@
       "compareRow1Velnox": "3 Optionen (Monatlich, Einmalig, Dynamisch)",
       "compareRow1Bank": "Oft nicht vorhanden",
       "compareRow1Excel": "Erfordert Formelkenntnisse",
-      "compareRow2Feature": "KI-Zinsanalyse",
+      "compareRow2Feature": "Zinsanalyse",
       "compareRow2Velnox": "Echtzeit-Hinweise zur Zinsbelastung",
       "compareRow2Bank": "Nicht verfügbar",
       "compareRow2Excel": "Nicht verfügbar",
@@ -1767,10 +1767,10 @@
       "compareRow4Velnox": "100 % im Browser (Keine Datenübertragung)",
       "compareRow4Bank": "Erfordert oft Kontaktdaten",
       "compareRow4Excel": "Lokale Datei erforderlich",
-      "aboutText": "Der KI Darlehensrechner & Tilgungsoptimierer ist ein finanzmathematisches Werkzeug zur Ermittlung von Annuitäten und Zinskosten für Immobilienfinanzierungen, Autokredite und Ratenkredite. Unter Einsatz des Zinseszinsprinzips verdeutlicht er, wie gezielte Sondertilgungen die Gesamtlaufzeit drastisch verkürzen und tausende Euro Zinsen sparen.",
+      "aboutText": "Der Darlehensrechner & Tilgungsoptimierer ist ein finanzmathematisches Werkzeug zur Ermittlung von Annuitäten und Zinskosten für Immobilienfinanzierungen, Autokredite und Ratenkredite. Unter Einsatz des Zinseszinsprinzips verdeutlicht er, wie gezielte Sondertilgungen die Gesamtlaufzeit drastisch verkürzen und tausende Euro Zinsen sparen.",
       "feature1": "Exakte Annuitätenrechnung: Berechnet die Monatsrate nach anerkannten finanzmathematischen Vorgaben.",
       "feature2": "Dreifache Sondertilgungssimulation: Prüfen Sie monatliche Mehrzahlungen, Einmalbeträge oder dynamische Steigerungen.",
-      "feature3": "KI-Zinsentlastung: Erkennt überhöhte Zinslasten und schlägt gezielte Entlastungsschritte vor.",
+      "feature3": "Zinsentlastung: Erkennt überhöhte Zinslasten und schlägt gezielte Entlastungsschritte vor.",
       "feature4": "Detaillierter Tilgungsplan: Übersichtliche Jahres- und Monatsübersicht inklusive CSV-Export.",
       "step1Title": "Kreditart und Summe festlegen",
       "step1Body": "Wählen Sie eine Voreinstellung (Immobilie, Fahrzeug, Ratenkredit) oder geben Sie Ihren Wunschbetrag ein.",
@@ -1788,11 +1788,11 @@
       "faq4A": "Nein. Alle Berechnungen laufen ausschließlich lokal im Speicher Ihres Webbrowsers ab. Es werden keinerlei Finanzdaten übertragen."
     },
     "loremIpsum": {
-      "title": "KI Lorem-Ipsum-Generator (1000 Zeichen & Wörter)",
-      "subtitle": "Erzeugen Sie exakte Zeichenmengen (1000 Zeichen), Wortanzahlen, HTML-Tags und kontextbezogenen KI-Blindtext für Benutzeroberflächen und Layouts.",
-      "aboutText": "Der KI Lorem-Ipsum-Generator ist ein modernes Werkzeug für Typografie und Layout-Simulation, entwickelt für Gestalter und Webentwickler. Neben klassischem lateinischen Fülltext ermöglicht er die zentimetergenaue Begrenzung von Zeichen (beispielsweise exakt 1000 Zeichen zur Prüfung von Textboxen), flexible Wortzahlen sowie strukturierte Ausgabe in HTML, Markdown und JSON. Fachspezifische Fülltexte für Technologie, Handel und Finanzen vermitteln Kunden einen realistischen Eindruck des künftigen Designs.",
+      "title": "Lorem-Ipsum-Generator (1000 Zeichen & Wörter)",
+      "subtitle": "Erzeugen Sie exakte Zeichenmengen (1000 Zeichen), Wortanzahlen, HTML-Tags und kontextbezogenen Blindtext für Benutzeroberflächen und Layouts.",
+      "aboutText": "Der Lorem-Ipsum-Generator ist ein modernes Werkzeug für Typografie und Layout-Simulation, entwickelt für Gestalter und Webentwickler. Neben klassischem lateinischen Fülltext ermöglicht er die zentimetergenaue Begrenzung von Zeichen (beispielsweise exakt 1000 Zeichen zur Prüfung von Textboxen), flexible Wortzahlen sowie strukturierte Ausgabe in HTML, Markdown und JSON. Fachspezifische Fülltexte für Technologie, Handel und Finanzen vermitteln Kunden einen realistischen Eindruck des künftigen Designs.",
       "feature1": "Exakte Zeichen- und Wortvorgaben: Erstellen Sie passgenau 1000 Zeichen, 500 Wörter oder eigene Längen mit Live-Zählern.",
-      "feature2": "Kontextbezogene KI-Themen: Wechseln Sie flexibel zwischen Cicero-Latein, Informationstechnik, E-Commerce, Finanzwesen und Medizin.",
+      "feature2": "Kontextbezogene Themen: Wechseln Sie flexibel zwischen Cicero-Latein, Informationstechnik, E-Commerce, Finanzwesen und Medizin.",
       "feature3": "HTML- und Markdown-Ausgabe: Fassen Sie Absätze automatisch in <p>-Tags, Aufzählungen in <ul><li> oder Markdown-Abschnitte zusammen.",
       "feature4": "Schnelle Zwischenablage & Dateiexport: Kopieren Sie den Text mit einem Klick oder sichern Sie das Ergebnis als .txt-, .html- oder .json-Datei.",
       "step1Title": "Einheit und Thema wählen",
@@ -1811,9 +1811,9 @@
       "faq4A": "Ja. Sämtliche generierten Texte sind vollständig lizenzfrei und dürfen ohne Einschränkungen gewerblich genutzt werden."
     },
     "markdownToHtml": {
-      "title": "KI Markdown zu HTML Live-Konverter & HTML zu Markdown",
+      "title": "Markdown zu HTML Live-Konverter & HTML zu Markdown",
       "subtitle": "Konvertieren Sie GitHub Flavored Markdown (GFM) in Echtzeit in semantisches HTML, kopieren Sie formatierten Rich-Text für Google Docs und Gmail oder wandeln Sie HTML in Markdown um.",
-      "aboutText": "Der KI Markdown zu HTML Live-Konverter ist eine Echtzeit-Verarbeitungssoftware, die GitHub Flavored Markdown (GFM) und CommonMark in sauberes, semantisches HTML oder formatierten Rich-Text umwandelt. Er überführt Überschriften (# in h1-h6), Typografie, Zitate, Aufgabenlisten (- [x]), Code-Blöcke, GFM-Tabellen und Verweise in barrierefreie HTML-Elemente. Mit integrierter Rückkonvertierung von HTML zu Markdown ist er die ideale, installationsfreie Pandoc-Alternative für Autoren und Entwickler.",
+      "aboutText": "Der Markdown zu HTML Live-Konverter ist eine Echtzeit-Verarbeitungssoftware, die GitHub Flavored Markdown (GFM) und CommonMark in sauberes, semantisches HTML oder formatierten Rich-Text umwandelt. Er überführt Überschriften (# in h1-h6), Typografie, Zitate, Aufgabenlisten (- [x]), Code-Blöcke, GFM-Tabellen und Verweise in barrierefreie HTML-Elemente. Mit integrierter Rückkonvertierung von HTML zu Markdown ist er die ideale, installationsfreie Pandoc-Alternative für Autoren und Entwickler.",
       "feature1": "Echtzeit-Vorschau für Darstellung und Quelltext: Betrachten Sie wahlweise das formatierte Dokument oder den bereinigten HTML-Code während der Eingabe.",
       "feature2": "1-Klick-Kopie für Google Docs & Gmail: Kopiert formatierten Rich-Text direkt in die Zwischenablage für nahtloses Einfügen ohne sichtbare HTML-Tags.",
       "feature3": "Vollständige GFM-Tabellen & Aufgabenlisten: Umfassende Unterstützung für ausgerichtete Tabellen (| Spalte |), Ankreuzfelder und automatische Inhaltsverzeichnisse.",
@@ -1834,7 +1834,7 @@
       "faq4A": "Nein. Sämtliche Berechnungen laufen ausschließlich lokal im Speicher Ihres Webbrowsers ab. Ihre Dokumente verbleiben zu 100 % vertraulich auf Ihrem Gerät."
     },
     "mimeTypeLookup": {
-      "aboutText": "Die KI-MIME-Typ-Suche & Datei-Inspektor ist ein unverzichtbares Nachschlagewerk für Webentwicklung, Netzwerke und Cybersicherheit. Sie ordnet Dateiendungen den offiziellen IANA-Medientypen und binären Magic-Bytes-Signaturen zu. Unterstützt über 120 Formate wie Dokumente (PDF, DOCX), Bilder (PNG, WebP, AVIF), Audio/Video (MP4, WebM), Webfonts (WOFF2) und Datenformate (JSON, WASM). Der integrierte lokale Datei-Inspektor analysiert hochgeladene Dateien direkt im Browser ohne Datenübertragung an externe Server und deckt umbenannte Dateiendungen sofort auf.",
+      "aboutText": "Die MIME-Typ-Suche & Datei-Inspektor ist ein unverzichtbares Nachschlagewerk für Webentwicklung, Netzwerke und Cybersicherheit. Sie ordnet Dateiendungen den offiziellen IANA-Medientypen und binären Magic-Bytes-Signaturen zu. Unterstützt über 120 Formate wie Dokumente (PDF, DOCX), Bilder (PNG, WebP, AVIF), Audio/Video (MP4, WebM), Webfonts (WOFF2) und Datenformate (JSON, WASM). Der integrierte lokale Datei-Inspektor analysiert hochgeladene Dateien direkt im Browser ohne Datenübertragung an externe Server und deckt umbenannte Dateiendungen sofort auf.",
       "feature1": "Bidirektionale Suche & 120+ IANA-Formate: Suche nach Dateiendung (.webp), MIME-Zeichenfolge oder Beschreibung mit Kategoriefiltern.",
       "feature2": "Binäre Magic Bytes & Dateisignaturen: Zeigt offizielle Hexadezimal-Signaturen (z. B. 89 50 4E 47 für PNG) für exakte Datei-Identifikation.",
       "feature3": "Lokaler Datei-Inspektor & Spoofing-Erkennung: Dateien per Drag & Drop prüfen, echte Dateitypen ermitteln und Endungstäuschungen entlarven.",
@@ -1856,12 +1856,12 @@
       "step2Body": "Prüfen Sie die gefilterte Liste mit Dateibeschreibungen, Standards und Medienkategorien.",
       "step3Title": "Content-Type-Header kopieren",
       "step3Body": "Klicken Sie auf die Zeile, um den exakten Header für Ihre Serverkonfiguration zu kopieren.",
-      "title": "KI-MIME-Typ-Suche & Datei-Inspektor – Content-Type- & Magic-Bytes-Prüfer",
+      "title": "MIME-Typ-Suche & Datei-Inspektor – Content-Type- & Magic-Bytes-Prüfer",
       "subtitle": "Über 120 IANA-Medienformate durchsuchen, binäre Magic Bytes (Hex-Signaturen) analysieren, gefälschte Dateiendungen erkennen und Server-Header für Nginx, Apache, Express und S3 erstellen."
     },
     "nameCombiner": {
-      "title": "KI-Namen-Kombinierer – Paare, Babynamen (Junge/Mädchen) & Häuser (2, 3 oder 4 Namen)",
-      "subtitle": "Kostenloser Online-KI-Namen-Kombinierer für Paare, Babynamen, Haus- und Villennamen sowie Freundesgruppen. Verbinden Sie 2, 3 oder 4 Namen mit phonetischer Harmonisierung.",
+      "title": "Namen-Kombinierer – Paare, Babynamen (Junge/Mädchen) & Häuser (2, 3 oder 4 Namen)",
+      "subtitle": "Kostenloser Online-Namen-Kombinierer für Paare, Babynamen, Haus- und Villennamen sowie Freundesgruppen. Verbinden Sie 2, 3 oder 4 Namen mit phonetischer Harmonisierung.",
       "firstName": "Name 1:",
       "firstNamePlaceholder": "z.B. Jonas",
       "secondName": "Name 2:",
@@ -1889,8 +1889,8 @@
       "noFavorites": "Noch keine Favoriten gespeichert. Klicke auf das Herz.",
       "clearFavorites": "Favoriten leeren",
       "weddingHashtag": "Hochzeits-Hashtag",
-      "aboutText": "Unser kostenloser Online-KI-Namenskombinierer für Paare, Babynamen, Hochzeiten, Häuser und Freundeskreise ist ein hochentwickelter linguistischer Portmanteau-Synthesizer. Ob romantische Paarnamen, Hochzeits-Hashtags für Einladungen, sanfte Babynamen aus den Vornamen der Eltern für Jungen, Mädchen oder geschlechtsneutrale Optionen, oder repräsentative Namen für Familienvillen und Anwesen – unsere phonetische KI-Engine erzeugt in Echtzeit dutzende klangvolle Varianten mit Melodie-Bewertung. Unterstützt auch 3 und 4 Namen für Trios und Familien bei 100 % lokaler Privatsphäre im Browser.",
-      "feature1": "Phonetische KI-Engine & Melodie-Score: Analysiert Silbenstrukturen und bewertet den Wohlklang (82-99%), um holprige Konsonantengruppen zu vermeiden.",
+      "aboutText": "Unser kostenloser Online-Namenskombinierer für Paare, Babynamen, Hochzeiten, Häuser und Freundeskreise ist ein hochentwickelter linguistischer Portmanteau-Synthesizer. Ob romantische Paarnamen, Hochzeits-Hashtags für Einladungen, sanfte Babynamen aus den Vornamen der Eltern für Jungen, Mädchen oder geschlechtsneutrale Optionen, oder repräsentative Namen für Familienvillen und Anwesen – unsere phonetische Engine erzeugt in Echtzeit dutzende klangvolle Varianten mit Melodie-Bewertung. Unterstützt auch 3 und 4 Namen für Trios und Familien bei 100 % lokaler Privatsphäre im Browser.",
+      "feature1": "Phonetische Engine & Melodie-Score: Analysiert Silbenstrukturen und bewertet den Wohlklang (82-99%), um holprige Konsonantengruppen zu vermeiden.",
       "feature2": "Geschlechterfilter für Babys (Junge / Mädchen / Unisex): Gezielte Auswahl zwischen kraftvollen Jungennamen, melodischen Mädchennamen und Unisex-Varianten.",
       "feature3": "Hochzeits-Hashtags & Social-Media-Namen: Erstellt romantische Hashtags und ästhetische Profilnamen für Instagram und TikTok.",
       "feature4": "WhatsApp-Teilen & Export: Favoritenliste mit einem Klick zusammenstellen, direkt auf WhatsApp teilen oder als TXT und CSV exportieren.",
@@ -1910,8 +1910,8 @@
       "faq4A": "Ja, uneingeschränkt kostenfrei, ohne Anmeldung und ohne Nutzungslimit. Alle Berechnungen erfolgen lokal auf Ihrem Endgerät."
     },
     "nanoidGenerator": {
-      "title": "KI NanoID Generator Online – Benutzerdefiniertes Alphabet & Kollisions-Rechner",
-      "subtitle": "Kostenloser Online-KI-NanoID-Generator mit Kollisionswahrscheinlichkeitsrechner, benutzerdefinierten Alphabeten, Stripe-Präfixen und Stapel-Export. Schnelle, kompakte UUID-Alternative für npm, Python, Rust, Go und C#.",
+      "title": "NanoID Generator Online – Benutzerdefiniertes Alphabet & Kollisions-Rechner",
+      "subtitle": "Kostenloser Online-NanoID-Generator mit Kollisionswahrscheinlichkeitsrechner, benutzerdefinierten Alphabeten, Stripe-Präfixen und Stapel-Export. Schnelle, kompakte UUID-Alternative für npm, Python, Rust, Go und C#.",
       "length": "Länge der Kennung:",
       "lengthPlaceholder": "Länge angeben (Standard 21)",
       "batchCount": "Stapel-Menge:",
@@ -1935,9 +1935,9 @@
       "outputPlaceholder": "Erzeugte NanoIDs erscheinen hier...",
       "comparisonTitle": "Vergleich: NanoID versus UUID v4",
       "codeSnippetsTitle": "Code-Beispiele für Entwickler",
-      "aboutText": "Unser kostenloser Online-KI-NanoID-Generator ist ein kryptografisches Hochleistungswerkzeug für moderne Softwareentwickler auf der Suche nach einer flexiblen Alternative zu Yuuniworks und standardmäßigen UUID-Generatoren. Vollständig im Webbrowser ohne Serverinstallationen ausgeführt, erzeugt er sichere und kompakte Bezeichner basierend auf der offiziellen NanoID-Spezifikation von Andrey Sitnik inklusive Bitmask-Rejection-Sampling zur vollständigen Vermeidung von Modulo-Verzerrungen. Gegenüber UUID v4 spart NanoID 40 % Zeichenlänge (21 statt 36 Zeichen) bei identischer Kollisionssicherheit durch das 64-Zeichen URL-sichere Alphabet. Das Werkzeug umfasst einen Echtzeit-Kollisionsrechner mit konfigurierbaren Geschwindigkeiten, einen KI-Datenbank-Längenoptimierer, Stripe-Typ-Präfixe, Stapel-Generierung bis zu 500 IDs, JSON/CSV/TXT-Export sowie einen Shannon-Entropie-Prüfer bei 100 % vertraulicher lokaler Ausführung.",
+      "aboutText": "Unser kostenloser Online-NanoID-Generator ist ein kryptografisches Hochleistungswerkzeug für moderne Softwareentwickler auf der Suche nach einer flexiblen Alternative zu Yuuniworks und standardmäßigen UUID-Generatoren. Vollständig im Webbrowser ohne Serverinstallationen ausgeführt, erzeugt er sichere und kompakte Bezeichner basierend auf der offiziellen NanoID-Spezifikation von Andrey Sitnik inklusive Bitmask-Rejection-Sampling zur vollständigen Vermeidung von Modulo-Verzerrungen. Gegenüber UUID v4 spart NanoID 40 % Zeichenlänge (21 statt 36 Zeichen) bei identischer Kollisionssicherheit durch das 64-Zeichen URL-sichere Alphabet. Das Werkzeug umfasst einen Echtzeit-Kollisionsrechner mit konfigurierbaren Geschwindigkeiten, einen Datenbank-Längenoptimierer, Stripe-Typ-Präfixe, Stapel-Generierung bis zu 500 IDs, JSON/CSV/TXT-Export sowie einen Shannon-Entropie-Prüfer bei 100 % vertraulicher lokaler Ausführung.",
       "feature1": "CSPRNG-Kryptosicherheit: Verwendet die native Web Crypto API mit Bitmask-Rejection-Sampling für null Modulo-Verzerrung.",
-      "feature2": "Echtzeit-Kollisionsschätzer: Präzise mathematische Berechnungen bei wählbaren Erzeugungsraten (100/h bis 100K/s) mit KI-Skalierungsempfehlungen.",
+      "feature2": "Echtzeit-Kollisionsschätzer: Präzise mathematische Berechnungen bei wählbaren Erzeugungsraten (100/h bis 100K/s)-Skalierungsempfehlungen.",
       "feature3": "Alphabet-Voreinstellungen & Stripe-Präfixe: URL-sichere, numerische, gutscheinlesbare und freie Zeichensätze mit typisierten Präfixen (usr_, ord_, txn_).",
       "feature4": "Stapelverarbeitung & Export: Bis zu 500 NanoIDs gleichzeitig erstellen und direkt als JSON-Array, CSV oder Textdatei herunterladen.",
       "step1Title": "Länge und Stapel-Menge festlegen",
@@ -1956,12 +1956,12 @@
       "faq4A": "Ja, dauerhaft kostenfrei und ohne Registrierung. Alle Zufallswerte entstehen ausschließlich auf Ihrem Endgerät."
     },
     "percentageCalculator": {
-      "title": "Prozentrechner für Noten und Finanzen – Online KI-Prozentrechner",
-      "subtitle": "Berechnen Sie Schulnoten, SSLC-Prüfungsergebnisse, Rabatte, Steuern, prozentuale Steigerungen, Differenzen und Excel-Formeln mit KI.",
+      "title": "Prozentrechner für Noten und Finanzen – Online Prozentrechner",
+      "subtitle": "Berechnen Sie Schulnoten, SSLC-Prüfungsergebnisse, Rabatte, Steuern, prozentuale Steigerungen, Differenzen und Excel-Formeln.",
       "tabGeneral": "Allgemein & Zwei Zahlen",
       "tabMarks": "Noten & SSLC-Prüfungen",
       "tabMoney": "Geld & Finanzen",
-      "tabAi": "Intelligenter KI-Löser",
+      "tabAi": "Intelligenter Löser",
       "modeOf": "X% von Y",
       "modeIsWhatPercent": "X ist wie viel % von Y",
       "modeIncrease": "% Steigerung",
@@ -2043,10 +2043,10 @@
       "profitAmount": "Bruttogewinn",
       "profitMargin": "Gewinnmarge (%)",
       "markupPercent": "Kostenaufschlag (%)",
-      "aiTitle": "KI-Prozentrechner mit natürlicher Spracherkennung",
+      "aiTitle": "Prozentrechner mit natürlicher Spracherkennung",
       "aiSubtitle": "Geben Sie alltägliche mathematische Aufgaben in natürlicher Sprache ein.",
       "aiPlaceholder": "Z.B.: Wie viel sind 18% MwSt auf 4500 €? oder 520 von 600 Punkten im SSLC",
-      "aiSolveButton": "Mit KI lösen",
+      "aiSolveButton": "Mit lösen",
       "aiDetectedIntent": "Erkannte Aufgabenart:",
       "aiPrompt1": "18% Steuer auf 2500",
       "aiPrompt2": "540 von 600 Punkten im SSLC",
@@ -2054,13 +2054,13 @@
       "aiPrompt4": "Gehaltserhöhung von 50000 auf 65000",
       "aiPrompt5": "Prozentuale Differenz zwischen 80 und 120",
       "aiUnrecognized": "Kein mathematisches Muster erkannt. Bitte nutzen Sie die unteren Beispiele.",
-      "aboutText": "Der umfassende Prozentrechner mit integrierter KI ist ein leistungsstarkes mathematisches Werkzeug für Lernende, Lehrkräfte, Finanzfachleute und Tabellenkalkulatoren. Ob zur Ermittlung von Prüfungsnoten für die 10. Klasse (SSLC oder CBSE), zur Erstellung fertiger Excel-Formeln, zur Berechnung geschäftlicher Faktoren wie Mehrwertsteuer, Rabatte und Trinkgelder oder zur Auswertung von Steigerungsraten zwischen Zahlen – dieses System liefert präzise Resultate mit nachvollziehbaren Einzelschritten.",
-      "feature1": "Spezialisierte Rechenmodule: Ausgelegt für allgemeine Prozentrechnung, SSLC-Prüfungsfächer, kaufmännische Geldtransaktionen und KI-Sprachverarbeitung.",
+      "aboutText": "Der umfassende Prozentrechner mit integrierter ist ein leistungsstarkes mathematisches Werkzeug für Lernende, Lehrkräfte, Finanzfachleute und Tabellenkalkulatoren. Ob zur Ermittlung von Prüfungsnoten für die 10. Klasse (SSLC oder CBSE), zur Erstellung fertiger Excel-Formeln, zur Berechnung geschäftlicher Faktoren wie Mehrwertsteuer, Rabatte und Trinkgelder oder zur Auswertung von Steigerungsraten zwischen Zahlen – dieses System liefert präzise Resultate mit nachvollziehbaren Einzelschritten.",
+      "feature1": "Spezialisierte Rechenmodule: Ausgelegt für allgemeine Prozentrechnung, SSLC-Prüfungsfächer, kaufmännische Geldtransaktionen und Sprachverarbeitung.",
       "feature2": "Transparenter Lösungsweg: Jede Auswertung zeigt die mathematische Formel, eingesetzte Werte und rechnerische Zwischenschritte.",
       "feature3": "Automatischer Formelgenerator: Erstellt passende Syntax für Microsoft Excel und Google Tabellen mit Kopiermöglichkeit.",
       "feature4": "100% Datenschutz im Browser: Sämtliche Berechnungen laufen geschützt auf Ihrem lokalen Gerät ab, ohne Datentransfer an externe Server.",
-      "step1Title": "Rechenart wählen oder KI befragen",
-      "step1Body": "Wählen Sie zwischen Allgemeiner Mathematik, Schulnoten, Finanzen oder formulieren Sie Ihre Frage im KI-Feld.",
+      "step1Title": "Rechenart wählen oder befragen",
+      "step1Body": "Wählen Sie zwischen Allgemeiner Mathematik, Schulnoten, Finanzen oder formulieren Sie Ihre Frage im Feld.",
       "step2Title": "Zahlenwerte oder Noten eintragen",
       "step2Body": "Geben Sie Ausgangszahlen, Prüfungsnoten, Prozentsätze oder Vergleichszahlen in die Felder ein.",
       "step3Title": "Lösung prüfen und Excel-Formel übernehmen",
@@ -2071,17 +2071,17 @@
       "faq2A": "In Excel wird ein Grundanteil durch =A1/B1 ermittelt und als Prozentwert (%) formatiert. Für prozentuale Steigerungen oder Differenzen zwischen zwei Werten verwendet man =(B1-A1)/A1. Für Preisnachlässe dient =A1*(1-B1) und für Steueraufschläge =A1*(1+B1).",
       "faq3Q": "Was ist der Unterschied zwischen prozentualer Steigerung und prozentualer Differenz?",
       "faq3A": "Die prozentuale Steigerung erfasst das gerichtete Wachstum ausgehend von einem Basiswert: ((Neuer Wert - Alter Wert) / Alter Wert) × 100. Die prozentuale Differenz vergleicht zwei Zahlen ungerichtet anhand ihres arithmetischen Mittels: (|A - B| / ((A + B) / 2)) × 100.",
-      "faq4Q": "Wie funktioniert der kostenlose Online-KI-Prozentrechner?",
+      "faq4Q": "Wie funktioniert der kostenlose Online-Prozentrechner?",
       "faq4A": "Das System analysiert deutsche und internationale Alltagssätze direkt im Webbrowser (wie \"18% Steuer auf 2500\" oder \"510 von 600 Punkten\"), erkennt numerische Angaben sowie Zusammenhänge und löst die Aufgabe ohne externe Serverabfrage."
     },
     "qrCodeGenerator": {
-      "title": "KI-QR-Code-Generator mit Logo und Scanner – Kostenloser UPI- & Stapel-Ersteller",
+      "title": "QR-Code-Generator mit Logo und Scanner – Kostenloser UPI- & Stapel-Ersteller",
       "subtitle": "Erstellen Sie individuelle QR-Codes mit Logo, UPI-Zahlungscodes, Stapelerstellung, WLAN, vCard, Scanner und hochauflösendem PNG/SVG-Export.",
       "tabCreate": "QR erstellen",
       "tabUpi": "UPI-Zahlungen",
       "tabBulk": "Stapelerstellung",
       "tabScanner": "QR einlesen",
-      "tabAi": "KI-Assistent",
+      "tabAi": "Assistent",
       "typeUrl": "Webseiten-Link",
       "typeText": "Reiner Text",
       "typeWifi": "WLAN-Netzwerk",
@@ -2140,10 +2140,10 @@
       "scannerNoResult": "Kein lesbarer QR-Code erkannt. Bitte Schärfe und Beleuchtung prüfen.",
       "openLink": "🔗 Verknüpfung aufrufen",
       "copyDecoded": "📋 Text übernehmen",
-      "aiTitle": "Alltagssprachliche Eingabe & KI-Kunst-Anleitung",
+      "aiTitle": "Alltagssprachliche Eingabe & Kunst-Anleitung",
       "aiSubtitle": "Geben Sie Anforderungen in natürlicher Sprache ein oder nutzen Sie ControlNet-Hinweise.",
       "aiInputPlaceholder": "Z. B.: 450 Rupien an laden@okaxis zahlen oder mit WLAN Cafe Gast2026 verbinden",
-      "aiApplyButton": "Mit KI ausfüllen",
+      "aiApplyButton": "Mit ausfüllen",
       "aiGuideTitle": "🎨 Anleitung für KI-Bildgestaltung bei Hugging Face / ControlNet",
       "aiGuideBody": "Um künstlerische Darstellungen mit Stable Diffusion zu erzeugen, wählen Sie Stufe Hoch (Level H) und PNG. Verwenden Sie im ControlNet-Modul das QR-Modell mit einer Gewichtung von 1,15 bis 1,35, um Bildästhetik mit lückenloser Lesbarkeit zu vereinen.",
       "aiPrompt1": "500 an rahul@okaxis per UPI anweisen",
@@ -2158,13 +2158,13 @@
       "resolutionLabel": "Auflösungsstufe:",
       "emptyPrompt": "Geben Sie oben Informationen ein, um die Grafik anzuzeigen",
       "charactersCount": "{count} Zeichen codiert",
-      "aboutText": "Der universelle QR-Code-Generator mit KI, Logo-Einbindung und Bildleser entspricht streng den Industrieanforderungen nach ISO/IEC 18004. Er unterstützt Unternehmen, Entwickler und Privatpersonen bei der Erstellung individueller Codes mit Firmenlogo, standardisierter UPI-Zahlungsabwicklung, Stapelverarbeitung mit ZIP-Ausgabe, WLAN-Schnellverbindung und vCard-Kontakten. Die Ausführung erfolgt vollständig autark im Webbrowser, ohne Speicherung oder Weitergabe vertraulicher Daten an externe Rechner.",
+      "aboutText": "Der universelle QR-Code-Generator, Logo-Einbindung und Bildleser entspricht streng den Industrieanforderungen nach ISO/IEC 18004. Er unterstützt Unternehmen, Entwickler und Privatpersonen bei der Erstellung individueller Codes mit Firmenlogo, standardisierter UPI-Zahlungsabwicklung, Stapelverarbeitung mit ZIP-Ausgabe, WLAN-Schnellverbindung und vCard-Kontakten. Die Ausführung erfolgt vollständig autark im Webbrowser, ohne Speicherung oder Weitergabe vertraulicher Daten an externe Rechner.",
       "feature1": "Vielseitige Codierungsunterstützung: Erstellt reguläre Hyperlinks, UPI-Zahlungsstrukturen, vCard-Visitenkarten, WLAN-Profile und Hinweistexte ohne Ablaufdatum.",
       "feature2": "Zentrales Firmenlogo: Erlaubt das Einbinden eigener Bildmarken bei Fehlerkorrektur Level H (30% Toleranz) für ungetrübte Scanbarkeit.",
       "feature3": "Stapelverarbeitung mit ZIP-Export: Generiert bis zu 50 verschiedene Codes in einem Arbeitsschritt und bündelt sie als ZIP-Sammlung.",
       "feature4": "Integrierter Bildleser vor Ort: Liest vorhandene Fotos und Grafiken direkt auf Ihrem Endgerät aus, ohne Netzwerkanfragen auszulösen.",
       "step1Title": "Codierungsart und Verwendungszweck festlegen",
-      "step1Body": "Wählen Sie zwischen Webadresse, UPI-Zahlung, WLAN-Zugang, Visitenkarte, Sammelauftrag oder KI-Texteingabe.",
+      "step1Body": "Wählen Sie zwischen Webadresse, UPI-Zahlung, WLAN-Zugang, Visitenkarte, Sammelauftrag oder Texteingabe.",
       "step2Title": "Farben, Kontrast und Logo anpassen",
       "step2Body": "Wählen Sie passende Farben, fügen Sie ein Firmenzeichen ein und beachten Sie die Kontrastanzeige.",
       "step3Title": "Als gewünschte Bilddatei sichern",
@@ -2246,7 +2246,7 @@
       "teamAHeading": "Team A",
       "teamBHeading": "Team B",
       "oddWarning": "(Hinweis: Ungerade Teilnehmerzahl; eine Person bleibt ohne festen Partner)",
-      "lotteryTitle": "KI-Lottozahlengenerator",
+      "lotteryTitle": "Lottozahlengenerator",
       "lotterySubtitle": "Zieht unverfälschte Zahlenreihen ohne Doppelte für bekannte Lotterien.",
       "lotteryPowerball": "Powerball (5 weiße Bälle 1-69 + 1 Powerball 1-26)",
       "lotteryMegaMillions": "Mega Millions (5 Bälle 1-70 + 1 Mega Ball 1-25)",
@@ -2410,10 +2410,10 @@
       "faq3Q": "Werden Steuern und Sozialabgaben abgezogen?",
       "faq3A": "Die Werte stellen Bruttovergütungen dar; der Nettolohn hängt von individuellen Steuerklassen und Abzügen ab.",
       "faq4Q": "Können Freiberufler dieses Tool zur Berechnung von Tagessätzen nutzen?",
-      "faq4A": "Ja, nutzen Sie den KI-Stundensatzberater für Freiberufler, um nachhaltige Stundensätze inklusive Gemeinkosten und Puffer zu berechnen.",
-      "title": "KI-Gehalt-zu-Stundenlohn-Rechner (Jahres-, Monats-, Zweiwochen- & Nettolohn)",
-      "subtitle": "Rechnen Sie Jahresgehalt, Monatslohn, zweiwöchentliche und stündliche Vergütung um – mit Urlaubsabzug, KI-Freiberufler-Beratung und Nettolohnschätzung.",
-      "tabFreelance": "KI-Stundensatzberater für Freiberufler",
+      "faq4A": "Ja, nutzen Sie den Stundensatzberater für Freiberufler, um nachhaltige Stundensätze inklusive Gemeinkosten und Puffer zu berechnen.",
+      "title": "Gehalt-zu-Stundenlohn-Rechner (Jahres-, Monats-, Zweiwochen- & Nettolohn)",
+      "subtitle": "Rechnen Sie Jahresgehalt, Monatslohn, zweiwöchentliche und stündliche Vergütung um – mit Urlaubsabzug, Freiberufler-Beratung und Nettolohnschätzung.",
+      "tabFreelance": "Stundensatzberater für Freiberufler",
       "ptoToggleLabel": "Urlaubstage- und Feiertagsanpassung"
     },
     "securePasswordGenerator": {
@@ -2758,7 +2758,7 @@
       "formatJpeg": "JPEG (Standard)",
       "formatWebp": "WebP (Hohe Kompression)",
       "downloadFilename": "zugeschnittenes-bild",
-      "aboutText": "Unser kostenloser Online-Bilderzuschneider ist eine hochpräzise Suite zur Fotobearbeitung im Browser, konzipiert als sichere Alternative zu installierbaren Fotoprogrammen. Ob Sie Bilder pixelgenau für Web-Elemente zuschneiden, Zentimeter-Vorgaben für Passbilder und Ausweise einhalten oder runde Avatare erstellen möchten: Unsere Canvas-Engine liefert fehlerfreie Ergebnisse in voller Auflösung. Frontend- und App-Entwickler, die mit Angular oder Flutter arbeiten, nutzen dieses Werkzeug regelmäßig zur Prüfung von Bildmaßen und Koordinaten vor der Implementierung mobiler Plugins. Während manche Anwender nach automatischen KI-Zuschnitten suchen, bietet Ihnen unser Werkzeug volle manuelle Kontrolle mit stufenlosen Ziehpunkten, festen Seitenverhältnissen (1:1, 4:3, 16:9), Kreismasken und verlustfreier Drehung – vollständig privat in Ihrem Browser.",
+      "aboutText": "Unser kostenloser Online-Bilderzuschneider ist eine hochpräzise Suite zur Fotobearbeitung im Browser, konzipiert als sichere Alternative zu installierbaren Fotoprogrammen. Ob Sie Bilder pixelgenau für Web-Elemente zuschneiden, Zentimeter-Vorgaben für Passbilder und Ausweise einhalten oder runde Avatare erstellen möchten: Unsere Canvas-Engine liefert fehlerfreie Ergebnisse in voller Auflösung. Frontend- und App-Entwickler, die mit Angular oder Flutter arbeiten, nutzen dieses Werkzeug regelmäßig zur Prüfung von Bildmaßen und Koordinaten vor der Implementierung mobiler Plugins. Während manche Anwender nach automatischen Zuschnitten suchen, bietet Ihnen unser Werkzeug volle manuelle Kontrolle mit stufenlosen Ziehpunkten, festen Seitenverhältnissen (1:1, 4:3, 16:9), Kreismasken und verlustfreier Drehung – vollständig privat in Ihrem Browser.",
       "feature1": "Subpixel-Präzision in voller Auflösung: Überträgt Koordinaten ohne Weichzeichnungsartefakte direkt auf die Originalauflösung des Quellbilds",
       "feature2": "Feste Seitenverhältnisse & Kreisschnitt: Wechseln Sie schnell zwischen Freihand, 1:1 Quadrat, 4:3, 16:9 oder echter Kreismaskierung für Profilbilder",
       "feature3": "Transparenz & vielseitige Bildtypen: Unterstützt transparente Alphakanäle bei PNG und WebP oder wählt einen sauberen weißen Hintergrund für JPEG",
@@ -2775,8 +2775,8 @@
       "faq2A": "Ja! Anstatt Software aus dem Internet herunterzuladen, die Speicherplatz belegt oder Registrierungen erfordert, bietet unser Online-Dienst sofort einsatzbereite Profi-Funktionen direkt im Browser. Sie erhalten Seitenverhältnis-Sperren, Kreiszuschnitte, 90-Grad-Drehungen und moderne Bildtypen ohne Programminstallation.",
       "faq3Q": "Eignet sich das Werkzeug zum Testen von Bildzuschnitten in Angular oder Flutter?",
       "faq3A": "Sehr gut sogar! Entwickler, die Bibliotheken wie ngx-image-cropper in Angular oder image_cropper in Flutter einsetzen, testen mit diesem Editor Quellbilder, Seitenverhältnisse und Rundmasken, bevor sie entsprechende Komponenten in ihren Web- oder Mobilanwendungen konfigurieren.",
-      "faq4Q": "Handelt es sich hierbei um ein KI-Zuschneidewerkzeug?",
-      "faq4A": "Automatische KI-Zuschnitte schneiden oft wichtige Bildbereiche oder Ränder ungewollt ab. Unser Online-Werkzeug setzt bewusst auf manuelle Präzision: Mit pixelgenauen Anfassern, festen Proportionen und runden Schnittpfaden behalten Sie die volle Kontrolle über den Bildausschnitt und vermeiden unvorhersehbare KI-Fehler."
+      "faq4Q": "Handelt es sich hierbei um ein Zuschneidewerkzeug?",
+      "faq4A": "Automatische Zuschnitte schneiden oft wichtige Bildbereiche oder Ränder ungewollt ab. Unser Online-Werkzeug setzt bewusst auf manuelle Präzision: Mit pixelgenauen Anfassern, festen Proportionen und runden Schnittpfaden behalten Sie die volle Kontrolle über den Bildausschnitt und vermeiden unvorhersehbare Fehler."
     },
     "fancyTextGenerator": {
       "title": "Kostenloser Schriftgenerator für Instagram & alle Social Media",
@@ -2948,7 +2948,7 @@
       "p_twitter_title": "X / Twitter Schriftgenerator",
       "p_twitter_desc": "Betone Thread-Hooks, kurze Überschriften und Bio-Labels auf X mit lesbaren Fett-, Kursiv- und Serif-Zeichen.",
       "p_twitter_note": "Hinweis: X-@Handles erlauben nur ASCII-Buchstaben, Ziffern und Unterstriche. Unicode im Anzeigenamen oder in Posts verwenden.",
-      "ex_twitter_bio": "Schreibe über KI & Produkte",
+      "ex_twitter_bio": "Schreibe über & Produkte",
       "ex_twitter_name": "Tim Hoffmann",
       "ex_twitter_caption": "Was wirklich funktioniert hat:",
       "ex_twitter_profile": "Threads | Notizen | Projekte",
@@ -3075,8 +3075,8 @@
       "formatReference": "Cron-Syntax-Referenz",
       "range": "Bereich: {range}",
       "rangeSunSat": "0-6 (So-Sa)",
-      "title": "KI-Cron-Ausdruck-Generator & Validator Online Gratis – Cron-Formatierer",
-      "subtitle": "Der beste kostenlose KI-Cron-Ausdruck-Generator & Validator online. Erstelle, prüfe und entschlüssele AWS-, Spring-, Quartz-, Python- und Linux-Zeitpläne mit nativer KI, Zeitzonenvorschau und 1-Klick-Export.",
+      "title": "Cron-Ausdruck-Generator & Validator Online Gratis – Cron-Formatierer",
+      "subtitle": "Der beste kostenlose Cron-Ausdruck-Generator & Validator online. Erstelle, prüfe und entschlüssele AWS-, Spring-, Quartz-, Python- und Linux-Zeitpläne mit nativer, Zeitzonenvorschau und 1-Klick-Export.",
       "aboutText": "Unser Cron-Ausdruck-Ersteller und Validator ist ein unentbehrliches Werkzeug für DevOps-Spezialisten und Backend-Entwickler zur Modellierung, Prüfung und verständlichen Aufschlüsselung automatisierter Zeitpläne. Als schneller und präziser Validator analysiert er die klassische 5-Felder-Syntax von Linux-crontab ebenso wie moderne Cloud-Strukturen ohne Server-Anfragen. Ganz gleich, ob du Regeln für AWS EventBridge und CloudWatch Events (mit 6 Feldern inklusive Jahresangabe) einrichtest, zeitgesteuerte Methoden für Spring in Java definierst oder komplexe Quartz-Abläufe planst: Unser System übersetzt kryptische Zeichenfolgen in klare, menschenlesbare Sätze. Zudem dient es als zuverlässige Hilfe für Salesforce-Apex-Jobs und fungiert als übersichtlicher Syntax-Strukturierer für Cronjobs. Für Java-Entwickler bietet unsere browserbasierte Lösung sofortige Fehlererkennung, Vorschauen auf nächste Ausführungszeitpunkte und lückenlosen Datenschutz.",
       "feature1": "Visueller Zeitplan-Baukasten: Baue regelmäßige Intervalle über einfache Auswahlmenüs, ohne kryptische Syntax auswendig lernen zu müssen",
       "feature2": "Verständliche Spracherklärung: Übersetzt komplexe Ausdrücke (wie '*/15 0-6 * * 1-5') in leicht lesbare Erläuterungen",
@@ -3096,7 +3096,7 @@
       "faq3A": "Das Werkzeug entschlüsselt verschachtelte Sternchen-Kombinationen in klare Textaussagen. Aus einer Zeichenfolge wie '*/15 9-17 * * 1-5' wird verständlich: 'Alle 15 Minuten, zwischen 09:00 und 17:59 Uhr, Montag bis Freitag'. Zudem werden alle Einheiten in separaten Feldern aufbereitet, was Anpassungen besonders übersichtlich macht.",
       "faq4Q": "Werden Entwicklungs-Frameworks wie Java, Spring, Quartz und Salesforce unterstützt?",
       "faq4A": "Ja. Das Werkzeug ist für anspruchsvolle Java-Umgebungen optimiert. Es unterstützt die 6-Felder-Syntax mit Sekundenangabe für die @Scheduled-Annotation in Spring, erstellt Zeitpläne für den Quartz-Scheduler und bereitet Ausdrücke für das System.schedule-Verfahren in Salesforce Apex passgenau vor.",
-      "aiPromptTitle": "KI Natürliche Sprache zu Cron (Englisch zu Cron)",
+      "aiPromptTitle": "Natürliche Sprache zu Cron (Englisch zu Cron)",
       "aiPromptPlaceholder": "Zeitplan auf Englisch beschreiben (z. B. Every weekday at 9:30 AM)...",
       "aiGenerateBtn": "Cron erstellen",
       "aiUnrecognizedHint": "Ausdruck nicht erkannt. Versuchen Sie \"Every 5 minutes\" oder nutzen Sie die Felder unten.",
@@ -3165,8 +3165,8 @@
       "faq4A": "Absolut. Da Excel keine direkte Funktion für Satzanfang-Großschreibung bietet (es stehen nur GROSS, KLEIN und GROSS2 bereit), nutzen viele Anwender unsere Lösung als zuverlässigen Helfer für Tabelleninhalte. Kopieren Sie einfach den Spalteninhalt, führen Sie die Anpassung aus und fügen Sie den Text wieder ein."
     },
     "checksumCalculator": {
-      "title": "KI Prüfsummenrechner Online (MD5, SHA256, 16-Bit, CRC32, Modbus & Datei-Prüfung)",
-      "subtitle": "Kostenloser KI Prüfsummenrechner für MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 und 16-Bit. Berechnen und verifizieren Sie Dateien und Text direkt im Browser.",
+      "title": "Prüfsummenrechner Online (MD5, SHA256, 16-Bit, CRC32, Modbus & Datei-Prüfung)",
+      "subtitle": "Kostenloser Prüfsummenrechner für MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 und 16-Bit. Berechnen und verifizieren Sie Dateien und Text direkt im Browser.",
       "selectAlgorithm": "Algorithmus Wählen",
       "simpleChecksum": "Einfache Prüfsumme",
       "inputText": "Eingabetext",
@@ -3175,10 +3175,10 @@
       "hashPlaceholder": "Ergebnis erscheint hier...",
       "copy": "Kopieren",
       "copied": "Kopiert!",
-      "aboutText": "Der Online-Prüfsummenrechner mit KI ist ein clientseitiges Werkzeug zur Integritätsprüfung. Er berechnet kryptografische Hashes (SHA-256, SHA-512, MD5) und industrielle Prüfsummen (CRC-16 Modbus, CRC-32, Adler-32, Fletcher-16) sicher im lokalen Browserspeicher.",
+      "aboutText": "Der Online-Prüfsummenrechner ist ein clientseitiges Werkzeug zur Integritätsprüfung. Er berechnet kryptografische Hashes (SHA-256, SHA-512, MD5) und industrielle Prüfsummen (CRC-16 Modbus, CRC-32, Adler-32, Fletcher-16) sicher im lokalen Browserspeicher.",
       "feature1": "Web Crypto API Beschleunigung: Hardwarebeschleunigte Erzeugung von SHA-256 und SHA-512 Hashes",
       "feature2": "Industriestandards: Unterstützt CRC-16 Modbus, CCITT, Adler-32 und 8-Bit-Modulo-Summen",
-      "feature3": "KI-Fehlerdiagnose: Erkennt Abweichungen zwischen Windows-CRLF und Linux-LF Zeilenenden",
+      "feature3": "Fehlerdiagnose: Erkennt Abweichungen zwischen Windows-CRLF und Linux-LF Zeilenenden",
       "feature4": "Dateiverifikation & Export: Sichere lokale Prüfung und 1-Klick-Download von .sha256-Dateien",
       "step1Title": "Eingabeart Wählen",
       "step1Body": "Wählen Sie Klartext, Hexadezimalbytes, Binärwerte oder ziehen Sie eine Datei hinein.",
@@ -3201,7 +3201,7 @@
       "clearFile": "Datei Entfernen",
       "invalidHexHint": "Geben Sie gültige gerade Hexadezimalbytes ein (z. B. 48 65 6C 6C 6F).",
       "invalidBinaryHint": "Geben Sie gültige 8-Bit-Binärgruppen ein (z. B. 01001000).",
-      "verifyTitle": "KI-Prüfsummen-Verifizierer & Formaterkennung",
+      "verifyTitle": "Prüfsummen-Verifizierer & Formaterkennung",
       "verifyPlaceholder": "Erwartete Prüfsumme (MD5, SHA-256, CRC-32, Modbus) einfügen...",
       "detectedFormat": "Erkannt: {format}",
       "matchFound": "ÜBEREINSTIMMUNG! Verifiziert mit {algo}.",
@@ -3218,8 +3218,8 @@
       "fileSize": "Größe",
       "dragDropText": "Datei hierher ziehen oder zum Auswählen klicken",
       "dragDropActive": "Datei ablegen zur Prüfsummenberechnung...",
-      "diagLineEnding": "KI-Diagnose: Hashlänge passt zu {algo}. Ihr Text enthält Zeilenumbrüche; prüfen Sie LF gegenüber CRLF.",
-      "diagTruncated": "KI-Diagnose: Prüfsumme hat {len} Zeichen. Standardlängen sind 32 (MD5), 40 (SHA-1), 64 (SHA-256) oder 128 (SHA-512).",
+      "diagLineEnding": "Diagnose: Hashlänge passt zu {algo}. Ihr Text enthält Zeilenumbrüche; prüfen Sie LF gegenüber CRLF.",
+      "diagTruncated": "Diagnose: Prüfsumme hat {len} Zeichen. Standardlängen sind 32 (MD5), 40 (SHA-1), 64 (SHA-256) oder 128 (SHA-512).",
       "exportTitle": "1-Klick Verifikationsdatei:",
       "exportSha256": ".sha256 Exportieren",
       "exportMd5": ".md5 Exportieren",
@@ -3235,13 +3235,13 @@
       "algoFletcher16": "Fletcher-16"
     },
     "colorConverter": {
-      "title": "KI Farbkonverter Kostenlos Online – HEX, RGB, CMYK, LAB, NCS & Pantone",
-      "subtitle": "Kostenloser KI Farbkonverter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Konvertieren Sie RGB in HEX, HEX in CMYK, prüfen Sie WCAG-Kontraste und extrahieren Sie Fotopaletten.",
-      "aboutText": "Unser kostenloser KI Farbkonverter ist ein Farbberechnungs- und Paletten-Extraktionswerkzeug für Webdesigner, Programmierer und Druckprofis. Ausgelegt als visueller Bildfarbanalysator und Hex-Farbkonverter übersetzt das Tool Werte zwischen digitalem RGB, HEX, HSL, druckreifem CMYK, wahrnehmungsbasiertem CIE-LAB, dem NCS-System (Natural Colour System) und Pantone-Farbtönen. Ob Sie eine Alternative zum Google-Farbwähler suchen, dominante Farbtöne aus Schwarz-Weiß-Bildern extrahieren möchten oder präzise CMYK-Werte für Verpackungen benötigen: Diese Web-App liefert blitzschnelle Berechnungen mit voller Privatsphäre im Browser.",
+      "title": "Farbkonverter Kostenlos Online – HEX, RGB, CMYK, LAB, NCS & Pantone",
+      "subtitle": "Kostenloser Farbkonverter Online (HEX, RGB, CMYK, LAB, NCS & Pantone). Konvertieren Sie RGB in HEX, HEX in CMYK, prüfen Sie WCAG-Kontraste und extrahieren Sie Fotopaletten.",
+      "aboutText": "Unser kostenloser Farbkonverter ist ein Farbberechnungs- und Paletten-Extraktionswerkzeug für Webdesigner, Programmierer und Druckprofis. Ausgelegt als visueller Bildfarbanalysator und Hex-Farbkonverter übersetzt das Tool Werte zwischen digitalem RGB, HEX, HSL, druckreifem CMYK, wahrnehmungsbasiertem CIE-LAB, dem NCS-System (Natural Colour System) und Pantone-Farbtönen. Ob Sie eine Alternative zum Google-Farbwähler suchen, dominante Farbtöne aus Schwarz-Weiß-Bildern extrahieren möchten oder präzise CMYK-Werte für Verpackungen benötigen: Diese Web-App liefert blitzschnelle Berechnungen mit voller Privatsphäre im Browser.",
       "feature1": "Umfassende Farbumwandlung: Konvertiert direkt zwischen HEX, RGB, HSL, CMYK, CIE LAB, NCS und nächstliegendem Pantone-Ton",
       "feature2": "Interaktive Farbauswahl & Regler: Passen Sie Farbton, Sättigung und Helligkeit mit visueller Vorschau an",
       "feature3": "WCAG 2.1 Kontrastprüfung: Echtzeit-Bewertung der Lesbarkeit von Text auf hellen und dunklen Hintergründen (AA & AAA)",
-      "feature4": "KI-Harmonien & Bildfarben-Extraktion: Berechnet harmonische Paletten und extrahiert dominierende Farben aus Fotos",
+      "feature4": "Harmonien & Bildfarben-Extraktion: Berechnet harmonische Paletten und extrahiert dominierende Farben aus Fotos",
       "step1Title": "Farbe eingeben oder wählen",
       "step1Body": "Geben Sie einen HEX-Code (#3B82F6) oder RGB-Werte ein, oder wählen Sie eine Nuance mit dem Farbrad.",
       "step2Title": "Farbkoordinaten prüfen",
@@ -3270,18 +3270,18 @@
       "wcagTitle": "WCAG 2.1 Kontrastverhältnis",
       "onWhiteText": "Weißer Text",
       "onBlackText": "Schwarzer Text",
-      "aiHarmonyTitle": "KI-Farbharmonien",
+      "aiHarmonyTitle": "Farbharmonien",
       "harmonyComp": "Komplementär",
       "harmonyAnalog1": "Analog -30°",
       "harmonyAnalog2": "Analog +30°",
       "harmonyTriad1": "Triadisch +120°",
       "harmonyTriad2": "Triadisch +240°",
-      "imageExtractTitle": "KI-Bildfarben-Extraktor",
+      "imageExtractTitle": "Bildfarben-Extraktor",
       "uploadImageBtn": "Bild hochladen"
     },
     "compoundInterestCalculator": {
-      "title": "KI Zinseszinsrechner (Täglich, Monatlich, Jährlich & Sparplan)",
-      "subtitle": "Kostenloser KI-Zinseszinsrechner für Sparpläne, Festgelder und Wertpapiere mit täglicher, monatlicher und jährlicher Verzinsung, 72er-Regel und Inflationsbereinigung.",
+      "title": "Zinseszinsrechner (Täglich, Monatlich, Jährlich & Sparplan)",
+      "subtitle": "Kostenloser Zinseszinsrechner für Sparpläne, Festgelder und Wertpapiere mit täglicher, monatlicher und jährlicher Verzinsung, 72er-Regel und Inflationsbereinigung.",
       "initialPrincipal": "Anfangskapital",
       "annualRate": "Jährlicher Zinssatz (%):",
       "yearsLabel": "Jahre:",
@@ -3322,13 +3322,13 @@
       "currencyLabel": "Währung",
       "ltcgTaxToggle": "Kapitalertragsteuer-Schätzung",
       "doublingTitle": "Verdopplungszeit (72er-Regel)",
-      "milestoneTitle": "KI-Vermögensmeilensteine",
+      "milestoneTitle": "Vermögensmeilensteine",
       "compareTitle": "Vergleich der Zinseszinsrechner-Funktionen",
       "compareColFeature": "Funktion / Merkmal",
-      "aboutText": "Der KI-Zinseszinsrechner ist ein professionelles Finanzwerkzeug zur Simulation von Vermögenswachstum. Er berücksichtigt tägliche, monatliche, vierteljährliche und jährliche Zinsperioden sowie Sparplan-Dynamiken und Realwert-Bereinigungen.",
+      "aboutText": "Der Zinseszinsrechner ist ein professionelles Finanzwerkzeug zur Simulation von Vermögenswachstum. Er berücksichtigt tägliche, monatliche, vierteljährliche und jährliche Zinsperioden sowie Sparplan-Dynamiken und Realwert-Bereinigungen.",
       "feature1": "Flexible Zinsintervalle: Berechnungen für tägliche, monatliche, vierteljährliche und jährliche Gutschrift",
       "feature2": "Sparplan-Dynamik & Inflation: Steigende Monatsbeiträge und reale Kaufkraftkalkulation im Zeitverlauf",
-      "feature3": "KI-Meilensteine & 72er-Regel: Präzise Vorhersage von Vermögenszielen und Verdopplungszeiträumen",
+      "feature3": "Meilensteine & 72er-Regel: Präzise Vorhersage von Vermögenszielen und Verdopplungszeiträumen",
       "feature4": "Monatliche & Jährliche Tabellen: Umfassende Zeitreihen und unkomplizierter CSV-Download",
       "step1Title": "Beträge Eingeben",
       "step1Body": "Geben Sie Ihr Startkapital sowie optionale monatliche oder jährliche Sparbeiträge ein.",
@@ -3346,9 +3346,9 @@
       "faq4A": "Weil Inflation den Geldwert mindert. Der Rechner weist den Realwert in heutiger Kaufkraft separat aus."
     },
     "cspHeaderBuilder": {
-      "title": "KI CSP-Generator & Formatierer – CSP-Scanner, Evaluator & Header-Prüfer",
-      "subtitle": "Kostenloser Online KI CSP-Generator, Formatierer und Scanner. Erstellen, formatieren, evaluieren und testen Sie Content-Security-Policy-Header mit Google CSP Evaluator Checks, Paragonie-Vorlagen und Nginx/Apache/Next.js-Export.",
-      "aboutText": "Unser kostenloser CSP-Generator und Formatierer ist ein Sicherheitswerkzeug und browserbasierter CSP-Scanner zum Schutz von Webanwendungen vor Cross-Site Scripting (XSS), Clickjacking und Dateninjektion. Als erweiterter CSP-Finder und Formatierer validiert das Tool Richtlinien nach den strengen W3C-Empfehlungen und den Kriterien des Google CSP Evaluators. Ob Sie eine routinemäßige CSP-Header-Prüfung durchführen, Richtlinien nach dem Vorbild des Paragonie CSP Builders oder von GitHub-Repositories erstellen oder automatisierte Content-Security-Policy-Tests ausführen: Unsere KI analysiert Direktiven in Echtzeit, warnt vor riskanten Platzhaltern und generiert fertige Header für Nginx, Apache und HTML-Meta-Tags.",
+      "title": "CSP-Generator & Formatierer – CSP-Scanner, Evaluator & Header-Prüfer",
+      "subtitle": "Kostenloser Online CSP-Generator, Formatierer und Scanner. Erstellen, formatieren, evaluieren und testen Sie Content-Security-Policy-Header mit Google CSP Evaluator Checks, Paragonie-Vorlagen und Nginx/Apache/Next.js-Export.",
+      "aboutText": "Unser kostenloser CSP-Generator und Formatierer ist ein Sicherheitswerkzeug und browserbasierter CSP-Scanner zum Schutz von Webanwendungen vor Cross-Site Scripting (XSS), Clickjacking und Dateninjektion. Als erweiterter CSP-Finder und Formatierer validiert das Tool Richtlinien nach den strengen W3C-Empfehlungen und den Kriterien des Google CSP Evaluators. Ob Sie eine routinemäßige CSP-Header-Prüfung durchführen, Richtlinien nach dem Vorbild des Paragonie CSP Builders oder von GitHub-Repositories erstellen oder automatisierte Content-Security-Policy-Tests ausführen: Unsere analysiert Direktiven in Echtzeit, warnt vor riskanten Platzhaltern und generiert fertige Header für Nginx, Apache und HTML-Meta-Tags.",
       "feature1": "Umfassende Direktiven-Abdeckung: Konfigurieren Sie default-src, script-src, style-src, img-src, connect-src, frame-ancestors und object-src",
       "feature2": "Sicherheitsrisiko-Analyse: Erkennt gefährliche Direktiven wie \"unsafe-inline\" und \"unsafe-eval\" mit Empfehlungen des Google CSP Evaluators",
       "feature3": "Export für Nginx, Apache & Next.js: Erzeugt kopierfertige Code-Snippets für Nginx-Konfigurationen, Apache .htaccess, Next.js und Meta-Tags",
@@ -3375,7 +3375,7 @@
       "formatBtn": "Formatieren",
       "minifyBtn": "Minimieren",
       "hardenBtn": "Härten",
-      "evaluatorTitle": "KI CSP-Evaluator & Sicherheitsbewertung",
+      "evaluatorTitle": "CSP-Evaluator & Sicherheitsbewertung",
       "tipDefaultSrc": "Fügen Sie default-src 'self' oder 'none' als Fallback hinzu.",
       "tipObjectSrc": "Fügen Sie object-src 'none' hinzu, um Flash- und Plugin-XSS zu verhindern.",
       "tipFrameAncestors": "Fügen Sie frame-ancestors 'none' hinzu, um Clickjacking zu blockieren.",
@@ -3456,7 +3456,7 @@
       "faq4A": "Code 128 kann alle 128 ASCII-Zeichen bei hoher Informationsdichte darstellen und gilt weltweit als unverzichtbarer Standard in Versand und Lagerhaltung."
     },
     "csvToJson": {
-      "title": "KI CSV zu JSON & JSON zu CSV Konverter für Große Dateien",
+      "title": "CSV zu JSON & JSON zu CSV Konverter für Große Dateien",
       "subtitle": "Konvertieren Sie umfangreiche CSV-Dateien in JSON und umgekehrt mit automatischer Typenerkennung (Zahlen/Wahrheitswerte), Trennzeichen-Erkennung und verschachtelten Objekten.",
       "modeCsvToJson": "CSV → JSON",
       "modeJsonToCsv": "JSON → CSV",
@@ -3483,7 +3483,7 @@
       "copy": "Ausgabe kopieren",
       "copied": "In die Zwischenablage kopiert!",
       "outputPlaceholder": "Die umgewandelten Daten erscheinen hier in Echtzeit...",
-      "aboutText": "Der KI CSV zu JSON Konverter ist ein leistungsfähiges Transformationswerkzeug für Entwickler und Datenanalysten. Er überführt tabellarische Rohdaten präzise in moderne JSON-Strukturen, erkennt Trennzeichen selbsttätig, unterscheidet Zahlen und Wahrheitswerte verlässlich von reinem Text und erzeugt auf Wunsch verschachtelte Hierarchien.",
+      "aboutText": "Der CSV zu JSON Konverter ist ein leistungsfähiges Transformationswerkzeug für Entwickler und Datenanalysten. Er überführt tabellarische Rohdaten präzise in moderne JSON-Strukturen, erkennt Trennzeichen selbsttätig, unterscheidet Zahlen und Wahrheitswerte verlässlich von reinem Text und erzeugt auf Wunsch verschachtelte Hierarchien.",
       "feature1": "Automatische Typenerkennung: Wandelt Zahlenwerte, Gleitkommazahlen und Wahrheitswerte in echte Datentypen um.",
       "feature2": "Trennzeichen-Automatik: Erkennt Kommas, Semikolons, Tabs und Pipes unter Berücksichtigung von Anführungszeichen.",
       "feature3": "Verschachtelung per Punktnotation: Erstellt aus Spalten wie kunde.adresse.stadt saubere Unterobjekte.",
@@ -3504,11 +3504,11 @@
       "faq4A": "NDJSON trennt einzelne JSON-Objekte zeilenweise ohne umschließende eckige Klammern. Es ist der Standard beim Einlesen großer Datenmengen in Datenbanken wie Elasticsearch oder BigQuery."
     },
     "jsonFormatter": {
-      "title": "KI JSON Formatter, Validator & Baum-Viewer",
-      "subtitle": "JSON formatieren, validieren, komprimieren und analysieren mit interaktiver Baumansicht und automatischer KI-Reparatur für unvollständige Sprachmodell-Ausgaben.",
+      "title": "JSON Formatter, Validator & Baum-Viewer",
+      "subtitle": "JSON formatieren, validieren, komprimieren und analysieren mit interaktiver Baumansicht und automatischer Reparatur für unvollständige Sprachmodell-Ausgaben.",
       "presetsLabel": "Vorlagen",
       "presetCleanApi": "Saubere Schnittstellen-Daten",
-      "presetBrokenLlm": "Fehlerhafte KI-Ausgabe (Demo)",
+      "presetBrokenLlm": "Fehlerhafte Ausgabe (Demo)",
       "presetNestedConfig": "Tief verschachtelte Konfiguration",
       "presetPythonDict": "Python-Wörterbuch / Parameter",
       "indentLabel": "Einrückung",
@@ -3518,34 +3518,34 @@
       "indentTabs": "Tabulatoren",
       "indentMinified": "Minimiert (Kompakt)",
       "sortKeysLabel": "Schlüssel sortieren (A-Z)",
-      "autoRepairBtn": "Intelligente KI-Reparatur",
+      "autoRepairBtn": "Intelligente Reparatur",
       "viewCode": "Quelltextansicht",
       "viewTree": "Baumansicht",
-      "repairSuccessHeading": "KI-Reparatur erfolgreich durchgeführt",
+      "repairSuccessHeading": "Reparatur erfolgreich durchgeführt",
       "inputLabel": "JSON-Eingabe",
-      "inputPlaceholder": "Fügen Sie Roh-JSON, fehlerhafte KI-Ausgaben oder Python-Wörterbücher hier ein...",
+      "inputPlaceholder": "Fügen Sie Roh-JSON, fehlerhafte Ausgaben oder Python-Wörterbücher hier ein...",
       "outputLabel": "Formatierte Ausgabe",
       "outputPlaceholder": "Formatierter JSON-Code wird hier angezeigt...",
       "treeViewerLabel": "Interaktiver JSON Baum-Viewer",
       "filterPlaceholder": "Schlüssel und Werte filtern...",
       "expandAll": "Alle aufklappen",
       "collapseAll": "Alle zuklappen",
-      "treeFixSyntaxFirst": "Ungültige JSON-Syntax. Beheben Sie den Fehler oder nutzen Sie die 'Intelligente KI-Reparatur'.",
+      "treeFixSyntaxFirst": "Ungültige JSON-Syntax. Beheben Sie den Fehler oder nutzen Sie die 'Intelligente Reparatur'.",
       "treeEmptyState": "Fügen Sie JSON ein, um die Baumstruktur zu durchsuchen.",
       "copyBtn": "Kopieren",
       "copied": "Kopiert!",
       "downloadBtn": ".json herunterladen",
       "syntaxErrorHeading": "JSON-Syntaxfehler in Zeile {line}, Spalte {column}",
-      "repairNowBtn": "Automatisch per KI reparieren",
-      "aboutText": "Der KI JSON Formatter, Validator & Baum-Viewer ist ein professionelles Entwicklerwerkzeug zur schnellen Formatierung, Strukturierung und Fehlersuche in JSON-Daten. Neben einstellbaren Einrückungen und einer interaktiven Baumansicht verfügt das Tool über eine Reparaturfunktion für unvollständige oder fehlerhafte Ausgaben moderner Sprachmodelle.",
-      "feature1": "Intelligente KI-Reparatur: Entfernt Markdown-Codeblöcke, überflüssige Kommas, einfache Anführungszeichen und passt Python-Konstanten an",
+      "repairNowBtn": "Automatisch per reparieren",
+      "aboutText": "Der JSON Formatter, Validator & Baum-Viewer ist ein professionelles Entwicklerwerkzeug zur schnellen Formatierung, Strukturierung und Fehlersuche in JSON-Daten. Neben einstellbaren Einrückungen und einer interaktiven Baumansicht verfügt das Tool über eine Reparaturfunktion für unvollständige oder fehlerhafte Ausgaben moderner Sprachmodelle.",
+      "feature1": "Intelligente Reparatur: Entfernt Markdown-Codeblöcke, überflüssige Kommas, einfache Anführungszeichen und passt Python-Konstanten an",
       "feature2": "Interaktiver Baum-Viewer: Farbkodierte Knoten nach Datentyp mit direkter Kopierfunktion für JSONPath-Pfade",
       "feature3": "Einstellbare Formatierung: Auswahl zwischen 2, 3, 4 Leerzeichen, Tabs oder Komprimierung sowie alphabetische Schlüsselsortierung",
       "feature4": "Genaue Fehleranzeige: Markiert exakt Zeile und Spalte des Syntaxfehlers samt Quelltextausschnitt",
       "step1Title": "JSON einfügen oder hochladen",
-      "step1Body": "Fügen Sie Ihre Daten in den Editor ein oder laden Sie eine Datei hoch. Unterstützt sauberen Code, fehlerhafte KI-Ausgaben und Python-Syntax.",
+      "step1Body": "Fügen Sie Ihre Daten in den Editor ein oder laden Sie eine Datei hoch. Unterstützt sauberen Code, fehlerhafte Ausgaben und Python-Syntax.",
       "step2Title": "Formatieren, Reparieren oder Sortieren",
-      "step2Body": "Klicken Sie auf 'Intelligente KI-Reparatur', um Fehler zu beheben, wählen Sie die Einrückung und sortieren Sie Objektschlüssel.",
+      "step2Body": "Klicken Sie auf 'Intelligente Reparatur', um Fehler zu beheben, wählen Sie die Einrückung und sortieren Sie Objektschlüssel.",
       "step3Title": "Baum durchsuchen oder herunterladen",
       "step3Body": "Wechseln Sie in die Baumansicht zur Knotenanalyse oder laden Sie die bereinigte JSON-Datei direkt herunter.",
       "faq1Q": "Wie funktioniert die automatische Reparatur fehlerhaften JSON-Codes?",
@@ -3560,12 +3560,12 @@
       "faq5A": "Ja. Das Werkzeug verarbeitet auch mehrfach megabytegroße Dateien zügig und liefert genaue Statistiken zu Dateigröße und Zeilenanzahl."
     },
     "gramsToCups": {
-      "title": "KI-Gramm-in-Tassen-Umrechner & Back-Messrechner",
+      "title": "Gramm-in-Tassen-Umrechner & Back-Messrechner",
       "subtitle": "Gramm in Tassen, Unzen, Esslöffel und Milliliter für über 40 geprüfte Back- und Kochzutaten umrechnen.",
       "cupStandardLabel": "Tassen-Standard (Cup)",
       "popularPresets": "Beliebte Umrechnungen",
       "tabConverter": "Universal-Umrechner",
-      "tabRecipeParser": "KI-Rezept-Parser",
+      "tabRecipeParser": "Rezept-Parser",
       "tabScaler": "Portions-Skalierer",
       "tabTables": "Tabellen & Druck",
       "selectIngredientLabel": "Zutat Auswählen",
@@ -3586,7 +3586,7 @@
       "resultAnswerHeadline": "Exaktes Messergebnis",
       "copyConversion": "Ergebnis Kopieren",
       "copied": "✓ Kopiert",
-      "recipeParserTitle": "KI-Rezepttext-Parser",
+      "recipeParserTitle": "Rezepttext-Parser",
       "recipeParserDesc": "Füge ganze Rezeptzutaten ein, um Grammangaben automatisch in Cups umzurechnen.",
       "pasteRecipeLabel": "Rezeptzeilen Einfügen",
       "convertRecipeBtn": "Rezept Umrechnen",
@@ -3597,7 +3597,7 @@
       "scalerDesc": "Passe Portionsgrößen mit 0.5x, 1.5x, 2x, 3x oder 4x ohne Kopfrechnen an.",
       "tablesTitle": "Back-Umrechnungstabellen",
       "printChartBtn": "Küchentabelle Drucken",
-      "aboutText": "Unser KI-Gramm-in-Tassen-Rechner bietet hochpräzise Backumrechnungen basierend auf echten Dichtedaten der USDA und King Arthur Baking.",
+      "aboutText": "Unser Gramm-in-Tassen-Rechner bietet hochpräzise Backumrechnungen basierend auf echten Dichtedaten der USDA und King Arthur Baking.",
       "feature1": "6-in-1 Bidirektionale Umrechnung: Ändere ein beliebiges Feld und alle anderen Einheiten aktualisieren sich sofort.",
       "feature2": "Über 40 geprüfte Zutaten nach USDA: Mehle, Zucker, Butter, Reis, Nudeln und Käse.",
       "feature3": "Globale Tassen-Standards: Wähle zwischen US Cup (236.6 ml), metrischer Tasse (250 ml) und britischem Cup (284 ml).",
@@ -4114,12 +4114,12 @@
       "faq5A": "Ja, lokal im Browser."
     },
     "wordleUnlimitedGame": {
-      "title": "AI Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben",
-      "subtitle": "Spiele endlos Wordle kostenlos! Wähle 3, 4, 5 oder 6 Buchstaben, nutze KI-Hinweise oder fordere Freunde heraus.",
+      "title": "Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben",
+      "subtitle": "Spiele endlos Wordle kostenlos! Wähle 3, 4, 5 oder 6 Buchstaben, nutze Hinweise oder fordere Freunde heraus.",
       "notEnoughLetters": "Zu wenige Buchstaben!",
       "hardModeError": "Schwerer Modus: {letter} muss an Position {pos} stehen",
       "hardModeMissing": "Schwerer Modus: Muss {letter} enthalten",
-      "hintRevealedMsg": "KI-Hinweis: Buchstabe {letter} ist an Position {pos}!",
+      "hintRevealedMsg": "Hinweis: Buchstabe {letter} ist an Position {pos}!",
       "modeUnlimited": "Endlosmodus",
       "modeDaily": "Tageswort",
       "customWordBtn": "Eigenes Wort",
@@ -4127,11 +4127,11 @@
       "hardModeLabel": "Schwer",
       "howToPlayBtn": "Anleitung",
       "lettersOption": "{count} Buchst.",
-      "aiHintBtn": "KI-Hinweis",
+      "aiHintBtn": "Hinweis",
       "newWordBtn": "Neues Wort",
       "quickGuideTitle": "Spielregeln",
       "quickGuideBody": "Errate das Wort in 6 Versuchen. Grün = richtige Stelle, Gelb = falsche Stelle, Grau = nicht enthalten.",
-      "aiHintActiveLabel": "KI-Hinweise",
+      "aiHintActiveLabel": "Hinweise",
       "winTitle": "Großartig! Gelöst!",
       "loseTitle": "Keine Versuche mehr!",
       "secretWordLabel": "Das Wort war",
@@ -4142,22 +4142,22 @@
       "customModalDesc": "Gib ein englisches Wort (3–6 Buchstaben) ein und teile den Link mit Freunden!",
       "customInputPlaceholder": "WORT EINGEBEN...",
       "copyCustomLinkBtn": "Challenge-Link kopieren",
-      "aboutText": "AI Wordle Unlimited bietet endlose Worträtsel mit 3 bis 6 Buchstaben und KI-Hinweisen.",
+      "aboutText": "Wordle Unlimited bietet endlose Worträtsel mit 3 bis 6 Buchstaben und Hinweisen.",
       "feature1": "Endlosmodus + Tägliches Wort.",
       "feature2": "3, 4, 5 und 6 Buchstaben wählbar.",
-      "feature3": "KI-Hinweis-System + Schwerer Modus.",
+      "feature3": "Hinweis-System + Schwerer Modus.",
       "feature4": "Eigene Wort-Links & Emoji-Teilen.",
       "step1Title": "Wortlänge wählen",
       "step1Body": "3, 4, 5 oder 6 Buchstaben auswählen.",
       "step2Title": "Wort eingeben",
       "step2Body": "Tastatur nutzen und Enter drücken.",
-      "step3Title": "Farben & KI-Hinweise nutzen",
+      "step3Title": "Farben & Hinweise nutzen",
       "step3Body": "Grün = exakt richtig, Gelb = im Wort vorhanden.",
       "faq1Q": "Was ist der Unterschied zum normalen Wordle?",
-      "faq1A": "Kein Tageslimit, 3–6 Buchstaben und KI-Hinweise.",
+      "faq1A": "Kein Tageslimit, 3–6 Buchstaben und Hinweise.",
       "faq2Q": "Kann ich 4 oder 6 Buchstaben spielen?",
       "faq2A": "Ja, direkt über die Buttons über dem Spielfeld.",
-      "faq3Q": "Wie funktioniert der KI-Hinweis?",
+      "faq3Q": "Wie funktioniert der Hinweis?",
       "faq3A": "Er deckt einen noch fehlenden Buchstaben an der richtigen Stelle auf.",
       "faq4Q": "Was ist der Schwere Modus?",
       "faq4A": "Aufgedeckte grüne und gelbe Buchstaben müssen weiterverwendet werden.",
@@ -4199,7 +4199,7 @@
       "playUnlimited": "Endlos spielen",
       "retry": "Neu starten",
       "crossPromoText": "Lust auf Worträtsel? Teste unser endloses Wordle.",
-      "crossPromoCta": "AI Wordle Unlimited spielen",
+      "crossPromoCta": "Wordle Unlimited spielen",
       "guide1": "Fokus (Stroop): Tippe auf die Tintenfarbe, nicht auf das geschriebene Wort.",
       "guide2": "Gedächtnis: Merke dir die blauen Felder im Raster.",
       "guide3": "Logik: Erkenne das Zahlenmuster und wähle die fehlende Zahl.",
@@ -4395,7 +4395,7 @@
       "fontStars": "Vice Sterne",
       "fontBoxed": "Crew-Klammer",
       "crossPromoText": "Brauchst du über 21 WhatsApp- und Gaming-Schriftarten?",
-      "crossPromoCta": "KI-Schriftgenerator öffnen",
+      "crossPromoCta": "Schriftgenerator öffnen",
       "aboutText": "Kostenloser All-in-One GTA 6 Namens- und Schrift-Generator für Leonida RP-Profile und Copy-Paste Gamertags.",
       "feature1": "Kategorien für Junge, Mädchen, Crew und Scheinfirmen.",
       "feature2": "Einzelne Felder sperren und den Rest neu auswürfeln.",
@@ -7286,7 +7286,7 @@
     },
     "socialMediaTrendsExplorer": {
       "title": "Social-Media-Trends-Explorer – Instagram, TikTok & YouTube Trends",
-      "subtitle": "Nutze offizielle Trend-Quellen für Instagram, TikTok und YouTube nach Land, öffne Google Trends gezielt für YouTube-Suche und erstelle lokale Content-Ideen ohne KI — null APIs, null Fake-Daten.",
+      "subtitle": "Nutze offizielle Trend-Quellen für Instagram, TikTok und YouTube nach Land, öffne Google Trends gezielt für YouTube-Suche und erstelle lokale Content-Ideen ohne — null APIs, null Fake-Daten.",
       "breadcrumbTools": "Tools",
       "noApiBadge": "Keine API • Kein Scraping • Keine Fake-Daten",
       "curatedDateLabel": "Offizielle Quellen geprüft: {date}",
@@ -7351,7 +7351,7 @@
       "nicheSeed_entertainment": "Filmkritik",
       "nicheSeed_music": "neue Musik",
       "nicheSeed_gaming": "Gaming Clips",
-      "nicheSeed_tech": "KI Tools",
+      "nicheSeed_tech": "Tools",
       "nicheSeed_beauty": "Skincare Routine",
       "nicheSeed_fitness": "Home Workout",
       "nicheSeed_education": "Lerntipps",
@@ -7378,7 +7378,7 @@
       "sec_topics_title": "Trending-Themen & Suchinteresse",
       "sec_topics_desc": "Vergleiche Echtzeit-Suchtrends, Websuche, News und YouTube-Suche sauber getrennt.",
       "sec_ideas_title": "Lokaler Content-Ideen-Generator",
-      "sec_ideas_desc": "Regelbasierte Vorlagen ohne KI für Titel, Reels, Shorts, Captions, Hooks und Hashtags.",
+      "sec_ideas_desc": "Regelbasierte Vorlagen ohne für Titel, Reels, Shorts, Captions, Hooks und Hashtags.",
       "res_ig_creators_title": "Instagram @creators",
       "res_ig_creators_desc": "Offizielle Trend-Tipps und Reels-Updates direkt von Meta.",
       "res_ig_hashtag_title": "Instagram Hashtag-Seite",
@@ -7418,7 +7418,7 @@
       "res_tp_yt_title": "Explore: YouTube-Suche",
       "res_tp_yt_desc": "Videosuchbedarf auf YouTube (gprop=youtube).",
       "suggestedHashtagsTitle": "Vorgeschlagene Hashtags für „{topic}“",
-      "hashtagDisclaimer": "Hinweis: lokale Vorschläge ohne KI — KEINE verifizierten Live-Trends.",
+      "hashtagDisclaimer": "Hinweis: lokale Vorschläge ohne — KEINE verifizierten Live-Trends.",
       "ideasHeading": "Generierte Ideen für „{topic}“",
       "ideaGroup_titles": "Videotitel-Ideen",
       "ideaGroup_reels": "Instagram-Reel-Ideen",
@@ -7482,7 +7482,7 @@
       "faq6A": "18 internationale Märkte inklusive USA, UK, Kanada, Australien, Deutschland, Frankreich, Spanien, Italien, Brasilien, Portugal, Japan, Südkorea, Mexiko, Niederlande, Schweden, Singapur, VAE und Weltweit.",
       "faq7Q": "Warum kein Scraping?",
       "faq7A": "Scraping verstößt gegen Nutzungsbedingungen und liefert unzuverlässige Daten.",
-      "faq8Q": "Wie funktioniert der Ideen-Generator ohne KI?",
+      "faq8Q": "Wie funktioniert der Ideen-Generator ohne ?",
       "faq8A": "Er kombiniert deterministische Creator-Vorlagen lokal mit deinem Thema.",
       "faq9Q": "Was geht ohne offizielle API nicht?",
       "faq9A": "Eingebettete Live-Tabellen zu Hashtag-Volumina, Audio-Rankings und Echtzeit-Aufrufen.",

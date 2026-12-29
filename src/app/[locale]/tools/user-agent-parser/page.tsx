@@ -449,10 +449,10 @@ export default function UserAgentParserPage() {
     '@graph': [
       {
         '@type': 'WebApplication',
-        name: 'AI User-Agent Parser, Bot Detector & Generator - VelnoxLabs',
+        name: 'User-Agent Parser, Bot Detector & Generator - VelnoxLabs',
         url: `https://velnoxlabs.com/tools/${activeSlug}`,
         description:
-          'Free AI User-Agent parser, generator, and bot identifier online. Decode browser, engine, OS, CPU architecture, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with JS, Python, Java & PHP snippets.',
+          'Free online User-Agent parser, generator, and bot identifier. Decode browser, engine, OS, CPU architecture, Client Hints, and AI crawlers (GPTBot, ClaudeBot, Googlebot) with JS, Python, Java & PHP snippets.',
         applicationCategory: 'DeveloperApplication',
         operatingSystem: 'Any',
         offers: {
