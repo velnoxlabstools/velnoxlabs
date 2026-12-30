@@ -32,6 +32,7 @@ export function CategoryBreadcrumb({ items }: CategoryBreadcrumbProps) {
             {i > 0 && <span aria-hidden="true">/</span>}
             {item.href ? (
               <Link
+                prefetch={false}
                 href={item.href}
                 style={{ color: 'var(--muted-foreground)', textDecoration: 'none' }}
               >

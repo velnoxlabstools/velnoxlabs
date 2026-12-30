@@ -123,15 +123,29 @@ const KEY_ROWS: KeyDef[][] = [
 const TOTAL_MAPPED_KEYS = KEY_ROWS.reduce((acc, row) => acc + row.length, 0);
 
 const GHOSTING_COMBOS = [
-  { id: 'wasdSprintJump', codes: ['KeyW', 'KeyA', 'ShiftLeft', 'Space'], label: 'W + A + Shift + Space' },
-  { id: 'crouchStrafe', codes: ['KeyW', 'KeyD', 'ControlLeft', 'Space'], label: 'W + D + Ctrl + Space' },
+  {
+    id: 'wasdSprintJump',
+    codes: ['KeyW', 'KeyA', 'ShiftLeft', 'Space'],
+    label: 'W + A + Shift + Space',
+  },
+  {
+    id: 'crouchStrafe',
+    codes: ['KeyW', 'KeyD', 'ControlLeft', 'Space'],
+    label: 'W + D + Ctrl + Space',
+  },
   { id: 'mobaCast', codes: ['KeyQ', 'KeyW', 'KeyE', 'KeyR'], label: 'Q + W + E + R' },
-  { id: 'arrowsQuad', codes: ['ArrowLeft', 'ArrowUp', 'ArrowDown', 'ArrowRight'], label: '← + ↑ + ↓ + →' },
+  {
+    id: 'arrowsQuad',
+    codes: ['ArrowLeft', 'ArrowUp', 'ArrowDown', 'ArrowRight'],
+    label: '← + ↑ + ↓ + →',
+  },
 ];
 
 function playMechClick(audioCtxRef: React.MutableRefObject<AudioContext | null>) {
   try {
-    const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+    const Ctx =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     if (!Ctx) return;
     if (!audioCtxRef.current || audioCtxRef.current.state === 'closed') {
       audioCtxRef.current = new Ctx();
@@ -167,7 +181,11 @@ export default function KeyboardTesterPage() {
   const [maxSimultaneous, setMaxSimultaneous] = useState(0);
   const [totalKeyPresses, setTotalKeyPresses] = useState(0);
   const [chatterFlags, setChatterFlags] = useState(0);
-  const [lastKeyInfo, setLastKeyInfo] = useState<{ key: string; code: string; location: number } | null>(null);
+  const [lastKeyInfo, setLastKeyInfo] = useState<{
+    key: string;
+    code: string;
+    location: number;
+  } | null>(null);
   const [history, setHistory] = useState<string[]>([]);
 
   // Mouse Polling Rate state
@@ -202,9 +220,16 @@ export default function KeyboardTesterPage() {
 
       if (tab === 'keyboard' || tab === 'ghosting') {
         if (
-          ['Space', 'Tab', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'AltLeft', 'AltRight'].includes(
-            e.code
-          ) ||
+          [
+            'Space',
+            'Tab',
+            'ArrowUp',
+            'ArrowDown',
+            'ArrowLeft',
+            'ArrowRight',
+            'AltLeft',
+            'AltRight',
+          ].includes(e.code) ||
           /^F\d+$/.test(e.code)
         ) {
           e.preventDefault();
@@ -452,28 +477,43 @@ export default function KeyboardTesterPage() {
           }}
         >
           <div style={{ ...cardStyle, padding: '14px 16px' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statTestedLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statTestedLabel')}
+            </div>
             <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#34d399' }}>
               {testedCodes.size} / {TOTAL_MAPPED_KEYS} ({testedPercent}%)
             </div>
           </div>
 
           <div style={{ ...cardStyle, padding: '14px 16px' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statSimultaneousLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statSimultaneousLabel')}
+            </div>
             <div style={{ fontSize: '1.4rem', fontWeight: 800, color: '#60a5fa' }}>
               {pressedCodes.size} ({t('peakLabel')}: {maxSimultaneous})
             </div>
           </div>
 
           <div style={{ ...cardStyle, padding: '14px 16px' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statLastKeyLabel')}</div>
-            <div style={{ fontSize: '1.15rem', fontWeight: 800, color: 'var(--text-main)', marginTop: '2px' }}>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statLastKeyLabel')}
+            </div>
+            <div
+              style={{
+                fontSize: '1.15rem',
+                fontWeight: 800,
+                color: 'var(--text-main)',
+                marginTop: '2px',
+              }}
+            >
               {lastKeyInfo ? `${lastKeyInfo.code} (${lastKeyInfo.key})` : t('pressAnyKeyHint')}
             </div>
           </div>
 
           <div style={{ ...cardStyle, padding: '14px 16px' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statChatterLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statChatterLabel')}
+            </div>
             <div
               style={{
                 display: 'flex',
@@ -499,7 +539,9 @@ export default function KeyboardTesterPage() {
 
             {/* Responsive Virtual Keyboard Grid */}
             <div style={{ overflowX: 'auto', paddingBottom: '8px' }}>
-              <div style={{ minWidth: '720px', display: 'flex', flexDirection: 'column', gap: '8px' }}>
+              <div
+                style={{ minWidth: '720px', display: 'flex', flexDirection: 'column', gap: '8px' }}
+              >
                 {KEY_ROWS.map((row, rIdx) => (
                   <div key={rIdx} style={{ display: 'flex', gap: '6px' }}>
                     {row.map((k) => {
@@ -515,7 +557,11 @@ export default function KeyboardTesterPage() {
                         : isTested
                           ? '1px solid #10b981'
                           : '1px solid var(--border-color)';
-                      const textCol = isDown ? '#ffffff' : isTested ? '#34d399' : 'var(--text-main)';
+                      const textCol = isDown
+                        ? '#ffffff'
+                        : isTested
+                          ? '#34d399'
+                          : 'var(--text-main)';
 
                       return (
                         <div
@@ -547,13 +593,21 @@ export default function KeyboardTesterPage() {
             </div>
 
             {/* Key History Strip */}
-            <div style={{ marginTop: '16px', paddingTop: '14px', borderTop: '1px solid var(--border-color)' }}>
+            <div
+              style={{
+                marginTop: '16px',
+                paddingTop: '14px',
+                borderTop: '1px solid var(--border-color)',
+              }}
+            >
               <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
                 {t('recentKeysLabel')} ({t('totalPressesLabel')}: {totalKeyPresses})
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', minHeight: '28px' }}>
                 {history.length === 0 ? (
-                  <span style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>{t('pressAnyKeyHint')}</span>
+                  <span style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
+                    {t('pressAnyKeyHint')}
+                  </span>
                 ) : (
                   history.map((code, idx) => (
                     <span
@@ -579,7 +633,9 @@ export default function KeyboardTesterPage() {
 
         {tab === 'ghosting' && (
           <div style={cardStyle}>
-            <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 8px 0' }}>{t('ghostingTitle')}</h2>
+            <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 8px 0' }}>
+              {t('ghostingTitle')}
+            </h2>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', margin: '0 0 18px 0' }}>
               {t('ghostingDesc')}
             </p>
@@ -594,15 +650,26 @@ export default function KeyboardTesterPage() {
                 marginBottom: '20px',
               }}
             >
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                <span style={{ fontWeight: 700, fontSize: '0.95rem' }}>{t('currentlyHeldLabel')}</span>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginBottom: '12px',
+                }}
+              >
+                <span style={{ fontWeight: 700, fontSize: '0.95rem' }}>
+                  {t('currentlyHeldLabel')}
+                </span>
                 <span style={{ fontWeight: 800, color: '#60a5fa', fontSize: '1.1rem' }}>
                   {pressedCodes.size} {t('keysActiveUnit')}
                 </span>
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', minHeight: '36px' }}>
                 {pressedCodes.size === 0 ? (
-                  <span style={{ color: 'var(--text-muted)', fontSize: '0.88rem' }}>{t('holdMultipleHint')}</span>
+                  <span style={{ color: 'var(--text-muted)', fontSize: '0.88rem' }}>
+                    {t('holdMultipleHint')}
+                  </span>
                 ) : (
                   [...pressedCodes].map((code) => (
                     <span
@@ -624,8 +691,16 @@ export default function KeyboardTesterPage() {
             </div>
 
             {/* Gaming Combos Check */}
-            <div style={{ fontSize: '0.9rem', fontWeight: 700, marginBottom: '10px' }}>{t('combosTitle')}</div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '10px' }}>
+            <div style={{ fontSize: '0.9rem', fontWeight: 700, marginBottom: '10px' }}>
+              {t('combosTitle')}
+            </div>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))',
+                gap: '10px',
+              }}
+            >
               {GHOSTING_COMBOS.map((c) => {
                 const ok = passedCombos.has(c.id);
                 return (
@@ -652,24 +727,82 @@ export default function KeyboardTesterPage() {
 
         {tab === 'polling' && (
           <div style={cardStyle}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))', gap: '12px', marginBottom: '18px' }}>
-              <div style={{ padding: '16px', borderRadius: '14px', background: 'rgba(59, 130, 246, 0.12)', border: '1px solid rgba(59, 130, 246, 0.35)', textAlign: 'center' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('liveHzLabel')}</div>
-                <div style={{ fontSize: '2rem', fontWeight: 900, color: '#60a5fa' }}>{liveHz} Hz</div>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(170px, 1fr))',
+                gap: '12px',
+                marginBottom: '18px',
+              }}
+            >
+              <div
+                style={{
+                  padding: '16px',
+                  borderRadius: '14px',
+                  background: 'rgba(59, 130, 246, 0.12)',
+                  border: '1px solid rgba(59, 130, 246, 0.35)',
+                  textAlign: 'center',
+                }}
+              >
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                  {t('liveHzLabel')}
+                </div>
+                <div style={{ fontSize: '2rem', fontWeight: 900, color: '#60a5fa' }}>
+                  {liveHz} Hz
+                </div>
               </div>
-              <div style={{ padding: '16px', borderRadius: '14px', background: 'rgba(16, 185, 129, 0.12)', border: '1px solid rgba(16, 185, 129, 0.35)', textAlign: 'center' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('peakHzLabel')}</div>
-                <div style={{ fontSize: '2rem', fontWeight: 900, color: '#34d399' }}>{peakHz} Hz</div>
+              <div
+                style={{
+                  padding: '16px',
+                  borderRadius: '14px',
+                  background: 'rgba(16, 185, 129, 0.12)',
+                  border: '1px solid rgba(16, 185, 129, 0.35)',
+                  textAlign: 'center',
+                }}
+              >
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                  {t('peakHzLabel')}
+                </div>
+                <div style={{ fontSize: '2rem', fontWeight: 900, color: '#34d399' }}>
+                  {peakHz} Hz
+                </div>
               </div>
-              <div style={{ padding: '16px', borderRadius: '14px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('intervalLabel')}</div>
+              <div
+                style={{
+                  padding: '16px',
+                  borderRadius: '14px',
+                  background: 'var(--bg-main)',
+                  border: '1px solid var(--border-color)',
+                  textAlign: 'center',
+                }}
+              >
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                  {t('intervalLabel')}
+                </div>
                 <div style={{ fontSize: '1.65rem', fontWeight: 800, color: 'var(--text-main)' }}>
                   {avgIntervalMs !== null ? `${avgIntervalMs} ms` : '—'}
                 </div>
               </div>
-              <div style={{ padding: '16px', borderRadius: '14px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('tierLabel')}</div>
-                <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#fbbf24', marginTop: '6px' }}>
+              <div
+                style={{
+                  padding: '16px',
+                  borderRadius: '14px',
+                  background: 'var(--bg-main)',
+                  border: '1px solid var(--border-color)',
+                  textAlign: 'center',
+                }}
+              >
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                  {t('tierLabel')}
+                </div>
+                <div
+                  style={{
+                    fontSize: '1.1rem',
+                    fontWeight: 800,
+                    color: '#fbbf24',
+                    marginTop: '6px',
+                  }}
+                >
                   {t(`pollTier_${pollingTier}`)}
                 </div>
               </div>
@@ -693,9 +826,22 @@ export default function KeyboardTesterPage() {
                 cursor: 'crosshair',
               }}
             >
-              <Mouse size={36} color={pollingActive ? '#60a5fa' : '#94a3b8'} style={{ marginBottom: '12px' }} />
-              <div style={{ fontSize: '1.25rem', fontWeight: 800, marginBottom: '6px' }}>{t('pollingBoxTitle')}</div>
-              <p style={{ maxWidth: '460px', color: 'var(--text-muted)', fontSize: '0.9rem', margin: 0 }}>
+              <Mouse
+                size={36}
+                color={pollingActive ? '#60a5fa' : '#94a3b8'}
+                style={{ marginBottom: '12px' }}
+              />
+              <div style={{ fontSize: '1.25rem', fontWeight: 800, marginBottom: '6px' }}>
+                {t('pollingBoxTitle')}
+              </div>
+              <p
+                style={{
+                  maxWidth: '460px',
+                  color: 'var(--text-muted)',
+                  fontSize: '0.9rem',
+                  margin: 0,
+                }}
+              >
                 {t('pollingBoxDesc')}
               </p>
             </div>
@@ -717,26 +863,61 @@ export default function KeyboardTesterPage() {
             gap: '12px',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.88rem', fontWeight: 600 }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px',
+              fontSize: '0.88rem',
+              fontWeight: 600,
+            }}
+          >
             <Activity size={17} color="#34d399" />
             <span>{t('hubPrompt')}</span>
           </div>
           <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
             <Link
+              prefetch={false}
               href="/tools/mic-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#60a5fa', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#60a5fa',
+                textDecoration: 'none',
+              }}
             >
               {t('linkMic')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/webcam-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#34d399',
+                textDecoration: 'none',
+              }}
             >
               {t('linkWebcam')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/cps-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#fbbf24', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#fbbf24',
+                textDecoration: 'none',
+              }}
             >
               {t('linkCps')} <ArrowRight size={14} />
             </Link>

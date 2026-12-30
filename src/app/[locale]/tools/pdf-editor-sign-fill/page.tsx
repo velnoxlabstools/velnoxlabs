@@ -562,9 +562,12 @@ export default function PdfFillSignPage() {
   };
 
   const selectedItem = overlays.find((o) => o.id === selectedId) || null;
-  const typedPreviews = [0, 1, 2, 3].map((idx) =>
-    renderTypedSignatureToPng(sigTypedName || 'Alex Morgan', idx, sigDrawInk)
-  );
+  const typedPreviews =
+    isSigModalOpen && typeof document !== 'undefined'
+      ? [0, 1, 2, 3].map((idx) =>
+          renderTypedSignatureToPng(sigTypedName || 'Alex Morgan', idx, sigDrawInk)
+        )
+      : [];
 
   const toolbarButtons: { mode: EditorToolMode; label: string; icon: React.ReactNode }[] = [
     { mode: 'select', label: t('toolSelect'), icon: <MousePointer2 size={15} /> },
@@ -1987,6 +1990,7 @@ export default function PdfFillSignPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/pdf-to-word-converter"
               style={{
                 display: 'flex',
@@ -2007,6 +2011,7 @@ export default function PdfFillSignPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/compress-pdf-online"
               style={{
                 display: 'flex',
@@ -2027,6 +2032,7 @@ export default function PdfFillSignPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-merge-split-organizer"
               style={{
                 display: 'flex',
@@ -2047,6 +2053,7 @@ export default function PdfFillSignPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-scan-cleaner"
               style={{
                 display: 'flex',

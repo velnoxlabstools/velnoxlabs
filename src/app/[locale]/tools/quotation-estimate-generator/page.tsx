@@ -1852,6 +1852,7 @@ export default function QuotationEstimateGeneratorPage() {
             </div>
           </div>
           <Link
+            prefetch={false}
             href="/tools/invoice-generator"
             style={{
               display: 'inline-flex',
@@ -1900,6 +1901,7 @@ export default function QuotationEstimateGeneratorPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

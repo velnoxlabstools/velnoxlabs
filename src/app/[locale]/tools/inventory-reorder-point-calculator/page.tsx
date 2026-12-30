@@ -1100,6 +1100,7 @@ export default function InventoryReorderPointPage() {
                       {t('unitsWord')}
                     </span>
                     <Link
+                      prefetch={false}
                       href="/tools/purchase-order-generator"
                       style={{
                         display: 'inline-flex',
@@ -1622,6 +1623,7 @@ export default function InventoryReorderPointPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

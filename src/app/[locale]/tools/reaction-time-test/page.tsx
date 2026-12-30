@@ -58,7 +58,9 @@ function randomTargetPos(): AimTargetPos {
 
 function playBeepTone(audioCtxRef: React.MutableRefObject<AudioContext | null>) {
   try {
-    const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+    const Ctx =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
     if (!Ctx) return;
     if (!audioCtxRef.current || audioCtxRef.current.state === 'closed') {
       audioCtxRef.current = new Ctx();
@@ -189,7 +191,9 @@ export default function ReactionTimeTestPage() {
     if (mode === 'sound' && (phase === 'idle' || phase === 'result' || phase === 'tooEarly')) {
       // Prime Web Audio context inside direct user gesture
       try {
-        const Ctx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+        const Ctx =
+          window.AudioContext ||
+          (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
         if (Ctx && (!audioCtxRef.current || audioCtxRef.current.state === 'closed')) {
           audioCtxRef.current = new Ctx();
         }
@@ -313,7 +317,7 @@ export default function ReactionTimeTestPage() {
   const aimAccuracy =
     aimHits + aimMisses > 0 ? Math.round((aimHits / (aimHits + aimMisses)) * 100) : 100;
 
-  const activeMetric = mode === 'aim' ? aimAvgMs : avgMs ?? lastMs;
+  const activeMetric = mode === 'aim' ? aimAvgMs : (avgMs ?? lastMs);
   const activeRank = activeMetric !== null ? getRankTier(activeMetric) : null;
 
   const handleCopyChallenge = async () => {
@@ -442,16 +446,14 @@ export default function ReactionTimeTestPage() {
               {mode === 'aim' ? t('accuracyLabel') : t('sessionAvgLabel')}
             </div>
             <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#34d399' }}>
-              {mode === 'aim'
-                ? `${aimAccuracy}%`
-                : avgMs !== null
-                  ? `${avgMs} ms`
-                  : '—'}
+              {mode === 'aim' ? `${aimAccuracy}%` : avgMs !== null ? `${avgMs} ms` : '—'}
             </div>
           </div>
 
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('bestScoreLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('bestScoreLabel')}
+            </div>
             <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#fbbf24' }}>
               {mode === 'aim'
                 ? aimBestMs !== null
@@ -539,7 +541,14 @@ export default function ReactionTimeTestPage() {
                 <div style={{ fontSize: '2rem', fontWeight: 800, marginBottom: '10px' }}>
                   {t(`idleTitle_${mode}`)}
                 </div>
-                <p style={{ maxWidth: '520px', color: 'var(--text-muted)', marginBottom: '18px', lineHeight: 1.5 }}>
+                <p
+                  style={{
+                    maxWidth: '520px',
+                    color: 'var(--text-muted)',
+                    marginBottom: '18px',
+                    lineHeight: 1.5,
+                  }}
+                >
                   {t(`idleDesc_${mode}`)}
                 </p>
                 <div style={{ fontSize: '0.88rem', fontWeight: 700, color: '#60a5fa' }}>
@@ -551,7 +560,11 @@ export default function ReactionTimeTestPage() {
             {phase === 'waiting' && (
               <>
                 <div style={{ fontSize: '2.1rem', fontWeight: 800, marginBottom: '8px' }}>
-                  {mode === 'sound' ? t('waitSoundTitle') : mode === 'f1' ? t('waitF1Title') : t('waitVisualTitle')}
+                  {mode === 'sound'
+                    ? t('waitSoundTitle')
+                    : mode === 'f1'
+                      ? t('waitF1Title')
+                      : t('waitVisualTitle')}
                 </div>
                 <div style={{ fontSize: '0.95rem', opacity: 0.9 }}>
                   {mode === 'sound' ? t('waitSoundSub') : t('waitSub')}
@@ -581,13 +594,22 @@ export default function ReactionTimeTestPage() {
 
             {phase === 'result' && lastMs !== null && (
               <>
-                <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                <div
+                  style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                >
                   {t('roundProgress', { current: roundTimes.length, total: TOTAL_ROUNDS })}
                 </div>
                 <div style={{ fontSize: '3.2rem', fontWeight: 900, color: '#34d399' }}>
                   {lastMs} ms
                 </div>
-                <div style={{ fontSize: '0.95rem', color: '#60a5fa', fontWeight: 700, marginTop: '8px' }}>
+                <div
+                  style={{
+                    fontSize: '0.95rem',
+                    color: '#60a5fa',
+                    fontWeight: 700,
+                    marginTop: '8px',
+                  }}
+                >
                   {t('tapNextRound')}
                 </div>
               </>
@@ -595,7 +617,16 @@ export default function ReactionTimeTestPage() {
 
             {phase === 'summary' && avgMs !== null && (
               <>
-                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#fbbf24', fontWeight: 700, marginBottom: '6px' }}>
+                <div
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    color: '#fbbf24',
+                    fontWeight: 700,
+                    marginBottom: '6px',
+                  }}
+                >
                   <Trophy size={18} />
                   <span>{t('sessionCompleteTitle')}</span>
                 </div>
@@ -605,7 +636,14 @@ export default function ReactionTimeTestPage() {
                 <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginTop: '6px' }}>
                   {roundTimes.map((ms, idx) => `#${idx + 1}: ${ms}ms`).join(' · ')}
                 </div>
-                <div style={{ marginTop: '14px', fontSize: '0.92rem', color: '#60a5fa', fontWeight: 700 }}>
+                <div
+                  style={{
+                    marginTop: '14px',
+                    fontSize: '0.92rem',
+                    color: '#60a5fa',
+                    fontWeight: 700,
+                  }}
+                >
                   {t('tapPlayAgain')}
                 </div>
               </>
@@ -648,7 +686,10 @@ export default function ReactionTimeTestPage() {
               </div>
 
               <div style={{ fontSize: '0.9rem', fontWeight: 700, color: 'var(--text-main)' }}>
-                {t('targetsRemaining', { left: Math.max(0, AIM_TOTAL_TARGETS - aimHits), total: AIM_TOTAL_TARGETS })}
+                {t('targetsRemaining', {
+                  left: Math.max(0, AIM_TOTAL_TARGETS - aimHits),
+                  total: AIM_TOTAL_TARGETS,
+                })}
               </div>
             </div>
 
@@ -682,7 +723,9 @@ export default function ReactionTimeTestPage() {
                   <div style={{ fontSize: '1.35rem', fontWeight: 800, marginBottom: '8px' }}>
                     {t('aimReadyTitle')}
                   </div>
-                  <p style={{ maxWidth: '460px', color: 'var(--text-muted)', marginBottom: '16px' }}>
+                  <p
+                    style={{ maxWidth: '460px', color: 'var(--text-muted)', marginBottom: '16px' }}
+                  >
                     {t('aimReadyDesc', { count: AIM_TOTAL_TARGETS })}
                   </p>
                   <button
@@ -742,7 +785,9 @@ export default function ReactionTimeTestPage() {
                   <div style={{ fontSize: '2.4rem', fontWeight: 900, color: '#34d399' }}>
                     {aimAvgMs} ms
                   </div>
-                  <div style={{ fontSize: '0.95rem', color: 'var(--text-muted)', marginTop: '6px' }}>
+                  <div
+                    style={{ fontSize: '0.95rem', color: 'var(--text-muted)', marginTop: '6px' }}
+                  >
                     {t('accuracyLabel')}: {aimAccuracy}% · {t('bestScoreLabel')}: {aimBestMs} ms
                   </div>
                   <button
@@ -804,21 +849,45 @@ export default function ReactionTimeTestPage() {
                 cursor: 'pointer',
               }}
             >
-              {copied ? <Check size={15} /> : activeMetric !== null ? <Share2 size={15} /> : <Copy size={15} />}
+              {copied ? (
+                <Check size={15} />
+              ) : activeMetric !== null ? (
+                <Share2 size={15} />
+              ) : (
+                <Copy size={15} />
+              )}
               {copied ? t('copied') : t('challengeCopyBtn')}
             </button>
           </div>
 
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', alignItems: 'center' }}>
             <Link
+              prefetch={false}
               href="/tools/cps-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#34d399',
+                textDecoration: 'none',
+              }}
             >
               {t('cpsCrossLink')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/brain-games-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#a78bfa', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#a78bfa',
+                textDecoration: 'none',
+              }}
             >
               {t('brainCrossLink')} <ArrowRight size={14} />
             </Link>
@@ -827,13 +896,32 @@ export default function ReactionTimeTestPage() {
 
         {/* Reaction Time Benchmark Reference Table */}
         <div style={{ ...cardStyle, marginTop: '24px' }}>
-          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: '0 0 14px 0' }}>
+          <h2
+            style={{
+              fontSize: '1.15rem',
+              fontWeight: 700,
+              color: 'var(--text-main)',
+              margin: '0 0 14px 0',
+            }}
+          >
             {t('benchmarkTitle')}
           </h2>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('benchColTime')}</th>
                   <th style={{ padding: '12px' }}>{t('benchColTier')}</th>
                   <th style={{ padding: '12px' }}>{t('benchColNote')}</th>
@@ -841,24 +929,38 @@ export default function ReactionTimeTestPage() {
               </thead>
               <tbody>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#a78bfa' }}>&lt; 180 ms</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#a78bfa' }}>
+                    &lt; 180 ms
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('tier_pro')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('benchDesc_pro')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('benchDesc_pro')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>180 – 219 ms</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>
+                    180 – 219 ms
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('tier_fast')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('benchDesc_fast')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('benchDesc_fast')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#60a5fa' }}>220 – 279 ms</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#60a5fa' }}>
+                    220 – 279 ms
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('tier_average')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('benchDesc_average')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('benchDesc_average')}
+                  </td>
                 </tr>
                 <tr>
                   <td style={{ padding: '12px', fontWeight: 700, color: '#fbbf24' }}>280+ ms</td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('tier_casual')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('benchDesc_casual')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('benchDesc_casual')}
+                  </td>
                 </tr>
               </tbody>
             </table>

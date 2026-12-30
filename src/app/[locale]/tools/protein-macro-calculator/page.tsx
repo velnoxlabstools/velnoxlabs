@@ -171,7 +171,20 @@ export default function ProteinMacroCalculatorPage() {
       dietStyle,
       mealsPerDay
     );
-  }, [age, unit, weightKg, weightLbs, heightCm, heightFt, heightIn, gender, activity, goal, dietStyle, mealsPerDay]);
+  }, [
+    age,
+    unit,
+    weightKg,
+    weightLbs,
+    heightCm,
+    heightFt,
+    heightIn,
+    gender,
+    activity,
+    goal,
+    dietStyle,
+    mealsPerDay,
+  ]);
 
   const handleCopy = async () => {
     const summary = [
@@ -298,23 +311,60 @@ export default function ProteinMacroCalculatorPage() {
         >
           {/* Left: Inputs */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
+            <div
+              style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}
+            >
               <Calculator size={20} color="#60a5fa" />
-              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+              <h2
+                style={{
+                  fontSize: '1.15rem',
+                  fontWeight: 700,
+                  color: 'var(--text-main)',
+                  margin: 0,
+                }}
+              >
                 {t('inputTitle')}
               </h2>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr',
+                gap: '14px',
+                marginBottom: '16px',
+              }}
+            >
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('ageLabel')}
                 </label>
-                <input type="number" min={12} max={100} value={age} onChange={(e) => setAge(e.target.value)} style={inputStyle} />
+                <input
+                  type="number"
+                  min={12}
+                  max={100}
+                  value={age}
+                  onChange={(e) => setAge(e.target.value)}
+                  style={inputStyle}
+                />
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('mealsLabel')}
                 </label>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '6px' }}>
@@ -326,8 +376,10 @@ export default function ProteinMacroCalculatorPage() {
                       style={{
                         padding: '10px 0',
                         borderRadius: '10px',
-                        border: mealsPerDay === m ? '1px solid #3b82f6' : '1px solid var(--border-color)',
-                        background: mealsPerDay === m ? 'rgba(59, 130, 246, 0.14)' : 'var(--bg-main)',
+                        border:
+                          mealsPerDay === m ? '1px solid #3b82f6' : '1px solid var(--border-color)',
+                        background:
+                          mealsPerDay === m ? 'rgba(59, 130, 246, 0.14)' : 'var(--bg-main)',
                         color: 'var(--text-main)',
                         fontWeight: 700,
                         cursor: 'pointer',
@@ -341,46 +393,137 @@ export default function ProteinMacroCalculatorPage() {
             </div>
 
             {unit === 'metric' ? (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '14px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightKgLabel')}
                   </label>
-                  <input type="number" min={30} max={300} value={weightKg} onChange={(e) => setWeightKg(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={30}
+                    max={300}
+                    value={weightKg}
+                    onChange={(e) => setWeightKg(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightCmLabel')}
                   </label>
-                  <input type="number" min={100} max={250} value={heightCm} onChange={(e) => setHeightCm(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={100}
+                    max={250}
+                    value={heightCm}
+                    onChange={(e) => setHeightCm(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               </div>
             ) : (
-              <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr 1fr', gap: '10px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1.2fr 1fr 1fr',
+                  gap: '10px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightLbsLabel')}
                   </label>
-                  <input type="number" min={66} max={660} value={weightLbs} onChange={(e) => setWeightLbs(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={66}
+                    max={660}
+                    value={weightLbs}
+                    onChange={(e) => setWeightLbs(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightFtLabel')}
                   </label>
-                  <input type="number" min={3} max={8} value={heightFt} onChange={(e) => setHeightFt(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={3}
+                    max={8}
+                    value={heightFt}
+                    onChange={(e) => setHeightFt(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightInLabel')}
                   </label>
-                  <input type="number" min={0} max={11} value={heightIn} onChange={(e) => setHeightIn(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={0}
+                    max={11}
+                    value={heightIn}
+                    onChange={(e) => setHeightIn(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               </div>
             )}
 
             {/* Activity Selector */}
             <div style={{ marginBottom: '18px' }}>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('activityLabel')}
               </label>
               <select
@@ -388,75 +531,116 @@ export default function ProteinMacroCalculatorPage() {
                 onChange={(e) => setActivity(e.target.value as ActivityKey)}
                 style={inputStyle}
               >
-                {(['sedentary', 'light', 'moderate', 'active', 'veryActive'] as ActivityKey[]).map((key) => (
-                  <option key={key} value={key}>
-                    {t(`activity_${key}`)} (×{ACTIVITY_MULTIPLIERS[key]})
-                  </option>
-                ))}
+                {(['sedentary', 'light', 'moderate', 'active', 'veryActive'] as ActivityKey[]).map(
+                  (key) => (
+                    <option key={key} value={key}>
+                      {t(`activity_${key}`)} (×{ACTIVITY_MULTIPLIERS[key]})
+                    </option>
+                  )
+                )}
               </select>
             </div>
 
             {/* Goal Selector */}
             <div style={{ marginBottom: '18px' }}>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('goalLabel')}
               </label>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '8px' }}>
-                {(['fatLoss', 'mildCut', 'maintain', 'leanBulk', 'muscleGain'] as GoalKey[]).map((key) => {
-                  const active = goal === key;
-                  const delta = GOAL_DELTAS[key];
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      onClick={() => setGoal(key)}
-                      style={{
-                        padding: '10px 12px',
-                        borderRadius: '10px',
-                        border: active ? '1px solid #10b981' : '1px solid var(--border-color)',
-                        background: active ? 'rgba(16, 185, 129, 0.14)' : 'var(--bg-main)',
-                        color: 'var(--text-main)',
-                        cursor: 'pointer',
-                        textAlign: 'left',
-                      }}
-                    >
-                      <div style={{ fontWeight: 600, fontSize: '0.86rem' }}>{t(`goal_${key}`)}</div>
-                      <div style={{ fontSize: '0.75rem', color: active ? '#34d399' : 'var(--text-muted)' }}>
-                        {delta > 0 ? `+${delta}` : delta} {t('kcalDay')}
-                      </div>
-                    </button>
-                  );
-                })}
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
+                  gap: '8px',
+                }}
+              >
+                {(['fatLoss', 'mildCut', 'maintain', 'leanBulk', 'muscleGain'] as GoalKey[]).map(
+                  (key) => {
+                    const active = goal === key;
+                    const delta = GOAL_DELTAS[key];
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() => setGoal(key)}
+                        style={{
+                          padding: '10px 12px',
+                          borderRadius: '10px',
+                          border: active ? '1px solid #10b981' : '1px solid var(--border-color)',
+                          background: active ? 'rgba(16, 185, 129, 0.14)' : 'var(--bg-main)',
+                          color: 'var(--text-main)',
+                          cursor: 'pointer',
+                          textAlign: 'left',
+                        }}
+                      >
+                        <div style={{ fontWeight: 600, fontSize: '0.86rem' }}>
+                          {t(`goal_${key}`)}
+                        </div>
+                        <div
+                          style={{
+                            fontSize: '0.75rem',
+                            color: active ? '#34d399' : 'var(--text-muted)',
+                          }}
+                        >
+                          {delta > 0 ? `+${delta}` : delta} {t('kcalDay')}
+                        </div>
+                      </button>
+                    );
+                  }
+                )}
               </div>
             </div>
 
             {/* Diet / IIFYM Style */}
             <div>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('dietStyleLabel')}
               </label>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '8px' }}>
-                {(['iifym', 'highProtein', 'balanced', 'lowCarb', 'keto'] as DietStyleKey[]).map((key) => {
-                  const active = dietStyle === key;
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      onClick={() => setDietStyle(key)}
-                      style={{
-                        padding: '10px 12px',
-                        borderRadius: '10px',
-                        border: active ? '1px solid #3b82f6' : '1px solid var(--border-color)',
-                        background: active ? 'rgba(59, 130, 246, 0.14)' : 'var(--bg-main)',
-                        color: 'var(--text-main)',
-                        cursor: 'pointer',
-                        textAlign: 'left',
-                      }}
-                    >
-                      <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>{t(`diet_${key}`)}</div>
-                    </button>
-                  );
-                })}
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
+                  gap: '8px',
+                }}
+              >
+                {(['iifym', 'highProtein', 'balanced', 'lowCarb', 'keto'] as DietStyleKey[]).map(
+                  (key) => {
+                    const active = dietStyle === key;
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() => setDietStyle(key)}
+                        style={{
+                          padding: '10px 12px',
+                          borderRadius: '10px',
+                          border: active ? '1px solid #3b82f6' : '1px solid var(--border-color)',
+                          background: active ? 'rgba(59, 130, 246, 0.14)' : 'var(--bg-main)',
+                          color: 'var(--text-main)',
+                          cursor: 'pointer',
+                          textAlign: 'left',
+                        }}
+                      >
+                        <div style={{ fontWeight: 600, fontSize: '0.85rem' }}>
+                          {t(`diet_${key}`)}
+                        </div>
+                      </button>
+                    );
+                  }
+                )}
               </div>
             </div>
           </div>
@@ -474,7 +658,14 @@ export default function ProteinMacroCalculatorPage() {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <Flame size={20} color="#f59e0b" />
-                  <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                  <h2
+                    style={{
+                      fontSize: '1.15rem',
+                      fontWeight: 700,
+                      color: 'var(--text-main)',
+                      margin: 0,
+                    }}
+                  >
                     {t('resultsTitle')}
                   </h2>
                 </div>
@@ -501,7 +692,14 @@ export default function ProteinMacroCalculatorPage() {
               </div>
 
               {/* Calories Summary Strip */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '12px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div
                   style={{
                     padding: '14px',
@@ -510,11 +708,15 @@ export default function ProteinMacroCalculatorPage() {
                     border: '1px solid rgba(245, 158, 11, 0.35)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('targetCaloriesLabel')}</div>
+                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {t('targetCaloriesLabel')}
+                  </div>
                   <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#fbbf24' }}>
                     {plan.targetCalories}
                   </div>
-                  <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{t('kcalDay')}</div>
+                  <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+                    {t('kcalDay')}
+                  </div>
                 </div>
                 <div
                   style={{
@@ -524,7 +726,9 @@ export default function ProteinMacroCalculatorPage() {
                     border: '1px solid var(--border-color)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('tdeeLabel')}</div>
+                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {t('tdeeLabel')}
+                  </div>
                   <div style={{ fontSize: '1.45rem', fontWeight: 700, color: 'var(--text-main)' }}>
                     {plan.tdee} {t('kcalDay')}
                   </div>
@@ -535,28 +739,83 @@ export default function ProteinMacroCalculatorPage() {
               </div>
 
               {/* 3 Macro Cards */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '10px', marginBottom: '14px' }}>
-                <div style={{ padding: '14px', borderRadius: '12px', background: 'rgba(59, 130, 246, 0.1)', border: '1px solid rgba(59, 130, 246, 0.3)', textAlign: 'center' }}>
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('proteinLabel')}</div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#60a5fa' }}>{plan.proteinGrams}g</div>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(3, 1fr)',
+                  gap: '10px',
+                  marginBottom: '14px',
+                }}
+              >
+                <div
+                  style={{
+                    padding: '14px',
+                    borderRadius: '12px',
+                    background: 'rgba(59, 130, 246, 0.1)',
+                    border: '1px solid rgba(59, 130, 246, 0.3)',
+                    textAlign: 'center',
+                  }}
+                >
+                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {t('proteinLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#60a5fa' }}>
+                    {plan.proteinGrams}g
+                  </div>
                   <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
                     {plan.proteinPct}% · {plan.proteinPerKg} g/kg
                   </div>
                 </div>
-                <div style={{ padding: '14px', borderRadius: '12px', background: 'rgba(16, 185, 129, 0.1)', border: '1px solid rgba(16, 185, 129, 0.3)', textAlign: 'center' }}>
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('carbsLabel')}</div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#34d399' }}>{plan.carbsGrams}g</div>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{plan.carbsPct}%</div>
+                <div
+                  style={{
+                    padding: '14px',
+                    borderRadius: '12px',
+                    background: 'rgba(16, 185, 129, 0.1)',
+                    border: '1px solid rgba(16, 185, 129, 0.3)',
+                    textAlign: 'center',
+                  }}
+                >
+                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {t('carbsLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#34d399' }}>
+                    {plan.carbsGrams}g
+                  </div>
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {plan.carbsPct}%
+                  </div>
                 </div>
-                <div style={{ padding: '14px', borderRadius: '12px', background: 'rgba(245, 158, 11, 0.1)', border: '1px solid rgba(245, 158, 11, 0.3)', textAlign: 'center' }}>
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>{t('fatLabel')}</div>
-                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#fbbf24' }}>{plan.fatGrams}g</div>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{plan.fatPct}%</div>
+                <div
+                  style={{
+                    padding: '14px',
+                    borderRadius: '12px',
+                    background: 'rgba(245, 158, 11, 0.1)',
+                    border: '1px solid rgba(245, 158, 11, 0.3)',
+                    textAlign: 'center',
+                  }}
+                >
+                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {t('fatLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.5rem', fontWeight: 800, color: '#fbbf24' }}>
+                    {plan.fatGrams}g
+                  </div>
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {plan.fatPct}%
+                  </div>
                 </div>
               </div>
 
               {/* Visual Macro Bar */}
-              <div style={{ display: 'flex', height: '10px', borderRadius: '999px', overflow: 'hidden', marginBottom: '10px' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  height: '10px',
+                  borderRadius: '999px',
+                  overflow: 'hidden',
+                  marginBottom: '10px',
+                }}
+              >
                 <div style={{ width: `${plan.proteinPct}%`, background: '#3b82f6' }} />
                 <div style={{ width: `${plan.carbsPct}%`, background: '#10b981' }} />
                 <div style={{ width: `${plan.fatPct}%`, background: '#f59e0b' }} />
@@ -568,28 +827,88 @@ export default function ProteinMacroCalculatorPage() {
 
             {/* Per-Meal Breakdown Card */}
             <div style={cardStyle}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
+              <div
+                style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}
+              >
                 <Utensils size={18} color="#34d399" />
-                <h3 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                <h3
+                  style={{
+                    fontSize: '1rem',
+                    fontWeight: 700,
+                    color: 'var(--text-main)',
+                    margin: 0,
+                  }}
+                >
                   {t('perMealLabel', { meals: mealsPerDay })}
                 </h3>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '8px', textAlign: 'center' }}>
-                <div style={{ padding: '10px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t('caloriesShort')}</div>
-                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>{plan.perMeal.calories}</div>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(4, 1fr)',
+                  gap: '8px',
+                  textAlign: 'center',
+                }}
+              >
+                <div
+                  style={{
+                    padding: '10px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {t('caloriesShort')}
+                  </div>
+                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>
+                    {plan.perMeal.calories}
+                  </div>
                 </div>
-                <div style={{ padding: '10px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t('proteinLabel')}</div>
-                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#60a5fa' }}>{plan.perMeal.protein}g</div>
+                <div
+                  style={{
+                    padding: '10px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {t('proteinLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#60a5fa' }}>
+                    {plan.perMeal.protein}g
+                  </div>
                 </div>
-                <div style={{ padding: '10px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t('carbsLabel')}</div>
-                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#34d399' }}>{plan.perMeal.carbs}g</div>
+                <div
+                  style={{
+                    padding: '10px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {t('carbsLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#34d399' }}>
+                    {plan.perMeal.carbs}g
+                  </div>
                 </div>
-                <div style={{ padding: '10px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t('fatLabel')}</div>
-                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#fbbf24' }}>{plan.perMeal.fat}g</div>
+                <div
+                  style={{
+                    padding: '10px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {t('fatLabel')}
+                  </div>
+                  <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#fbbf24' }}>
+                    {plan.perMeal.fat}g
+                  </div>
                 </div>
               </div>
 
@@ -608,20 +927,46 @@ export default function ProteinMacroCalculatorPage() {
                   border: '1px solid rgba(59, 130, 246, 0.25)',
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.85rem', color: 'var(--text-main)' }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-main)',
+                  }}
+                >
                   <Dumbbell size={16} color="#60a5fa" />
                   <span>{t('crossLinkPrompt')}</span>
                 </div>
                 <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
                   <Link
+                    prefetch={false}
                     href="/tools/tdee-bmr-calculator"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#60a5fa', textDecoration: 'none' }}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px',
+                      fontSize: '0.85rem',
+                      fontWeight: 700,
+                      color: '#60a5fa',
+                      textDecoration: 'none',
+                    }}
                   >
                     {t('tdeeLinkCta')} <ArrowRight size={14} />
                   </Link>
                   <Link
+                    prefetch={false}
                     href="/tools/bmi-calculator"
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px',
+                      fontSize: '0.85rem',
+                      fontWeight: 700,
+                      color: '#34d399',
+                      textDecoration: 'none',
+                    }}
                   >
                     {t('bmiLinkCta')} <ArrowRight size={14} />
                   </Link>
@@ -645,7 +990,9 @@ export default function ProteinMacroCalculatorPage() {
           }}
         >
           <ShieldCheck size={20} color="#34d399" style={{ flexShrink: 0, marginTop: '2px' }} />
-          <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+          <p
+            style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}
+          >
             {t('medicalDisclaimer')}
           </p>
         </div>

@@ -1,18 +1,25 @@
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { tools } from '@/data/tools';
 import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
-export async function generateMetadata(): Promise<Metadata> {
-  return buildLocalePageMetadata('/categories', 'Categories', 'title', 'subtitle');
+interface PageProps {
+  params: Promise<{ locale: string }>;
 }
 
-export default async function CategoriesPage() {
-  const t = await getTranslations('Categories');
-  const tTools = await getTranslations('Tools');
-  const tToolUI = await getTranslations('ToolUI');
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  return buildLocalePageMetadata('/categories', 'Categories', 'title', 'subtitle', locale);
+}
+
+export default async function CategoriesPage({ params }: PageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'Categories' });
+  const tTools = await getTranslations({ locale, namespace: 'Tools' });
+  const tToolUI = await getTranslations({ locale, namespace: 'ToolUI' });
   const publishedTools = tools.filter((t) => t.status === 'published');
 
   // Group tools by category
@@ -181,6 +188,7 @@ export default async function CategoriesPage() {
                       </p>
                     </div>
                     <Link
+                      prefetch={false}
                       href={`/tools/${tool.slug}`}
                       className="text-sm font-semibold text-emerald-500 hover:text-emerald-400 mt-auto transition-colors"
                     >

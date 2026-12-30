@@ -33,6 +33,7 @@ export function NavLinkItem({ item, className, onNavigate }: NavLinkProps) {
 
   return (
     <Link
+      prefetch={false}
       href={item.href}
       onClick={onNavigate}
       aria-current={isActive ? 'page' : undefined}

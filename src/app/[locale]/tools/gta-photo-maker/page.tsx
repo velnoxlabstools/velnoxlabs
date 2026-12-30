@@ -550,6 +550,7 @@ export default function GtaPhotoMakerPage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/gta-6-name-generator`}
             style={{
               display: 'inline-flex',

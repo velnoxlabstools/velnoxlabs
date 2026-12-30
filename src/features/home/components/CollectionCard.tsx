@@ -8,6 +8,7 @@ interface CollectionCardProps {
 export function CollectionCard({ collection }: CollectionCardProps) {
   return (
     <Link
+      prefetch={false}
       href={`/collections/${collection.slug}`}
       style={{
         display: 'block',

@@ -19,5 +19,7 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/((?!api|_next|_vercel|.*\\..*).*)'],
+  matcher: [
+    '/((?!api|_next/static|_next/image|_vercel|workers|sounds|images|fonts|favicon\\.ico|robots\\.txt|sitemap.*\\.xml|manifest\\.webmanifest|.*\\..*).*)',
+  ],
 };

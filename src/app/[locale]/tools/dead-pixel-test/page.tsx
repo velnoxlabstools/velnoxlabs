@@ -230,7 +230,8 @@ export default function DeadPixelTestPage() {
               onClick={(e) => e.stopPropagation()}
             >
               <span>
-                {t(`color_${activeColor.id}`)} ({colorIdx + 1}/{TEST_COLORS.length}) · {t('fullscreenHint')}
+                {t(`color_${activeColor.id}`)} ({colorIdx + 1}/{TEST_COLORS.length}) ·{' '}
+                {t('fullscreenHint')}
               </span>
               <button
                 type="button"
@@ -267,25 +268,33 @@ export default function DeadPixelTestPage() {
           }}
         >
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statResolutionLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statResolutionLabel')}
+            </div>
             <div style={{ fontSize: '1.35rem', fontWeight: 800, color: '#60a5fa' }}>
               {screenInfo.w > 0 ? `${screenInfo.w} × ${screenInfo.h}` : '—'}
             </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statDprLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statDprLabel')}
+            </div>
             <div style={{ fontSize: '1.35rem', fontWeight: 800, color: '#34d399' }}>
               {screenInfo.dpr}x
             </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statColorDepthLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statColorDepthLabel')}
+            </div>
             <div style={{ fontSize: '1.35rem', fontWeight: 800, color: 'var(--text-main)' }}>
               {screenInfo.depth}-bit
             </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statRefreshLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statRefreshLabel')}
+            </div>
             <div style={{ fontSize: '1.35rem', fontWeight: 800, color: '#fbbf24' }}>
               {screenInfo.hz !== null ? `~${screenInfo.hz} Hz` : '...'}
             </div>
@@ -303,11 +312,22 @@ export default function DeadPixelTestPage() {
         >
           {/* Card 1: Fullscreen Dead Pixel Color Inspector */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
+            <div
+              style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}
+            >
               <Monitor size={20} color="#60a5fa" />
-              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>{t('inspectorTitle')}</h2>
+              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>
+                {t('inspectorTitle')}
+              </h2>
             </div>
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', margin: '0 0 18px 0', lineHeight: 1.55 }}>
+            <p
+              style={{
+                color: 'var(--text-muted)',
+                fontSize: '0.9rem',
+                margin: '0 0 18px 0',
+                lineHeight: 1.55,
+              }}
+            >
               {t('inspectorDesc')}
             </p>
 
@@ -335,7 +355,14 @@ export default function DeadPixelTestPage() {
               {t('startFullscreenBtn')}
             </button>
 
-            <div style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '10px' }}>
+            <div
+              style={{
+                fontSize: '0.84rem',
+                fontWeight: 600,
+                color: 'var(--text-muted)',
+                marginBottom: '10px',
+              }}
+            >
               {t('pickColorLabel')}
             </div>
 
@@ -364,17 +391,33 @@ export default function DeadPixelTestPage() {
 
           {/* Card 2: Stuck Pixel Repair / RGB Flasher */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                marginBottom: '12px',
+              }}
+            >
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <Wrench size={20} color="#34d399" />
-                <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>{t('fixerTitle')}</h2>
+                <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: 0 }}>
+                  {t('fixerTitle')}
+                </h2>
               </div>
               <span style={{ fontSize: '0.85rem', fontWeight: 700, color: '#34d399' }}>
                 {formatSeconds(fixerSeconds)}
               </span>
             </div>
 
-            <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', margin: '0 0 12px 0', lineHeight: 1.55 }}>
+            <p
+              style={{
+                color: 'var(--text-muted)',
+                fontSize: '0.9rem',
+                margin: '0 0 12px 0',
+                lineHeight: 1.55,
+              }}
+            >
               {t('fixerDesc')}
             </p>
 
@@ -398,7 +441,16 @@ export default function DeadPixelTestPage() {
             </div>
 
             {/* Controls */}
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px', marginBottom: '14px' }}>
+            <div
+              style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                flexWrap: 'wrap',
+                gap: '8px',
+                marginBottom: '14px',
+              }}
+            >
               <button
                 type="button"
                 onClick={() => {
@@ -431,7 +483,8 @@ export default function DeadPixelTestPage() {
                     style={{
                       padding: '8px 12px',
                       borderRadius: '8px',
-                      border: fixerSize === s ? '1px solid #3b82f6' : '1px solid var(--border-color)',
+                      border:
+                        fixerSize === s ? '1px solid #3b82f6' : '1px solid var(--border-color)',
                       background: fixerSize === s ? 'rgba(59, 130, 246, 0.15)' : 'var(--bg-main)',
                       color: 'var(--text-main)',
                       fontWeight: 600,
@@ -504,11 +557,25 @@ export default function DeadPixelTestPage() {
 
         {/* Dead vs Stuck vs Hot Pixel Comparison */}
         <div style={{ ...cardStyle, marginTop: '24px' }}>
-          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 14px 0' }}>{t('guideTableTitle')}</h2>
+          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 14px 0' }}>
+            {t('guideTableTitle')}
+          </h2>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('colType')}</th>
                   <th style={{ padding: '12px' }}>{t('colAppearance')}</th>
                   <th style={{ padding: '12px' }}>{t('colFixable')}</th>
@@ -518,17 +585,23 @@ export default function DeadPixelTestPage() {
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
                   <td style={{ padding: '12px', fontWeight: 700 }}>{t('type_dead')}</td>
                   <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('app_dead')}</td>
-                  <td style={{ padding: '12px', color: '#f87171', fontWeight: 600 }}>{t('fix_dead')}</td>
+                  <td style={{ padding: '12px', color: '#f87171', fontWeight: 600 }}>
+                    {t('fix_dead')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
                   <td style={{ padding: '12px', fontWeight: 700 }}>{t('type_stuck')}</td>
                   <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('app_stuck')}</td>
-                  <td style={{ padding: '12px', color: '#34d399', fontWeight: 600 }}>{t('fix_stuck')}</td>
+                  <td style={{ padding: '12px', color: '#34d399', fontWeight: 600 }}>
+                    {t('fix_stuck')}
+                  </td>
                 </tr>
                 <tr>
                   <td style={{ padding: '12px', fontWeight: 700 }}>{t('type_hot')}</td>
                   <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('app_hot')}</td>
-                  <td style={{ padding: '12px', color: '#fbbf24', fontWeight: 600 }}>{t('fix_hot')}</td>
+                  <td style={{ padding: '12px', color: '#fbbf24', fontWeight: 600 }}>
+                    {t('fix_hot')}
+                  </td>
                 </tr>
               </tbody>
             </table>
@@ -550,26 +623,61 @@ export default function DeadPixelTestPage() {
             gap: '12px',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.88rem', fontWeight: 600 }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px',
+              fontSize: '0.88rem',
+              fontWeight: 600,
+            }}
+          >
             <Activity size={17} color="#60a5fa" />
             <span>{t('hubPrompt')}</span>
           </div>
           <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
             <Link
+              prefetch={false}
               href="/tools/keyboard-tester-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#60a5fa', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#60a5fa',
+                textDecoration: 'none',
+              }}
             >
               {t('linkKeyboard')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/webcam-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#34d399',
+                textDecoration: 'none',
+              }}
             >
               {t('linkWebcam')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/mic-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#fbbf24', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#fbbf24',
+                textDecoration: 'none',
+              }}
             >
               {t('linkMic')} <ArrowRight size={14} />
             </Link>

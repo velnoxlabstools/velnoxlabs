@@ -1136,6 +1136,7 @@ export default function MonthlyBudgetPlannerPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

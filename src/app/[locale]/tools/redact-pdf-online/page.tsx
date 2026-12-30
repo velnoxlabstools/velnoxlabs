@@ -1311,6 +1311,7 @@ export default function RedactPdfPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/pdf-editor-sign-fill"
               style={{
                 display: 'flex',
@@ -1331,6 +1332,7 @@ export default function RedactPdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/compress-pdf-online"
               style={{
                 display: 'flex',
@@ -1351,6 +1353,7 @@ export default function RedactPdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-merge-split-organizer"
               style={{
                 display: 'flex',
@@ -1371,6 +1374,7 @@ export default function RedactPdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-scan-cleaner"
               style={{
                 display: 'flex',

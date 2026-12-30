@@ -978,6 +978,7 @@ export default function WordToPdfConverterPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/pdf-to-word-converter"
               style={{
                 display: 'flex',
@@ -998,6 +999,7 @@ export default function WordToPdfConverterPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/compress-pdf-online"
               style={{
                 display: 'flex',
@@ -1018,6 +1020,7 @@ export default function WordToPdfConverterPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-merge-split-organizer"
               style={{
                 display: 'flex',
@@ -1038,6 +1041,7 @@ export default function WordToPdfConverterPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/image-to-pdf"
               style={{
                 display: 'flex',

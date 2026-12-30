@@ -36,6 +36,7 @@ export function RelatedToolsSection({ tools }: RelatedToolsSectionProps) {
         {tools.map((t) => (
           <li key={t.id}>
             <Link
+              prefetch={false}
               href={`/tools/${t.slug}`}
               style={{
                 display: 'block',

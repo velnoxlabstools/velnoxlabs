@@ -507,6 +507,7 @@ export default function HeicToJpgPngConverterPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

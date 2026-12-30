@@ -109,6 +109,7 @@ export async function Footer() {
                 {group.links.map((link) => (
                   <li key={link.id} style={{ marginBottom: 'var(--space-2)' }}>
                     <Link
+                      prefetch={false}
                       href={link.href}
                       style={{
                         fontSize: 'var(--font-size-sm)',
@@ -140,6 +141,7 @@ export async function Footer() {
               {navigationConfig.legal.map((link) => (
                 <li key={link.id} style={{ marginBottom: 'var(--space-2)' }}>
                   <Link
+                    prefetch={false}
                     href={link.href}
                     style={{
                       fontSize: 'var(--font-size-sm)',

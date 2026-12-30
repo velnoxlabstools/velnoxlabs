@@ -1,17 +1,24 @@
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations('AboutPage');
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: 'AboutPage' });
   return {
     title: t('metaTitle'),
     description: t('metaDescription'),
   };
 }
 
-export default async function AboutPage() {
-  const t = await getTranslations('AboutPage');
+export default async function AboutPage({ params }: PageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'AboutPage' });
 
   return (
     <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-main)] py-16 px-4 sm:px-6 lg:px-8">
@@ -77,6 +84,7 @@ export default async function AboutPage() {
         {/* CTA Button */}
         <div className="pt-8 text-center">
           <Link
+            prefetch={false}
             href="/tools"
             className="inline-flex items-center justify-center rounded-lg bg-cyan-600 px-6 py-3 text-sm font-medium text-white hover:bg-cyan-500 transition-colors shadow-sm"
           >

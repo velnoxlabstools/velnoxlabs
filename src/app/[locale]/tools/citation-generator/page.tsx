@@ -1845,6 +1845,7 @@ export default function CitationGeneratorPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

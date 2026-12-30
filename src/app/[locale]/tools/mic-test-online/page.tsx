@@ -925,6 +925,7 @@ export default function MicTestOnlinePage() {
           <span style={{ opacity: 0.85 }}>{tUI('crossPromoText')}</span>
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px', flexWrap: 'wrap' }}>
             <Link
+              prefetch={false}
               href={`/${locale}/tools/webcam-test-online`}
               style={{
                 display: 'inline-flex',
@@ -939,6 +940,7 @@ export default function MicTestOnlinePage() {
               <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href={`/${locale}/tools/fix-my-speaker`}
               style={{
                 display: 'inline-flex',

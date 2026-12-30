@@ -143,6 +143,7 @@ export function ContentBlockRenderer({ block }: ContentBlockRendererProps) {
           {block.links.map((l) => (
             <li key={l.href}>
               <Link
+                prefetch={false}
                 href={l.href}
                 style={{
                   display: 'inline-flex',

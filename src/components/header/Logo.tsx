@@ -8,6 +8,7 @@ interface LogoProps {
 export function Logo({ className }: LogoProps) {
   return (
     <Link
+      prefetch={false}
       href="/"
       className={className}
       aria-label={`${APP_NAME} home`}

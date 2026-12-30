@@ -1,32 +1,42 @@
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { tools } from '@/data/tools';
 import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
-export async function generateMetadata(): Promise<Metadata> {
-  return buildLocalePageMetadata('/tools', 'ToolsPage', 'title', 'subtitle');
+interface PageProps {
+  params: Promise<{ locale: string }>;
 }
 
-export default async function ToolsPage() {
-  const t = await getTranslations('ToolsPage');
-  const tTools = await getTranslations('Tools');
-  const tToolUI = await getTranslations('ToolUI');
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  return buildLocalePageMetadata('/tools', 'ToolsPage', 'title', 'subtitle', locale);
+}
+
+export default async function ToolsPage({ params }: PageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'ToolsPage' });
+  const tTools = await getTranslations({ locale, namespace: 'Tools' });
+  const tToolUI = await getTranslations({ locale, namespace: 'ToolUI' });
   const publishedTools = tools.filter((tool) => tool.status === 'published');
 
   // Helper: get translated tool name
   const getToolName = (slug: string, fallback: string) => {
     try {
-      if (tTools.has(`${slug}.name` as any)) {
-        return tTools(`${slug}.name` as any);
+      const kName = `${slug}.name` as Parameters<typeof tTools>[0];
+      if (tTools.has(kName)) {
+        return tTools(kName);
       }
-      if (tTools.has(`${slug}.title` as any)) {
-        return tTools(`${slug}.title` as any);
+      const kTitle = `${slug}.title` as Parameters<typeof tTools>[0];
+      if (tTools.has(kTitle)) {
+        return tTools(kTitle);
       }
       const camelSlug = slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.title` as any)) {
-        return tToolUI(`${camelSlug}.title` as any);
+      const kUi = `${camelSlug}.title` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        return tToolUI(kUi);
       }
       return fallback;
     } catch {
@@ -37,15 +47,18 @@ export default async function ToolsPage() {
   // Helper: get translated tool description
   const getToolDesc = (slug: string, fallback: string) => {
     try {
-      if (tTools.has(`${slug}.description` as any)) {
-        return tTools(`${slug}.description` as any);
+      const kDesc = `${slug}.description` as Parameters<typeof tTools>[0];
+      if (tTools.has(kDesc)) {
+        return tTools(kDesc);
       }
-      if (tTools.has(`${slug}.subtitle` as any)) {
-        return tTools(`${slug}.subtitle` as any);
+      const kSub = `${slug}.subtitle` as Parameters<typeof tTools>[0];
+      if (tTools.has(kSub)) {
+        return tTools(kSub);
       }
       const camelSlug = slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.subtitle` as any)) {
-        return tToolUI(`${camelSlug}.subtitle` as any);
+      const kUi = `${camelSlug}.subtitle` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        return tToolUI(kUi);
       }
       return fallback;
     } catch {
@@ -62,12 +75,14 @@ export default async function ToolsPage() {
     let key = catId.replace('cat-', '');
     if (key === 'media') key = 'image';
     try {
-      if (t.has(`categories.${key}` as any)) {
-        return t(`categories.${key}` as any);
+      const k1 = `categories.${key}` as Parameters<typeof t>[0];
+      if (t.has(k1)) {
+        return t(k1);
       }
       const rawKey = catId.replace('cat-', '');
-      if (t.has(`categories.${rawKey}` as any)) {
-        return t(`categories.${rawKey}` as any);
+      const k2 = `categories.${rawKey}` as Parameters<typeof t>[0];
+      if (t.has(k2)) {
+        return t(k2);
       }
       return key.charAt(0).toUpperCase() + key.slice(1);
     } catch {
@@ -113,6 +128,7 @@ export default async function ToolsPage() {
                 </p>
               </div>
               <Link
+                prefetch={false}
                 href={`/tools/${tool.slug}`}
                 className="text-sm font-semibold text-emerald-500 hover:text-emerald-400 mt-auto transition-colors"
               >

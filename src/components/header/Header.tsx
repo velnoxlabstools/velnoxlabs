@@ -92,6 +92,7 @@ export function Header() {
 
               {navigationConfig.cta && (
                 <Link
+                  prefetch={false}
                   href={navigationConfig.cta.href}
                   className="hidden md:inline-flex"
                   style={{

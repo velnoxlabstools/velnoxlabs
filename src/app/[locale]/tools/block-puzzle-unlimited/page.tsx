@@ -1399,6 +1399,7 @@ export default function BlockPuzzleUnlimitedPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/wordle-unlimited-game"
               style={{
                 display: 'flex',
@@ -1419,6 +1420,7 @@ export default function BlockPuzzleUnlimitedPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/brain-games-online"
               style={{
                 display: 'flex',
@@ -1439,6 +1441,7 @@ export default function BlockPuzzleUnlimitedPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/reaction-time-test"
               style={{
                 display: 'flex',

@@ -4,6 +4,8 @@ import { getTool } from '@/services/tools';
 import { routing } from '@/i18n/routing';
 import { getLocalizedUrl } from '@/seo/tool-metadata';
 
+export const revalidate = 86400;
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = getAllRoutes();
   const entries: MetadataRoute.Sitemap = [];
@@ -19,7 +21,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
         url: getLocalizedUrl(locale, r.path),
         lastModified: toolRecord?.updatedAt ? new Date(toolRecord.updatedAt) : undefined,
         changeFrequency: r.changeFrequency,
-        priority: locale === routing.defaultLocale ? r.priority : Math.max(0.1, Number(((r.priority ?? 0.5) - 0.1).toFixed(1))),
+        priority:
+          locale === routing.defaultLocale
+            ? r.priority
+            : Math.max(0.1, Number(((r.priority ?? 0.5) - 0.1).toFixed(1))),
         alternates: {
           languages,
         },

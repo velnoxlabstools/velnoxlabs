@@ -94,6 +94,7 @@ export default function SearchBar() {
         >
           {results.map((tool) => (
             <Link
+              prefetch={false}
               key={tool.slug}
               href={`/tools/${tool.slug}`}
               onClick={() => {

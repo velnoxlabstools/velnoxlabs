@@ -1670,6 +1670,7 @@ export default function StudyTimetablePlannerPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

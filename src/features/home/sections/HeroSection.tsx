@@ -79,6 +79,7 @@ export function HeroSection({ config, stats }: HeroSectionProps) {
             }}
           >
             <Link
+              prefetch={false}
               href={config.primaryCta.href}
               className="ui-btn"
               style={{
@@ -98,6 +99,7 @@ export function HeroSection({ config, stats }: HeroSectionProps) {
               {config.primaryCta.label}
             </Link>
             <Link
+              prefetch={false}
               href={config.secondaryCta.href}
               className="ui-btn"
               style={{

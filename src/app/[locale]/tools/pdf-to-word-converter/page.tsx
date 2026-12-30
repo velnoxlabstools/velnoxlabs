@@ -890,6 +890,7 @@ export default function PdfToWordConverterPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/pdf-merge-split-organizer"
               style={{
                 display: 'flex',
@@ -910,6 +911,7 @@ export default function PdfToWordConverterPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/compress-pdf-online"
               style={{
                 display: 'flex',
@@ -930,6 +932,7 @@ export default function PdfToWordConverterPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-scan-cleaner"
               style={{
                 display: 'flex',

@@ -1338,6 +1338,7 @@ export default function MinesweeperOnlinePage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/block-puzzle-unlimited"
               style={{
                 display: 'flex',
@@ -1358,6 +1359,7 @@ export default function MinesweeperOnlinePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/watermelon-merge-game"
               style={{
                 display: 'flex',
@@ -1378,6 +1380,7 @@ export default function MinesweeperOnlinePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/draw-perfect-circle-game"
               style={{
                 display: 'flex',

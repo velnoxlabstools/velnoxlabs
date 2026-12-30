@@ -1162,6 +1162,7 @@ export default function BrainGamesOnlinePage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/wordle-unlimited-game`}
             style={{
               display: 'inline-flex',

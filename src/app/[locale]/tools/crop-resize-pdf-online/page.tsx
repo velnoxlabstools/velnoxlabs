@@ -1338,6 +1338,7 @@ export default function CropResizePdfPage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/pdf-merge-split-organizer"
               style={{
                 display: 'flex',
@@ -1358,6 +1359,7 @@ export default function CropResizePdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/compress-pdf-online"
               style={{
                 display: 'flex',
@@ -1378,6 +1380,7 @@ export default function CropResizePdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-to-image-online"
               style={{
                 display: 'flex',
@@ -1398,6 +1401,7 @@ export default function CropResizePdfPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/pdf-editor-sign-fill"
               style={{
                 display: 'flex',

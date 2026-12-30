@@ -198,7 +198,22 @@ export default function WaistToHeightBodyFatPage() {
       leanMassLbs,
       markerPct,
     };
-  }, [age, unit, gender, heightCm, waistCm, neckCm, hipCm, weightKg, heightFt, heightIn, waistIn, neckIn, hipIn, weightLbs]);
+  }, [
+    age,
+    unit,
+    gender,
+    heightCm,
+    waistCm,
+    neckCm,
+    hipCm,
+    weightKg,
+    heightFt,
+    heightIn,
+    waistIn,
+    neckIn,
+    hipIn,
+    weightLbs,
+  ]);
 
   const handleCopy = async () => {
     const summary = [
@@ -327,92 +342,279 @@ export default function WaistToHeightBodyFatPage() {
         >
           {/* Left: Body Measurements */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
+            <div
+              style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}
+            >
               <Ruler size={20} color="#60a5fa" />
-              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+              <h2
+                style={{
+                  fontSize: '1.15rem',
+                  fontWeight: 700,
+                  color: 'var(--text-main)',
+                  margin: 0,
+                }}
+              >
                 {t('inputTitle')}
               </h2>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr',
+                gap: '14px',
+                marginBottom: '16px',
+              }}
+            >
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('ageLabel')}
                 </label>
-                <input type="number" min={10} max={100} value={age} onChange={(e) => setAge(e.target.value)} style={inputStyle} />
+                <input
+                  type="number"
+                  min={10}
+                  max={100}
+                  value={age}
+                  onChange={(e) => setAge(e.target.value)}
+                  style={inputStyle}
+                />
               </div>
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {unit === 'metric' ? t('weightKgLabel') : t('weightLbsLabel')}
                 </label>
                 {unit === 'metric' ? (
-                  <input type="number" min={25} max={300} value={weightKg} onChange={(e) => setWeightKg(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={25}
+                    max={300}
+                    value={weightKg}
+                    onChange={(e) => setWeightKg(e.target.value)}
+                    style={inputStyle}
+                  />
                 ) : (
-                  <input type="number" min={55} max={660} value={weightLbs} onChange={(e) => setWeightLbs(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={55}
+                    max={660}
+                    value={weightLbs}
+                    onChange={(e) => setWeightLbs(e.target.value)}
+                    style={inputStyle}
+                  />
                 )}
               </div>
             </div>
 
             {unit === 'metric' ? (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '14px',
+                  marginBottom: '16px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightCmLabel')}
                   </label>
-                  <input type="number" min={100} max={240} value={heightCm} onChange={(e) => setHeightCm(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={100}
+                    max={240}
+                    value={heightCm}
+                    onChange={(e) => setHeightCm(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('waistCmLabel')}
                   </label>
-                  <input type="number" min={40} max={200} value={waistCm} onChange={(e) => setWaistCm(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={40}
+                    max={200}
+                    value={waistCm}
+                    onChange={(e) => setWaistCm(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               </div>
             ) : (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1.2fr', gap: '10px', marginBottom: '16px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr 1.2fr',
+                  gap: '10px',
+                  marginBottom: '16px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightFtLabel')}
                   </label>
-                  <input type="number" min={3} max={8} value={heightFt} onChange={(e) => setHeightFt(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={3}
+                    max={8}
+                    value={heightFt}
+                    onChange={(e) => setHeightFt(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightInLabel')}
                   </label>
-                  <input type="number" min={0} max={11} value={heightIn} onChange={(e) => setHeightIn(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={0}
+                    max={11}
+                    value={heightIn}
+                    onChange={(e) => setHeightIn(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('waistInLabel')}
                   </label>
-                  <input type="number" step="0.1" min={18} max={80} value={waistIn} onChange={(e) => setWaistIn(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    step="0.1"
+                    min={18}
+                    max={80}
+                    value={waistIn}
+                    onChange={(e) => setWaistIn(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               </div>
             )}
 
             {/* Neck & Hip (Navy Body Fat Inputs) */}
-            <div style={{ display: 'grid', gridTemplateColumns: gender === 'female' ? '1fr 1fr' : '1fr', gap: '14px', marginBottom: '14px' }}>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: gender === 'female' ? '1fr 1fr' : '1fr',
+                gap: '14px',
+                marginBottom: '14px',
+              }}
+            >
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {unit === 'metric' ? t('neckCmLabel') : t('neckInLabel')}
                 </label>
                 {unit === 'metric' ? (
-                  <input type="number" min={20} max={80} value={neckCm} onChange={(e) => setNeckCm(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={20}
+                    max={80}
+                    value={neckCm}
+                    onChange={(e) => setNeckCm(e.target.value)}
+                    style={inputStyle}
+                  />
                 ) : (
-                  <input type="number" step="0.1" min={8} max={32} value={neckIn} onChange={(e) => setNeckIn(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    step="0.1"
+                    min={8}
+                    max={32}
+                    value={neckIn}
+                    onChange={(e) => setNeckIn(e.target.value)}
+                    style={inputStyle}
+                  />
                 )}
               </div>
 
               {gender === 'female' && (
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {unit === 'metric' ? t('hipCmLabel') : t('hipInLabel')}
                   </label>
                   {unit === 'metric' ? (
-                    <input type="number" min={50} max={200} value={hipCm} onChange={(e) => setHipCm(e.target.value)} style={inputStyle} />
+                    <input
+                      type="number"
+                      min={50}
+                      max={200}
+                      value={hipCm}
+                      onChange={(e) => setHipCm(e.target.value)}
+                      style={inputStyle}
+                    />
                   ) : (
-                    <input type="number" step="0.1" min={20} max={80} value={hipIn} onChange={(e) => setHipIn(e.target.value)} style={inputStyle} />
+                    <input
+                      type="number"
+                      step="0.1"
+                      min={20}
+                      max={80}
+                      value={hipIn}
+                      onChange={(e) => setHipIn(e.target.value)}
+                      style={inputStyle}
+                    />
                   )}
                 </div>
               )}
@@ -436,10 +638,24 @@ export default function WaistToHeightBodyFatPage() {
           {/* Right: Results */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
             <div style={cardStyle}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginBottom: '18px',
+                }}
+              >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <Calculator size={20} color="#34d399" />
-                  <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                  <h2
+                    style={{
+                      fontSize: '1.15rem',
+                      fontWeight: 700,
+                      color: 'var(--text-main)',
+                      margin: 0,
+                    }}
+                  >
                     {t('resultsTitle')}
                   </h2>
                 </div>
@@ -466,7 +682,14 @@ export default function WaistToHeightBodyFatPage() {
               </div>
 
               {/* WHtR + Ideal Waist + Body Fat Cards */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '12px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+                  gap: '12px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div
                   style={{
                     padding: '16px',
@@ -475,7 +698,9 @@ export default function WaistToHeightBodyFatPage() {
                     border: `1px solid ${results.zone.border}`,
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('whtrResultLabel')}
                   </div>
                   <div style={{ fontSize: '1.85rem', fontWeight: 800, color: results.zone.color }}>
@@ -494,7 +719,9 @@ export default function WaistToHeightBodyFatPage() {
                     border: '1px solid rgba(16, 185, 129, 0.3)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('idealWaistLabel')}
                   </div>
                   <div style={{ fontSize: '1.35rem', fontWeight: 800, color: '#34d399' }}>
@@ -502,7 +729,9 @@ export default function WaistToHeightBodyFatPage() {
                       ? `${results.idealMinCm}–${results.idealMaxCm} cm`
                       : `${results.idealMinIn}–${results.idealMaxIn} in`}
                   </div>
-                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t('idealWaistSub')}</div>
+                  <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                    {t('idealWaistSub')}
+                  </div>
                 </div>
 
                 <div
@@ -513,7 +742,9 @@ export default function WaistToHeightBodyFatPage() {
                     border: '1px solid rgba(59, 130, 246, 0.3)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('bodyFatResultLabel')}
                   </div>
                   <div style={{ fontSize: '1.75rem', fontWeight: 800, color: '#60a5fa' }}>
@@ -527,10 +758,20 @@ export default function WaistToHeightBodyFatPage() {
 
               {/* WHtR Visual Scale */}
               <div style={{ marginBottom: '16px' }}>
-                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+                <div
+                  style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '8px' }}
+                >
                   {t('whtrScaleTitle')}
                 </div>
-                <div style={{ position: 'relative', height: '12px', borderRadius: '999px', overflow: 'hidden', display: 'flex' }}>
+                <div
+                  style={{
+                    position: 'relative',
+                    height: '12px',
+                    borderRadius: '999px',
+                    overflow: 'hidden',
+                    display: 'flex',
+                  }}
+                >
                   <div style={{ width: '12.5%', background: '#60a5fa' }} />
                   <div style={{ width: '20%', background: '#38bdf8' }} />
                   <div style={{ width: '17.5%', background: '#34d399' }} />
@@ -552,7 +793,14 @@ export default function WaistToHeightBodyFatPage() {
                     }}
                   />
                 </div>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    fontSize: '0.72rem',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <span>0.30</span>
                   <span>0.40</span>
                   <span>0.50</span>
@@ -563,14 +811,32 @@ export default function WaistToHeightBodyFatPage() {
 
               {/* Lean Mass vs Fat Mass */}
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
-                <div style={{ padding: '12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('leanMassLabel')}</div>
+                <div
+                  style={{
+                    padding: '12px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                    {t('leanMassLabel')}
+                  </div>
                   <div style={{ fontSize: '1.2rem', fontWeight: 700, color: '#34d399' }}>
                     {unit === 'metric' ? `${results.leanMassKg} kg` : `${results.leanMassLbs} lbs`}
                   </div>
                 </div>
-                <div style={{ padding: '12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('fatMassLabel')}</div>
+                <div
+                  style={{
+                    padding: '12px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                    {t('fatMassLabel')}
+                  </div>
                   <div style={{ fontSize: '1.2rem', fontWeight: 700, color: '#fbbf24' }}>
                     {unit === 'metric' ? `${results.fatMassKg} kg` : `${results.fatMassLbs} lbs`}
                   </div>
@@ -590,20 +856,46 @@ export default function WaistToHeightBodyFatPage() {
                 gap: '10px',
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.86rem', color: 'var(--text-main)' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  fontSize: '0.86rem',
+                  color: 'var(--text-main)',
+                }}
+              >
                 <Scale size={17} color="#60a5fa" />
                 <span>{t('crossLinkPrompt')}</span>
               </div>
               <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
                 <Link
+                  prefetch={false}
                   href="/tools/bmi-calculator"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#60a5fa', textDecoration: 'none' }}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    fontSize: '0.85rem',
+                    fontWeight: 700,
+                    color: '#60a5fa',
+                    textDecoration: 'none',
+                  }}
                 >
                   {t('bmiLinkCta')} <ArrowRight size={14} />
                 </Link>
                 <Link
+                  prefetch={false}
                   href="/tools/tdee-bmr-calculator"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    fontSize: '0.85rem',
+                    fontWeight: 700,
+                    color: '#34d399',
+                    textDecoration: 'none',
+                  }}
                 >
                   {t('tdeeLinkCta')} <ArrowRight size={14} />
                 </Link>
@@ -616,14 +908,28 @@ export default function WaistToHeightBodyFatPage() {
         <div style={{ ...cardStyle, marginTop: '28px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
             <Activity size={20} color="#34d399" />
-            <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+            <h2
+              style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}
+            >
               {t('chartTitle')}
             </h2>
           </div>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('chartColRange')}</th>
                   <th style={{ padding: '12px' }}>{t('chartColCategory')}</th>
                   <th style={{ padding: '12px' }}>{t('chartColMeaning')}</th>
@@ -633,27 +939,48 @@ export default function WaistToHeightBodyFatPage() {
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
                   <td style={{ padding: '12px', fontWeight: 700, color: '#60a5fa' }}>&lt; 0.35</td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('zone_verySlim')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('chartDesc_verySlim')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('chartDesc_verySlim')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#38bdf8' }}>0.35 – 0.42</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#38bdf8' }}>
+                    0.35 – 0.42
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('zone_slim')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('chartDesc_slim')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('chartDesc_slim')}
+                  </td>
                 </tr>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', background: 'rgba(16, 185, 129, 0.08)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>0.43 – 0.49</td>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    background: 'rgba(16, 185, 129, 0.08)',
+                  }}
+                >
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>
+                    0.43 – 0.49
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('zone_healthy')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('chartDesc_healthy')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('chartDesc_healthy')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#fbbf24' }}>0.50 – 0.59</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#fbbf24' }}>
+                    0.50 – 0.59
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('zone_overweight')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('chartDesc_overweight')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('chartDesc_overweight')}
+                  </td>
                 </tr>
                 <tr>
                   <td style={{ padding: '12px', fontWeight: 700, color: '#f87171' }}>&ge; 0.60</td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('zone_highRisk')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('chartDesc_highRisk')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('chartDesc_highRisk')}
+                  </td>
                 </tr>
               </tbody>
             </table>
@@ -674,7 +1001,9 @@ export default function WaistToHeightBodyFatPage() {
           }}
         >
           <ShieldCheck size={20} color="#34d399" style={{ flexShrink: 0, marginTop: '2px' }} />
-          <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+          <p
+            style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}
+          >
             {t('medicalDisclaimer')}
           </p>
         </div>

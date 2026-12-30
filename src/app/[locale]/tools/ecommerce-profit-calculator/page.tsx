@@ -1591,6 +1591,7 @@ export default function EcommerceProfitCalculatorPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

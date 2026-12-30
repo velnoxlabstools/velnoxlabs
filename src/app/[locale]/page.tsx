@@ -1,19 +1,26 @@
 import type { Metadata } from 'next';
 import { Link } from '@/i18n/navigation';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { GlobalContainer } from '@/components/layout';
 import { tools } from '@/data/tools';
 import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
-export async function generateMetadata(): Promise<Metadata> {
-  return buildLocalePageMetadata('/', 'HomePage', 'heroTitle', 'heroSubtitle');
+interface PageProps {
+  params: Promise<{ locale: string }>;
 }
 
-export default async function Home() {
-  const t = await getTranslations('HomePage');
-  const tTools = await getTranslations('Tools');
-  const tToolUI = await getTranslations('ToolUI');
-  const tCategories = await getTranslations('Categories');
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  return buildLocalePageMetadata('/', 'HomePage', 'heroTitle', 'heroSubtitle', locale);
+}
+
+export default async function Home({ params }: PageProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: 'HomePage' });
+  const tTools = await getTranslations({ locale, namespace: 'Tools' });
+  const tToolUI = await getTranslations({ locale, namespace: 'ToolUI' });
+  const tCategories = await getTranslations({ locale, namespace: 'Categories' });
   const publishedTools = tools.filter((tool) => tool.status === 'published');
 
   const popularTools = publishedTools.filter((tool) => tool.popular).slice(0, 6);
@@ -27,12 +34,14 @@ export default async function Home() {
     let key = catId.replace('cat-', '');
     if (key === 'media') key = 'image';
     try {
-      if (tCategories.has(`categories.${key}.name` as any)) {
-        return tCategories(`categories.${key}.name` as any);
+      const k1 = `categories.${key}.name` as Parameters<typeof tCategories>[0];
+      if (tCategories.has(k1)) {
+        return tCategories(k1);
       }
       const rawKey = catId.replace('cat-', '');
-      if (tCategories.has(`categories.${rawKey}.name` as any)) {
-        return tCategories(`categories.${rawKey}.name` as any);
+      const k2 = `categories.${rawKey}.name` as Parameters<typeof tCategories>[0];
+      if (tCategories.has(k2)) {
+        return tCategories(k2);
       }
       return key.charAt(0).toUpperCase() + key.slice(1);
     } catch {
@@ -43,15 +52,18 @@ export default async function Home() {
   // Helper: get translated tool name
   const getToolName = (slug: string, fallback: string) => {
     try {
-      if (tTools.has(`${slug}.name` as any)) {
-        return tTools(`${slug}.name` as any);
+      const kName = `${slug}.name` as Parameters<typeof tTools>[0];
+      if (tTools.has(kName)) {
+        return tTools(kName);
       }
-      if (tTools.has(`${slug}.title` as any)) {
-        return tTools(`${slug}.title` as any);
+      const kTitle = `${slug}.title` as Parameters<typeof tTools>[0];
+      if (tTools.has(kTitle)) {
+        return tTools(kTitle);
       }
       const camelSlug = slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.title` as any)) {
-        return tToolUI(`${camelSlug}.title` as any);
+      const kUi = `${camelSlug}.title` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        return tToolUI(kUi);
       }
       return fallback;
     } catch {
@@ -62,15 +74,18 @@ export default async function Home() {
   // Helper: get translated tool description
   const getToolDesc = (slug: string, fallback: string) => {
     try {
-      if (tTools.has(`${slug}.description` as any)) {
-        return tTools(`${slug}.description` as any);
+      const kDesc = `${slug}.description` as Parameters<typeof tTools>[0];
+      if (tTools.has(kDesc)) {
+        return tTools(kDesc);
       }
-      if (tTools.has(`${slug}.subtitle` as any)) {
-        return tTools(`${slug}.subtitle` as any);
+      const kSub = `${slug}.subtitle` as Parameters<typeof tTools>[0];
+      if (tTools.has(kSub)) {
+        return tTools(kSub);
       }
       const camelSlug = slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.subtitle` as any)) {
-        return tToolUI(`${camelSlug}.subtitle` as any);
+      const kUi = `${camelSlug}.subtitle` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        return tToolUI(kUi);
       }
       return fallback;
     } catch {
@@ -215,6 +230,7 @@ export default async function Home() {
                     </p>
                   </div>
                   <Link
+                    prefetch={false}
                     href={`/tools/${tool.slug}`}
                     className="text-sm font-semibold text-emerald-500 hover:text-emerald-400 mt-auto transition-colors"
                   >
@@ -267,6 +283,7 @@ export default async function Home() {
                     </p>
                   </div>
                   <Link
+                    prefetch={false}
                     href={`/tools/${tool.slug}`}
                     className="text-sm font-semibold text-emerald-500 hover:text-emerald-400 mt-auto transition-colors"
                   >
@@ -306,6 +323,7 @@ export default async function Home() {
                 </p>
               </div>
               <Link
+                prefetch={false}
                 href={`/tools/${tool.slug}`}
                 className="text-sm font-semibold text-emerald-500 hover:text-emerald-400 mt-auto transition-colors"
               >

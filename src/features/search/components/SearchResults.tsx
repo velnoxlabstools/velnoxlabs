@@ -11,6 +11,7 @@ interface SearchResultsProps {
 function HitCard({ hit }: { hit: SearchHit }) {
   return (
     <Link
+      prefetch={false}
       href={hit.href}
       style={{
         display: 'block',

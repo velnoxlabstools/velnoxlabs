@@ -1395,6 +1395,7 @@ export default function SocialMediaTrendsExplorerPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

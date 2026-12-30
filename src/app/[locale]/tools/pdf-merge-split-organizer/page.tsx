@@ -818,6 +818,7 @@ export default function PdfMergeSplitOrganizerPage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/image-to-pdf`}
             style={{
               display: 'inline-flex',

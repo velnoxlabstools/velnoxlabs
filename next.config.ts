@@ -48,7 +48,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/(.*)\\.(js|css|woff2|avif|webp|png|svg)',
+        source: '/(.*)\\.(js|css|woff2|avif|webp|png|svg|ico|jpg|jpeg|gif)',
         headers: [
           {
             key: 'Cache-Control',
@@ -57,12 +57,33 @@ const nextConfig: NextConfig = {
         ],
       },
       {
+        source: '/(workers|sounds)/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: isProd
+              ? 'public, max-age=604800, s-maxage=2592000, stale-while-revalidate=86400'
+              : 'no-cache',
+          },
+        ],
+      },
+      {
         source: '/sitemap.xml',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=3600, s-maxage=3600' }],
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800',
+          },
+        ],
       },
       {
         source: '/robots.txt',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }],
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800',
+          },
+        ],
       },
     ];
   },

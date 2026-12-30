@@ -579,6 +579,7 @@ export default function CpsTestOnlinePage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/brain-games-online`}
             style={{
               display: 'inline-flex',

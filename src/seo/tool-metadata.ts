@@ -56,11 +56,11 @@ function resolveToolStrings(
   return { title, description };
 }
 
-export async function buildToolMetadata(slug: string): Promise<Metadata> {
-  const [locale, tTools, tToolUI] = await Promise.all([
-    getLocale(),
-    getTranslations('Tools'),
-    getTranslations('ToolUI'),
+export async function buildToolMetadata(slug: string, explicitLocale?: string): Promise<Metadata> {
+  const locale = explicitLocale ?? (await getLocale());
+  const [tTools, tToolUI] = await Promise.all([
+    getTranslations({ locale, namespace: 'Tools' }),
+    getTranslations({ locale, namespace: 'ToolUI' }),
   ]);
 
   const { title, description } = resolveToolStrings(slug, tTools, tToolUI);
@@ -89,9 +89,11 @@ export async function buildLocalePageMetadata(
   pathWithoutLocale: string,
   namespace: string,
   titleKey: string,
-  descKey: string
+  descKey: string,
+  explicitLocale?: string
 ): Promise<Metadata> {
-  const [locale, t] = await Promise.all([getLocale(), getTranslations(namespace)]);
+  const locale = explicitLocale ?? (await getLocale());
+  const t = await getTranslations({ locale, namespace });
   const tryT = t as { has: (k: string) => boolean; (k: string): string };
   const title = tryT.has(titleKey) ? tryT(titleKey) : siteConfig.name;
   const description = tryT.has(descKey) ? tryT(descKey) : siteConfig.description;

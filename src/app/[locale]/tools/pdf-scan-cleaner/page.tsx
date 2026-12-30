@@ -457,6 +457,7 @@ export default function PdfScanCleanerPage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/compress-pdf-online`}
             style={{
               display: 'inline-flex',

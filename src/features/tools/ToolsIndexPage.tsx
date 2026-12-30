@@ -34,6 +34,7 @@ export function ToolsIndexPage() {
             {result.items.map((tool) => (
               <li key={tool.id}>
                 <Link
+                  prefetch={false}
                   href={`/tools/${tool.slug}`}
                   style={{
                     display: 'flex',

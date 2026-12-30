@@ -196,6 +196,7 @@ export function MobileNav({ open, onClose }: MobileNavProps) {
           ))}
           {navigationConfig.cta && (
             <Link
+              prefetch={false}
               href={navigationConfig.cta.href}
               onClick={onClose}
               style={{

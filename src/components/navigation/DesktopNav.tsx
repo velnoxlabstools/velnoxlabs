@@ -177,6 +177,7 @@ export function DesktopNav() {
                           {col.items.map((link) => (
                             <li key={link.id}>
                               <Link
+                                prefetch={false}
                                 href={link.href}
                                 role="menuitem"
                                 onClick={() => setOpenId(null)}

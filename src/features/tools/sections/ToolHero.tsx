@@ -64,6 +64,7 @@ export function ToolHero({ tool, category }: ToolHeroProps) {
           >
             {category && (
               <Link
+                prefetch={false}
                 href={`/categories/${category.slug}`}
                 style={{
                   fontSize: 'var(--font-size-sm)',

@@ -659,6 +659,7 @@ export default function Gta6NameGeneratorPage() {
         >
           <span style={{ opacity: 0.85 }}>{tUI('crossPromoText')}</span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/fancy-text-generator`}
             style={{
               display: 'inline-flex',

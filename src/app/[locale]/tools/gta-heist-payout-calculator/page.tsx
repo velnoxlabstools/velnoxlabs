@@ -700,6 +700,7 @@ export default function GtaHeistPayoutCalculatorPage() {
           </span>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
             <Link
+              prefetch={false}
               href={`/${locale}/tools/gta-6-name-generator`}
               style={{
                 display: 'inline-flex',
@@ -714,6 +715,7 @@ export default function GtaHeistPayoutCalculatorPage() {
               <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href={`/${locale}/tools/gta-photo-maker`}
               style={{
                 display: 'inline-flex',

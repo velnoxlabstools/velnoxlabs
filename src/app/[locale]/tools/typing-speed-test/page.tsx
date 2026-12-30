@@ -32,7 +32,7 @@ const BEST_WPM_KEY = 'velnoxlabs_typing_best_wpm_v1';
 
 function getInitialText(locale: string, mode: TypingMode, useEnglish: boolean): string {
   if (mode === 'code') return CODE_SNIPPETS[0];
-  const bank = useEnglish ? TYPING_BANKS.en : TYPING_BANKS[locale] ?? TYPING_BANKS.en;
+  const bank = useEnglish ? TYPING_BANKS.en : (TYPING_BANKS[locale] ?? TYPING_BANKS.en);
   if (mode === 'paragraph') return bank.paragraphs[0];
   return [...bank.words, ...bank.words].slice(0, 65).join(' ');
 }
@@ -93,8 +93,8 @@ export default function TypingSpeedTestPage() {
         ? Math.max(1, durationSec - timeLeft)
         : 0;
 
-    const wpm = elapsedSec > 0 ? Math.round((correctChars / 5) / (elapsedSec / 60)) : 0;
-    const rawWpm = elapsedSec > 0 ? Math.round((len / 5) / (elapsedSec / 60)) : 0;
+    const wpm = elapsedSec > 0 ? Math.round(correctChars / 5 / (elapsedSec / 60)) : 0;
+    const rawWpm = elapsedSec > 0 ? Math.round(len / 5 / (elapsedSec / 60)) : 0;
     const cpm = elapsedSec > 0 ? Math.round((correctChars / elapsedSec) * 60) : 0;
 
     return { correctChars, mistakes, accuracy, wpm, rawWpm, cpm };
@@ -108,7 +108,7 @@ export default function TypingSpeedTestPage() {
       for (let i = 0; i < finalTyped.length; i++) {
         if (finalTyped[i] === targetText[i]) correct++;
       }
-      const wpm = secUsed > 0 ? Math.round((correct / 5) / (secUsed / 60)) : 0;
+      const wpm = secUsed > 0 ? Math.round(correct / 5 / (secUsed / 60)) : 0;
       if (wpm > 0) {
         setBestWpm((prev) => {
           const next = Math.max(prev, wpm);
@@ -303,7 +303,8 @@ export default function TypingSpeedTestPage() {
                 style={{
                   padding: '8px 12px',
                   borderRadius: '10px',
-                  border: durationSec === sec ? '1px solid #10b981' : '1px solid var(--border-color)',
+                  border:
+                    durationSec === sec ? '1px solid #10b981' : '1px solid var(--border-color)',
                   background: durationSec === sec ? 'rgba(16, 185, 129, 0.16)' : 'var(--bg-card)',
                   color: durationSec === sec ? '#34d399' : 'var(--text-main)',
                   fontWeight: 700,
@@ -348,15 +349,25 @@ export default function TypingSpeedTestPage() {
           }}
         >
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statWpmLabel')}</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#60a5fa' }}>{stats.wpm}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statWpmLabel')}
+            </div>
+            <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#60a5fa' }}>
+              {stats.wpm}
+            </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statAccuracyLabel')}</div>
-            <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#34d399' }}>{stats.accuracy}%</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statAccuracyLabel')}
+            </div>
+            <div style={{ fontSize: '1.75rem', fontWeight: 900, color: '#34d399' }}>
+              {stats.accuracy}%
+            </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statTimeLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statTimeLabel')}
+            </div>
             <div
               style={{
                 display: 'inline-flex',
@@ -372,7 +383,9 @@ export default function TypingSpeedTestPage() {
             </div>
           </div>
           <div style={{ ...cardStyle, padding: '14px 16px', textAlign: 'center' }}>
-            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('statBestLabel')}</div>
+            <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+              {t('statBestLabel')}
+            </div>
             <div style={{ fontSize: '1.65rem', fontWeight: 900, color: '#a78bfa' }}>
               {bestWpm > 0 ? `${bestWpm} WPM` : '—'}
             </div>
@@ -464,11 +477,20 @@ export default function TypingSpeedTestPage() {
           /* Result Summary Card */
           <div style={{ ...cardStyle, textAlign: 'center', padding: '32px 24px' }}>
             <Award size={44} color="#34d399" style={{ margin: '0 auto 10px auto' }} />
-            <div style={{ fontSize: '0.95rem', color: 'var(--text-muted)' }}>{t('testCompleteTitle')}</div>
+            <div style={{ fontSize: '0.95rem', color: 'var(--text-muted)' }}>
+              {t('testCompleteTitle')}
+            </div>
             <div style={{ fontSize: '3.2rem', fontWeight: 900, color: '#60a5fa', margin: '4px 0' }}>
               {stats.wpm} WPM
             </div>
-            <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#34d399', marginBottom: '14px' }}>
+            <div
+              style={{
+                fontSize: '1.1rem',
+                fontWeight: 700,
+                color: '#34d399',
+                marginBottom: '14px',
+              }}
+            >
               {t(`rank_${rankKey}`)}
             </div>
 
@@ -500,7 +522,9 @@ export default function TypingSpeedTestPage() {
               </span>
             </div>
 
-            <div style={{ display: 'flex', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}>
+            <div
+              style={{ display: 'flex', justifyContent: 'center', gap: '12px', flexWrap: 'wrap' }}
+            >
               <button
                 type="button"
                 onClick={() => startFreshTest(mode, durationSec, useEnglish)}
@@ -559,26 +583,61 @@ export default function TypingSpeedTestPage() {
             gap: '12px',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '0.88rem', fontWeight: 600 }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '8px',
+              fontSize: '0.88rem',
+              fontWeight: 600,
+            }}
+          >
             <Keyboard size={17} color="#60a5fa" />
             <span>{t('crossLinkPrompt')}</span>
           </div>
           <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
             <Link
+              prefetch={false}
               href="/tools/keyboard-tester-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#60a5fa', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#60a5fa',
+                textDecoration: 'none',
+              }}
             >
               {t('linkKeyboard')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/reaction-time-test"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#34d399',
+                textDecoration: 'none',
+              }}
             >
               {t('linkReaction')} <ArrowRight size={14} />
             </Link>
             <Link
+              prefetch={false}
               href="/tools/cps-test-online"
-              style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.86rem', fontWeight: 700, color: '#fbbf24', textDecoration: 'none' }}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                fontSize: '0.86rem',
+                fontWeight: 700,
+                color: '#fbbf24',
+                textDecoration: 'none',
+              }}
             >
               {t('linkCps')} <ArrowRight size={14} />
             </Link>
@@ -587,11 +646,25 @@ export default function TypingSpeedTestPage() {
 
         {/* WPM Benchmark Table */}
         <div style={{ ...cardStyle, marginTop: '24px' }}>
-          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 14px 0' }}>{t('wpmTableTitle')}</h2>
+          <h2 style={{ fontSize: '1.15rem', fontWeight: 700, margin: '0 0 14px 0' }}>
+            {t('wpmTableTitle')}
+          </h2>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('colWpm')}</th>
                   <th style={{ padding: '12px' }}>{t('colLevel')}</th>
                   <th style={{ padding: '12px' }}>{t('colUsage')}</th>
@@ -599,29 +672,43 @@ export default function TypingSpeedTestPage() {
               </thead>
               <tbody>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#94a3b8' }}>&lt; 30 WPM</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#94a3b8' }}>
+                    &lt; 30 WPM
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('rank_beginner')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('desc_beginner')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('desc_beginner')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#60a5fa' }}>30 – 49 WPM</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#60a5fa' }}>
+                    30 – 49 WPM
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('rank_casual')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('desc_casual')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('desc_casual')}
+                  </td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>50 – 74 WPM</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>
+                    50 – 74 WPM
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('rank_fast')}</td>
                   <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('desc_fast')}</td>
                 </tr>
                 <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                  <td style={{ padding: '12px', fontWeight: 700, color: '#a78bfa' }}>75 – 99 WPM</td>
+                  <td style={{ padding: '12px', fontWeight: 700, color: '#a78bfa' }}>
+                    75 – 99 WPM
+                  </td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('rank_pro')}</td>
                   <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('desc_pro')}</td>
                 </tr>
                 <tr>
                   <td style={{ padding: '12px', fontWeight: 700, color: '#fbbf24' }}>100+ WPM</td>
                   <td style={{ padding: '12px', fontWeight: 600 }}>{t('rank_master')}</td>
-                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{t('desc_master')}</td>
+                  <td style={{ padding: '12px', color: 'var(--text-muted)' }}>
+                    {t('desc_master')}
+                  </td>
                 </tr>
               </tbody>
             </table>

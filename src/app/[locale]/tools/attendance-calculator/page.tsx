@@ -1610,6 +1610,7 @@ export default function AttendanceCalculatorPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

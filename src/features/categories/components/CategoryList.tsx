@@ -26,6 +26,7 @@ export function CategoryList({ categories }: CategoryListProps) {
       {categories.map((cat) => (
         <li key={cat.id}>
           <Link
+            prefetch={false}
             href={`/categories/${cat.slug}`}
             style={{
               display: 'flex',

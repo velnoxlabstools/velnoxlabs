@@ -16,14 +16,17 @@ export function ToolCard({ tool }: ToolCardProps) {
   let description = tool.description;
 
   try {
-    if (tTools.has(`${tool.slug}.name` as any)) {
-      name = tTools(`${tool.slug}.name` as any);
-    } else if (tTools.has(`${tool.slug}.title` as any)) {
-      name = tTools(`${tool.slug}.title` as any);
+    const kName = `${tool.slug}.name` as Parameters<typeof tTools>[0];
+    const kTitle = `${tool.slug}.title` as Parameters<typeof tTools>[0];
+    if (tTools.has(kName)) {
+      name = tTools(kName);
+    } else if (tTools.has(kTitle)) {
+      name = tTools(kTitle);
     } else {
       const camelSlug = tool.slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.title` as any)) {
-        name = tToolUI(`${camelSlug}.title` as any);
+      const kUi = `${camelSlug}.title` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        name = tToolUI(kUi);
       }
     }
   } catch {
@@ -31,14 +34,17 @@ export function ToolCard({ tool }: ToolCardProps) {
   }
 
   try {
-    if (tTools.has(`${tool.slug}.description` as any)) {
-      description = tTools(`${tool.slug}.description` as any);
-    } else if (tTools.has(`${tool.slug}.subtitle` as any)) {
-      description = tTools(`${tool.slug}.subtitle` as any);
+    const kDesc = `${tool.slug}.description` as Parameters<typeof tTools>[0];
+    const kSub = `${tool.slug}.subtitle` as Parameters<typeof tTools>[0];
+    if (tTools.has(kDesc)) {
+      description = tTools(kDesc);
+    } else if (tTools.has(kSub)) {
+      description = tTools(kSub);
     } else {
       const camelSlug = tool.slug.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      if (tToolUI.has(`${camelSlug}.subtitle` as any)) {
-        description = tToolUI(`${camelSlug}.subtitle` as any);
+      const kUi = `${camelSlug}.subtitle` as Parameters<typeof tToolUI>[0];
+      if (tToolUI.has(kUi)) {
+        description = tToolUI(kUi);
       }
     }
   } catch {
@@ -47,6 +53,7 @@ export function ToolCard({ tool }: ToolCardProps) {
 
   return (
     <Link
+      prefetch={false}
       href={href}
       className="ui-card"
       style={{

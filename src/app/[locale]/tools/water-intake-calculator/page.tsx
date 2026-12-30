@@ -251,65 +251,179 @@ export default function WaterIntakeCalculatorPage() {
         >
           {/* Left: Inputs */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
+            <div
+              style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}
+            >
               <Calculator size={20} color="#38bdf8" />
-              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+              <h2
+                style={{
+                  fontSize: '1.15rem',
+                  fontWeight: 700,
+                  color: 'var(--text-main)',
+                  margin: 0,
+                }}
+              >
                 {t('inputTitle')}
               </h2>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr',
+                gap: '14px',
+                marginBottom: '16px',
+              }}
+            >
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('ageLabel')}
                 </label>
-                <input type="number" min={8} max={100} value={age} onChange={(e) => setAge(e.target.value)} style={inputStyle} />
+                <input
+                  type="number"
+                  min={8}
+                  max={100}
+                  value={age}
+                  onChange={(e) => setAge(e.target.value)}
+                  style={inputStyle}
+                />
               </div>
 
               {unit === 'metric' ? (
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightKgLabel')}
                   </label>
-                  <input type="number" min={20} max={250} value={weightKg} onChange={(e) => setWeightKg(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={20}
+                    max={250}
+                    value={weightKg}
+                    onChange={(e) => setWeightKg(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               ) : (
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightLbsLabel')}
                   </label>
-                  <input type="number" min={44} max={550} value={weightLbs} onChange={(e) => setWeightLbs(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={44}
+                    max={550}
+                    value={weightLbs}
+                    onChange={(e) => setWeightLbs(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               )}
             </div>
 
             {unit === 'metric' ? (
               <div style={{ marginBottom: '16px' }}>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('heightCmLabel')}
                 </label>
-                <input type="number" min={100} max={240} value={heightCm} onChange={(e) => setHeightCm(e.target.value)} style={inputStyle} />
+                <input
+                  type="number"
+                  min={100}
+                  max={240}
+                  value={heightCm}
+                  onChange={(e) => setHeightCm(e.target.value)}
+                  style={inputStyle}
+                />
               </div>
             ) : (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px', marginBottom: '16px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '12px',
+                  marginBottom: '16px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightFtLabel')}
                   </label>
-                  <input type="number" min={3} max={8} value={heightFt} onChange={(e) => setHeightFt(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={3}
+                    max={8}
+                    value={heightFt}
+                    onChange={(e) => setHeightFt(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightInLabel')}
                   </label>
-                  <input type="number" min={0} max={11} value={heightIn} onChange={(e) => setHeightIn(e.target.value)} style={inputStyle} />
+                  <input
+                    type="number"
+                    min={0}
+                    max={11}
+                    value={heightIn}
+                    onChange={(e) => setHeightIn(e.target.value)}
+                    style={inputStyle}
+                  />
                 </div>
               </div>
             )}
 
             {/* Exercise Duration */}
             <div style={{ marginBottom: '18px' }}>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('exerciseLabel')}
               </label>
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '6px' }}>
@@ -321,15 +435,20 @@ export default function WaterIntakeCalculatorPage() {
                     style={{
                       padding: '10px 4px',
                       borderRadius: '10px',
-                      border: exerciseMin === mins ? '1px solid #0ea5e9' : '1px solid var(--border-color)',
-                      background: exerciseMin === mins ? 'rgba(14, 165, 233, 0.14)' : 'var(--bg-main)',
+                      border:
+                        exerciseMin === mins
+                          ? '1px solid #0ea5e9'
+                          : '1px solid var(--border-color)',
+                      background:
+                        exerciseMin === mins ? 'rgba(14, 165, 233, 0.14)' : 'var(--bg-main)',
                       color: 'var(--text-main)',
                       fontWeight: 700,
                       fontSize: '0.85rem',
                       cursor: 'pointer',
                     }}
                   >
-                    {mins}{t('minShort')}
+                    {mins}
+                    {t('minShort')}
                   </button>
                 ))}
               </div>
@@ -337,7 +456,16 @@ export default function WaterIntakeCalculatorPage() {
 
             {/* Climate */}
             <div>
-              <label style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 <Sun size={15} color="#fbbf24" />
                 <span>{t('climateLabel')}</span>
               </label>
@@ -350,7 +478,8 @@ export default function WaterIntakeCalculatorPage() {
                     style={{
                       padding: '10px 8px',
                       borderRadius: '10px',
-                      border: climate === key ? '1px solid #10b981' : '1px solid var(--border-color)',
+                      border:
+                        climate === key ? '1px solid #10b981' : '1px solid var(--border-color)',
                       background: climate === key ? 'rgba(16, 185, 129, 0.14)' : 'var(--bg-main)',
                       color: 'var(--text-main)',
                       fontWeight: 600,
@@ -368,10 +497,24 @@ export default function WaterIntakeCalculatorPage() {
           {/* Right: Hydration Results */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
             <div style={cardStyle}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginBottom: '18px',
+                }}
+              >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <Droplets size={20} color="#38bdf8" />
-                  <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                  <h2
+                    style={{
+                      fontSize: '1.15rem',
+                      fontWeight: 700,
+                      color: 'var(--text-main)',
+                      margin: 0,
+                    }}
+                  >
                     {t('resultsTitle')}
                   </h2>
                 </div>
@@ -398,7 +541,14 @@ export default function WaterIntakeCalculatorPage() {
               </div>
 
               {/* 3 Main Output Cards */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '12px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+                  gap: '12px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div
                   style={{
                     padding: '16px',
@@ -407,7 +557,9 @@ export default function WaterIntakeCalculatorPage() {
                     border: '1px solid rgba(14, 165, 233, 0.38)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('dailyDrinkTargetLabel')}
                   </div>
                   <div style={{ fontSize: '1.9rem', fontWeight: 800, color: '#38bdf8' }}>
@@ -426,7 +578,9 @@ export default function WaterIntakeCalculatorPage() {
                     border: '1px solid rgba(16, 185, 129, 0.3)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('glassesBottlesLabel')}
                   </div>
                   <div style={{ fontSize: '1.55rem', fontWeight: 800, color: '#34d399' }}>
@@ -445,7 +599,9 @@ export default function WaterIntakeCalculatorPage() {
                     border: '1px solid var(--border-color)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('totalFluidsLabel')}
                   </div>
                   <div style={{ fontSize: '1.55rem', fontWeight: 800, color: 'var(--text-main)' }}>
@@ -459,11 +615,26 @@ export default function WaterIntakeCalculatorPage() {
 
               {/* Daily Schedule */}
               <div style={{ borderTop: '1px solid var(--border-color)', paddingTop: '16px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px', fontWeight: 700, color: 'var(--text-main)' }}>
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px',
+                    marginBottom: '10px',
+                    fontWeight: 700,
+                    color: 'var(--text-main)',
+                  }}
+                >
                   <Clock size={17} color="#38bdf8" />
                   <span>{t('scheduleTitle')}</span>
                 </div>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(115px, 1fr))', gap: '8px' }}>
+                <div
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(115px, 1fr))',
+                    gap: '8px',
+                  }}
+                >
                   {(
                     [
                       ['sched_wakeUp', results.schedule.wakeUp],
@@ -473,9 +644,22 @@ export default function WaterIntakeCalculatorPage() {
                       ['sched_evening', results.schedule.evening],
                     ] as const
                   ).map(([key, ml]) => (
-                    <div key={key} style={{ padding: '10px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                      <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{t(key)}</div>
-                      <div style={{ fontSize: '1rem', fontWeight: 700, color: '#38bdf8' }}>{ml} ml</div>
+                    <div
+                      key={key}
+                      style={{
+                        padding: '10px',
+                        borderRadius: '10px',
+                        background: 'var(--bg-main)',
+                        border: '1px solid var(--border-color)',
+                        textAlign: 'center',
+                      }}
+                    >
+                      <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                        {t(key)}
+                      </div>
+                      <div style={{ fontSize: '1rem', fontWeight: 700, color: '#38bdf8' }}>
+                        {ml} ml
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -494,17 +678,37 @@ export default function WaterIntakeCalculatorPage() {
                 gap: '10px',
               }}
             >
-              <span style={{ fontSize: '0.86rem', color: 'var(--text-main)' }}>{t('crossLinkPrompt')}</span>
+              <span style={{ fontSize: '0.86rem', color: 'var(--text-main)' }}>
+                {t('crossLinkPrompt')}
+              </span>
               <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
                 <Link
+                  prefetch={false}
                   href="/tools/tdee-bmr-calculator"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#38bdf8', textDecoration: 'none' }}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    fontSize: '0.85rem',
+                    fontWeight: 700,
+                    color: '#38bdf8',
+                    textDecoration: 'none',
+                  }}
                 >
                   {t('tdeeLinkCta')} <ArrowRight size={14} />
                 </Link>
                 <Link
+                  prefetch={false}
                   href="/tools/bmi-calculator"
-                  style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', fontSize: '0.85rem', fontWeight: 700, color: '#34d399', textDecoration: 'none' }}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    fontSize: '0.85rem',
+                    fontWeight: 700,
+                    color: '#34d399',
+                    textDecoration: 'none',
+                  }}
                 >
                   {t('bmiLinkCta')} <ArrowRight size={14} />
                 </Link>
@@ -517,14 +721,28 @@ export default function WaterIntakeCalculatorPage() {
         <div style={{ ...cardStyle, marginTop: '28px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
             <Activity size={20} color="#38bdf8" />
-            <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+            <h2
+              style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}
+            >
               {t('weightTableTitle')}
             </h2>
           </div>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('tableColWeight')}</th>
                   <th style={{ padding: '12px' }}>{t('tableColBaseWater')}</th>
                   <th style={{ padding: '12px' }}>{t('tableColActiveWater')}</th>
@@ -541,8 +759,12 @@ export default function WaterIntakeCalculatorPage() {
                       <td style={{ padding: '12px', fontWeight: 700, color: 'var(--text-main)' }}>
                         {kg} kg ({Math.round(kg / 0.453592)} lbs)
                       </td>
-                      <td style={{ padding: '12px', fontWeight: 700, color: '#38bdf8' }}>{baseL} L</td>
-                      <td style={{ padding: '12px', color: '#34d399', fontWeight: 600 }}>{activeL} L</td>
+                      <td style={{ padding: '12px', fontWeight: 700, color: '#38bdf8' }}>
+                        {baseL} L
+                      </td>
+                      <td style={{ padding: '12px', color: '#34d399', fontWeight: 600 }}>
+                        {activeL} L
+                      </td>
                       <td style={{ padding: '12px', color: 'var(--text-muted)' }}>{ozVal} fl oz</td>
                     </tr>
                   );
@@ -566,7 +788,9 @@ export default function WaterIntakeCalculatorPage() {
           }}
         >
           <ShieldCheck size={20} color="#34d399" style={{ flexShrink: 0, marginTop: '2px' }} />
-          <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+          <p
+            style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}
+          >
             {t('medicalDisclaimer')}
           </p>
         </div>

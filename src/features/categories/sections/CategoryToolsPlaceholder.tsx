@@ -33,6 +33,7 @@ export function CategoryToolsPlaceholder({ tools }: CategoryToolsPlaceholderProp
       {tools.map((tool) => (
         <li key={tool.id}>
           <Link
+            prefetch={false}
             href={`/tools/${tool.slug}`}
             style={{
               display: 'block',

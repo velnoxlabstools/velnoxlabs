@@ -34,6 +34,7 @@ export function RelatedCategoriesSection({ categories }: RelatedCategoriesSectio
         {categories.map((c) => (
           <li key={c.id}>
             <Link
+              prefetch={false}
               href={`/categories/${c.slug}`}
               style={{
                 display: 'inline-flex',

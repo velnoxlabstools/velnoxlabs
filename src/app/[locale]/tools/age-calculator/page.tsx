@@ -1198,6 +1198,7 @@ export default function AgeCalculatorPage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link
+              prefetch={false}
               href="/tools/bmi-calculator"
               className="block rounded-xl p-6 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               style={{
@@ -1214,6 +1215,7 @@ export default function AgeCalculatorPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/percentage-calculator"
               className="block rounded-xl p-6 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               style={{
@@ -1230,6 +1232,7 @@ export default function AgeCalculatorPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/discount-calculator"
               className="block rounded-xl p-6 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               style={{
@@ -1246,6 +1249,7 @@ export default function AgeCalculatorPage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/loan-emi-calculator"
               className="block rounded-xl p-6 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
               style={{

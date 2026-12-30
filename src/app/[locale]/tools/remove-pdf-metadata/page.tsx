@@ -391,6 +391,7 @@ export default function RemovePdfMetadataPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

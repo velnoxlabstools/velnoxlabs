@@ -970,6 +970,7 @@ export default function DrawPerfectCircleGamePage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/block-puzzle-unlimited"
               style={{
                 display: 'flex',
@@ -990,6 +991,7 @@ export default function DrawPerfectCircleGamePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/watermelon-merge-game"
               style={{
                 display: 'flex',
@@ -1010,6 +1012,7 @@ export default function DrawPerfectCircleGamePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/reaction-time-test"
               style={{
                 display: 'flex',

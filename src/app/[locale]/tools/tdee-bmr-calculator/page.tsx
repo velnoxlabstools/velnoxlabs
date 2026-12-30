@@ -140,7 +140,11 @@ export default function TdeeBmrCalculatorPage() {
     const safeHeightCm =
       unit === 'metric'
         ? clampNumber(parseFloat(heightCm) || 175, 100, 250)
-        : clampNumber(((parseFloat(heightFt) || 5) * 12 + (parseFloat(heightIn) || 9)) * 2.54, 100, 250);
+        : clampNumber(
+            ((parseFloat(heightFt) || 5) * 12 + (parseFloat(heightIn) || 9)) * 2.54,
+            100,
+            250
+          );
 
     const parsedBf = bodyFat.trim() === '' ? null : parseFloat(bodyFat);
     const bmrModels = calculateBmrModels(
@@ -189,7 +193,20 @@ export default function TdeeBmrCalculatorPage() {
       split,
       chartRows,
     };
-  }, [age, unit, weightKg, weightLbs, heightCm, heightFt, heightIn, bodyFat, gender, activity, goal, macroPreset]);
+  }, [
+    age,
+    unit,
+    weightKg,
+    weightLbs,
+    heightCm,
+    heightFt,
+    heightIn,
+    bodyFat,
+    gender,
+    activity,
+    goal,
+    macroPreset,
+  ]);
 
   const handleCopySummary = async () => {
     const summary = [
@@ -315,16 +332,39 @@ export default function TdeeBmrCalculatorPage() {
         >
           {/* Left Column: Inputs */}
           <div style={cardStyle}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}>
+            <div
+              style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '20px' }}
+            >
               <Calculator size={20} color="#60a5fa" />
-              <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+              <h2
+                style={{
+                  fontSize: '1.15rem',
+                  fontWeight: 700,
+                  color: 'var(--text-main)',
+                  margin: 0,
+                }}
+              >
                 {t('inputSectionTitle')}
               </h2>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '16px' }}>
+            <div
+              style={{
+                display: 'grid',
+                gridTemplateColumns: '1fr 1fr',
+                gap: '14px',
+                marginBottom: '16px',
+              }}
+            >
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('ageLabel')}
                 </label>
                 <input
@@ -338,7 +378,14 @@ export default function TdeeBmrCalculatorPage() {
               </div>
 
               <div>
-                <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                <label
+                  style={{
+                    display: 'block',
+                    fontSize: '0.85rem',
+                    color: 'var(--text-muted)',
+                    marginBottom: '6px',
+                  }}
+                >
                   {t('bodyFatLabel')}
                 </label>
                 <input
@@ -354,9 +401,23 @@ export default function TdeeBmrCalculatorPage() {
             </div>
 
             {unit === 'metric' ? (
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1fr 1fr',
+                  gap: '14px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightKgLabel')}
                   </label>
                   <input
@@ -369,7 +430,14 @@ export default function TdeeBmrCalculatorPage() {
                   />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightCmLabel')}
                   </label>
                   <input
@@ -383,9 +451,23 @@ export default function TdeeBmrCalculatorPage() {
                 </div>
               </div>
             ) : (
-              <div style={{ display: 'grid', gridTemplateColumns: '1.2fr 1fr 1fr', gap: '10px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: '1.2fr 1fr 1fr',
+                  gap: '10px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('weightLbsLabel')}
                   </label>
                   <input
@@ -398,7 +480,14 @@ export default function TdeeBmrCalculatorPage() {
                   />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightFtLabel')}
                   </label>
                   <input
@@ -411,7 +500,14 @@ export default function TdeeBmrCalculatorPage() {
                   />
                 </div>
                 <div>
-                  <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '6px' }}>
+                  <label
+                    style={{
+                      display: 'block',
+                      fontSize: '0.85rem',
+                      color: 'var(--text-muted)',
+                      marginBottom: '6px',
+                    }}
+                  >
                     {t('heightInLabel')}
                   </label>
                   <input
@@ -428,7 +524,14 @@ export default function TdeeBmrCalculatorPage() {
 
             {/* Activity Level */}
             <div style={{ marginBottom: '18px' }}>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('activityLabel')}
               </label>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
@@ -453,7 +556,9 @@ export default function TdeeBmrCalculatorPage() {
                       }}
                     >
                       <div>
-                        <div style={{ fontWeight: 600, fontSize: '0.92rem' }}>{t(`activity_${opt.key}`)}</div>
+                        <div style={{ fontWeight: 600, fontSize: '0.92rem' }}>
+                          {t(`activity_${opt.key}`)}
+                        </div>
                         <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
                           {t(`activityDesc_${opt.key}`)}
                         </div>
@@ -477,10 +582,23 @@ export default function TdeeBmrCalculatorPage() {
 
             {/* Goal Selector */}
             <div>
-              <label style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+              <label
+                style={{
+                  display: 'block',
+                  fontSize: '0.85rem',
+                  color: 'var(--text-muted)',
+                  marginBottom: '8px',
+                }}
+              >
                 {t('goalLabel')}
               </label>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(135px, 1fr))', gap: '8px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(135px, 1fr))',
+                  gap: '8px',
+                }}
+              >
                 {GOAL_OPTIONS.map((opt) => {
                   const active = goal === opt.key;
                   return (
@@ -498,8 +616,15 @@ export default function TdeeBmrCalculatorPage() {
                         textAlign: 'left',
                       }}
                     >
-                      <div style={{ fontWeight: 600, fontSize: '0.86rem' }}>{t(`goal_${opt.key}`)}</div>
-                      <div style={{ fontSize: '0.75rem', color: active ? '#34d399' : 'var(--text-muted)' }}>
+                      <div style={{ fontWeight: 600, fontSize: '0.86rem' }}>
+                        {t(`goal_${opt.key}`)}
+                      </div>
+                      <div
+                        style={{
+                          fontSize: '0.75rem',
+                          color: active ? '#34d399' : 'var(--text-muted)',
+                        }}
+                      >
                         {opt.deltaKcal > 0 ? `+${opt.deltaKcal}` : opt.deltaKcal} {t('kcalDay')}
                       </div>
                     </button>
@@ -522,7 +647,14 @@ export default function TdeeBmrCalculatorPage() {
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                   <Flame size={20} color="#f59e0b" />
-                  <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                  <h2
+                    style={{
+                      fontSize: '1.15rem',
+                      fontWeight: 700,
+                      color: 'var(--text-main)',
+                      margin: 0,
+                    }}
+                  >
                     {t('resultsTitle')}
                   </h2>
                 </div>
@@ -549,7 +681,14 @@ export default function TdeeBmrCalculatorPage() {
               </div>
 
               {/* Primary KPI Cards */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '12px', marginBottom: '18px' }}>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+                  gap: '12px',
+                  marginBottom: '18px',
+                }}
+              >
                 <div
                   style={{
                     padding: '16px',
@@ -558,14 +697,17 @@ export default function TdeeBmrCalculatorPage() {
                     border: '1px solid rgba(59, 130, 246, 0.3)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('bmrLabel')}
                   </div>
                   <div style={{ fontSize: '1.7rem', fontWeight: 800, color: '#60a5fa' }}>
                     {results.bmrModels.primaryBmr}
                   </div>
                   <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
-                    {t('kcalDay')} · {results.bmrModels.usingKatch ? t('katchName') : t('mifflinName')}
+                    {t('kcalDay')} ·{' '}
+                    {results.bmrModels.usingKatch ? t('katchName') : t('mifflinName')}
                   </div>
                 </div>
 
@@ -577,7 +719,9 @@ export default function TdeeBmrCalculatorPage() {
                     border: '1px solid rgba(16, 185, 129, 0.3)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('tdeeLabel')}
                   </div>
                   <div style={{ fontSize: '1.7rem', fontWeight: 800, color: '#34d399' }}>
@@ -596,7 +740,9 @@ export default function TdeeBmrCalculatorPage() {
                     border: '1px solid rgba(245, 158, 11, 0.35)',
                   }}
                 >
-                  <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}>
+                  <div
+                    style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '4px' }}
+                  >
                     {t('targetCaloriesLabel')}
                   </div>
                   <div style={{ fontSize: '1.7rem', fontWeight: 800, color: '#fbbf24' }}>
@@ -641,7 +787,15 @@ export default function TdeeBmrCalculatorPage() {
                     marginBottom: '12px',
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px', fontWeight: 700, color: 'var(--text-main)' }}>
+                  <div
+                    style={{
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: '8px',
+                      fontWeight: 700,
+                      color: 'var(--text-main)',
+                    }}
+                  >
                     <Target size={18} color="#34d399" />
                     <span>{t('macrosTitle')}</span>
                   </div>
@@ -668,21 +822,65 @@ export default function TdeeBmrCalculatorPage() {
                   </div>
                 </div>
 
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '10px' }}>
-                  <div style={{ padding: '12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('proteinLabel')}</div>
-                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#60a5fa' }}>{results.proteinGrams}g</div>
-                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{Math.round(results.split.protein * 100)}%</div>
+                <div
+                  style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '10px' }}
+                >
+                  <div
+                    style={{
+                      padding: '12px',
+                      borderRadius: '10px',
+                      background: 'var(--bg-main)',
+                      border: '1px solid var(--border-color)',
+                      textAlign: 'center',
+                    }}
+                  >
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                      {t('proteinLabel')}
+                    </div>
+                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#60a5fa' }}>
+                      {results.proteinGrams}g
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                      {Math.round(results.split.protein * 100)}%
+                    </div>
                   </div>
-                  <div style={{ padding: '12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('carbsLabel')}</div>
-                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#34d399' }}>{results.carbsGrams}g</div>
-                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{Math.round(results.split.carbs * 100)}%</div>
+                  <div
+                    style={{
+                      padding: '12px',
+                      borderRadius: '10px',
+                      background: 'var(--bg-main)',
+                      border: '1px solid var(--border-color)',
+                      textAlign: 'center',
+                    }}
+                  >
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                      {t('carbsLabel')}
+                    </div>
+                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#34d399' }}>
+                      {results.carbsGrams}g
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                      {Math.round(results.split.carbs * 100)}%
+                    </div>
                   </div>
-                  <div style={{ padding: '12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)', textAlign: 'center' }}>
-                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>{t('fatLabel')}</div>
-                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#fbbf24' }}>{results.fatGrams}g</div>
-                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>{Math.round(results.split.fat * 100)}%</div>
+                  <div
+                    style={{
+                      padding: '12px',
+                      borderRadius: '10px',
+                      background: 'var(--bg-main)',
+                      border: '1px solid var(--border-color)',
+                      textAlign: 'center',
+                    }}
+                  >
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                      {t('fatLabel')}
+                    </div>
+                    <div style={{ fontSize: '1.25rem', fontWeight: 800, color: '#fbbf24' }}>
+                      {results.fatGrams}g
+                    </div>
+                    <div style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
+                      {Math.round(results.split.fat * 100)}%
+                    </div>
                   </div>
                 </div>
               </div>
@@ -690,29 +888,74 @@ export default function TdeeBmrCalculatorPage() {
 
             {/* Formula Comparison & Cross-Link */}
             <div style={cardStyle}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
+              <div
+                style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}
+              >
                 <Scale size={18} color="#a78bfa" />
-                <h3 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+                <h3
+                  style={{
+                    fontSize: '1rem',
+                    fontWeight: 700,
+                    color: 'var(--text-main)',
+                    margin: 0,
+                  }}
+                >
                   {t('formulaCompareTitle')}
                 </h3>
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '10px', marginBottom: '14px' }}>
-                <div style={{ padding: '10px 12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>{t('mifflinName')}</div>
+              <div
+                style={{
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))',
+                  gap: '10px',
+                  marginBottom: '14px',
+                }}
+              >
+                <div
+                  style={{
+                    padding: '10px 12px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                    {t('mifflinName')}
+                  </div>
                   <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>
                     {results.bmrModels.mifflin} {t('kcalDay')}
                   </div>
                 </div>
-                <div style={{ padding: '10px 12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>{t('harrisName')}</div>
+                <div
+                  style={{
+                    padding: '10px 12px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                    {t('harrisName')}
+                  </div>
                   <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>
                     {results.bmrModels.harris} {t('kcalDay')}
                   </div>
                 </div>
-                <div style={{ padding: '10px 12px', borderRadius: '10px', background: 'var(--bg-main)', border: '1px solid var(--border-color)' }}>
-                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>{t('katchName')}</div>
+                <div
+                  style={{
+                    padding: '10px 12px',
+                    borderRadius: '10px',
+                    background: 'var(--bg-main)',
+                    border: '1px solid var(--border-color)',
+                  }}
+                >
+                  <div style={{ fontSize: '0.76rem', color: 'var(--text-muted)' }}>
+                    {t('katchName')}
+                  </div>
                   <div style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--text-main)' }}>
-                    {results.bmrModels.katch !== null ? `${results.bmrModels.katch} ${t('kcalDay')}` : t('katchNeedBf')}
+                    {results.bmrModels.katch !== null
+                      ? `${results.bmrModels.katch} ${t('kcalDay')}`
+                      : t('katchNeedBf')}
                   </div>
                 </div>
               </div>
@@ -730,8 +973,11 @@ export default function TdeeBmrCalculatorPage() {
                   border: '1px solid rgba(59, 130, 246, 0.25)',
                 }}
               >
-                <span style={{ fontSize: '0.86rem', color: 'var(--text-main)' }}>{t('bmiCrossLinkPrompt')}</span>
+                <span style={{ fontSize: '0.86rem', color: 'var(--text-main)' }}>
+                  {t('bmiCrossLinkPrompt')}
+                </span>
                 <Link
+                  prefetch={false}
                   href="/tools/bmi-calculator"
                   style={{
                     display: 'inline-flex',
@@ -755,14 +1001,28 @@ export default function TdeeBmrCalculatorPage() {
         <div style={{ ...cardStyle, marginTop: '28px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
             <Activity size={20} color="#34d399" />
-            <h2 style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>
+            <h2
+              style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}
+            >
               {t('tdeeChartTitle')}
             </h2>
           </div>
           <div style={{ overflowX: 'auto' }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.92rem' }}>
+            <table
+              style={{
+                width: '100%',
+                borderCollapse: 'collapse',
+                textAlign: 'left',
+                fontSize: '0.92rem',
+              }}
+            >
               <thead>
-                <tr style={{ borderBottom: '1px solid var(--border-color)', color: 'var(--text-muted)' }}>
+                <tr
+                  style={{
+                    borderBottom: '1px solid var(--border-color)',
+                    color: 'var(--text-muted)',
+                  }}
+                >
                   <th style={{ padding: '12px' }}>{t('chartColActivity')}</th>
                   <th style={{ padding: '12px' }}>{t('chartColMultiplier')}</th>
                   <th style={{ padding: '12px' }}>{t('chartColMaintenance')}</th>
@@ -779,10 +1039,18 @@ export default function TdeeBmrCalculatorPage() {
                       background: row.isSelected ? 'rgba(16, 185, 129, 0.1)' : 'transparent',
                     }}
                   >
-                    <td style={{ padding: '12px', fontWeight: row.isSelected ? 700 : 500, color: 'var(--text-main)' }}>
+                    <td
+                      style={{
+                        padding: '12px',
+                        fontWeight: row.isSelected ? 700 : 500,
+                        color: 'var(--text-main)',
+                      }}
+                    >
                       {t(`activity_${row.key}`)}
                     </td>
-                    <td style={{ padding: '12px', color: '#60a5fa', fontWeight: 700 }}>×{row.multiplier}</td>
+                    <td style={{ padding: '12px', color: '#60a5fa', fontWeight: 700 }}>
+                      ×{row.multiplier}
+                    </td>
                     <td style={{ padding: '12px', fontWeight: 700, color: '#34d399' }}>
                       {row.calories} {t('kcalDay')}
                     </td>
@@ -813,7 +1081,9 @@ export default function TdeeBmrCalculatorPage() {
           }}
         >
           <ShieldCheck size={20} color="#34d399" style={{ flexShrink: 0, marginTop: '2px' }} />
-          <p style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}>
+          <p
+            style={{ margin: 0, fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.6 }}
+          >
             {t('medicalDisclaimer')}
           </p>
         </div>

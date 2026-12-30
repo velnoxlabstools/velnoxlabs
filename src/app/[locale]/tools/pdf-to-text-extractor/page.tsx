@@ -587,6 +587,7 @@ export default function PdfToTextExtractorPage() {
               ] as const
             ).map((lnk) => (
               <Link
+                prefetch={false}
                 key={lnk.href}
                 href={lnk.href}
                 style={{

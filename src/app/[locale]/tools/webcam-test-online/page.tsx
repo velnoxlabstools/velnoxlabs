@@ -681,6 +681,7 @@ export default function WebcamTestOnlinePage() {
         >
           <span style={{ opacity: 0.85 }}>{tUI('crossPromoText')}</span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/mic-test-online`}
             style={{
               display: 'inline-flex',

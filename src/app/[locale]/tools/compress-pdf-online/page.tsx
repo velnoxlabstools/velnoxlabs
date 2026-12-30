@@ -502,6 +502,7 @@ export default function CompressPdfOnlinePage() {
             {tUI('crossPromoText')}
           </span>
           <Link
+            prefetch={false}
             href={`/${locale}/tools/pdf-merge-split-organizer`}
             style={{
               display: 'inline-flex',

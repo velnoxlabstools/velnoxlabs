@@ -9,6 +9,7 @@ interface CategoryCardProps {
 export function CategoryCard({ category }: CategoryCardProps) {
   return (
     <Link
+      prefetch={false}
       href={`/categories/${category.slug}`}
       style={{
         display: 'flex',

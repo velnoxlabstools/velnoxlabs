@@ -1107,6 +1107,7 @@ export default function ConnectionsUnlimitedGamePage() {
             }}
           >
             <Link
+              prefetch={false}
               href="/tools/wordle-unlimited-game"
               style={{
                 display: 'flex',
@@ -1127,6 +1128,7 @@ export default function ConnectionsUnlimitedGamePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/block-puzzle-unlimited"
               style={{
                 display: 'flex',
@@ -1147,6 +1149,7 @@ export default function ConnectionsUnlimitedGamePage() {
             </Link>
 
             <Link
+              prefetch={false}
               href="/tools/brain-games-online"
               style={{
                 display: 'flex',

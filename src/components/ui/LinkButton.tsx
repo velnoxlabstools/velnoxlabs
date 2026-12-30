@@ -32,6 +32,7 @@ const variantStyles: Record<NonNullable<LinkButtonProps['variant']>, React.CSSPr
 export function LinkButton({ children, variant = 'primary', style, ...rest }: LinkButtonProps) {
   return (
     <Link
+      prefetch={false}
       style={{
         display: 'inline-flex',
         alignItems: 'center',

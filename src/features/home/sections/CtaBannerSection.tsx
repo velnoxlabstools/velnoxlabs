@@ -42,6 +42,7 @@ export function CtaBannerSection({ cta }: CtaBannerSectionProps) {
             {cta.description}
           </p>
           <Link
+            prefetch={false}
             href={cta.primaryHref}
             style={{
               display: 'inline-flex',
