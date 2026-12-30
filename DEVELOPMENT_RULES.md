@@ -92,7 +92,9 @@ Before staging or committing any code:
 ---
 
 ## 6. Sequential Execution Protocol
+
 Never run multiple large tasks in parallel. Always build new tools in sequential steps:
+
 1. **Core UI & Logic (English only)**: Component layout, interactive controls, client-side processing, register in tools catalog, verify with zero hardcoded strings in JSX. Pause for review.
 2. **Unique Technical SEO Content (English only)**: Author in-depth, specification-backed technical SEO copy (`aboutText`, exactly 4 `features`, 3 `steps`, 4 `faqs`), wire up `<ToolSeoContent>`. Pause for review.
 3. **10-Locale Translation**: Translate all UI and SEO strings into `zh`, `es`, `pt`, `de`, `fr`, `it`, `ja`, `ru`, `ko` strictly obeying language-specific loanword rules. Pause for review.
@@ -100,3 +102,65 @@ Never run multiple large tasks in parallel. Always build new tools in sequential
 
 Pause for review after each step. Never proceed to subsequent steps without explicit confirmation, and never commit before completing the verification audit and receiving approval.
 
+---
+
+## 7. Static/SSG, Scoped i18n & CDN Performance Rules (Zero Dynamic Routes)
+
+To keep Vercel Fast Origin Transfer and Fluid Active CPU near zero, every new or edited tool, page, and layout MUST follow these rules:
+
+1. **100% Static/SSG Only**
+   - Never use `headers()`, `cookies()`, `export const dynamic = 'force-dynamic'`, or other dynamic server APIs in pages, layouts, or `src/i18n/request.ts`.
+   - Keep `localeCookie: false` and `localeDetection: false` in `src/i18n/routing.ts` so middleware does not emit `Set-Cookie` headers that hurt CDN caching.
+   - Keep `dynamicParams = false` and `generateStaticParams()` in `src/app/[locale]/layout.tsx` (do not add dynamic catch-all `[...rest]` routes that turn 404s into soft-200 SSR responses).
+
+2. **Explicit Locale in Every `[locale]` Page & Layout**
+   - Call `setRequestLocale(locale)` in every `[locale]` `page.tsx` and `layout.tsx`.
+   - Pass explicit `{ locale, namespace }` to `getTranslations(...)`, and pass `locale` into `buildToolMetadata(slug, locale)` / `buildLocalePageMetadata(..., locale)`.
+
+3. **Scoped Tool Translations (`<ScopedToolMessages>`)**
+   - Never load or serialize the full `messages/{locale}.json` or `messages/tools/{locale}.json` into client components or `<NextIntlClientProvider>`.
+   - Register every new tool's slug → `ToolUI` key mapping in `TOOL_UI_KEYS` inside `src/i18n/tool-messages.ts` (and add any cross-tool `Tools.<other-slug>` reads to `EXTRA_TOOLS_KEYS`).
+   - Wrap every tool's `src/app/[locale]/tools/<slug>/layout.tsx` with `<ScopedToolMessages locale={locale} slug="<slug>">`:
+
+```tsx
+import type { Metadata } from 'next';
+import { setRequestLocale } from 'next-intl/server';
+import { ScopedToolMessages } from '@/components/i18n/ScopedToolMessages';
+import { buildToolMetadata } from '@/seo/tool-metadata';
+
+interface ToolLayoutProps {
+  children: React.ReactNode;
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({ params }: ToolLayoutProps): Promise<Metadata> {
+  const { locale } = await params;
+  return buildToolMetadata('tool-slug', locale);
+}
+
+export default async function ToolLayout({ children, params }: ToolLayoutProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  return (
+    <ScopedToolMessages locale={locale} slug="tool-slug">
+      {children}
+    </ScopedToolMessages>
+  );
+}
+```
+
+4. **Disable Eager Link Prefetching**
+   - Always pass `prefetch={false}` on every `<Link>` component (`@/i18n/navigation` or `next/link`) to prevent background RSC prefetch storms on grids, navs, and related-tools sections.
+
+5. **Guard Browser-Only APIs**
+   - Never execute `document`, `window`, `navigator`, or `localStorage` unconditionally during component render. Place them inside `useEffect`, event handlers, or behind explicit `typeof document !== 'undefined'` / `typeof window !== 'undefined'` guards so SSG prerendering never crashes.
+
+6. **Mandatory Build Check**
+   - Before pushing, run `pnpm build` and verify the Next.js route table shows **0 dynamic (`ƒ`) routes** (all pages `○` Static or `●` SSG).
+
+---
+
+## 8. Git Workflow Rule (Batch Deployments)
+
+- After building and testing each new tool, run `git commit` locally to save progress.
+- **NEVER run `git push` automatically after a single tool.** Wait until the user explicitly says `"push"` so 3–5 tools can be batched into one Vercel deployment and save Vercel Deployment Storage.

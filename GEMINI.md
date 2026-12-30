@@ -25,3 +25,14 @@ Refer to and strictly follow [DEVELOPMENT_RULES.md](file:///C:/Users/chouh/Downl
    - Always build new tools in 4 sequential steps: (1) Core UI & Logic, (2) Unique SEO Content, (3) 10-Locale Translation, (4) Verification & Build.
    - Pause for review and approval after each step before proceeding.
 
+6. **Always keep 100% Static/SSG & CDN-friendly (zero dynamic `ƒ` routes).**
+   - Never use `headers()`, `cookies()`, `force-dynamic`, or other dynamic server APIs in pages, layouts, or `src/i18n/request.ts`. Keep `localeCookie: false` in `src/i18n/routing.ts`.
+   - Always call `setRequestLocale(locale)` in every `[locale]` `page.tsx` and `layout.tsx`, and pass explicit `{ locale, namespace }` to `getTranslations` (and `locale` to `buildToolMetadata` / `buildLocalePageMetadata`).
+   - Always scope tool client translations using `<ScopedToolMessages locale={locale} slug="<slug>">` and register every new tool's slug → `ToolUI` key in `TOOL_UI_KEYS` inside `src/i18n/tool-messages.ts` (plus `EXTRA_TOOLS_KEYS` if it reads another tool's `Tools.<other-slug>` entry). Never pass the full `messages/{locale}.json` into client components or `<NextIntlClientProvider>`.
+   - Always add `prefetch={false}` on every `<Link>` component (`@/i18n/navigation` or `next/link`).
+   - Always guard browser-only APIs (`document`, `window`, `navigator`, `localStorage`) so they never execute during SSR/SSG render (only inside `useEffect`, event handlers, or behind `typeof document !== 'undefined'` / modal-open guards).
+   - Verify `pnpm build` shows **0 dynamic (`ƒ`) routes** before pushing.
+
+7. **Git Workflow Rule (Batch Deployments).**
+   - After building and testing each new tool, run `git commit` locally to save progress.
+   - **NEVER run `git push` automatically after a single tool.** Wait until the user explicitly says `"push"` (so 3–5 tools can be batched into one Vercel deployment and save Deployment Storage).
