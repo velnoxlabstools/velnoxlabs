@@ -3,25 +3,56 @@ export interface CurrencyMeta {
   symbol: string;
   decimals: number;
   label: string;
+  scale: number;
 }
 
 export const CURRENCIES: CurrencyMeta[] = [
-  { code: 'USD', symbol: '$', decimals: 2, label: 'USD ($)' },
-  { code: 'CAD', symbol: 'CA$', decimals: 2, label: 'CAD (CA$)' },
-  { code: 'EUR', symbol: '€', decimals: 2, label: 'EUR (€)' },
-  { code: 'GBP', symbol: '£', decimals: 2, label: 'GBP (£)' },
-  { code: 'AUD', symbol: 'A$', decimals: 2, label: 'AUD (A$)' },
-  { code: 'NZD', symbol: 'NZ$', decimals: 2, label: 'NZD (NZ$)' },
-  { code: 'CHF', symbol: 'CHF', decimals: 2, label: 'CHF' },
-  { code: 'INR', symbol: '₹', decimals: 2, label: 'INR (₹)' },
-  { code: 'JPY', symbol: '¥', decimals: 0, label: 'JPY (¥)' },
-  { code: 'KRW', symbol: '₩', decimals: 0, label: 'KRW (₩)' },
-  { code: 'CNY', symbol: '¥', decimals: 2, label: 'CNY (¥)' },
-  { code: 'BRL', symbol: 'R$', decimals: 2, label: 'BRL (R$)' },
-  { code: 'MXN', symbol: 'MX$', decimals: 2, label: 'MXN (MX$)' },
-  { code: 'SGD', symbol: 'S$', decimals: 2, label: 'SGD (S$)' },
-  { code: 'RUB', symbol: '₽', decimals: 2, label: 'RUB (₽)' },
+  { code: 'USD', symbol: '$', decimals: 2, label: 'USD ($)', scale: 1 },
+  { code: 'CAD', symbol: 'CA$', decimals: 2, label: 'CAD (CA$)', scale: 1 },
+  { code: 'EUR', symbol: '€', decimals: 2, label: 'EUR (€)', scale: 1 },
+  { code: 'GBP', symbol: '£', decimals: 2, label: 'GBP (£)', scale: 1 },
+  { code: 'AUD', symbol: 'A$', decimals: 2, label: 'AUD (A$)', scale: 1 },
+  { code: 'NZD', symbol: 'NZ$', decimals: 2, label: 'NZD (NZ$)', scale: 1 },
+  { code: 'CHF', symbol: 'CHF', decimals: 2, label: 'CHF', scale: 1 },
+  { code: 'INR', symbol: '₹', decimals: 2, label: 'INR (₹)', scale: 80 },
+  { code: 'JPY', symbol: '¥', decimals: 0, label: 'JPY (¥)', scale: 150 },
+  { code: 'KRW', symbol: '₩', decimals: 0, label: 'KRW (₩)', scale: 1300 },
+  { code: 'CNY', symbol: '¥', decimals: 2, label: 'CNY (¥)', scale: 7 },
+  { code: 'BRL', symbol: 'R$', decimals: 2, label: 'BRL (R$)', scale: 5 },
+  { code: 'MXN', symbol: 'MX$', decimals: 2, label: 'MXN (MX$)', scale: 18 },
+  { code: 'SGD', symbol: 'S$', decimals: 2, label: 'SGD (S$)', scale: 1 },
+  { code: 'RUB', symbol: '₽', decimals: 2, label: 'RUB (₽)', scale: 90 },
 ];
+
+export function getDefaultCurrencyForLocale(locale: string): string {
+  const map: Record<string, string> = {
+    en: 'USD',
+    es: 'EUR',
+    de: 'EUR',
+    fr: 'EUR',
+    it: 'EUR',
+    pt: 'BRL',
+    ru: 'RUB',
+    ja: 'JPY',
+    ko: 'KRW',
+    zh: 'CNY',
+  };
+  return map[locale] ?? 'USD';
+}
+
+export function getScaledMortgageExample(currencyCode: string) {
+  const s = getCurrencyMeta(currencyCode).scale;
+  return {
+    ...MORTGAGE_EXAMPLE,
+    homePrice: Math.round(MORTGAGE_EXAMPLE.homePrice * s),
+    downPayment: Math.round(MORTGAGE_EXAMPLE.downPayment * s),
+    propertyTaxAnnual: Math.round(MORTGAGE_EXAMPLE.propertyTaxAnnual * s),
+    homeInsuranceAnnual: Math.round(MORTGAGE_EXAMPLE.homeInsuranceAnnual * s),
+    extraMonthly: Math.round(MORTGAGE_EXAMPLE.extraMonthly * s),
+    annualIncome: Math.round(120000 * s),
+    monthlyDebts: Math.round(450 * s),
+  };
+}
 
 export type LoanProgram = 'conventional' | 'fha' | 'va';
 export type DtiProfile = 'conservative' | 'moderate';

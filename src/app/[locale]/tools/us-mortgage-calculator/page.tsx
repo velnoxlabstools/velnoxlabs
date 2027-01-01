@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, useEffect, useCallback } from 'react';
+import React, { useState, useMemo, useEffect, useCallback, useRef } from 'react';
 import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
@@ -10,6 +10,8 @@ import {
   CURRENCIES,
   MORTGAGE_EXAMPLE,
   getCurrencyMeta,
+  getDefaultCurrencyForLocale,
+  getScaledMortgageExample,
   formatMoney,
   formatPayoffDate,
   getProgramDefaults,
@@ -348,26 +350,31 @@ export default function UsMortgageCalculatorPage() {
     setBaseDate(new Date());
   }, []);
 
+  const defaultCurr = useMemo(() => getDefaultCurrencyForLocale(locale), [locale]);
+  const initialEx = useMemo(
+    () => getScaledMortgageExample(getDefaultCurrencyForLocale(locale)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    []
+  );
+
   const [activeTab, setActiveTab] = useState<ActiveTab>('payment');
-  const [currency, setCurrency] = useState('USD');
+  const [currency, setCurrency] = useState(defaultCurr);
   const [program, setProgram] = useState<LoanProgram>('conventional');
 
-  const [homePrice, setHomePrice] = useState(String(MORTGAGE_EXAMPLE.homePrice));
-  const [downPayment, setDownPayment] = useState(String(MORTGAGE_EXAMPLE.downPayment));
+  const [homePrice, setHomePrice] = useState(String(initialEx.homePrice));
+  const [downPayment, setDownPayment] = useState(String(initialEx.downPayment));
   const [downPct, setDownPct] = useState('20');
-  const [apr, setApr] = useState(String(MORTGAGE_EXAMPLE.aprPct));
-  const [termYears, setTermYears] = useState(String(MORTGAGE_EXAMPLE.termYears));
-  const [propertyTaxAnnual, setPropertyTaxAnnual] = useState(
-    String(MORTGAGE_EXAMPLE.propertyTaxAnnual)
-  );
+  const [apr, setApr] = useState(String(initialEx.aprPct));
+  const [termYears, setTermYears] = useState(String(initialEx.termYears));
+  const [propertyTaxAnnual, setPropertyTaxAnnual] = useState(String(initialEx.propertyTaxAnnual));
   const [homeInsuranceAnnual, setHomeInsuranceAnnual] = useState(
-    String(MORTGAGE_EXAMPLE.homeInsuranceAnnual)
+    String(initialEx.homeInsuranceAnnual)
   );
-  const [hoaMonthly, setHoaMonthly] = useState(String(MORTGAGE_EXAMPLE.hoaMonthly));
-  const [pmiAnnualRate, setPmiAnnualRate] = useState(String(MORTGAGE_EXAMPLE.pmiAnnualRatePct));
-  const [upfrontFeePct, setUpfrontFeePct] = useState(String(MORTGAGE_EXAMPLE.upfrontFeePct));
+  const [hoaMonthly, setHoaMonthly] = useState(String(initialEx.hoaMonthly));
+  const [pmiAnnualRate, setPmiAnnualRate] = useState(String(initialEx.pmiAnnualRatePct));
+  const [upfrontFeePct, setUpfrontFeePct] = useState(String(initialEx.upfrontFeePct));
 
-  const [extraMonthly, setExtraMonthly] = useState(String(MORTGAGE_EXAMPLE.extraMonthly));
+  const [extraMonthly, setExtraMonthly] = useState(String(initialEx.extraMonthly));
   const [extraAnnual, setExtraAnnual] = useState('0');
   const [lumpSum, setLumpSum] = useState('0');
   const [lumpSumMonth, setLumpSumMonth] = useState('12');
@@ -377,10 +384,28 @@ export default function UsMortgageCalculatorPage() {
   const [copied, setCopied] = useState(false);
 
   // Affordability state
-  const [annualIncome, setAnnualIncome] = useState('120000');
-  const [monthlyDebts, setMonthlyDebts] = useState('450');
+  const [annualIncome, setAnnualIncome] = useState(String(initialEx.annualIncome));
+  const [monthlyDebts, setMonthlyDebts] = useState(String(initialEx.monthlyDebts));
   const [dtiProfile, setDtiProfile] = useState<DtiProfile>('conservative');
   const [taxRatePct, setTaxRatePct] = useState('1.2');
+
+  const prevLocaleRef = useRef(locale);
+  useEffect(() => {
+    if (prevLocaleRef.current !== locale) {
+      prevLocaleRef.current = locale;
+      const nextCurr = getDefaultCurrencyForLocale(locale);
+      const ex = getScaledMortgageExample(nextCurr);
+      setCurrency(nextCurr);
+      setHomePrice(String(ex.homePrice));
+      setDownPayment(String(ex.downPayment));
+      setDownPct('20');
+      setPropertyTaxAnnual(String(ex.propertyTaxAnnual));
+      setHomeInsuranceAnnual(String(ex.homeInsuranceAnnual));
+      setExtraMonthly(String(ex.extraMonthly));
+      setAnnualIncome(String(ex.annualIncome));
+      setMonthlyDebts(String(ex.monthlyDebts));
+    }
+  }, [locale]);
 
   const currencyMeta = getCurrencyMeta(currency);
   const fmt = useCallback(
@@ -444,23 +469,24 @@ export default function UsMortgageCalculatorPage() {
   };
 
   const handleLoadExample = () => {
+    const ex = getScaledMortgageExample(currency);
     setProgram('conventional');
-    setHomePrice(String(MORTGAGE_EXAMPLE.homePrice));
-    setDownPayment(String(MORTGAGE_EXAMPLE.downPayment));
+    setHomePrice(String(ex.homePrice));
+    setDownPayment(String(ex.downPayment));
     setDownPct('20');
-    setApr(String(MORTGAGE_EXAMPLE.aprPct));
-    setTermYears(String(MORTGAGE_EXAMPLE.termYears));
-    setPropertyTaxAnnual(String(MORTGAGE_EXAMPLE.propertyTaxAnnual));
-    setHomeInsuranceAnnual(String(MORTGAGE_EXAMPLE.homeInsuranceAnnual));
-    setHoaMonthly(String(MORTGAGE_EXAMPLE.hoaMonthly));
-    setPmiAnnualRate(String(MORTGAGE_EXAMPLE.pmiAnnualRatePct));
+    setApr(String(ex.aprPct));
+    setTermYears(String(ex.termYears));
+    setPropertyTaxAnnual(String(ex.propertyTaxAnnual));
+    setHomeInsuranceAnnual(String(ex.homeInsuranceAnnual));
+    setHoaMonthly(String(ex.hoaMonthly));
+    setPmiAnnualRate(String(ex.pmiAnnualRatePct));
     setUpfrontFeePct('0');
-    setExtraMonthly(String(MORTGAGE_EXAMPLE.extraMonthly));
+    setExtraMonthly(String(ex.extraMonthly));
     setExtraAnnual('0');
     setLumpSum('0');
     setLumpSumMonth('12');
-    setAnnualIncome('120000');
-    setMonthlyDebts('450');
+    setAnnualIncome(String(ex.annualIncome));
+    setMonthlyDebts(String(ex.monthlyDebts));
     setTaxRatePct('1.2');
     setDtiProfile('conservative');
   };
@@ -858,17 +884,23 @@ export default function UsMortgageCalculatorPage() {
                 <div
                   style={{ display: 'flex', flexWrap: 'wrap', gap: '6px', marginBottom: '12px' }}
                 >
-                  {[275000, 400000, 550000, 750000].map((val) => (
-                    <button
-                      key={val}
-                      type="button"
-                      onClick={() => handleHomePriceChange(String(val))}
-                      style={{ ...btnSecondary, padding: '4px 9px', fontSize: '0.73rem' }}
-                    >
-                      {currencyMeta.symbol}
-                      {val / 1000}k
-                    </button>
-                  ))}
+                  {[275000, 400000, 550000, 750000].map((baseVal) => {
+                    const scaledVal = Math.round(baseVal * currencyMeta.scale);
+                    const labelTxt =
+                      scaledVal >= 1_000_000
+                        ? `${currencyMeta.symbol}${(scaledVal / 1_000_000).toFixed(scaledVal % 1_000_000 === 0 ? 0 : 1)}M`
+                        : `${currencyMeta.symbol}${Math.round(scaledVal / 1000)}k`;
+                    return (
+                      <button
+                        key={baseVal}
+                        type="button"
+                        onClick={() => handleHomePriceChange(String(scaledVal))}
+                        style={{ ...btnSecondary, padding: '4px 9px', fontSize: '0.73rem' }}
+                      >
+                        {labelTxt}
+                      </button>
+                    );
+                  })}
                 </div>
 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
@@ -917,7 +949,7 @@ export default function UsMortgageCalculatorPage() {
                   </div>
                   <div>
                     <label htmlFor="mtg-down-pct" style={labelStyle}>
-                      {t('downPaymentPctLabel')} (%)
+                      {t('downPaymentPctLabel')}
                     </label>
                     <input
                       id="mtg-down-pct"
