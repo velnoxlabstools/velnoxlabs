@@ -68,6 +68,12 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
     'bmi-calculator',
     'waist-to-height-ratio-calculator',
   ],
+  'body-fat-percentage-calculator': [
+    'waist-to-height-ratio-calculator',
+    'bmi-calculator',
+    'tdee-bmr-calculator',
+    'protein-macro-calculator',
+  ],
 
   // Games cluster
   'watermelon-merge-game': [

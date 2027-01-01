@@ -29,6 +29,7 @@ const TOOL_UI_KEYS: Readonly<Record<string, string>> = {
   'base64-encoder': 'base64Encoder',
   'block-puzzle-unlimited': 'blockPuzzleUnlimited',
   'bmi-calculator': 'bmiCalculator',
+  'body-fat-percentage-calculator': 'bodyFatCalculator',
   'brain-games-online': 'brainGamesOnline',
   'break-even-point-calculator': 'breakEvenPoint',
   'case-converter': 'caseConverter',

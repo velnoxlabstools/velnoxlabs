@@ -4065,6 +4065,33 @@ export const tools: Tool[] = [
     createdAt: '2027-01-01T00:00:00.000Z',
     updatedAt: '2027-01-01T00:00:00.000Z',
   },
+  {
+    id: 'tool-body-fat-percentage-calculator',
+    slug: 'body-fat-percentage-calculator',
+    name: 'Body Fat Percentage Calculator – US Navy, Army, Caliper & Height/Weight',
+    description:
+      'Free Body Fat Percentage Calculator with 4 validated methods: US Navy circumference, US Army 2023 one-site tape test, 3-site skinfold caliper (Jackson-Pollock + Siri), and height/weight estimate (no tape measure needed), plus ACE charts and target body fat weight solver.',
+    categoryId: 'cat-health',
+    tags: [
+      'body fat percentage calculator',
+      'us navy body fat calculator',
+      'army body fat calculator',
+      'body fat calculator without neck and waist',
+      'body fat calculator using height and weight',
+      'skinfold caliper body fat calculator',
+      'body fat calculator men women',
+      'ideal body fat percentage chart',
+      'lean body mass calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 0,
+    createdAt: '2027-01-01T00:00:00.000Z',
+    updatedAt: '2027-01-01T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [
