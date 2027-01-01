@@ -6,6 +6,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   MousePointerClick,
   Keyboard,
@@ -596,7 +597,9 @@ export default function CpsTestOnlinePage() {
         </div>
 
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="cps-test-online" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="cps-test-online"
             toolName={tUI('title')}
             description={tUI('subtitle')}

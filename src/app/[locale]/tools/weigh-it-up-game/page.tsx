@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   WeightCategory,
   WeightItem,
@@ -31,6 +32,7 @@ import {
   HelpCircle,
   X,
   Calculator,
+  RotateCcw,
 } from 'lucide-react';
 
 type GameMode = 'daily' | 'unlimited' | 'archive';
@@ -49,6 +51,7 @@ interface StoredWeightStats {
   maxStreak: number;
   lastDailyDate: string;
   dailyScores: Record<string, number>;
+  bestScore?: number;
 }
 
 const STORAGE_KEY = 'velnoxlabs_weigh_it_up_stats_v1';
@@ -224,6 +227,7 @@ export default function WeighItUpGamePage() {
 
     if (mode === 'daily' && nextResults.length === DAILY_ROUNDS) {
       const total = nextResults.reduce((acc, r) => acc + r.score, 0);
+      const prevBest = Math.max(stats.bestScore ?? 0, ...Object.values(stats.dailyScores));
       if (!stats.dailyScores[todayStr]) {
         const yesterday = getPastDates(1)[0];
         const nextStreak = stats.lastDailyDate === yesterday ? stats.streak + 1 : 1;
@@ -233,9 +237,32 @@ export default function WeighItUpGamePage() {
           maxStreak: Math.max(stats.maxStreak, nextStreak),
           lastDailyDate: todayStr,
           dailyScores: { ...stats.dailyScores, [todayStr]: total },
+          bestScore: Math.max(prevBest, total),
         });
+      } else if (total > prevBest) {
+        saveStats({ ...stats, bestScore: total });
+      }
+    } else if (mode === 'archive' && nextResults.length === DAILY_ROUNDS) {
+      const total = nextResults.reduce((acc, r) => acc + r.score, 0);
+      const prevBest = Math.max(stats.bestScore ?? 0, ...Object.values(stats.dailyScores));
+      if (total > prevBest) {
+        saveStats({ ...stats, bestScore: total });
       }
     }
+  };
+
+  const personalBest = useMemo(
+    () => Math.max(stats.bestScore ?? 0, 0, ...Object.values(stats.dailyScores)),
+    [stats]
+  );
+
+  const handlePlayAgain = () => {
+    setRoundIdx(0);
+    setResults([]);
+    setGuessInput('');
+    setIsLocked(false);
+    setGameComplete(false);
+    if (mode === 'unlimited') setUnlimitedSeed(Date.now());
   };
 
   const handleNextRound = () => {
@@ -264,9 +291,13 @@ export default function WeighItUpGamePage() {
           ? `VelnoxLabs Weigh It Up Archive (${archiveDate})`
           : `VelnoxLabs Weigh It Up Unlimited`;
     const text = `${header}\nScore: ${totalScore}/${maxPossible} ${emojis}\nPlay free at velnoxlabs.com/tools/weigh-it-up-game`;
-    navigator.clipboard.writeText(text);
-    setCopiedShare(true);
-    setTimeout(() => setCopiedShare(false), 2000);
+    try {
+      navigator.clipboard?.writeText(text);
+      setCopiedShare(true);
+      setTimeout(() => setCopiedShare(false), 2000);
+    } catch {
+      // Clipboard unavailable
+    }
   };
 
   // Scale tilt angle (-13 deg = left heavier, +13 deg = right heavier, 0 deg = balanced)
@@ -365,6 +396,27 @@ export default function WeighItUpGamePage() {
                 {tUI('streakLabel')}: {stats.streak}
               </span>
             </div>
+
+            {personalBest > 0 && (
+              <div
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                  fontSize: '0.78rem',
+                  fontWeight: 700,
+                  color: '#10b981',
+                  backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                  padding: '4px 10px',
+                  borderRadius: '16px',
+                }}
+              >
+                <Trophy size={13} />
+                <span>
+                  {tUI('bestScoreLabel')}: {personalBest}/{DAILY_ROUNDS * 100}
+                </span>
+              </div>
+            )}
 
             <div
               style={{
@@ -569,6 +621,22 @@ export default function WeighItUpGamePage() {
             >
               {totalScore} / {maxPossible}
             </div>
+            {personalBest > 0 && (
+              <div
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '5px',
+                  fontSize: '0.82rem',
+                  fontWeight: 700,
+                  color: '#f59e0b',
+                  marginBottom: '6px',
+                }}
+              >
+                <Trophy size={14} />
+                {tUI('bestScoreLabel')}: {personalBest} / {DAILY_ROUNDS * 100}
+              </div>
+            )}
             <p style={{ fontSize: '0.88rem', color: 'var(--text-muted)', marginBottom: '20px' }}>
               {results.map((r) => getScoreEmoji(r.score)).join(' ')}
             </p>
@@ -625,6 +693,26 @@ export default function WeighItUpGamePage() {
             <div
               style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}
             >
+              <button
+                type="button"
+                onClick={handlePlayAgain}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  backgroundColor: '#10b981',
+                  color: '#ffffff',
+                  border: 'none',
+                  borderRadius: '8px',
+                  padding: '10px 18px',
+                  fontSize: '0.85rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                <RotateCcw size={15} />
+                {tUI('playAgainBtn')}
+              </button>
               <button
                 type="button"
                 onClick={handleCopyShare}
@@ -1222,7 +1310,9 @@ export default function WeighItUpGamePage() {
         )}
 
         {/* SEO Structured Content */}
+        <NextStepTools currentSlug="weigh-it-up-game" />
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="weigh-it-up-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

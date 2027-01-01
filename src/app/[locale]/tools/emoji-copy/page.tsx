@@ -1335,6 +1335,7 @@ export default function EmojiCopyPage() {
 
         {/* TECHNICAL SEO SECTION */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="emoji-copy"
           toolName={t('title')}
           description={t('subtitle')}

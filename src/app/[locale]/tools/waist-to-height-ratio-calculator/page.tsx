@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   Activity,
   ArrowRight,
@@ -1010,6 +1011,7 @@ export default function WaistToHeightBodyFatPage() {
 
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
+          <NextStepTools currentSlug="waist-to-height-ratio-calculator" />
           <ToolSeoContent
             toolSlug="waist-to-height-ratio-calculator"
             toolName={t('title')}

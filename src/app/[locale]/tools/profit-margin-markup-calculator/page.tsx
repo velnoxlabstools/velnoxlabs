@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   CURRENCIES,
@@ -33,6 +34,7 @@ import {
   Trash2,
   ArrowRight,
   AlertTriangle,
+  Sparkles,
 } from 'lucide-react';
 
 type ActiveTab = 'product' | 'solver' | 'bulk';
@@ -232,6 +234,15 @@ export default function ProfitMarginMarkupPage() {
     setSellingPrice('75');
     setQuantity('100');
     setTaxRate('10');
+    setTaxIncluded(false);
+  }, []);
+
+  const handleLoadExample = useCallback(() => {
+    setCost('32');
+    setFees('4.8');
+    setSellingPrice('79');
+    setQuantity('250');
+    setTaxRate('8');
     setTaxIncluded(false);
   }, []);
 
@@ -782,6 +793,26 @@ export default function ProfitMarginMarkupPage() {
                 >
                   {copiedKey === 'product' ? <Check size={14} /> : <Copy size={14} />}
                   {copiedKey === 'product' ? t('copiedBtn') : t('copySummaryBtn')}
+                </button>
+                <button
+                  type="button"
+                  onClick={handleLoadExample}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '6px',
+                    padding: '8px 14px',
+                    borderRadius: '10px',
+                    border: '1px solid rgba(16, 185, 129, 0.35)',
+                    backgroundColor: 'rgba(16, 185, 129, 0.12)',
+                    color: '#10b981',
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    cursor: 'pointer',
+                  }}
+                >
+                  <Sparkles size={14} />
+                  {t('loadExampleBtn')}
                 </button>
                 <button
                   type="button"
@@ -1465,6 +1496,7 @@ export default function ProfitMarginMarkupPage() {
 
         {/* SEO Content + 10 FAQs */}
         <div className="pm-no-print">
+          <NextStepTools currentSlug="profit-margin-markup-calculator" />
           <ToolSeoContent
             toolSlug="profit-margin-markup-calculator"
             toolName={t('title')}

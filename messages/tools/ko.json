@@ -4,7 +4,11 @@
     "feedbackSubtitle": "VelnoxLabs 개발자 유틸리티 개선을 도와주세요. 아래에 소중한 의견을 남겨주세요!",
     "feedbackPlaceholder": "제안 사항이나 기능 요청을 입력해 주세요...",
     "feedbackSubmit": "제안 제출",
-    "feedbackSent": "전송 완료!"
+    "feedbackSent": "전송 완료!",
+    "nextStepHeading": "다음에 함께 쓰기",
+    "nextStepSubtitle": "연관된 무료 도구로 작업을 계속 이어가 보세요.",
+    "nextStepOpen": "열기",
+    "breadcrumbTools": "도구"
   },
   "ToolSeoDefaults": {
     "about": "{name} 소개",
@@ -4384,7 +4388,9 @@
       "faq4Q": "kg과 파운드 전환이 되나요?",
       "faq4A": "네, 상단에서 미터법(kg/t)과 미국 단위(lb/tons)를 전환할 수 있습니다.",
       "faq5Q": "지난 날짜 문제도 풀 수 있나요?",
-      "faq5A": "네, 보관함 탭에서 최근 14일 문제를 다시 풀 수 있습니다."
+      "faq5A": "네, 보관함 탭에서 최근 14일 문제를 다시 풀 수 있습니다.",
+      "bestScoreLabel": "최고 기록",
+      "playAgainBtn": "다시 플레이"
     },
     "dailyEstimationQuiz": {
       "title": "데일리 추정 퀴즈 & 서바이벌",

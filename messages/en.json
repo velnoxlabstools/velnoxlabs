@@ -360,8 +360,8 @@
       "description": "Free secure password generator online. Generate very strong passwords (12, 14, 16, 18 characters), memorable passphrases with name, PINs, and bulk lists with 100% private client-side encryption."
     },
     "checksum-calculator": {
-      "name": "Checksum Calculator Online (MD5, SHA256, 16-bit, CRC32, Modbus & File Verifier)",
-      "description": "Free checksum calculator online for MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32, 16-bit, and 8-bit checksums. Compute and verify text, hex bytes, binary, or files in your browser."
+      "name": "Online Checksum Calculator – MD5, SHA-256 & SHA-512",
+      "description": "Verify file and text hashes with MD5, SHA-256, SHA-512, CRC-32, and Modbus CRC-16 checksums. Fast, private, 100% browser-local verification."
     },
     "hmac-generator": {
       "name": "HMAC-SHA256 Generator Online – Secret Key Generator & PBKDF2 Verifier",
@@ -503,8 +503,8 @@
       "description": "Free Salary to Hourly & Hourly to Salary Calculator for India & US. Convert annual CTC (LPA), monthly, bi-weekly, weekly, and hourly pay with PTO deduction, freelance rate advisor, after-tax take-home estimates, and 1.5x overtime."
     },
     "grade-calculator": {
-      "name": "Exam & Final Grade Calculator – Percentage, Weighted GPA & What-If Grader",
-      "description": "Free online Exam Grade Calculator & Final Grade Calculator. Calculate exam percentages, weighted college & high school GPA, required final exam score, and paste Canvas/syllabus grades."
+      "name": "Final Grade & Weighted Exam Calculator – Free Results",
+      "description": "Calculate your final grade, weighted class average, and required exam score in seconds. Free browser-local calculator with presets and what-if table."
     },
     "fix-my-speaker": {
       "name": "Speaker Cleaner – Fix My Speaker (Water Eject & 10000 Hz Dust Sound)",
@@ -527,12 +527,12 @@
       "description": "Free online image to PDF converter. Convert JPG, PNG, WebP, and AI-generated images into compressed 100KB or 200KB PDF documents directly in your browser with zero uploads."
     },
     "fancy-text-generator": {
-      "name": "Social Media Font Generator – Instagram, Facebook & TikTok Fonts",
-      "description": "Generate stylish Unicode text for Instagram bios, Facebook posts, TikTok profiles, WhatsApp messages, Discord usernames and more. Free online fancy text generator with instant copy options."
+      "name": "Social Media Font Generator – Instagram & TikTok Fonts",
+      "description": "Create stylish Unicode fonts for Instagram bios, TikTok profiles, Facebook posts, WhatsApp & Discord. Free fancy text generator with 1-click copy."
     },
     "emoji-copy": {
-      "name": "10000 Emojis Copy and Paste – Cute Emoji Copy & Keyboard (280+ World Flags)",
-      "description": "Free Cute Emoji Copy & Keyboard with 10000 Emojis Copy and Paste repeater, 280+ world country flags, viral 𓆉 symbols, Japanese kaomoji, and aesthetic combos with one-click copy and paste for iPhone, Android, Discord, and Instagram."
+      "name": "10,000+ Emojis Copy & Paste – 1-Click Search & Flags",
+      "description": "Copy & paste emojis in 1 click with fast search, categories, 280+ world flags, kaomoji, and a 10,000-emoji repeater. Free for iPhone, Android & Discord."
     },
     "barcode-generator": {
       "name": "Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker",
@@ -551,16 +551,16 @@
       "description": "Play Size It Up Unlimited & Daily free online. Compare real-world sizes of animals, countries, planets, and landmarks on an interactive scale stage."
     },
     "weigh-it-up-game": {
-      "name": "Weigh It Up Unlimited & Daily – Weight Balance Estimation Game",
-      "description": "Play Weigh It Up Unlimited & Daily free online. Estimate how many lighter objects balance one heavy object on an animated scale."
+      "name": "Weigh It Up Game – Weight Balance Estimation Puzzle",
+      "description": "Guess how many light items balance one heavy object on an animated scale. Play daily or unlimited rounds free with personal best & streak."
     },
     "daily-estimation-quiz": {
       "name": "Daily Estimation Question & Survival Quiz – Number Guessing Game",
       "description": "Play Daily Estimation Question, Unlimited Quiz, and 15-Second Survival Mode free online with ×1K–×1T multipliers and order-of-magnitude scoring."
     },
     "weekly-1k-game": {
-      "name": "The Weekly 1K Challenge – 10-Round Estimation Gauntlet",
-      "description": "Play The Weekly 1K Challenge free online! 10 mixed rounds of Size It Up, Weigh It Up, and Estimation Quiz for 1,000 max points."
+      "name": "Weekly 1K Challenge – 10-Round Estimation Game Free",
+      "description": "Test your intuition across 10 mixed rounds of size, weight, and number estimates out of 1,000 points. Free browser game with instant share."
     },
     "higher-or-lower-world-game": {
       "name": "Higher or Lower: Size & Weight Duel – World Trivia Game",
@@ -611,8 +611,8 @@
       "description": "Calculate exact GTA 5 Online heist payouts for Cayo Perico, Diamond Casino (2–4 players), Doomsday Acts 1–3, and Pacific Standard with crew cuts and Hard Mode."
     },
     "cps-test-online": {
-      "name": "CPS Test Online Free – Left Click, Right Click, Mobile & Animal Rank",
-      "description": "Test your Clicks Per Second (CPS) online free! Left Click, Right Click, Mobile Tap, Spacebar Counter, Double-Click Test, Live Graph & Animal Ranks."
+      "name": "CPS Test Online Free – Clicks Per Second & Aim Rank",
+      "description": "Measure your Clicks Per Second (CPS) free online! Left/right click, mobile tap, spacebar counter, live graph, personal best & animal ranks."
     },
     "pdf-merge-split-organizer": {
       "name": "PDF Merge, Split & Page Organizer Free – Zero-Upload Browser Tool",
@@ -643,8 +643,8 @@
       "description": "Free Daily Water Intake Calculator by age, weight (kg or lbs), height, exercise, and climate. See your exact hydration target in litres, ml, fl oz, and glasses with NHS & NASEM guidelines."
     },
     "reaction-time-test": {
-      "name": "Reaction Time Test & Aim Trainer – F1 Start, Sound, Click & Mobile",
-      "description": "Test your human reaction time in milliseconds (ms) free online! Features Classic Visual Click/Spacebar/Mobile test, F1 5-Lights Start test, Audio Sound reaction, and 30-Target Aim Trainer for FPS & Valorant."
+      "name": "Reaction Time Test & Aim Trainer – Measure Speed (ms)",
+      "description": "Measure your reaction speed in milliseconds (ms) free online! Visual click, F1 5-light start, sound test & 30-target FPS aim trainer."
     },
     "keyboard-tester-online": {
       "name": "Keyboard Tester Online Free – Key Checker, Ghosting (NKRO) & Mouse Polling Rate",
@@ -659,12 +659,12 @@
       "description": "Test your typing speed (WPM) and accuracy free online! Supports 1 minute, 2, 3, and 5 minute typing tests, Fast Fingers no-punctuation words, full paragraphs, and mobile phone virtual keyboards in 10 languages."
     },
     "block-puzzle-unlimited": {
-      "name": "Block Puzzle 8×8 & 10×10 Unlimited – Free Classic & Kids Online Game",
-      "description": "Play Block Puzzle 8×8 & 10×10 Unlimited free online with zero forced ads! Features Classic 10×10, Fast 8×8 Block Blast mode, Daily Seed Challenge, Free Undo, and combo streaks."
+      "name": "Block Puzzle 8×8 & 10×10 – Free Unlimited Online Game",
+      "description": "Play Block Puzzle 8×8 & 10×10 free with zero forced ads. Classic & Block Blast-style modes, daily challenge, free undo, and combo streaks."
     },
     "watermelon-merge-game": {
-      "name": "Watermelon Merge Game Online (Suika Drop) – Free No-Ads Fruit Puzzle",
-      "description": "Play Watermelon Merge Game (Suika Drop) free online in your browser with zero downloads and zero forced video ads! Features 60fps fruit drop physics, Classic, Combo Blitz & Relax modes, Free Jar Shake, and Double Watermelon pop."
+      "name": "Watermelon Merge Game Online – Free Suika Drop Puzzle",
+      "description": "Play Watermelon Merge (Suika Drop) free in your browser — zero downloads, no forced ads, 60fps physics, 3 modes, and instant replay."
     },
     "draw-perfect-circle-game": {
       "name": "Draw a Perfect Circle & Square Online – Free 100% Accuracy Game",
@@ -3756,7 +3756,9 @@
       "faq4Q": "Can I switch between kg and pounds?",
       "faq4A": "Yes! Use the Metric (kg/t) / US (lb/tons) toggle in the top bar anytime.",
       "faq5Q": "Can I replay past Daily puzzles?",
-      "faq5A": "Yes, switch to the Archive tab to replay any of the past 14 days."
+      "faq5A": "Yes, switch to the Archive tab to replay any of the past 14 days.",
+      "bestScoreLabel": "Best",
+      "playAgainBtn": "Play Again"
     },
     "dailyEstimationQuiz": {
       "title": "Daily Estimation Question & Survival Quiz",
@@ -4839,7 +4841,8 @@
       "faq3Q": "Should I just eat my BMR to lose weight?",
       "faq3A": "No. Your BMR is the energy needed just to keep organs functioning at complete rest. For sustainable fat loss, subtract 300–500 kcal from your TDEE rather than eating at or below your BMR.",
       "faq4Q": "How accurate is a TDEE calculator for female & male users?",
-      "faq4A": "Mifflin-St Jeor is clinically validated within roughly ±10% for most adults. Track your weight trend over 2–3 weeks and adjust daily intake by 100–150 kcal if needed."
+      "faq4A": "Mifflin-St Jeor is clinically validated within roughly ±10% for most adults. Track your weight trend over 2–3 weeks and adjust daily intake by 100–150 kcal if needed.",
+      "loadExampleBtn": "Load Example"
     },
     "proteinMacroCalculator": {
       "title": "Protein & Macro Calculator",
@@ -7593,7 +7596,8 @@
       "faq9Q": "What is the difference between this and the Exam Grade Calculator?",
       "faq9A": "Use the Exam & Final Grade Calculator to find assignment averages or required final exam scores within a single class. Use this GPA Calculator to combine multiple courses into semester and cumulative GPAs.",
       "faq10Q": "Are my grades saved or uploaded anywhere?",
-      "faq10A": "No. Every calculation and CSV export happens 100% locally in your browser memory — nothing is uploaded or tracked."
+      "faq10A": "No. Every calculation and CSV export happens 100% locally in your browser memory — nothing is uploaded or tracked.",
+      "loadExampleBtn": "Load Example"
     },
     "citationGenerator": {
       "title": "APA, MLA & Chicago Citation Generator",
@@ -8114,7 +8118,8 @@
       "faq9Q": "Which currencies are supported?",
       "faq9A": "15 currencies including USD, EUR, GBP, CAD, AUD, NZD, CHF, INR, JPY, KRW, CNY, BRL, MXN, and SGD.",
       "faq10Q": "Are my product costs or margins uploaded anywhere?",
-      "faq10A": "No. Every calculation runs 100% locally in your browser with zero external requests and zero storage."
+      "faq10A": "No. Every calculation runs 100% locally in your browser with zero external requests and zero storage.",
+      "loadExampleBtn": "Load Example"
     },
     "breakEvenPoint": {
       "title": "Break-Even Point Calculator",

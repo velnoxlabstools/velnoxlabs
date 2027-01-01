@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   CURRENCIES,
@@ -1404,6 +1405,7 @@ export default function BreakEvenPointPage() {
 
         {/* SEO Content + 10 FAQs */}
         <div className="be-no-print">
+          <NextStepTools currentSlug="break-even-point-calculator" />
           <ToolSeoContent
             toolSlug="break-even-point-calculator"
             toolName={t('title')}

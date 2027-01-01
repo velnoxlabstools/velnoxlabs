@@ -367,8 +367,8 @@
       "description": "Gerador gratuito de senhas seguras online. Crie senhas muito fortes (12, 14, 16, 18 caracteres), frases memoráveis com nome, códigos PIN e listas em massa com privacidade total no cliente."
     },
     "checksum-calculator": {
-      "name": "Calculadora de Soma de Verificação Online (MD5, SHA256, 16 bits, CRC32 e Modbus)",
-      "description": "Calculadora de checksum gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bits. Calcule e valide arquivos e textos diretamente no navegador."
+      "name": "Calculadora Checksum Online – MD5, SHA-256 e SHA-512",
+      "description": "Verifique hashes de arquivos e texto com MD5, SHA-256, SHA-512, CRC-32 e CRC-16 Modbus. Cálculo rápido, privado e 100% no navegador."
     },
     "hmac-generator": {
       "name": "Gerador de HMAC-SHA256 Online – Gerador de Chave Secreta e Validador PBKDF2",
@@ -510,8 +510,8 @@
       "description": "Converta remuneração anual, mensal, quinzenal e horária com dedução de férias remuneradas, consultor de tarifas autônomas e estimativa de salário líquido."
     },
     "grade-calculator": {
-      "name": "Calculadora de Nota Final – Simulador de Notas e Avaliador de Testes",
-      "description": "Calculadora gratuita de nota final e simulador de notas online. Calcule a média universitária ponderada, notas semestrais do ensino médio e pontuações de provas com matriz interativa e importação de programas do Canvas."
+      "name": "Calculadora de Nota Final e Média Ponderada Grátis",
+      "description": "Calcule sua nota final, média ponderada e quanto precisa tirar na prova em segundos. Ferramenta online gratuita com simulador e modelos prontos."
     },
     "fix-my-speaker": {
       "name": "Limpador de Alto-Falante – Ejetar Água e Som de Poeira 10000 Hz",
@@ -534,12 +534,12 @@
       "description": "Conversor gratuito de imagem para PDF. Converta imagens JPG, PNG, WebP e em documentos PDF compactados de 100KB ou 200KB no navegador sem envios."
     },
     "fancy-text-generator": {
-      "name": "Gerador de Fontes para Redes Sociais – Instagram, Facebook e TikTok",
-      "description": "Crie texto Unicode estiloso para bios do Instagram, posts no Facebook, perfis do TikTok, WhatsApp, Discord e mais. Grátis com cópia instantânea."
+      "name": "Gerador de Fontes – Instagram, TikTok e WhatsApp",
+      "description": "Crie letras Unicode estilosas para bios do Instagram, TikTok, Facebook, WhatsApp e Discord. Ferramenta gratuita com 1 clique."
     },
     "emoji-copy": {
-      "name": "10000 Emojis para Copiar e Colar – Teclado de Emojis Fofos e Mais de 280 Bandeiras",
-      "description": "Teclado de emojis com repetidor de 10000 emojis para copiar e colar, mais de 280 bandeiras do mundo, símbolos virais 𓆉, kaomoji japoneses e combinações estéticas com um clique para iPhone, Android e redes sociais."
+      "name": "10.000+ Emojis para Colar – Busca e 1 Clique Grátis",
+      "description": "Busque e copie emojis em 1 clique por categoria, 280+ bandeiras, kaomoji e repetidor de 10.000 emojis. Funciona no iPhone, Android e Discord."
     },
     "barcode-generator": {
       "name": "Gerador de Código de Barras Grátis – Code 128, EAN-13 e Etiquetas",
@@ -3784,7 +3784,9 @@
       "faq4Q": "Posso alternar kg e libras?",
       "faq4A": "Sim, no botão de unidades no topo.",
       "faq5Q": "Posso jogar desafios antigos?",
-      "faq5A": "Sim, na aba Arquivo há os últimos 14 dias."
+      "faq5A": "Sim, na aba Arquivo há os últimos 14 dias.",
+      "bestScoreLabel": "Recorde",
+      "playAgainBtn": "Jogar novamente"
     },
     "dailyEstimationQuiz": {
       "title": "Pergunta Diária de Estimativa e Sobrevivência",
@@ -4867,7 +4869,8 @@
       "faq3Q": "Devo comer apenas minha TMB para emagrecer?",
       "faq3A": "Não. Subtraia 300–500 kcal do seu TDEE para perder gordura com saúde sem prejudicar o metabolismo.",
       "faq4Q": "Qual a precisão da calculadora TDEE?",
-      "faq4A": "A equação Mifflin-St Jeor tem precisão aproximada de ±10%. Acompanhe seu peso por 2–3 semanas e ajuste 100–150 kcal se preciso."
+      "faq4A": "A equação Mifflin-St Jeor tem precisão aproximada de ±10%. Acompanhe seu peso por 2–3 semanas e ajuste 100–150 kcal se preciso.",
+      "loadExampleBtn": "Carregar exemplo"
     },
     "proteinMacroCalculator": {
       "title": "Calculadora de Proteína e Macros",
@@ -7621,7 +7624,8 @@
       "faq9Q": "Diferença para a calculadora de provas?",
       "faq9A": "Esta agrupa várias disciplinas no GPA.",
       "faq10Q": "Meus dados ficam salvos?",
-      "faq10A": "Não, tudo é 100% local."
+      "faq10A": "Não, tudo é 100% local.",
+      "loadExampleBtn": "Carregar exemplo"
     },
     "citationGenerator": {
       "title": "Gerador de citações APA, MLA e Chicago",
@@ -8142,7 +8146,8 @@
       "faq9Q": "Quais moedas estão disponíveis?",
       "faq9A": "15 moedas incluindo BRL, USD, EUR, GBP e JPY.",
       "faq10Q": "Os dados ficam salvos online?",
-      "faq10A": "Não, tudo é 100% local."
+      "faq10A": "Não, tudo é 100% local.",
+      "loadExampleBtn": "Carregar exemplo"
     },
     "breakEvenPoint": {
       "title": "Calculadora de ponto de equilíbrio (Break-Even)",

@@ -367,8 +367,8 @@
       "description": "Generatore di password sicure online gratuito. Crea password molto robuste (12, 14, 16, 18 caratteri), passphrase memorabili con nome, PIN e liste multiple con sicurezza locale completa."
     },
     "checksum-calculator": {
-      "name": "Calcolatore di Somma di Controllo Online (MD5, SHA256, 16 bit, CRC32 e Modbus)",
-      "description": "Calcolatore gratuito di checksum per MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 e 16 bit. Calcola e verifica file e testo direttamente nel browser."
+      "name": "Calcolatore Checksum Online – MD5, SHA-256 e SHA-512",
+      "description": "Verifica hash di file e testo con MD5, SHA-256, SHA-512, CRC-32 e CRC-16 Modbus. Calcolo rapido, privato e 100% locale nel browser."
     },
     "hmac-generator": {
       "name": "Generatore HMAC-SHA256 Online – Generatore di Chiave Segreta e Verificatore PBKDF2",
@@ -510,8 +510,8 @@
       "description": "Converti stipendio annuale, mensile, quattordicinale e orario con deduzione ferie retribuite, consulente per liberi professionisti e stima del compenso netto."
     },
     "grade-calculator": {
-      "name": "Calcolatore del Voto Finale – Calcolatore di Ipotesi e Valutatore d'Esame",
-      "description": "Calcolatore gratuito online del voto finale e simulatore di scenari. Calcola la media universitaria ponderata, i voti semestrali delle superiori e i punteggi dei test con matrice interattiva e importazione automatica del programma Canvas."
+      "name": "Calcolatore Voto Finale e Media Ponderata Esami Gratis",
+      "description": "Calcola voto finale, media ponderata e punteggio necessario all’esame in pochi secondi. Strumento gratuito con scenari e modelli pronti."
     },
     "fix-my-speaker": {
       "name": "Pulizia Altoparlante – Espulsione Acqua e Suono Polvere 10000 Hz",
@@ -534,12 +534,12 @@
       "description": "Convertitore gratuito di immagini in PDF. Trasforma JPG, PNG, WebP e immagini in file PDF compressi da 100KB o 200KB direttamente nel browser senza caricamenti."
     },
     "fancy-text-generator": {
-      "name": "Generatore Font Social Media – Scritte per Instagram, Facebook e TikTok",
-      "description": "Genera testo Unicode elegante per bio Instagram, post Facebook, profili TikTok, WhatsApp, Discord e molto altro. Gratis con copia immediata."
+      "name": "Generatore Font Social – Scritte Instagram e TikTok",
+      "description": "Crea testo Unicode originale per bio Instagram, TikTok, Facebook, WhatsApp e Discord. Strumento gratuito online con 1 clic."
     },
     "emoji-copy": {
-      "name": "10000 Emoji da Copiare e Incollare – Tastiera Emoji Carini e Oltre 280 Bandiere",
-      "description": "Tastiera di emoji con ripetitore di 10000 emoji da copiare e incollare, oltre 280 bandiere del mondo, simboli virali 𓆉, kaomoji giapponesi e combinazioni estetiche con un clic per iPhone, Android e social network."
+      "name": "10.000+ Emoji – Ricerca Rapida, Categorie e Bandiere",
+      "description": "Trova e incolla emoji con 1 clic: ricerca veloce, categorie, 280+ bandiere, kaomoji e ripetitore da 10.000 emoji. Per iPhone, Android e Discord."
     },
     "barcode-generator": {
       "name": "Generatore di Codici a Barre Gratis – Code 128, EAN-13 ed Etichette",
@@ -558,16 +558,16 @@
       "description": "Gioca gratis a Size It Up Illimitato e Giornaliero. Confronta le dimensioni reali di animali, paesi, pianeti e monumenti."
     },
     "weigh-it-up-game": {
-      "name": "Weigh It Up Illimitato e Giornaliero – Gioco di Stima del Peso",
-      "description": "Gioca gratis a Weigh It Up Illimitato e Giornaliero. Stima quanti oggetti bilanciano una bilancia animata."
+      "name": "Gioco della Bilancia Online – Indovina il Peso Gratis",
+      "description": "Indovina quanti oggetti servono per bilanciare la bilancia animata. Sfida giornaliera o modalità illimitata gratis con record e serie."
     },
     "daily-estimation-quiz": {
       "name": "Domanda Giornaliera di Stima e Sopravvivenza – Quiz Numerico",
       "description": "Gioca gratis alla Domanda Giornaliera, Quiz Illimitato e Modalità Sopravvivenza da 15 secondi."
     },
     "weekly-1k-game": {
-      "name": "La Sfida Settimanale 1K – 10 Round di Stima",
-      "description": "Gioca gratis alla Sfida 1K: 10 round misti tra dimensioni, peso e quiz numerici fino a 1.000 punti."
+      "name": "Sfida Settimanale 1K – Gioco di Stima in 10 Round",
+      "description": "Metti alla prova il tuo intuito con 10 round misti di dimensioni, peso e quiz numerici fino a 1.000 punti. Gioca gratis nel browser."
     },
     "higher-or-lower-world-game": {
       "name": "Più o Meno: Duello di Dimensioni e Peso",
@@ -618,8 +618,8 @@
       "description": "Calcola i guadagni esatti dei colpi GTA Online: Cayo Perico, Casinò Diamond, Apocalisse e Pacific Standard."
     },
     "cps-test-online": {
-      "name": "Test CPS Online Gratis – Clic Sinistro, Destro, Mobile e Grado Animale",
-      "description": "Misura i tuoi clic al secondo (CPS) gratis online! Clic sinistro, destro, tap mobile, barra spaziatrice, grafico live e grado animale."
+      "name": "Test CPS Online Gratis – Clic al Secondo e Record",
+      "description": "Misura i clic al secondo (CPS) gratis online su PC e mobile. Clic sinistro/destro, barra spaziatrice, grafico live, record personale e ranghi."
     },
     "pdf-merge-split-organizer": {
       "name": "Unisci, Dividi e Organizza PDF Gratis – Zero Caricamenti",
@@ -650,8 +650,8 @@
       "description": "Calcolatore gratuito di acqua giornaliera per età, peso (kg o lbs), altezza, allenamento e clima. Risultati in litri, ml, fl oz e bicchieri."
     },
     "reaction-time-test": {
-      "name": "Test Tempo di Reazione & Aim Trainer – F1, Suono e Click",
-      "description": "Misura il tempo di reazione in millisecondi (ms) gratis online! Con test visivo click/spazio/mobile, semaforo F1, segnale acustico e Aim Trainer FPS."
+      "name": "Test Tempo di Reazione e Aim Trainer Gratis (ms)",
+      "description": "Misura i tuoi riflessi in millisecondi (ms) gratis online! Test visivo, partenza F1 a 5 luci, test audio e aim trainer FPS da 30 bersagli."
     },
     "keyboard-tester-online": {
       "name": "Test Tastiera Online Gratis – Tasti, Ghosting (NKRO) & Polling Rate Mouse",
@@ -666,12 +666,12 @@
       "description": "Metti alla prova la tua velocità alla tastiera (WPM) e precisione gratis online! Test da 1, 2, 3 e 5 minuti con parole senza punteggiatura, paragrafi e supporto mobile."
     },
     "block-puzzle-unlimited": {
-      "name": "Block Puzzle 8×8 & 10×10 Unlimited – Gioco Gratis Online",
-      "description": "Gioca gratis a Block Puzzle 8×8 & 10×10 online senza pubblicità video forzate! Classico 10×10, 8×8 Block Blast veloce, Sfida Giornaliera, 1 Annulla gratis e combo."
+      "name": "Block Puzzle 8×8 e 10×10 Gratis – Gioco Online Libero",
+      "description": "Gioca gratis a Block Puzzle 8×8 e 10×10 senza pubblicità video forzate. Modalità classica e rapida, sfida giornaliera, annulla e combo."
     },
     "watermelon-merge-game": {
-      "name": "Gioco dell’Anguria Online (Watermelon Merge) – Gratis senza Pubblicità",
-      "description": "Gioca gratis al Gioco dell’Anguria (Suika Drop) nel browser senza scaricare app né video forzati! Fisica 60fps, modalità Classica, Blitz e Bambini."
+      "name": "Gioco dell’Anguria Online Gratis – Puzzle Suika Merge",
+      "description": "Gioca gratis al Gioco dell’Anguria nel browser senza app né video forzati. Fisica fluida 60fps, 3 modalità, shake gratuito e record salvato."
     },
     "draw-perfect-circle-game": {
       "name": "Disegna un Cerchio e Quadrato Perfetto – Gioco Gratis Online 100%",
@@ -3782,7 +3782,9 @@
       "faq4Q": "Posso cambiare unità?",
       "faq4A": "Sì, tra kg/t e lb/tons.",
       "faq5Q": "Posso rigiocare i giorni passati?",
-      "faq5A": "Sì, nell'Archivio trovi gli ultimi 14 giorni."
+      "faq5A": "Sì, nell'Archivio trovi gli ultimi 14 giorni.",
+      "bestScoreLabel": "Record",
+      "playAgainBtn": "Gioca ancora"
     },
     "dailyEstimationQuiz": {
       "title": "Domanda Giornaliera di Stima e Sopravvivenza",
@@ -4865,7 +4867,8 @@
       "faq3Q": "Devo mangiare solo il mio BMR per dimagrire?",
       "faq3A": "No. Sottrai 300–500 kcal dal tuo TDEE per un dimagrimento sostenibile senza rallentare il metabolismo.",
       "faq4Q": "Quanto è preciso il calcolatore TDEE?",
-      "faq4A": "Mifflin-St Jeor ha un margine di circa ±10%. Monitora il peso per 2–3 settimane e regola di 100–150 kcal se necessario."
+      "faq4A": "Mifflin-St Jeor ha un margine di circa ±10%. Monitora il peso per 2–3 settimane e regola di 100–150 kcal se necessario.",
+      "loadExampleBtn": "Carica esempio"
     },
     "proteinMacroCalculator": {
       "title": "Calcolatore Proteine e Macro",
@@ -7619,7 +7622,8 @@
       "faq9Q": "Differenza dal calcolatore esami?",
       "faq9A": "Questo aggrega più corsi in un GPA.",
       "faq10Q": "I voti vengono salvati?",
-      "faq10A": "No, tutto resta locale."
+      "faq10A": "No, tutto resta locale.",
+      "loadExampleBtn": "Carica esempio"
     },
     "citationGenerator": {
       "title": "Generatore di citazioni APA, MLA e Chicago",
@@ -8140,7 +8144,8 @@
       "faq9Q": "Quali valute include?",
       "faq9A": "15 valute globali tra cui EUR, USD, GBP e JPY.",
       "faq10Q": "I dati restano privati?",
-      "faq10A": "Sì, tutto è elaborato nel browser."
+      "faq10A": "Sì, tutto è elaborato nel browser.",
+      "loadExampleBtn": "Carica esempio"
     },
     "breakEvenPoint": {
       "title": "Calcolatore punto di pareggio (Break-Even)",

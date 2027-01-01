@@ -367,8 +367,8 @@
       "description": "Generador de contraseñas seguras gratis en línea. Cree claves muy fuertes (12, 14, 16, 18 caracteres), frases memorables con nombre, códigos PIN y listas masivas 100% privadas."
     },
     "checksum-calculator": {
-      "name": "Calculadora de Suma de Comprobación en Línea (MD5, SHA256, 16 bits, CRC32 y Modbus)",
-      "description": "Calculadora de suma de comprobación gratuita para MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 y 16 bits. Calcule y verifique archivos, texto y bytes hexadecimales en su navegador."
+      "name": "Calculadora Checksum Online – MD5, SHA-256 y SHA-512",
+      "description": "Verifica hashes de archivos y texto con MD5, SHA-256, SHA-512, CRC-32 y CRC-16 Modbus. Rápido, privado y 100% local en tu navegador."
     },
     "hmac-generator": {
       "name": "Generador de HMAC-SHA256 en Línea – Generador de Clave Secreta y Verificador PBKDF2",
@@ -510,8 +510,8 @@
       "description": "Convierta salario anual, mensual, quincenal y por hora con deducción de vacaciones, asesor de tarifas independientes y cálculo neto tras deducciones fiscales."
     },
     "grade-calculator": {
-      "name": "Calculadora de Calificación Final – Calculadora Qué Pasaría Si y Evaluador de Exámenes",
-      "description": "Calculadora de calificación final y simulador de notas en línea gratuita. Calcule el promedio universitario ponderado, calificaciones semestrales de secundaria, notas de exámenes con matriz interactiva e importe programas de estudio de Canvas al instante."
+      "name": "Calculadora de Nota Final y Exámenes Ponderados Gratis",
+      "description": "Calcula tu nota final, promedio ponderado y puntaje necesario en el examen al instante. Gratis, privada y con simulador qué pasaría si."
     },
     "fix-my-speaker": {
       "name": "Limpiador de Altavoces – Expulsar Agua y Sonido de Polvo 10000 Hz",
@@ -534,12 +534,12 @@
       "description": "Convertidor gratuito de imagen a PDF. Convierta imágenes JPG, PNG, WebP e en documentos PDF comprimidos de 100KB o 200KB directamente en su navegador sin subir archivos."
     },
     "fancy-text-generator": {
-      "name": "Generador de Fuentes para Redes Sociales – Instagram, Facebook y TikTok",
-      "description": "Genera texto Unicode con estilo para biografías de Instagram, publicaciones de Facebook, perfiles de TikTok, WhatsApp, Discord y más. Gratis, rápido y listo para copiar y pegar."
+      "name": "Generador de Fuentes – Instagram, TikTok y Facebook",
+      "description": "Crea letras Unicode bonitas para biografías de Instagram, TikTok, Facebook, WhatsApp y Discord. Generador gratuito con copia en 1 clic."
     },
     "emoji-copy": {
-      "name": "10000 Emojis para Copiar y Pegar – Teclado de Emojis Lindos y Más de 280 Banderas",
-      "description": "Teclado y colección de emojis con repetidor de 10000 emojis para copiar y pegar, más de 280 banderas del mundo, símbolos virales 𓆉, kaomoji japoneses y combinaciones estéticas con un clic para iPhone, Android y redes sociales."
+      "name": "Más de 10.000 Emojis – Búsqueda y Copia en 1 Clic",
+      "description": "Busca y copia emojis al instante por categoría, 280+ banderas, kaomoji y repetidor de 10.000 emojis. Gratis para iPhone, Android y Discord."
     },
     "barcode-generator": {
       "name": "Generador de Códigos de Barras Gratis – Code 128, EAN-13 y Etiquetas",
@@ -3782,7 +3782,9 @@
       "faq4Q": "¿Puedo cambiar entre kg y libras?",
       "faq4A": "Sí, con el selector de unidades arriba.",
       "faq5Q": "¿Puedo jugar días anteriores?",
-      "faq5A": "Sí, en la pestaña Archivo tienes los últimos 14 días."
+      "faq5A": "Sí, en la pestaña Archivo tienes los últimos 14 días.",
+      "bestScoreLabel": "Récord",
+      "playAgainBtn": "Jugar de nuevo"
     },
     "dailyEstimationQuiz": {
       "title": "Pregunta Diaria de Estimación y Modo Supervivencia",
@@ -4865,7 +4867,8 @@
       "faq3Q": "¿Debo comer solo mi TMB para bajar de peso?",
       "faq3A": "No. Para perder grasa de forma saludable, resta 300–500 kcal a tu TDEE en lugar de comer por debajo de tu TMB.",
       "faq4Q": "¿Qué tan precisa es esta calculadora TDEE?",
-      "faq4A": "Mifflin-St Jeor tiene una precisión aproximada de ±10 %. Controla tu peso durante 2–3 semanas y ajusta 100–150 kcal si es necesario."
+      "faq4A": "Mifflin-St Jeor tiene una precisión aproximada de ±10 %. Controla tu peso durante 2–3 semanas y ajusta 100–150 kcal si es necesario.",
+      "loadExampleBtn": "Cargar ejemplo"
     },
     "proteinMacroCalculator": {
       "title": "Calculadora de Proteínas y Macros",
@@ -7619,7 +7622,8 @@
       "faq9Q": "¿Diferencia con la calculadora de exámenes?",
       "faq9A": "La de exámenes calcula una asignatura; esta combina varias materias en tu GPA.",
       "faq10Q": "¿Se suben o guardan mis notas?",
-      "faq10A": "No, todo ocurre 100% localmente en tu navegador."
+      "faq10A": "No, todo ocurre 100% localmente en tu navegador.",
+      "loadExampleBtn": "Cargar ejemplo"
     },
     "citationGenerator": {
       "title": "Generador de citas APA, MLA y Chicago",
@@ -8140,7 +8144,8 @@
       "faq9Q": "¿Qué monedas soporta?",
       "faq9A": "15 divisas incluyendo USD, EUR, GBP, MXN, BRL y JPY.",
       "faq10Q": "¿Se suben mis costos a algún servidor?",
-      "faq10A": "No, todo ocurre localmente en tu navegador."
+      "faq10A": "No, todo ocurre localmente en tu navegador.",
+      "loadExampleBtn": "Cargar ejemplo"
     },
     "breakEvenPoint": {
       "title": "Calculadora del punto de equilibrio",

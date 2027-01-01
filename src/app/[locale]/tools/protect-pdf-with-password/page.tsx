@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { ProtectedPdfResult, protectPdfWithPassword } from './protectPdfEngine';
 import {
   Upload,
@@ -624,6 +625,7 @@ export default function ProtectPdfWithPasswordPage() {
 
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="protect-pdf-with-password" />
           <ToolSeoContent
             toolSlug="protect-pdf-with-password"
             toolName={t('title')}

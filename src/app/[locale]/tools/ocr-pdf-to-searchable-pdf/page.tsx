@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   OcrLanguage,
   SearchablePdfResult,
@@ -476,6 +477,7 @@ export default function OcrPdfToSearchablePdfPage() {
 
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="ocr-pdf-to-searchable-pdf" />
           <ToolSeoContent
             toolSlug="ocr-pdf-to-searchable-pdf"
             toolName={t('title')}

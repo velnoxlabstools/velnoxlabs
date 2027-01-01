@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   GRADE_TABLES,
@@ -33,6 +34,7 @@ import {
   Info,
   AlertTriangle,
   CheckCircle2,
+  Sparkles,
 } from 'lucide-react';
 
 type ActiveTab = 'calculator' | 'target' | 'converter';
@@ -212,6 +214,50 @@ export default function GpaCalculatorPage() {
     setPreset('standard4');
     setWeighted(false);
     setUseCredits(true);
+  }, []);
+
+  const handleLoadExample = useCallback(() => {
+    setPreset('standard4');
+    setWeighted(true);
+    setUseCredits(true);
+    setPriorGpa('3.55');
+    setPriorCredits('45');
+    setSemesters([
+      {
+        id: 'sem-example-1',
+        name: 'Fall 2026',
+        courses: [
+          {
+            id: 'ex-1',
+            name: 'Calculus II',
+            credits: '4',
+            grade: 'A-',
+            level: 'honors',
+          },
+          {
+            id: 'ex-2',
+            name: 'Data Structures',
+            credits: '3',
+            grade: 'A',
+            level: 'ap',
+          },
+          {
+            id: 'ex-3',
+            name: 'World History',
+            credits: '3',
+            grade: 'B+',
+            level: 'regular',
+          },
+          {
+            id: 'ex-4',
+            name: 'Physics Lab',
+            credits: '2',
+            grade: 'A',
+            level: 'regular',
+          },
+        ],
+      },
+    ]);
   }, []);
 
   const handleCopySummary = useCallback(async () => {
@@ -525,6 +571,26 @@ export default function GpaCalculatorPage() {
                 >
                   <Download size={14} />
                   CSV
+                </button>
+                <button
+                  type="button"
+                  onClick={handleLoadExample}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '5px',
+                    padding: '8px 12px',
+                    borderRadius: '9px',
+                    backgroundColor: 'rgba(16, 185, 129, 0.12)',
+                    color: '#10b981',
+                    border: '1px solid rgba(16, 185, 129, 0.35)',
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    cursor: 'pointer',
+                  }}
+                >
+                  <Sparkles size={14} />
+                  {t('loadExampleBtn')}
                 </button>
                 <button
                   type="button"
@@ -1360,6 +1426,7 @@ export default function GpaCalculatorPage() {
         </div>
 
         {/* SEO Content + 10 FAQs + WebApplication / FAQPage JSON-LD */}
+        <NextStepTools currentSlug="gpa-calculator" />
         <ToolSeoContent
           toolSlug="gpa-calculator"
           toolName={t('title')}

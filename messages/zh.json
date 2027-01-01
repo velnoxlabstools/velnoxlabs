@@ -360,8 +360,8 @@
       "description": "免费在线 安全密码生成器。生成 12、14、16、18 位高强度密码、含名称的易记短语口令、数字 PIN 码与批量密码列表，客户端加密完全保障隐私。"
     },
     "checksum-calculator": {
-      "name": "在线校验和计算器（MD5、SHA256、16位、CRC32 与 Modbus）",
-      "description": "免费 在线校验和工具，支持 MD5、SHA-256、SHA-512、CRC-16 Modbus、CRC-32、Adler-32 及 16 位计算。在浏览器端即时验证文件与文本完整性。"
+      "name": "在线校验和计算器 – MD5、SHA-256 与 SHA-512 哈希校验",
+      "description": "支持 MD5、SHA-256、SHA-512、CRC-32 与 CRC-16 Modbus 文件及文本校验。零上传、快速且 100% 浏览器本地验证。"
     },
     "hmac-generator": {
       "name": "在线 HMAC-SHA256 生成器 – 密钥生成与 PBKDF2 校验工具",
@@ -503,8 +503,8 @@
       "description": "支持年薪、月薪、双周薪、周薪与时薪双向换算，提供带薪年假折算、自由职业者报价顾问、税后到手收入测算及加班费模拟。"
     },
     "grade-calculator": {
-      "name": "期末成绩计算器 – 成绩模拟测算与考试评分工具",
-      "description": "免费在线 期末成绩计算器与成绩假设推演工具。精准计算大学加权 GPA、高中学期成绩与考试得分，提供交互式目标成绩矩阵，支持直接粘贴 Canvas 或课程大纲文本即时自动计算。"
+      "name": "期末成绩与加权考试计算器 – 免费即时出结果",
+      "description": "几秒钟算出期末总评、加权平时分和目标考试最低得分。免费浏览器本地计算，内置课程模板与假设分数表。"
     },
     "fix-my-speaker": {
       "name": "扬声器清理 – 手机排水与 10000 Hz 声波除尘工具",
@@ -527,12 +527,12 @@
       "description": "免费在线图片转PDF工具。直接在浏览器本地将JPG、PNG、WebP及绘图合并并压缩为100KB或200KB以内的多页PDF文档，零上传、零泄露风险。"
     },
     "fancy-text-generator": {
-      "name": "免费社交媒体字体生成器 – Instagram、Facebook 与 TikTok 花式字体",
-      "description": "生成适用于 Instagram 简介、Facebook 帖子、TikTok 主页、WhatsApp、Discord 等平台的时尚 Unicode 文本。免费在线复制粘贴，零上传。"
+      "name": "社交媒体花式字体生成器 – Instagram 与 TikTok 字体",
+      "description": "一键生成适合 Instagram 简介、TikTok 主页、Facebook、WhatsApp 与 Discord 的创意 Unicode 字体，免费本地运行零上传。"
     },
     "emoji-copy": {
-      "name": "10000个表情符号一键复制粘贴 – 可爱Emoji键盘、280+国家国旗与特殊符号",
-      "description": "免费Emoji表情键盘，提供10000个表情符号一键批量复制、280多个国家与地区国旗、爆火𓆉象形符号、日系可爱颜文字及精致美学组合，完美适配iPhone、安卓与社交网络。"
+      "name": "10,000+ 表情符号复制粘贴 – 一键搜索与分类国旗",
+      "description": "支持关键词快速搜索、分类浏览、280+ 国家国旗、颜文字与 10,000 次批量重复。免费适配 iPhone、安卓与 Discord。"
     },
     "barcode-generator": {
       "name": "免费条形码生成器 – Code 128、EAN-13与商品标签批量制作",
@@ -3766,7 +3766,9 @@
       "faq4Q": "可以切换单位吗？",
       "faq4A": "可以随时在 kg/t 和 lb/tons 之间切换。",
       "faq5Q": "可以重玩往期题目吗？",
-      "faq5A": "可以，往期存档包含过去14天的挑战。"
+      "faq5A": "可以，往期存档包含过去14天的挑战。",
+      "bestScoreLabel": "最佳",
+      "playAgainBtn": "再玩一次"
     },
     "dailyEstimationQuiz": {
       "title": "每日估算问答与极限生存赛",
@@ -4849,7 +4851,8 @@
       "faq3Q": "减肥时可以只吃基础代谢的热量吗？",
       "faq3A": "不建议。长期吃低于 BMR 会降低代谢并流失肌肉。建议在 TDEE 基础上减少 300–500 千卡。",
       "faq4Q": "TDEE 计算器准确吗？",
-      "faq4A": "Mifflin-St Jeor 对多数成年人的误差约在 ±10% 以内。建议记录 2–3 周体重趋势并微调 100–150 千卡。"
+      "faq4A": "Mifflin-St Jeor 对多数成年人的误差约在 ±10% 以内。建议记录 2–3 周体重趋势并微调 100–150 千卡。",
+      "loadExampleBtn": "加载示例"
     },
     "proteinMacroCalculator": {
       "title": "蛋白质与宏量营养素 (Macros) 计算器",
@@ -7603,7 +7606,8 @@
       "faq9Q": "和考试成绩计算器有什么不同？",
       "faq9A": "考试计算器用于单科算分，本工具用于多科汇总 GPA。",
       "faq10Q": "成绩会上传到服务器吗？",
-      "faq10A": "不会，全程 100% 本地计算。"
+      "faq10A": "不会，全程 100% 本地计算。",
+      "loadExampleBtn": "加载示例"
     },
     "citationGenerator": {
       "title": "APA、MLA 与 Chicago 引文生成器",
@@ -8124,7 +8128,8 @@
       "faq9Q": "支持哪些货币？",
       "faq9A": "支持 CNY、USD、EUR、GBP、JPY 等 15 种货币。",
       "faq10Q": "我的成本数据会上传吗？",
-      "faq10A": "不会，所有计算仅在本地浏览器完成。"
+      "faq10A": "不会，所有计算仅在本地浏览器完成。",
+      "loadExampleBtn": "加载示例"
     },
     "breakEvenPoint": {
       "title": "盈亏平衡点计算器",

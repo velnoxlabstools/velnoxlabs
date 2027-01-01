@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   CURRENCIES,
@@ -1927,6 +1928,7 @@ export default function QuotationEstimateGeneratorPage() {
 
         {/* SEO Content + 10 FAQs */}
         <div className="qt-no-print">
+          <NextStepTools currentSlug="quotation-estimate-generator" />
           <ToolSeoContent
             toolSlug="quotation-estimate-generator"
             toolName={t('title')}

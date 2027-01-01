@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   Activity,
   AlertTriangle,
@@ -16,6 +17,7 @@ import {
   Flame,
   Scale,
   ShieldCheck,
+  Sparkles,
   Target,
 } from 'lucide-react';
 
@@ -208,6 +210,21 @@ export default function TdeeBmrCalculatorPage() {
     macroPreset,
   ]);
 
+  const handleLoadExample = () => {
+    setUnit('metric');
+    setGender('male');
+    setAge('31');
+    setWeightKg('78');
+    setHeightCm('180');
+    setWeightLbs('172');
+    setHeightFt('5');
+    setHeightIn('11');
+    setBodyFat('17');
+    setActivity('active');
+    setGoal('leanGain');
+    setMacroPreset('highProtein');
+  };
+
   const handleCopySummary = async () => {
     const summary = [
       `${t('title')}`,
@@ -319,6 +336,27 @@ export default function TdeeBmrCalculatorPage() {
               </button>
             ))}
           </div>
+
+          <button
+            type="button"
+            onClick={handleLoadExample}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              padding: '8px 14px',
+              borderRadius: '12px',
+              border: '1px solid rgba(16, 185, 129, 0.35)',
+              background: 'rgba(16, 185, 129, 0.12)',
+              color: '#10b981',
+              cursor: 'pointer',
+              fontWeight: 600,
+              fontSize: '0.88rem',
+            }}
+          >
+            <Sparkles size={15} />
+            {t('loadExampleBtn')}
+          </button>
         </div>
 
         {/* Main 2-Column Calculator Grid */}
@@ -1090,6 +1128,7 @@ export default function TdeeBmrCalculatorPage() {
 
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
+          <NextStepTools currentSlug="tdee-bmr-calculator" />
           <ToolSeoContent
             toolSlug="tdee-bmr-calculator"
             toolName={t('title')}

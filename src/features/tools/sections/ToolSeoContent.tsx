@@ -25,6 +25,7 @@ export interface ToolSeoContentProps {
   customSteps?: Array<{ title: string; body: string }>;
   customFaqs?: Array<{ q: string; a: string }>;
   faqs?: Array<{ q: string; a: string }>;
+  includeBreadcrumb?: boolean;
 }
 
 export function ToolSeoContent({
@@ -42,10 +43,12 @@ export function ToolSeoContent({
   customSteps,
   customFaqs: propCustomFaqs,
   faqs: propFaqs,
+  includeBreadcrumb = false,
 }: ToolSeoContentProps) {
   const locale = useLocale();
   const t = useTranslations('ToolSeoDefaults');
   const tFaq = useTranslations('ToolFaq');
+  const tCommon = useTranslations('ToolCommon');
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let tTools: any = null;
@@ -132,6 +135,34 @@ export function ToolSeoContent({
       },
     },
   ];
+
+  if (includeBreadcrumb && slug) {
+    const localePrefix = locale === 'en' ? '' : `/${locale}`;
+    const toolsLabel = tCommon.has('breadcrumbTools') ? tCommon('breadcrumbTools') : 'Tools';
+    schemaGraph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: siteConfig.name,
+          item: `${baseUrl}${localePrefix || '/'}`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: toolsLabel,
+          item: `${baseUrl}${localePrefix}/tools`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name,
+          item: canonicalUrl,
+        },
+      ],
+    });
+  }
 
   if (faqs && faqs.length > 0) {
     schemaGraph.push({

@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   GameMode,
   BoardGrid,
@@ -1524,7 +1525,9 @@ export default function BlockPuzzleUnlimitedPage() {
 
         {/* SEO Article + FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="block-puzzle-unlimited" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="block-puzzle-unlimited"
             toolName={t('title')}
             description={t('subtitle')}

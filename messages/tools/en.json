@@ -4,7 +4,11 @@
     "feedbackSubtitle": "Help us enhance VelnoxLabs developer utility standards. Share your feedback below!",
     "feedbackPlaceholder": "Write your suggestions or feature requests here...",
     "feedbackSubmit": "Submit Suggestion",
-    "feedbackSent": "Sent!"
+    "feedbackSent": "Sent!",
+    "nextStepHeading": "Try Next",
+    "nextStepSubtitle": "Continue your workflow with these closely related free tools.",
+    "nextStepOpen": "Open",
+    "breadcrumbTools": "Tools"
   },
   "ToolSeoDefaults": {
     "about": "About {name}",
@@ -4383,7 +4387,9 @@
       "faq4Q": "Can I switch between kg and pounds?",
       "faq4A": "Yes! Use the Metric (kg/t) / US (lb/tons) toggle in the top bar anytime.",
       "faq5Q": "Can I replay past Daily puzzles?",
-      "faq5A": "Yes, switch to the Archive tab to replay any of the past 14 days."
+      "faq5A": "Yes, switch to the Archive tab to replay any of the past 14 days.",
+      "bestScoreLabel": "Best",
+      "playAgainBtn": "Play Again"
     },
     "dailyEstimationQuiz": {
       "title": "Daily Estimation Question & Survival Quiz",

@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   ArrowRight,
   Calculator,
@@ -999,6 +1000,7 @@ export default function ProteinMacroCalculatorPage() {
 
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
+          <NextStepTools currentSlug="protein-macro-calculator" />
           <ToolSeoContent
             toolSlug="protein-macro-calculator"
             toolName={t('title')}

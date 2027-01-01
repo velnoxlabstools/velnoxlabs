@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   Activity,
   ArrowRight,
@@ -797,6 +798,7 @@ export default function WaterIntakeCalculatorPage() {
 
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
+          <NextStepTools currentSlug="water-intake-calculator" />
           <ToolSeoContent
             toolSlug="water-intake-calculator"
             toolName={t('title')}

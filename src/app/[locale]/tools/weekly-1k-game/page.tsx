@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   SizeItem,
   SIZE_ITEMS,
@@ -1082,7 +1083,9 @@ export default function Weekly1kGamePage() {
         )}
 
         {/* SEO Structured Content */}
+        <NextStepTools currentSlug="weekly-1k-game" />
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="weekly-1k-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

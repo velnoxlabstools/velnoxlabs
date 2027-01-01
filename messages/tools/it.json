@@ -4,7 +4,11 @@
     "feedbackSubtitle": "Aiutaci a migliorare gli standard degli strumenti per sviluppatori di VelnoxLabs. Condividi il tuo feedback qui sotto!",
     "feedbackPlaceholder": "Scrivi i tuoi suggerimenti o richieste di funzionalità qui...",
     "feedbackSubmit": "Invia Suggerimento",
-    "feedbackSent": "Inviato!"
+    "feedbackSent": "Inviato!",
+    "nextStepHeading": "Prova anche",
+    "nextStepSubtitle": "Continua il tuo lavoro con questi strumenti gratuiti correlati.",
+    "nextStepOpen": "Apri",
+    "breadcrumbTools": "Strumenti"
   },
   "ToolSeoDefaults": {
     "about": "Informazioni su {name}",
@@ -4388,7 +4392,9 @@
       "faq4Q": "Posso cambiare unità?",
       "faq4A": "Sì, tra kg/t e lb/tons.",
       "faq5Q": "Posso rigiocare i giorni passati?",
-      "faq5A": "Sì, nell'Archivio trovi gli ultimi 14 giorni."
+      "faq5A": "Sì, nell'Archivio trovi gli ultimi 14 giorni.",
+      "bestScoreLabel": "Record",
+      "playAgainBtn": "Gioca ancora"
     },
     "dailyEstimationQuiz": {
       "title": "Domanda Giornaliera di Stima e Sopravvivenza",

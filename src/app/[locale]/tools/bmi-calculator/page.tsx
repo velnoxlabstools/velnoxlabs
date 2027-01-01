@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   Sparkles,
   Copy,
@@ -1358,6 +1359,7 @@ ${t('tdeeLabel')}: ${metrics.tdee} kcal/day`;
           </table>
         </div>
 
+        <NextStepTools currentSlug="bmi-calculator" />
         <ToolSeoContent
           toolSlug="bmi-calculator"
           toolName={t('title')}

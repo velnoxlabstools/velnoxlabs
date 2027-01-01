@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   SUBJECT_COLORS,
@@ -1696,6 +1697,7 @@ export default function StudyTimetablePlannerPage() {
 
         {/* SEO Content + 10 FAQs */}
         <div className="stp-no-print">
+          <NextStepTools currentSlug="study-timetable-planner" />
           <ToolSeoContent
             toolSlug="study-timetable-planner"
             toolName={t('title')}

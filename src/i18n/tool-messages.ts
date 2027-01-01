@@ -1,5 +1,6 @@
 import type { AbstractIntlMessages } from 'next-intl';
 import { hasLocale } from 'next-intl';
+import { TOOL_NEXT_STEPS } from '@/features/tools/data/toolClusters';
 import { routing } from './routing';
 
 type MessageObject = AbstractIntlMessages;
@@ -244,7 +245,11 @@ export async function getScopedToolMessages(locale: string, slug: string): Promi
   const allTools = getObjectNamespace(full, 'Tools');
   if (allTools) {
     const scopedTools: MessageObject = {};
-    const neededSlugs = [slug, ...(EXTRA_TOOLS_KEYS[slug] ?? [])];
+    const neededSlugs = new Set([
+      slug,
+      ...(EXTRA_TOOLS_KEYS[slug] ?? []),
+      ...(TOOL_NEXT_STEPS[slug] ?? []),
+    ]);
     for (const key of neededSlugs) {
       if (key in allTools && allTools[key] !== undefined) {
         scopedTools[key] = allTools[key];

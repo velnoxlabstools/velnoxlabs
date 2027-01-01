@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { jsPDF } from 'jspdf';
 import {
   UploadCloud,
@@ -801,6 +802,7 @@ export default function ImageToPdfPage() {
           </div>
         </div>
 
+        <NextStepTools currentSlug="image-to-pdf" />
         <ToolSeoContent
           toolSlug="image-to-pdf"
           toolName={tUI('title')}

@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { getCurrencyCode } from '@/lib/format';
 import { siteConfig } from '@/config';
 import {
@@ -2517,6 +2518,7 @@ export default function InvoiceGeneratorPage() {
           </div>
 
           {/* TECHNICAL SEO SECTION */}
+          <NextStepTools currentSlug="invoice-generator" />
           <ToolSeoContent
             toolSlug="invoice-generator"
             toolName={tUI('title')}

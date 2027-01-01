@@ -4,7 +4,11 @@
     "feedbackSubtitle": "Ajude-nos a melhorar os padrões de utilitários para desenvolvedores da VelnoxLabs. Compartilhe seu feedback abaixo!",
     "feedbackPlaceholder": "Escreva suas sugestões ou pedidos de recursos aqui...",
     "feedbackSubmit": "Enviar Sugestão",
-    "feedbackSent": "Enviado!"
+    "feedbackSent": "Enviado!",
+    "nextStepHeading": "Experimente a seguir",
+    "nextStepSubtitle": "Continue seu fluxo com estas ferramentas gratuitas relacionadas.",
+    "nextStepOpen": "Abrir",
+    "breadcrumbTools": "Ferramentas"
   },
   "ToolSeoDefaults": {
     "about": "Sobre {name}",
@@ -4383,7 +4387,9 @@
       "faq4Q": "Posso alternar kg e libras?",
       "faq4A": "Sim, no botão de unidades no topo.",
       "faq5Q": "Posso jogar desafios antigos?",
-      "faq5A": "Sim, na aba Arquivo há os últimos 14 dias."
+      "faq5A": "Sim, na aba Arquivo há os últimos 14 dias.",
+      "bestScoreLabel": "Recorde",
+      "playAgainBtn": "Jogar novamente"
     },
     "dailyEstimationQuiz": {
       "title": "Pergunta Diária de Estimativa e Sobrevivência",

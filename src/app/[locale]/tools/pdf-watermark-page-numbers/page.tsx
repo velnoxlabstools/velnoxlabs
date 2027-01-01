@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   FontFamilyChoice,
   MarginPosition,
@@ -2664,6 +2665,7 @@ export default function PdfWatermarkPageNumbersPage() {
 
         {/* Human-Written SEO Content & FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="pdf-watermark-page-numbers" />
           <ToolSeoContent
             toolSlug="pdf-watermark-page-numbers"
             toolName={t('title')}

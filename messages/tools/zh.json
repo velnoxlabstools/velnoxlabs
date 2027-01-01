@@ -4,7 +4,11 @@
     "feedbackSubtitle": "帮助我们完善 VelnoxLabs 开发者工具标准，欢迎在下方分享您的宝贵建议！",
     "feedbackPlaceholder": "在此输入您的建议或功能需求...",
     "feedbackSubmit": "提交建议",
-    "feedbackSent": "已发送！"
+    "feedbackSent": "已发送！",
+    "nextStepHeading": "继续使用",
+    "nextStepSubtitle": "搭配以下相关免费工具，一站式完成你的任务。",
+    "nextStepOpen": "打开",
+    "breadcrumbTools": "工具"
   },
   "ToolSeoDefaults": {
     "about": "关于 {name}",
@@ -4384,7 +4388,9 @@
       "faq4Q": "可以切换单位吗？",
       "faq4A": "可以随时在 kg/t 和 lb/tons 之间切换。",
       "faq5Q": "可以重玩往期题目吗？",
-      "faq5A": "可以，往期存档包含过去14天的挑战。"
+      "faq5A": "可以，往期存档包含过去14天的挑战。",
+      "bestScoreLabel": "最佳",
+      "playAgainBtn": "再玩一次"
     },
     "dailyEstimationQuiz": {
       "title": "每日估算问答与极限生存赛",

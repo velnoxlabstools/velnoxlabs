@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   ArrowRight,
   Award,
@@ -969,7 +970,9 @@ export default function ReactionTimeTestPage() {
 
         {/* SEO Content & PAA FAQs */}
         <div style={{ marginTop: '28px' }}>
+          <NextStepTools currentSlug="reaction-time-test" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="reaction-time-test"
             toolName={t('title')}
             description={t('subtitle')}

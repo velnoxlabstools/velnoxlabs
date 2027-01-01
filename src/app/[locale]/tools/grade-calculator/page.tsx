@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   BookOpen,
   Award,
@@ -2535,7 +2536,9 @@ Correct: ${testGraderStats.correct} | Score: ${testGraderStats.scorePercent.toFi
           </div>
 
           {/* TECHNICAL SEO SECTION */}
+          <NextStepTools currentSlug="grade-calculator" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="grade-calculator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

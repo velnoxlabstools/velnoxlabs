@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { CleanedPdfReport, stripPdfMetadataFile } from './removeMetadataEngine';
 import {
   Upload,
@@ -417,6 +418,7 @@ export default function RemovePdfMetadataPage() {
 
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="remove-pdf-metadata" />
           <ToolSeoContent
             toolSlug="remove-pdf-metadata"
             toolName={t('title')}

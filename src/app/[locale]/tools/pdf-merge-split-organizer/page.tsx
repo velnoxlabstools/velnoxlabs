@@ -7,6 +7,7 @@ import { PDFDocument, degrees } from 'pdf-lib';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   FilePlus2,
   Scissors,
@@ -835,6 +836,7 @@ export default function PdfMergeSplitOrganizerPage() {
         </div>
 
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="pdf-merge-split-organizer" />
           <ToolSeoContent
             toolSlug="pdf-merge-split-organizer"
             toolName={tUI('title')}

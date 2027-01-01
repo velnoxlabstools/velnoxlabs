@@ -367,8 +367,8 @@
       "description": "Kostenloser sicherer Passwort-Generator online. Erstellen Sie sehr starke Passwörter (12, 14, 16, 18 Zeichen), einprägsame Passphrasen mit Namen, PINs und Massenlisten mit vollständiger clientseitiger Sicherheit."
     },
     "checksum-calculator": {
-      "name": "Prüfsummenrechner Online (MD5, SHA256, 16-Bit, CRC32, Modbus & Datei-Prüfung)",
-      "description": "Kostenloser Prüfsummenrechner für MD5, SHA-256, SHA-512, CRC-16 Modbus, CRC-32, Adler-32 und 16-Bit. Berechnen und verifizieren Sie Dateien und Text direkt im Browser."
+      "name": "Prüfsummenrechner Online – MD5, SHA-256 & SHA-512 Hash",
+      "description": "Datei- und Text-Hashes mit MD5, SHA-256, SHA-512, CRC-32 und CRC-16 Modbus prüfen. Schnell, privat und 100% lokal im Browser berechnen."
     },
     "hmac-generator": {
       "name": "HMAC-SHA256-Ersteller Online – Geheimer Schlüssel Generator & PBKDF2-Prüfer",
@@ -510,8 +510,8 @@
       "description": "Rechnen Sie Jahresgehalt, Monatslohn, zweiwöchentliche und stündliche Vergütung um – mit Urlaubsabzug, Freiberufler-Beratung und Nettolohnschätzung."
     },
     "grade-calculator": {
-      "name": "Endnotenrechner – Was-wäre-wenn-Notenrechner & Prüfungstester",
-      "description": "Kostenloser Online-Endnotenrechner und Was-wäre-wenn-Notenrechner. Berechnen Sie gewichtete Hochschulnoten, Schulhalbjahresnoten und Testergebnisse mit interaktiver Zielmatrix und fügen Sie Canvas- oder Lehrplantexte zur sofortigen automatischen Berechnung ein."
+      "name": "Endnotenrechner & Gewichtete Prüfungsnote – Kostenlos",
+      "description": "Berechne Endnote, gewichteten Schnitt und nötige Prüfungsnote in Sekunden. Kostenloser Online-Rechner mit Vorlagen und Was-wäre-wenn-Tabelle."
     },
     "fix-my-speaker": {
       "name": "Lautsprecher-Reiniger – Wasser auswerfen & 10000 Hz Staub-Ton",
@@ -534,12 +534,12 @@
       "description": "Kostenloser Bild-zu-PDF-Konverter. Wandeln Sie JPG, PNG, WebP und Bilder direkt im Browser in komprimierte 100KB- oder 200KB-PDF-Dokumente um – ohne Upload."
     },
     "fancy-text-generator": {
-      "name": "Social Media Schriftgenerator – Instagram, Facebook & TikTok Schriften",
-      "description": "Erstelle stylischen Unicode-Text für Instagram-Bios, Facebook-Posts, TikTok-Profile, WhatsApp, Discord und mehr. Kostenloser Schriftgenerator mit Sofort-Kopie."
+      "name": "Schriftgenerator – Instagram, TikTok & Discord Fonts",
+      "description": "Stylische Unicode-Schriften für Instagram-Bios, TikTok-Profile, Facebook, WhatsApp & Discord erstellen. Kostenlos online mit 1-Klick-Funktion."
     },
     "emoji-copy": {
-      "name": "10000 Emojis zum Kopieren und Einfügen – Niedliche Emojis, über 280 Flaggen & Tastatur",
-      "description": "Kostenlose Emoji-Tastatur mit 10000 Emojis Multiplikator, über 280 Länderflaggen, viralen 𓆉 Symbolen, japanischen Kaomojis und ästhetischen Kombinationen mit Ein-Klick-Kopieren für iPhone, Android und soziale Netzwerke."
+      "name": "10.000+ Emojis – Sofort Suchen, Kategorien & Flaggen",
+      "description": "Emojis mit 1 Klick einfügen: Schnellsuche, Kategorien, 280+ Flaggen, Kaomoji und 10.000-Emoji-Multiplikator. Kostenlos für iPhone, Android & Discord."
     },
     "barcode-generator": {
       "name": "Barcode Generator Kostenlos – Code 128, EAN-13 & Etiketten-Ersteller",
@@ -558,16 +558,16 @@
       "description": "Spiele Size It Up Unlimited & Täglich kostenlos. Vergleiche die echte Größe von Tieren, Ländern, Planeten und Wahrzeichen interaktiv."
     },
     "weigh-it-up-game": {
-      "name": "Weigh It Up Unlimited & Täglich – Gewichtsschätzspiel",
-      "description": "Spiele Weigh It Up Unlimited & Täglich kostenlos. Schätze auf einer animierten Waage, wie viele Objekte ein schweres Objekt ausgleichen."
+      "name": "Waage-Schätzspiel Online – Gewicht erraten kostenlos",
+      "description": "Schätze auf einer animierten Waage, wie viele leichte Objekte ein schweres ausgleichen. Täglich oder unbegrenzt mit Bestwert & Serie."
     },
     "daily-estimation-quiz": {
       "name": "Tägliche Schätzfrage & Survival-Quiz – Zahlenschätzspiel",
       "description": "Spiele kostenlos das tägliche Schätzquiz, den Endlosmodus und das 15-Sekunden-Survival-Quiz mit ×1K–×1T-Multiplikatoren."
     },
     "weekly-1k-game": {
-      "name": "Die Wöchentliche 1K-Challenge – 10-Runden-Schätzspiel",
-      "description": "Spiele die Weekly 1K-Challenge kostenlos: 10 gemischte Runden aus Größe, Gewicht und Schätzfragen bis 1.000 Punkte."
+      "name": "Wöchentliche 1K-Challenge – 10-Runden-Schätzspiel",
+      "description": "Teste dein Schätzgefühl in 10 Runden aus Größe, Gewicht und Zahlenfragen bis 1.000 Punkte. Kostenloses Browserspiel ohne Anmeldung."
     },
     "higher-or-lower-world-game": {
       "name": "Höher oder Niedriger: Größen- & Gewichtsduell",
@@ -618,8 +618,8 @@
       "description": "Berechne exakte GTA Online Heist-Auszahlungen für Cayo Perico, Diamond Casino, Doomsday und Pacific Standard inkl. Crew-Anteil."
     },
     "cps-test-online": {
-      "name": "CPS Test Online Kostenlos – Linksklick, Rechtsklick, Mobil & Tier-Rang",
-      "description": "Teste deine Klicks pro Sekunde (CPS) kostenlos! Linksklick, Rechtsklick, Mobile Tap, Leertaste, Live-Grafik & Tier-Ränge."
+      "name": "CPS-Test Online Kostenlos – Klicks pro Sekunde messen",
+      "description": "Teste deine Klicks pro Sekunde (CPS) kostenlos online! Linksklick, Rechtsklick, Mobile-Tap, Leertaste, Live-Grafik, Bestwert & Tier-Rang."
     },
     "pdf-merge-split-organizer": {
       "name": "PDF Zusammenführen, Teilen & Organisieren Kostenlos – Ohne Upload",
@@ -650,8 +650,8 @@
       "description": "Kostenloser Trinkmengen-Rechner nach Alter, Gewicht (kg/lbs), Größe, Sport und Klima. Berechne deinen täglichen Wasserbedarf in Litern, ml und Gläsern."
     },
     "reaction-time-test": {
-      "name": "Reaktionstest & Aim Trainer Online – F1 Start, Sound & Klick (ms)",
-      "description": "Teste deine menschliche Reaktionszeit in Millisekunden (ms) kostenlos online! Mit Visuell-Klick/Leertaste, Formel-1-Startampel, Sound-Test und Aim Trainer für FPS & Valorant."
+      "name": "Reaktionstest & Aim Trainer – Reaktionszeit messen (ms)",
+      "description": "Miss deine Reaktionszeit in Millisekunden (ms) kostenlos online! Farbwechsel, F1-Startampel, Sound-Test & 30-Ziel-Aim-Trainer für FPS."
     },
     "keyboard-tester-online": {
       "name": "Tastatur Tester Online – Tasten, Ghosting (NKRO) & Maus Polling Rate",
@@ -666,12 +666,12 @@
       "description": "Teste deine Tippgeschwindigkeit (Anschläge/WPM) kostenlos online! Mit 1-, 2-, 3- und 5-Minuten-Test, Wort-Training ohne Satzzeichen, Texten und Handy-Unterstützung."
     },
     "block-puzzle-unlimited": {
-      "name": "Block Puzzle 8×8 & 10×10 Unlimited – Kostenloses Online-Spiel",
-      "description": "Spiele Block Puzzle 8×8 & 10×10 kostenlos online ohne Zwangswerbung! Mit Klassik 10×10, schnellem 8×8-Modus, täglicher Challenge, 1 Gratis-Undo und Kombo-Boni."
+      "name": "Block Puzzle 8×8 & 10×10 Online – Kostenlos spielen",
+      "description": "Spiele Block Puzzle 8×8 & 10×10 kostenlos ohne Zwangswerbung. Klassik- & schneller 8×8-Modus, Tageschallenge, freies Undo & Combos."
     },
     "watermelon-merge-game": {
-      "name": "Wassermelonen-Spiel Online (Suika Merge) – Kostenlos ohne Werbung",
-      "description": "Spiele das virale Wassermelonen-Merge-Spiel (Suika) kostenlos im Browser ohne Download und ohne Zwangsvideos! Mit 60fps-Physik, Klassik-, Blitz- & Kids-Modus sowie Gratis-Schütteln."
+      "name": "Wassermelonen-Spiel Online – Kostenloses Suika Puzzle",
+      "description": "Spiele das Wassermelonen-Merge-Spiel kostenlos im Browser ohne Download und Zwangswerbung. 60fps-Physik, 3 Modi und Highscore-Speicher."
     },
     "draw-perfect-circle-game": {
       "name": "Perfekten Kreis & Quadrat zeichnen – Kostenloses Geschicklichkeitsspiel",
@@ -3782,7 +3782,9 @@
       "faq4Q": "Kann ich Einheiten wechseln?",
       "faq4A": "Ja, zwischen kg/t und lb/tons.",
       "faq5Q": "Gibt es ein Archiv?",
-      "faq5A": "Ja, für die letzten 14 Tage."
+      "faq5A": "Ja, für die letzten 14 Tage.",
+      "bestScoreLabel": "Bestwert",
+      "playAgainBtn": "Nochmal spielen"
     },
     "dailyEstimationQuiz": {
       "title": "Tägliche Schätzfrage & Survival-Quiz",
@@ -4865,7 +4867,8 @@
       "faq3Q": "Sollte ich zum Abnehmen nur meinen Grundumsatz essen?",
       "faq3A": "Nein. Ziehe für nachhaltiges Abnehmen besser 300–500 kcal von deinem Gesamtumsatz (TDEE) ab, statt dauerhaft unter dem Grundumsatz zu essen.",
       "faq4Q": "Wie genau ist der Kalorienbedarf-Rechner?",
-      "faq4A": "Mifflin-St Jeor liegt bei den meisten Erwachsenen innerhalb von ±10 %. Beobachte dein Gewicht 2–3 Wochen und passe bei Bedarf um 100–150 kcal an."
+      "faq4A": "Mifflin-St Jeor liegt bei den meisten Erwachsenen innerhalb von ±10 %. Beobachte dein Gewicht 2–3 Wochen und passe bei Bedarf um 100–150 kcal an.",
+      "loadExampleBtn": "Beispiel laden"
     },
     "proteinMacroCalculator": {
       "title": "Protein- & Makro-Rechner",
@@ -7619,7 +7622,8 @@
       "faq9Q": "Unterschied zum Prüfungsnotenrechner?",
       "faq9A": "Dieser Rechner kombiniert mehrere Fächer zu einem GPA.",
       "faq10Q": "Werden meine Noten gespeichert?",
-      "faq10A": "Nein, alles bleibt lokal im Browser."
+      "faq10A": "Nein, alles bleibt lokal im Browser.",
+      "loadExampleBtn": "Beispiel laden"
     },
     "citationGenerator": {
       "title": "APA-, MLA- & Chicago-Zitiergenerator",
@@ -8140,7 +8144,8 @@
       "faq9Q": "Welche Währungen werden unterstützt?",
       "faq9A": "15 Währungen inkl. EUR, USD, GBP, CHF, JPY und INR.",
       "faq10Q": "Werden Daten übertragen?",
-      "faq10A": "Nein, alles bleibt lokal im Browser."
+      "faq10A": "Nein, alles bleibt lokal im Browser.",
+      "loadExampleBtn": "Beispiel laden"
     },
     "breakEvenPoint": {
       "title": "Break-Even-Point-Rechner",

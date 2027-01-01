@@ -4,7 +4,11 @@
     "feedbackSubtitle": "VelnoxLabs のツール品質向上にご協力ください。ご意見をお気軽にお寄せください！",
     "feedbackPlaceholder": "ご提案やご要望をここに入力してください...",
     "feedbackSubmit": "提案を送信",
-    "feedbackSent": "送信完了！"
+    "feedbackSent": "送信完了！",
+    "nextStepHeading": "次に使うおすすめツール",
+    "nextStepSubtitle": "関連する無料ツールで作業やプレイをさらに続けられます。",
+    "nextStepOpen": "開く",
+    "breadcrumbTools": "ツール"
   },
   "ToolSeoDefaults": {
     "about": "{name} について",
@@ -4383,7 +4387,9 @@
       "faq4Q": "単位は切り替えられますか？",
       "faq4A": "はい、kg/tとlb/tonsを切り替えられます。",
       "faq5Q": "過去問は遊べますか？",
-      "faq5A": "はい、アーカイブから過去14日分をプレイできます。"
+      "faq5A": "はい、アーカイブから過去14日分をプレイできます。",
+      "bestScoreLabel": "自己ベスト",
+      "playAgainBtn": "もう一度遊ぶ"
     },
     "dailyEstimationQuiz": {
       "title": "デイリー推定クイズ＆サバイバル",

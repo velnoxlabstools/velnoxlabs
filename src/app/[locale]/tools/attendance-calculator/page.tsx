@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import { siteConfig } from '@/config';
 import {
   TARGET_PRESETS,
@@ -1635,6 +1636,7 @@ export default function AttendanceCalculatorPage() {
         </div>
 
         {/* SEO Content + 10 FAQs + WebApplication / FAQPage JSON-LD */}
+        <NextStepTools currentSlug="attendance-calculator" />
         <ToolSeoContent
           toolSlug="attendance-calculator"
           toolName={t('title')}

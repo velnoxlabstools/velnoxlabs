@@ -4,7 +4,11 @@
     "feedbackSubtitle": "Helfen Sie uns, die Entwickler-Standards von VelnoxLabs zu verbessern. Teilen Sie unten Ihr Feedback mit!",
     "feedbackPlaceholder": "Schreiben Sie hier Ihre Vorschläge oder Funktionswünsche...",
     "feedbackSubmit": "Vorschlag Senden",
-    "feedbackSent": "Gesendet!"
+    "feedbackSent": "Gesendet!",
+    "nextStepHeading": "Als Nächstes ausprobieren",
+    "nextStepSubtitle": "Direkt weitermachen mit diesen passenden kostenlosen Tools.",
+    "nextStepOpen": "Öffnen",
+    "breadcrumbTools": "Tools"
   },
   "ToolSeoDefaults": {
     "about": "Über {name}",
@@ -4383,7 +4387,9 @@
       "faq4Q": "Kann ich Einheiten wechseln?",
       "faq4A": "Ja, zwischen kg/t und lb/tons.",
       "faq5Q": "Gibt es ein Archiv?",
-      "faq5A": "Ja, für die letzten 14 Tage."
+      "faq5A": "Ja, für die letzten 14 Tage.",
+      "bestScoreLabel": "Bestwert",
+      "playAgainBtn": "Nochmal spielen"
     },
     "dailyEstimationQuiz": {
       "title": "Tägliche Schätzfrage & Survival-Quiz",

@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
+import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   OutputImageFormat,
   DpiPreset,
@@ -1136,6 +1137,7 @@ export default function PdfToImagePage() {
 
         {/* Human-Written SEO Content & FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
+          <NextStepTools currentSlug="pdf-to-image-online" />
           <ToolSeoContent
             toolSlug="pdf-to-image-online"
             toolName={t('title')}

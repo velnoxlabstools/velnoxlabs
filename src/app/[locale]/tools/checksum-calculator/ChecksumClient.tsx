@@ -1360,6 +1360,7 @@ export default function ChecksumClient() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="checksum-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}
