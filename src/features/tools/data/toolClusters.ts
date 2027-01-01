@@ -262,4 +262,32 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
     'credit-card-payoff-calculator',
     'monthly-budget-planner',
   ],
+
+  // Shopping cluster
+  'unit-price-comparison-calculator': [
+    'price-per-use-calculator',
+    'discount-calculator',
+    'percentage-calculator',
+    'monthly-budget-planner',
+  ],
+  'price-per-use-calculator': [
+    'unit-price-comparison-calculator',
+    'subscription-cost-calculator',
+    'discount-calculator',
+    'monthly-budget-planner',
+  ],
+  'subscription-cost-calculator': [
+    'monthly-budget-planner',
+    'price-per-use-calculator',
+    'unit-price-comparison-calculator',
+    'discount-calculator',
+  ],
+
+  // Converters cluster
+  'shoe-clothing-size-converter': [
+    'grams-to-cups-converter',
+    'unit-price-comparison-calculator',
+    'discount-calculator',
+    'percentage-calculator',
+  ],
 };
