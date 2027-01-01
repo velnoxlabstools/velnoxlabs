@@ -159,47 +159,50 @@
   },
   "PrivacyPage": {
     "metaTitle": "Datenschutzerklärung - VelnoxLabs",
-    "metaDescription": "Erfahren Sie, wie VelnoxLabs Ihre Privatsphäre schützt. Alle Tools laufen zu 100% in Ihrem Browser. Es werden keine Daten hochgeladen, gespeichert oder weitergegeben.",
+    "metaDescription": "Erfahre, wie VelnoxLabs Dateien lokal im Browser verarbeitet und wie Cookies, Google AdSense, DSGVO und CCPA gehandhabt werden.",
     "title": "Datenschutzerklärung",
-    "lastUpdated": "Zuletzt aktualisiert: September 2026",
-    "section1Title": "1. 100% browserbasierte Verarbeitung",
-    "section1Text": "Alle VelnoxLabs-Tools laufen vollständig in Ihrem Browser. Ihre Daten (JSON, Text, Bilder usw.) verlassen niemals Ihr Gerät. Wir laden, speichern oder teilen Ihre Daten mit keinem Server.",
-    "section2Title": "2. Keine Anmeldung erforderlich",
-    "section2Text": "Wir verlangen nicht, dass Sie ein Konto erstellen oder persönliche Daten angeben, um unsere Tools zu nutzen. Sie können jedes Tool öffnen und sofort verwenden.",
-    "section3Title": "3. Cookies & Tracking",
-    "section3Text": "Wir verwenden keine Cookies, um Sie zu tracken, und wir verkaufen Ihre Daten nicht an Dritte. Alle Analysen, die wir verwenden, sind anonymisiert und helfen uns nur zu verstehen, welche Tools am nützlichsten sind.",
-    "section4Title": "4. Kontakt",
-    "section4Text": "Wenn Sie Fragen zu dieser Datenschutzerklärung haben, kontaktieren Sie uns bitte unter"
+    "lastUpdated": "Zuletzt aktualisiert: Januar 2027",
+    "section1Title": "1. Lokale Browser-Verarbeitung & kein Konto nötig",
+    "section1Text": "Alle Tools von VelnoxLabs verarbeiten Dateien, Texte und Eingaben lokal in deinem Browser. Es werden keine Tool-Dateien auf unsere Server hochgeladen und es ist keine Registrierung erforderlich.",
+    "section2Title": "2. Google AdSense & Werbe-Cookies von Drittanbietern",
+    "section2Text": "Um die Tools kostenlos anzubieten, kann VelnoxLabs Werbung über Google AdSense und Drittanbieter schalten. Drittanbieter, einschließlich Google, verwenden Cookies (darunter Werbe-/DoubleClick-DART-Cookies), um Anzeigen basierend auf früheren Besuchen dieser oder anderer Websites auszuspielen. Deine Dateien bleiben vollständig lokal im Browser.",
+    "section3Title": "3. Widerspruchsmöglichkeiten & Analysen",
+    "section3Text": "Wir nutzen anonymisierte Zugriffsstatistiken zur Verbesserung der Tools. Personalisierte Google-Werbung kannst du jederzeit deaktivieren oder Drittanbieter-Cookies verwalten unter:",
+    "section4Title": "4. DSGVO-Rechte (EWR/UK) & CCPA/CPRA",
+    "section4Text": "Besucher aus dem EWR und dem Vereinigten Königreich haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerruf der Einwilligung. Einwohner Kaliforniens und berechtigter US-Bundesstaaten können der Weitergabe personenbezogener Daten für personalisierte Werbung gemäß CCPA/CPRA widersprechen.",
+    "section5Title": "5. Kontakt",
+    "section5Text": "Bei Fragen zu dieser Datenschutzerklärung erreiche uns unter"
   },
   "TermsPage": {
     "metaTitle": "Nutzungsbedingungen - VelnoxLabs",
     "metaDescription": "Nutzungsbedingungen von VelnoxLabs. Lesen Sie unsere Nutzungsrichtlinien und Einschränkungen.",
     "title": "Nutzungsbedingungen",
-    "lastUpdated": "Zuletzt aktualisiert: September 2026",
+    "lastUpdated": "Zuletzt aktualisiert: Januar 2027",
     "section1Title": "1. Annahme der Bedingungen",
     "section1Text": "Durch die Nutzung von VelnoxLabs stimmen Sie diesen Nutzungsbedingungen zu. Wenn Sie nicht zustimmen, verwenden Sie bitte die Website oder ihre Tools nicht.",
     "section2Title": "2. Nutzung der Tools",
-    "section2Text": "Unsere Tools werden \"wie besehen\" für den persönlichen und kommerziellen Gebrauch bereitgestellt. Sie sind dafür verantwortlich, wie Sie die Ergebnisse dieser Tools verwenden. Wir haften nicht für Entscheidungen, die auf Basis der Ergebnisse getroffen werden.",
+    "section2Text": "Unsere Tools werden ohne Mängelgewähr bereitgestellt. Ergebnisse aus Gesundheits-, Finanz-, Steuer- und Business-Rechnern dienen ausschließlich der allgemeinen Information und stellen keine medizinische, rechtliche, finanzielle oder steuerliche Beratung dar.",
     "section3Title": "3. Geistiges Eigentum",
     "section3Text": "Der Name, das Logo, das Website-Design und der zugrunde liegende Code von VelnoxLabs sind unser Eigentum. Sie dürfen sie nicht ohne Genehmigung kopieren, reproduzieren oder weiterverbreiten.",
     "section4Title": "4. Haftungsbeschränkung",
     "section4Text": "VelnoxLabs haftet nicht für Schäden, Datenverlust oder Probleme, die aus der Nutzung unserer Tools entstehen. Nutzen Sie sie auf eigenes Risiko.",
     "section5Title": "5. Kontakt",
-    "section5Text": "Bei Fragen zu diesen Bedingungen kontaktieren Sie uns unter"
+    "section5Text": "Bei Fragen zu diesen Bedingungen kontaktieren Sie uns unter",
+    "disclaimerLink": "Vollständigen Haftungsausschluss lesen →"
   },
   "CookiePage": {
     "metaTitle": "Cookie-Richtlinie - VelnoxLabs",
-    "metaDescription": "Cookie-Richtlinie von VelnoxLabs. Wir verwenden keine Tracking-Cookies.",
+    "metaDescription": "Informationen zu funktionalen Speicherdaten, anonymen Analysen und Google AdSense Werbe-Cookies bei VelnoxLabs.",
     "title": "Cookie-Richtlinie",
-    "lastUpdated": "Zuletzt aktualisiert: September 2026",
-    "section1Title": "1. Keine Tracking-Cookies",
-    "section1Text": "VelnoxLabs verwendet keine Cookies, um Sie, Ihre Aktivität oder Ihre Daten zu verfolgen. Alle Tools laufen vollständig in Ihrem Browser.",
-    "section2Title": "2. Essenzielle Cookies",
-    "section2Text": "Wir verwenden möglicherweise minimale, essenzielle Cookies ausschließlich für die Funktionalität der Website (z. B. zum Speichern Ihrer Theme-Präferenz). Diese werden niemals zum Tracking verwendet.",
-    "section3Title": "3. Dienste von Drittanbietern",
-    "section3Text": "Wir teilen Ihre Daten nicht mit Werbe- oder Tracking-Diensten Dritter.",
+    "lastUpdated": "Zuletzt aktualisiert: Januar 2027",
+    "section1Title": "1. Essenzielle Einstellungen & lokaler Speicher",
+    "section1Text": "Wir nutzen minimalen Browserspeicher für grundlegende Funktionen wie Hell-/Dunkelmodus oder lokale Highscores. Tool-Dateien werden ausschließlich lokal in deinem Browser verarbeitet.",
+    "section2Title": "2. Analyse- & Werbe-Cookies (Google AdSense)",
+    "section2Text": "VelnoxLabs kann anonymisierte Analysen und Werbung von Drittanbietern (einschließlich Google AdSense) einsetzen. Google und Partner können Cookies (u. a. DoubleClick-DART-Cookies) setzen, um Anzeigen anhand früherer Website-Besuche auszuspielen.",
+    "section3Title": "3. Cookies verwalten & widersprechen",
+    "section3Text": "Du kannst Cookies jederzeit im Browser blockieren oder löschen und personalisierte Werbung deaktivieren unter:",
     "section4Title": "4. Kontakt",
-    "section4Text": "Bei Fragen zu dieser Cookie-Richtlinie kontaktieren Sie uns unter"
+    "section4Text": "Bei Fragen zu dieser Cookie-Richtlinie kontaktiere uns unter"
   },
   "Footer": {
     "tagline": "Kostenlose Online-Tool-Plattform. Entwickelt für Geschwindigkeit, Privatsphäre und Einfachheit.",
@@ -214,7 +217,8 @@
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen",
     "cookies": "Cookie-Richtlinie",
-    "copyright": "© {year} VelnoxLabs. Alle Rechte vorbehalten."
+    "copyright": "© {year} VelnoxLabs. Alle Rechte vorbehalten.",
+    "disclaimer": "Haftungsausschluss"
   },
   "ToolCommon": {
     "feedbackTitle": "Feedback oder Funktionswünsche?",
@@ -667,7 +671,7 @@
     },
     "block-puzzle-unlimited": {
       "name": "Block Puzzle 8×8 & 10×10 Online – Kostenlos spielen",
-      "description": "Spiele Block Puzzle 8×8 & 10×10 kostenlos ohne Zwangswerbung. Klassik- & schneller 8×8-Modus, Tageschallenge, freies Undo & Combos."
+      "description": "Spiele Block Puzzle 8×8 & 10×10 kostenlos direkt im Browser!. Klassik- & schneller 8×8-Modus, Tageschallenge, freies Undo & Combos."
     },
     "watermelon-merge-game": {
       "name": "Wassermelonen-Spiel Online – Kostenloses Suika Puzzle",
@@ -4064,7 +4068,7 @@
       "lockInBtn": "Einloggen",
       "viewSummaryBtn": "Endergebnis",
       "nextRoundBtn": "Nächste Runde",
-      "aboutText": "Teste dein Gefühl für extreme Geschwindigkeiten von Schnecken bis zu Planeten.",
+      "aboutText": "Speed & Time Guessr ist ein Physik-Schätzspiel im Browser. Schätze echte Reisezeiten aus Entfernung und Geschwindigkeit (zu Fuß, Fahrrad, Auto, Flugzeug oder Raumschiff) und prüfe die genaue Formel Zeit = Strecke ÷ Geschwindigkeit. Mit Tages-Challenge, Archiv und km/h- oder mph-Modus.",
       "feature1": "5-Runden-Tageschallenge + Endlosmodus + Archiv.",
       "feature2": "Logarithmischer Regler von 0,02 bis 150.000 km/h.",
       "feature3": "Wechsel zwischen km/h und mph.",
@@ -4082,9 +4086,9 @@
       "faq3Q": "Wie wird bewertet?",
       "faq3A": "Bis 5 % Abweichung gibt es 100 Punkte.",
       "faq4Q": "Gibt es ein Archiv?",
-      "faq4A": "Ja, 14 Tage.",
+      "faq4A": "Spiele die tägliche UTC-Challenge oder übe im unbegrenzten Modus beliebig viele Verkehrs- und Raumfahrtszenarien.",
       "faq5Q": "Wird die Serie gespeichert?",
-      "faq5A": "Ja, lokal im Browser."
+      "faq5A": "Praktische Richtwerte: Gehen ~5 km/h, Autobahn ~100 km/h, Verkehrsflugzeug ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Jahr-Schätzspiel",
@@ -4109,7 +4113,7 @@
       "lockInBtn": "Jahr einloggen",
       "viewSummaryBtn": "Endergebnis",
       "nextRoundBtn": "Nächstes Ereignis",
-      "aboutText": "Teste dein Geschichtswissen über Erfindungen, Raumfahrt und Weltgeschichte.",
+      "aboutText": "History Timeline Guessr ist ein interaktives Geschichtsquiz direkt im Browser. In jeder Runde ordnest du 3 historische Ereignisse von der Antike bis zur Gegenwart richtig an und sammelst bis zu 1.000 Punkte. Mit globaler Tages-Challenge, Archiv und unbegrenztem Modus nach Epoche.",
       "feature1": "5-Ereignisse-Tageschallenge + Endlosmodus + Archiv.",
       "feature2": "Jahresregler und Direkteingabe (1400–2026).",
       "feature3": "0–100 Punkte mit historischem Fakt.",
@@ -4127,9 +4131,9 @@
       "faq3Q": "Gibt es ein Archiv?",
       "faq3A": "Ja, 14 Tage.",
       "faq4Q": "Gibt es einen Endlosmodus?",
-      "faq4A": "Ja, oben wählbar.",
+      "faq4A": "Ja. Im unbegrenzten Modus kannst du nach Epochen filtern und beliebig viele Runden für Quiz-Training oder Unterricht spielen.",
       "faq5Q": "Wird die Serie gespeichert?",
-      "faq5A": "Ja, lokal im Browser."
+      "faq5A": "Nutze bekannte Schlüsselereignisse als Anker und achte auf Ursache-Wirkungs-Ketten zwischen Erfindungen und Epochen."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben",
@@ -5467,7 +5471,7 @@
       "aboutText": "Das kostenlose Wassermelonen-Merge-Spiel läuft direkt in deinem Browser mit geschmeidiger 60fps-Physik – ohne App-Download, ohne Login und ohne lästige Zwangsvideos.",
       "feature1": "Realistische 2D-Physik mit Rotation, Abprallern und Kettenreaktionen für hohe Kombos.",
       "feature2": "Drei Spielmodi: Klassik Suika, schneller Kombo-Blitz und Kids-Modus mit kompakteren Früchten.",
-      "feature3": "Gratis-Booster in jeder Runde: 1× Glas schütteln und 1× nächste Frucht tauschen ganz ohne Werbung.",
+      "feature3": "Gratis-Booster in jeder Runde: 1× Glas schütteln und 1× nächste Frucht tauschen ganz ohne Anmeldung.",
       "feature4": "Sofort startklar auf PC, Chromebook, Tablet und Smartphone mit lokaler Bestenliste.",
       "step1Title": "Frucht zielen & fallen lassen",
       "step1Body": "Positioniere Kirschen, Erdbeeren, Trauben oder Orangen gezielt über passenden Partnern.",
@@ -5486,7 +5490,7 @@
     },
     "drawPerfectCircleGame": {
       "title": "Perfekten Kreis & Quadrat zeichnen",
-      "subtitle": "Zeichne in einem Zug eine Form um den leuchtenden Mittelpunkt und jage 99%+ Präzision in Kreis, Quadrat und Dreieck – kostenlos ohne Werbung.",
+      "subtitle": "Zeichne in einem Zug eine Form um den leuchtenden Mittelpunkt und jage 99%+ Präzision in Kreis, Quadrat und Dreieck – Kostenlos im Browser.",
       "modeCircle": "Perfekter Kreis",
       "modeSquare": "Perfektes Quadrat",
       "modeTriangle": "Perfektes Dreieck",
@@ -5680,7 +5684,7 @@
       "linkWordle": "Wort-Ratespiel Unbegrenzt spielen",
       "linkBlockPuzzle": "Block-Puzzle 8×8 & 10×10 spielen",
       "linkBrainGames": "Gehirnjogging online",
-      "aboutText": "Verbindungen Unbegrenzt bringt das beliebte 16-Wörter-Assoziationsspiel ohne Tagesgrenze und ohne Werbung direkt in den Browser – komplett auf Deutsch und in 9 weiteren Sprachen.",
+      "aboutText": "Verbindungen Unbegrenzt bringt das beliebte 16-Wörter-Assoziationsspiel ohne Tagesgrenze und ohne Anmeldung direkt in den Browser – komplett auf Deutsch und in 9 weiteren Sprachen.",
       "feature1": "Vier Modi inklusive: Globales Tagesrätsel, Endlos-Zufall, Entspannt-Modus und Eigenes Rätsel.",
       "feature2": "Intelligente Helfer: Doppel-Raten-Schutz, „Fast!“-Hinweis bei 3 Treffern und 1 Gratis-Tipp-Paar.",
       "feature3": "Farbcodierte Schwierigkeitsstufen und 1-Klick-Emoji-Ergebnisgitter.",
@@ -9178,5 +9182,23 @@
       "faq10Q": "Werden Projektdaten hochgeladen?",
       "faq10A": "Nein, alles bleibt lokal im Browser."
     }
+  },
+  "DisclaimerPage": {
+    "metaTitle": "Haftungsausschluss - VelnoxLabs",
+    "metaDescription": "Wichtiger Haftungsausschluss für Gesundheits-, Finanz-, Steuer- und Business-Rechner auf VelnoxLabs.",
+    "title": "Haftungsausschluss",
+    "lastUpdated": "Zuletzt aktualisiert: Januar 2027",
+    "intro": "Alle Tools und Rechner auf VelnoxLabs dienen ausschließlich allgemeinen Informations- und Bildungszwecken.",
+    "section1Title": "1. Gesundheits- & Fitness-Rechner",
+    "section1Text": "Rechner wie BMI, TDEE/Grundumsatz, Proteinbedarf, Taille-zu-Größe-Verhältnis und Wasserbedarf liefern allgemeine Schätzwerte und ersetzen keine ärztliche Beratung oder Diagnose.",
+    "section2Title": "2. Finanz-, Steuer- & Business-Rechner",
+    "section2Text": "Rechner für Überstundensteuer, US-Umsatzsteuer, Stundenlohn, Kredite, Zinseszins, Budgetplanung und Margen liefern unverbindliche Richtwerte und stellen keine zertifizierte Finanz-, Rechts- oder Steuerberatung dar.",
+    "section3Title": "3. Aktualität & externe Links",
+    "section3Text": "Steuersätze und Gesundheitsempfehlungen ändern sich regelmäßig. VelnoxLabs übernimmt keine Gewähr für 100%ige Genauigkeit und haftet nicht für Inhalte externer Websites.",
+    "section4Title": "4. Kontakt",
+    "section4Text": "Falls dir ein Rechenfehler oder veralteter Wert auffällt, schreibe uns an",
+    "linkPrivacy": "Datenschutz",
+    "linkTerms": "Nutzungsbedingungen",
+    "linkContact": "Kontakt"
   }
 }

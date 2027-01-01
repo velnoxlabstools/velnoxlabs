@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -7,11 +8,13 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'CookiePage' });
-  return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
-  };
+  return buildLocalePageMetadata(
+    '/cookie-policy',
+    'CookiePage',
+    'metaTitle',
+    'metaDescription',
+    locale
+  );
 }
 
 export default async function CookiePolicyPage({ params }: PageProps) {
@@ -48,7 +51,26 @@ export default async function CookiePolicyPage({ params }: PageProps) {
             <h2 className="text-xl font-semibold text-[var(--text-main)] mb-3">
               {t('section3Title')}
             </h2>
-            <p>{t('section3Text')}</p>
+            <p>
+              {t('section3Text')}{' '}
+              <a
+                href="https://adssettings.google.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-500 hover:text-cyan-400"
+              >
+                adssettings.google.com
+              </a>
+              {' · '}
+              <a
+                href="https://www.aboutads.info"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-500 hover:text-cyan-400"
+              >
+                www.aboutads.info
+              </a>
+            </p>
           </div>
 
           <div>

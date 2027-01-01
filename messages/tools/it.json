@@ -4674,7 +4674,7 @@
       "lockInBtn": "Conferma",
       "viewSummaryBtn": "Punteggio finale",
       "nextRoundBtn": "Prossimo round",
-      "aboutText": "Metti alla prova il tuo intuito sulle velocità estreme della natura e dello spazio.",
+      "aboutText": "Speed & Time Guessr è un gioco di stima fisica nel browser. Stima tempi reali di percorrenza combinando distanza e velocità (a piedi, auto, treno, aereo, spazio) e verifica la formula Tempo = Distanza ÷ Velocità con Sfida Giornaliera e modalità Illimitata.",
       "feature1": "Sfida giornaliera 5 round + Illimitata + Archivio.",
       "feature2": "Cursore logaritmico da 0,02 a 150.000 km/h.",
       "feature3": "Cambio istantaneo km/h e mph.",
@@ -4692,9 +4692,9 @@
       "faq3Q": "Come si calcola il punteggio?",
       "faq3A": "Entro il 5% ottieni 100/100.",
       "faq4Q": "C'è l'archivio?",
-      "faq4A": "Sì, 14 giorni.",
+      "faq4A": "Usa la Sfida Giornaliera UTC o la modalità Illimitata per allenare il calcolo mentale su distanze e velocità.",
       "faq5Q": "La serie viene salvata?",
-      "faq5A": "Sì, nel browser."
+      "faq5A": "Riferimenti rapidi: camminata ~5 km/h, autostrada ~100 km/h, aereo di linea ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Indovina l'Anno",
@@ -4719,7 +4719,7 @@
       "lockInBtn": "Conferma anno",
       "viewSummaryBtn": "Punteggio finale",
       "nextRoundBtn": "Prossimo evento",
-      "aboutText": "Metti alla prova la tua cronologia storica tra invenzioni, scienza ed eventi mondiali.",
+      "aboutText": "History Timeline Guessr è un quiz interattivo di cronologia storica nel browser. Ordina 3 eventi mondiali dall’antichità all’età moderna per ottenere fino a 1.000 punti tra Sfida Giornaliera, Archivio e modalità Illimitata per epoca.",
       "feature1": "Sfida giornaliera 5 eventi + Illimitata + Archivio.",
       "feature2": "Cursore fluido e inserimento diretto (1400–2026).",
       "feature3": "Punteggio 0–100 con fatti storici.",
@@ -4737,9 +4737,9 @@
       "faq3Q": "C'è l'archivio?",
       "faq3A": "Sì, 14 giorni.",
       "faq4Q": "C'è la modalità illimitata?",
-      "faq4A": "Sì, selezionabile in alto.",
+      "faq4A": "Sì. Nella modalità Illimitata puoi scegliere l’epoca storica e allenarti con round infiniti senza registrazione.",
       "faq5Q": "La serie viene salvata?",
-      "faq5A": "Sì, nel browser."
+      "faq5A": "Usa gli eventi più noti come punti di riferimento e collega cause ed effetti per indovinare l’ordine corretto."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratis – 3, 4, 5 e 6 Lettere",

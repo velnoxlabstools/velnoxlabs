@@ -4669,7 +4669,7 @@
       "lockInBtn": "Fijar respuesta",
       "viewSummaryBtn": "Ver resultado final",
       "nextRoundBtn": "Siguiente ronda",
-      "aboutText": "Desafía tu intuición con velocidades extremas desde caracoles hasta órbitas planetarias.",
+      "aboutText": "Speed & Time Guessr es un juego de estimación física en el navegador. Calcula tiempos de viaje reales usando velocidad y distancia (desde caminar o conducir hasta aviones y naves espaciales) con la fórmula Tiempo = Distancia ÷ Velocidad. Incluye Reto Diario, unidades métricas/imperiales y modo Ilimitado.",
       "feature1": "Desafío diario de 5 rondas + Ilimitado + Archivo.",
       "feature2": "Deslizador logarítmico de 0,02 a 150.000 km/h.",
       "feature3": "Cambio instantáneo entre km/h y mph.",
@@ -4687,9 +4687,9 @@
       "faq3Q": "¿Cómo se puntúa?",
       "faq3A": "Dentro del 5% da 100/100.",
       "faq4Q": "¿Hay archivo?",
-      "faq4A": "Sí, últimos 14 días.",
+      "faq4A": "Usa el Reto Diario para el desafío global UTC o el modo Ilimitado para entrenar cálculo mental con distintos transportes.",
       "faq5Q": "¿Se guarda mi racha?",
-      "faq5A": "Sí, en el navegador."
+      "faq5A": "Memoriza referencias rápidas: caminar ~5 km/h, carretera ~100 km/h y avión comercial ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Adivina el Año",
@@ -4714,7 +4714,7 @@
       "lockInBtn": "Fijar año",
       "viewSummaryBtn": "Ver resultado final",
       "nextRoundBtn": "Siguiente evento",
-      "aboutText": "Pon a prueba tu cronología histórica con inventos, ciencia y eventos mundiales.",
+      "aboutText": "History Timeline Guessr es un juego interactivo de cronología histórica en tu navegador. En cada ronda ordenas 3 acontecimientos mundiales desde la Antigüedad hasta la era moderna para ganar hasta 1.000 puntos. Incluye Reto Diario mundial, Archivo de fechas pasadas y rondas ilimitadas por época sin necesidad de cuenta.",
       "feature1": "Desafío diario de 5 eventos + Ilimitado + Archivo.",
       "feature2": "Deslizador y entrada directa de año (1400–2026).",
       "feature3": "Puntuación de 0 a 100 y resumen histórico.",
@@ -4732,9 +4732,9 @@
       "faq3Q": "¿Hay archivo?",
       "faq3A": "Sí, últimos 14 días.",
       "faq4Q": "¿Hay modo ilimitado?",
-      "faq4A": "Sí, disponible arriba.",
+      "faq4A": "Sí. En el modo Ilimitado puedes practicar rondas infinitas filtrando por época histórica para mejorar tu intuición cronológica o repasar en clase.",
       "faq5Q": "¿Se guarda mi racha?",
-      "faq5A": "Sí, en el navegador."
+      "faq5A": "Piensa en relaciones de causa y efecto: la imprenta llega antes que la revolución industrial y la radio antes que la televisión por satélite."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratis – 3, 4, 5 y 6 Letras",

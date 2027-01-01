@@ -4669,7 +4669,7 @@
       "lockInBtn": "Valider",
       "viewSummaryBtn": "Score final",
       "nextRoundBtn": "Manche suivante",
-      "aboutText": "Testez votre intuition sur les vitesses extrêmes de la nature et de la technologie.",
+      "aboutText": "Speed & Time Guessr est un jeu d’estimation physique dans votre navigateur. Calculez mentalement des temps de trajet réels à partir de la distance et de la vitesse (marche, voiture, avion, son, espace) avec la formule Temps = Distance ÷ Vitesse.",
       "feature1": "Défi quotidien 5 manches + Illimité + Archives.",
       "feature2": "Curseur logarithmique de 0,02 à 150 000 km/h.",
       "feature3": "Bascule instantanée km/h et mph.",
@@ -4687,9 +4687,9 @@
       "faq3Q": "Comment marche le score ?",
       "faq3A": "Moins de 5 % d'écart donne 100/100.",
       "faq4Q": "Y a-t-il des archives ?",
-      "faq4A": "Oui, 14 jours.",
+      "faq4A": "Jouez au Défi quotidien mondial ou entraînez-vous sans limite en mode Illimité.",
       "faq5Q": "Ma série est-elle sauvée ?",
-      "faq5A": "Oui, dans votre navigateur."
+      "faq5A": "Repères utiles : marche ~5 km/h, autoroute ~100 km/h, avion de ligne ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Devine l'Année",
@@ -4714,7 +4714,7 @@
       "lockInBtn": "Valider l'année",
       "viewSummaryBtn": "Score final",
       "nextRoundBtn": "Date suivante",
-      "aboutText": "Testez votre chronologie historique sur les grandes inventions et dates mondiales.",
+      "aboutText": "History Timeline Guessr est un quiz de chronologie historique interactif dans votre navigateur. Classez 3 événements majeurs de l’Antiquité à l’époque moderne pour obtenir jusqu’à 1 000 points, en mode Défi quotidien, Archive ou Illimité par période.",
       "feature1": "Défi quotidien 5 dates + Illimité + Archives.",
       "feature2": "Curseur et saisie directe (1400–2026).",
       "feature3": "Score 0–100 avec explication historique.",
@@ -4732,9 +4732,9 @@
       "faq3Q": "Y a-t-il des archives ?",
       "faq3A": "Oui, 14 jours.",
       "faq4Q": "Y a-t-il un mode illimité ?",
-      "faq4A": "Oui, en haut.",
+      "faq4A": "Oui. Le mode Illimité permet d’enchaîner les manches par époque historique pour réviser ou jouer entre amis.",
       "faq5Q": "Ma série est-elle sauvée ?",
-      "faq5A": "Oui, dans votre navigateur."
+      "faq5A": "Repérez d’abord les événements pivots et raisonnez par cause à effet pour départager deux dates proches."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratuit – 3, 4, 5 & 6 Lettres",

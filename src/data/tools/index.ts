@@ -2915,7 +2915,7 @@ export const tools: Tool[] = [
     slug: 'block-puzzle-unlimited',
     name: 'Block Puzzle 8×8 & 10×10 Unlimited – Free Classic & Kids Online Game',
     description:
-      'Play Block Puzzle 8×8 & 10×10 Unlimited free online with zero forced ads! Features Classic 10×10, Fast 8×8 Block Blast mode, Daily Seed Challenge, Free Undo, Combo Streaks, and smooth mobile touch + desktop drag play.',
+      'Play Block Puzzle 8×8 & 10×10 Unlimited free online! Features Classic 10×10, Fast 8×8 Block Blast mode, Daily Seed Challenge, Free Undo, Combo Streaks, and smooth mobile touch + desktop drag play.',
     categoryId: 'cat-games',
     tags: [
       'block puzzle online',
@@ -2925,7 +2925,7 @@ export const tools: Tool[] = [
       'block puzzle kids',
       '8x8 block puzzle',
       '10x10 block puzzle',
-      'block puzzle no ads',
+      'block puzzle free online',
       'block blast style puzzle',
       'block puzzle unblocked',
     ],
@@ -2941,9 +2941,9 @@ export const tools: Tool[] = [
   {
     id: 'tool-watermelon-merge-game',
     slug: 'watermelon-merge-game',
-    name: 'Watermelon Merge Game Online (Suika Drop) – Free No-Ads Fruit Puzzle',
+    name: 'Watermelon Merge Game Online (Suika Drop) – Free Fruit Puzzle',
     description:
-      'Play Watermelon Merge Game (Suika Drop) free online in your browser with zero downloads and zero forced video ads! Features 60fps fruit drop physics, Classic, Combo Blitz & Relax modes, Free Jar Shake, and Double Watermelon pop.',
+      'Play Watermelon Merge Game (Suika Drop) free online in your browser with zero downloads! Features 60fps fruit drop physics, Classic, Combo Blitz & Relax modes, Free Jar Shake, and Double Watermelon pop.',
     categoryId: 'cat-games',
     tags: [
       'watermelon game',
@@ -2953,7 +2953,7 @@ export const tools: Tool[] = [
       'watermelon merge suika',
       'watermelon game download',
       'suika game online free',
-      'fruit merge puzzle no ads',
+      'fruit merge puzzle free online',
     ],
     status: 'published',
     featured: true,
@@ -2969,7 +2969,7 @@ export const tools: Tool[] = [
     slug: 'draw-perfect-circle-game',
     name: 'Draw a Perfect Circle & Square Online – Free Accuracy Challenge',
     description:
-      'Test your hand steadiness in the Draw a Perfect Circle, Square & Triangle online game! Get live percentage accuracy, heat-mapped error trails, world record rank badges, practice ghost guides, and shareable high scores free with zero ads.',
+      'Test your hand steadiness in the Draw a Perfect Circle, Square & Triangle online game! Get live percentage accuracy, heat-mapped error trails, world record rank badges, practice ghost guides, and shareable high scores free in your browser.',
     categoryId: 'cat-games',
     tags: [
       'draw a perfect circle',
@@ -2995,7 +2995,7 @@ export const tools: Tool[] = [
     slug: 'minesweeper-online',
     name: 'Infinite Minesweeper Online – Free 9×9, 16×16, Expert & 1000×1000 Game',
     description:
-      'Play Infinite Minesweeper Online free with zero forced ads and no downloads! Features Classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a massive 1000×1000 pan-and-sweep world with Safe First-Click, 1-Tap Mobile Flag, and Chording.',
+      'Play Infinite Minesweeper Online free with no downloads! Features Classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a massive 1000×1000 pan-and-sweep world with Safe First-Click, 1-Tap Mobile Flag, and Chording.',
     categoryId: 'cat-games',
     tags: [
       'infinite minesweeper online',
@@ -3005,7 +3005,7 @@ export const tools: Tool[] = [
       'minesweeper online free',
       'google minesweeper alternative',
       'minesweeper mobile flag',
-      'minesweeper no ads',
+      'minesweeper free online',
     ],
     status: 'published',
     featured: true,
@@ -3021,7 +3021,7 @@ export const tools: Tool[] = [
     slug: 'connections-unlimited-game',
     name: 'Connections Unlimited Free – 16-Word Grouping & Custom Puzzle Game',
     description:
-      'Play Connections Unlimited free online with zero daily limits and zero ads! Group 16 words into 4 hidden categories across Daily UTC Puzzle, Unlimited Random, Relaxed No-Limit mode, 1 Free Hint Pair, Emoji Share Grid, and Custom Puzzle links.',
+      'Play Connections Unlimited free online with zero daily limits! Group 16 words into 4 hidden categories across Daily UTC Puzzle, Unlimited Random, Relaxed No-Limit mode, 1 Free Hint Pair, Emoji Share Grid, and Custom Puzzle links.',
     categoryId: 'cat-games',
     tags: [
       'connections unlimited',

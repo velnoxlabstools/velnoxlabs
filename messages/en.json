@@ -126,7 +126,7 @@
       "freeDesc": "Core utilities should not be locked behind monthly subscriptions. All 130+ tools on VelnoxLabs are free to open and use."
     },
     "storyTitle": "Why I Built VelnoxLabs",
-    "storyText": "I got tired of slow, ad-heavy tool sites that forced an account or uploaded private files just to format JSON, resize a photo, or print an invoice. VelnoxLabs started as a small set of clean browser utilities and grew into a full toolbox for developers, freelancers, shop owners, and students.",
+    "storyText": "I got tired of slow, cluttered tool sites that forced an account or uploaded private files just to format JSON, resize a photo, or print an invoice. VelnoxLabs started as a small set of clean browser utilities and grew into a full toolbox for developers, freelancers, shop owners, and students.",
     "contactTitle": "Get in Touch",
     "contactText": "Spotted a bug or have a tool idea? Send a note anytime.",
     "ctaButton": "Browse All 130+ Tools"
@@ -159,45 +159,48 @@
   },
   "PrivacyPage": {
     "metaTitle": "Privacy Policy - VelnoxLabs",
-    "metaDescription": "Learn how VelnoxLabs protects your privacy. All tools run 100% in your browser. No data is uploaded, stored, or shared.",
+    "metaDescription": "Learn how VelnoxLabs protects your files with 100% browser-local processing, plus disclosures on cookies, Google AdSense, GDPR, and CCPA rights.",
     "title": "Privacy Policy",
-    "lastUpdated": "Last updated: September 2026",
-    "section1Title": "1. 100% Browser-Based Processing",
-    "section1Text": "All VelnoxLabs tools run entirely in your browser. Your data (JSON, text, images, etc.) never leaves your device. We do not upload, store, or share your data with any server.",
-    "section2Title": "2. No Sign-up Required",
-    "section2Text": "We do not require you to create an account or provide any personal information to use our tools. You can open any tool and use it instantly.",
-    "section3Title": "3. Cookies & Tracking",
-    "section3Text": "We do not use cookies to track you, and we do not sell your data to third parties. Any analytics we use are anonymized and only help us understand which tools are most useful.",
-    "section4Title": "4. Contact Us",
-    "section4Text": "If you have any questions about this Privacy Policy, please contact us at"
+    "lastUpdated": "Last updated: January 2027",
+    "section1Title": "1. Local Browser Processing & No Sign-Up",
+    "section1Text": "All VelnoxLabs tools process your files, text, and calculator inputs locally in your web browser. We do not upload your files to our servers, store your tool inputs in a database, or require an account to use any tool.",
+    "section2Title": "2. Google AdSense & Third-Party Advertising Cookies",
+    "section2Text": "To keep our tools free, VelnoxLabs may display ads served by Google AdSense and third-party advertising partners. Third-party vendors, including Google, use cookies (including Google advertising / DoubleClick DART cookies) to serve ads based on a user’s prior visits to this website or other websites. While your tool files remain strictly local in your browser, advertising and analytics services may collect standard browser signals such as IP address, device type, approximate location, and pages visited.",
+    "section3Title": "3. Opt-Out Controls & Analytics",
+    "section3Text": "We use anonymized traffic analytics to understand which tools are most helpful. You can opt out of personalized Google advertising at any time through Google Ads Settings or opt out of third-party vendor cookies for personalized advertising via the Digital Advertising Alliance portal:",
+    "section4Title": "4. GDPR (EEA/UK) & CCPA/CPRA Rights",
+    "section4Text": "If you visit from the European Economic Area (EEA) or the United Kingdom, you have the right to access, rectify, erase, or restrict processing of personal data and to withdraw cookie consent at any time via our consent controls or your browser settings. California and eligible U.S. state residents may opt out of the sale or sharing of personal information for cross-context behavioral advertising under the CCPA/CPRA.",
+    "section5Title": "5. Contact Us",
+    "section5Text": "If you have questions about this Privacy Policy or wish to exercise your privacy rights, email us at"
   },
   "TermsPage": {
     "metaTitle": "Terms of Service - VelnoxLabs",
     "metaDescription": "VelnoxLabs terms of service. Read our usage guidelines and limitations.",
     "title": "Terms of Service",
-    "lastUpdated": "Last updated: September 2026",
+    "lastUpdated": "Last updated: January 2027",
     "section1Title": "1. Acceptance of Terms",
     "section1Text": "By using VelnoxLabs, you agree to these Terms of Service. If you do not agree, please do not use the website or its tools.",
     "section2Title": "2. Use of Tools",
-    "section2Text": "Our tools are provided \"as is\" for personal and commercial use. You are responsible for how you use the output of these tools. We are not liable for any decisions made based on the results.",
+    "section2Text": "Our tools are provided \"as is\" for personal and commercial use. Results from Health & Fitness calculators (BMI, TDEE/BMR, Protein, Waist-to-Height, Water Intake) and Finance, Tax & Business calculators (Overtime Tax, US State Sales Tax, Salary, Loan EMI, Compound Interest, Budget, Margin/ROAS) are estimates for informational and educational purposes only—not certified medical, financial, legal, or tax advice.",
     "section3Title": "3. Intellectual Property",
     "section3Text": "The VelnoxLabs name, logo, website design, and underlying code are our property. You may not copy, reproduce, or redistribute them without permission.",
     "section4Title": "4. Limitation of Liability",
     "section4Text": "VelnoxLabs is not liable for any damages, data loss, or issues arising from the use of our tools. Use them at your own risk.",
     "section5Title": "5. Contact",
-    "section5Text": "For any questions regarding these Terms, contact us at"
+    "section5Text": "For any questions regarding these Terms, contact us at",
+    "disclaimerLink": "Read full Disclaimer →"
   },
   "CookiePage": {
     "metaTitle": "Cookie Policy - VelnoxLabs",
-    "metaDescription": "Cookie Policy for VelnoxLabs. We do not use tracking cookies.",
+    "metaDescription": "How VelnoxLabs uses essential preference storage, anonymized analytics, and Google AdSense third-party advertising cookies.",
     "title": "Cookie Policy",
-    "lastUpdated": "Last updated: September 2026",
-    "section1Title": "1. No Tracking Cookies",
-    "section1Text": "VelnoxLabs does not use cookies to track you, your activity, or your data. All tools run entirely in your browser.",
-    "section2Title": "2. Essential Cookies",
-    "section2Text": "We may use minimal, essential cookies strictly for website functionality (such as remembering your theme preference). These are never used for tracking.",
-    "section3Title": "3. Third-Party Services",
-    "section3Text": "We do not share your data with third-party advertising or tracking services.",
+    "lastUpdated": "Last updated: January 2027",
+    "section1Title": "1. Essential Preferences & Local Storage",
+    "section1Text": "We use minimal browser storage and essential settings strictly for site functionality, such as remembering your light/dark theme or local game high scores. Tool files and calculator inputs are processed locally in your browser and never uploaded to our servers.",
+    "section2Title": "2. Analytics & Advertising Cookies (Google AdSense)",
+    "section2Text": "VelnoxLabs may use anonymized analytics and third-party advertising services, including Google AdSense. Google and its partners may place cookies (including DoubleClick DART cookies) to measure performance and display ads based on prior visits to this or other websites.",
+    "section3Title": "3. Managing Cookies & Opting Out",
+    "section3Text": "You can block or delete cookies through your browser settings, adjust consent choices if prompted in the EEA/UK, or opt out of personalized advertising at:",
     "section4Title": "4. Contact",
     "section4Text": "For questions about this Cookie Policy, contact us at"
   },
@@ -214,7 +217,8 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Policy",
-    "copyright": "© {year} VelnoxLabs. All rights reserved."
+    "copyright": "© {year} VelnoxLabs. All rights reserved.",
+    "disclaimer": "Disclaimer"
   },
   "Tools": {
     "user-agent-parser": {
@@ -660,7 +664,7 @@
     },
     "block-puzzle-unlimited": {
       "name": "Block Puzzle 8×8 & 10×10 – Free Unlimited Online Game",
-      "description": "Play Block Puzzle 8×8 & 10×10 free with zero forced ads. Classic & Block Blast-style modes, daily challenge, free undo, and combo streaks."
+      "description": "Play Block Puzzle 8×8 & 10×10 free instantly in your browser. Classic & Block Blast-style modes, daily challenge, free undo, and combo streaks."
     },
     "watermelon-merge-game": {
       "name": "Watermelon Merge Game Online – Free Suika Drop Puzzle",
@@ -668,15 +672,15 @@
     },
     "draw-perfect-circle-game": {
       "name": "Draw a Perfect Circle & Square Online – Free 100% Accuracy Game",
-      "description": "Test your steady hand in the Draw a Perfect Circle, Square & Triangle online game! Get live percentage accuracy, heat-mapped precision trails, world record ranks, ghost practice guides, and shareable high scores free with no ads."
+      "description": "Test your steady hand in the Draw a Perfect Circle, Square & Triangle online game! Get live percentage accuracy, heat-mapped precision trails, world record ranks, ghost practice guides, and shareable high scores free in your browser."
     },
     "minesweeper-online": {
       "name": "Infinite Minesweeper Online – Free 9×9, 16×16, Expert & 1000×1000 Game",
-      "description": "Play Infinite Minesweeper Online free with zero forced ads and no downloads! Features Classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a huge 1000×1000 pan-and-sweep world with Safe First-Click, 1-Tap Mobile Flag, and Chording."
+      "description": "Play Infinite Minesweeper Online free with no downloads! Features Classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a huge 1000×1000 pan-and-sweep world with Safe First-Click, 1-Tap Mobile Flag, and Chording."
     },
     "connections-unlimited-game": {
       "name": "Connections Unlimited Free – 16-Word Grouping & Custom Puzzle Game",
-      "description": "Play Connections Unlimited free online with zero daily limits and zero ads! Group 16 words into 4 hidden categories across Daily UTC Puzzle, Unlimited Random, Relaxed No-Limit mode, 1 Free Hint Pair, Emoji Share Grid, and Custom Puzzle links."
+      "description": "Play Connections Unlimited free online with zero daily limits and instant play! Group 16 words into 4 hidden categories across Daily UTC Puzzle, Unlimited Random, Relaxed No-Limit mode, 1 Free Hint Pair, Emoji Share Grid, and Custom Puzzle links."
     },
     "pdf-to-word-converter": {
       "name": "PDF to Word Converter Free – Editable .docx & Scanned OCR Online",
@@ -4038,27 +4042,27 @@
       "lockInBtn": "Lock In Guess",
       "viewSummaryBtn": "View Final Score",
       "nextRoundBtn": "Next Round",
-      "aboutText": "Speed Scale Guessr challenges your intuition across extreme speeds — from slow snails to planetary orbits.",
+      "aboutText": "Speed & Time Guessr is a physics-based estimation game that challenges you to calculate real-world travel times across everyday and extreme speeds—from walking, cycling, and high-speed trains to commercial jets, sound waves, and spacecraft. Each round pairs a realistic distance with a speed profile, and you slide or type your time estimate before revealing the exact math (`Time = Distance ÷ Speed`). Earn higher scores the closer your estimate lands in percentage terms, maintain your Daily Challenge streak, switch between metric and imperial units, and replay Unlimited rounds to build sharp mental-math intuition.",
       "feature1": "5-Round Daily Challenge + Unlimited Mode + 14-Day Archive.",
       "feature2": "Logarithmic Speed Slider spanning 0.02 km/h to 150,000 km/h.",
       "feature3": "Instant km/h and mph unit toggle.",
       "feature4": "Fair 0–100 proportional scoring and 1-click Share Card.",
       "step1Title": "Read the Subject",
-      "step1Body": "See the animal, vehicle, or cosmic object on the speedometer card.",
+      "step1Body": "Check the active unit system (km/h or mph), the total travel distance, and the selected transport or physics speed before making your first mental estimate.",
       "step2Title": "Set Your Speed",
-      "step2Body": "Use the logarithmic slider or type a speed directly.",
+      "step2Body": "Break large distances into friendly chunks—for example, estimate how far you travel in 1 hour, then scale up—and enter your time guess using hours and minutes.",
       "step3Title": "Lock In & Learn",
-      "step3Body": "Click Lock In to reveal the real speed and fun fact.",
+      "step3Body": "Lock in your answer to reveal the exact travel time, step-by-step division formula, percentage error, and round score. Review past days in the Archive or practice freely in Unlimited mode.",
       "faq1Q": "Why is the slider logarithmic?",
-      "faq1A": "Because speeds range from 0.048 km/h (snail) to 107,200 km/h (Earth's orbit), a log slider gives smooth precision at every scale.",
+      "faq1A": "Scoring is based on percentage closeness between your guessed duration and the exact travel time (`Distance ÷ Speed`). Missing by 10% earns far more points than missing by 50%, regardless of whether the answer is 4 minutes or 14 days.",
       "faq2Q": "Can I switch between km/h and mph?",
-      "faq2A": "Yes! Click the km/h / mph toggle in the top bar anytime.",
+      "faq2A": "Yes. Toggle between metric (km and km/h) and US/imperial units (miles and mph) at any time right above the game board, and the route figures convert cleanly for you.",
       "faq3Q": "How does scoring work?",
-      "faq3A": "Within 5% scores 100/100; further estimates decay smoothly on a proportional curve.",
+      "faq3A": "No sign-up or server account is required. Daily progress, streaks, and archive completions are saved locally in your browser via localStorage so your scores remain private on your device.",
       "faq4Q": "Can I replay past Daily puzzles?",
-      "faq4A": "Yes, open the Archive tab for the last 14 days.",
+      "faq4A": "Use the Daily Challenge for a shared global puzzle that resets at midnight UTC, or switch to Unlimited mode to drill walking, highway driving, aviation, and cosmic-speed scenarios as long as you like.",
       "faq5Q": "Is my streak saved?",
-      "faq5A": "Yes, locally in your browser."
+      "faq5A": "Keep quick benchmarks in mind: walking is roughly 5 km/h (3 mph), city cycling 15–20 km/h, highway driving around 100 km/h (62 mph), and commercial jets near 900 km/h (560 mph)."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Guess the Year",
@@ -4083,27 +4087,27 @@
       "lockInBtn": "Lock In Year",
       "viewSummaryBtn": "View Final Score",
       "nextRoundBtn": "Next Event",
-      "aboutText": "History Timeline Guessr tests your historical chronology across landmark inventions, science breakthroughs, and world events.",
+      "aboutText": "History Timeline Guessr is an interactive historical chronology quiz built right in your browser. Each round presents 3 major world events drawn from a curated library spanning ancient civilizations, medieval empires, scientific breakthroughs, space exploration, and modern technology. You arrange the events from earliest to latest and lock in your timeline, earning up to 1,000 points based on exact sequence accuracy and year proximity. Play the global Daily Challenge once per day, browse past Daily Archive dates, or launch Unlimited Random rounds by era to sharpen your chronological intuition on desktop or mobile with zero account required.",
       "feature1": "5-Event Daily Challenge + Unlimited Mode + 14-Day Archive.",
       "feature2": "Smooth year slider and direct year input (1400–2026).",
       "feature3": "0–100 accuracy scoring with historical facts on reveal.",
       "feature4": "10-language support and 1-click Share Card.",
       "step1Title": "Read the Historical Event",
-      "step1Body": "Check the milestone displayed on the dark timeline card.",
+      "step1Body": "Read the three historical event cards carefully and identify broad era clues—such as architecture, technology, empire names, or scientific milestones—before committing to an order.",
       "step2Title": "Pick a Year",
-      "step2Body": "Use the slider or type the year directly.",
+      "step2Body": "Drag cards (or tap to swap on mobile) from earliest on the left to most recent on the right. Use anchor events you know for certain to bracket trickier dates.",
       "step3Title": "Lock In & Learn",
-      "step3Body": "See the exact year, how many years off you were, and the historical summary.",
+      "step3Body": "Submit your sequence to reveal the exact historical years, brief context facts, and your round score out of 1,000. Compare your streak and share your emoji result grid with friends.",
       "faq1Q": "How is the year score calculated?",
-      "faq1A": "Guessing the exact year gives 100/100; points decrease smoothly the further away your guess is.",
+      "faq1A": "No account or download is needed. Everything runs in your browser, and your daily streak, best scores, and completed archive dates are stored privately in localStorage on your device.",
       "faq2Q": "What time period is covered?",
-      "faq2A": "Major milestones from 1440 (Printing Press) up to 2021 (James Webb Telescope).",
+      "faq2A": "The daily puzzle uses the same UTC date seed for every player worldwide, so you can compare your score and emoji grid with friends, classmates, or study groups without spoilers.",
       "faq3Q": "Can I replay past Daily challenges?",
-      "faq3A": "Yes, open the Archive tab for the last 14 days.",
+      "faq3A": "Scoring rewards exact chronological ordering and penalizes out-of-order placements based on how close your arrangement is to the true timeline. Anchor the earliest and latest events first to maximize your points.",
       "faq4Q": "Is there an Unlimited Mode?",
-      "faq4A": "Yes! Switch to Unlimited Mode anytime for endless rounds.",
+      "faq4A": "Yes. Switch to Unlimited Random mode to filter questions by era—including Ancient, Medieval, Early Modern, or 20th/21st Century—and replay as many rounds as you like for trivia practice or classroom warm-ups.",
       "faq5Q": "Is my streak saved?",
-      "faq5A": "Yes, locally in your browser."
+      "faq5A": "Look for cause-and-effect chains: writing systems precede printed books, steam power precedes railways, and radio precedes satellite television. Grouping unfamiliar events into centuries makes tricky tie-breakers much easier."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Free – 3, 4, 5 & 6 Letter Word Game",
@@ -5320,7 +5324,7 @@
     },
     "blockPuzzleUnlimited": {
       "title": "Block Puzzle 8×8 & 10×10 Unlimited",
-      "subtitle": "Play classic 10×10 and fast 8×8 block puzzle online free with zero forced video ads, 1 free undo per run, and a global Daily Challenge.",
+      "subtitle": "Play classic 10×10 and fast 8×8 block puzzle online free in your browser, 1 free undo per run, and a global Daily Challenge.",
       "mode8x8": "8×8 Block Blast",
       "mode10x10": "10×10 Classic",
       "modeDaily": "Daily Challenge",
@@ -5363,7 +5367,7 @@
       "linkWordle": "Play Wordle Unlimited",
       "linkBrainGames": "Play Brain Games Online",
       "linkReaction": "Test Your Reaction Time",
-      "aboutText": "Block Puzzle 8×8 & 10×10 Unlimited brings smooth, zero-wait HTML5 puzzle gameplay straight to desktop, Chromebook, tablet, and mobile browsers with zero forced video ads and 100% private local score tracking.",
+      "aboutText": "Block Puzzle 8×8 & 10×10 Unlimited brings smooth, zero-wait HTML5 puzzle gameplay straight to desktop, Chromebook, tablet, and mobile browsers with 100% private local score tracking.",
       "feature1": "Three modes in one: Fast 8×8 Block Blast, spacious 10×10 Classic, and a synced UTC Daily Challenge seed.",
       "feature2": "Works smoothly with both pointer drag-and-drop and click-then-tap placement with live line-clear previews.",
       "feature3": "Includes 1 Free Undo per game, multi-line Combo streak multipliers, and +250 All Clear bonuses.",
@@ -5374,7 +5378,7 @@
       "step2Body": "Drag blocks directly onto the grid or click a tray shape and tap any open destination square.",
       "step3Title": "Chain Multi-Line Clears",
       "step3Body": "Clear full rows and columns simultaneously or back-to-back to multiply your score and beat your best.",
-      "faq1Q": "Is Block Puzzle 8×8 & 10×10 Unlimited free without ads?",
+      "faq1Q": "Is Block Puzzle 8×8 & 10×10 Unlimited completely free to play?",
       "faq1A": "Yes! Unlike portals that interrupt between games with forced video ads, VelnoxLabs Block Puzzle loads instantly in your browser and lets you restart unlimited times free.",
       "faq2Q": "What is the difference between 8×8 and 10×10 Block Puzzle?",
       "faq2A": "The 8×8 grid plays faster like Block Blast because lines fill and trigger combos quickly. The 10×10 Classic grid gives more breathing room for long strategy sessions and kids learning spatial planning.",
@@ -5385,7 +5389,7 @@
     },
     "watermelonMergeGame": {
       "title": "Watermelon Merge Game Online (Suika Drop)",
-      "subtitle": "Drop and merge cute fruits in your browser with 60fps physics, zero downloads, zero forced video ads, 1 Free Jar Shake, and 1 Free Next-Swap per game.",
+      "subtitle": "Drop and merge cute fruits in your browser with 60fps physics, zero downloads, 1 Free Jar Shake, and 1 Free Next-Swap per game.",
       "modeClassic": "Classic Suika",
       "modeBlitz": "Combo Blitz",
       "modeKids": "Relax / Kids",
@@ -5434,14 +5438,14 @@
       "guide3": "Merge two Watermelons together for a massive Double Watermelon Pop (+1,000 pts) that frees jar space.",
       "guide4": "Use 1 Free Jar Shake to nudge stuck piles or 1 Free Next-Swap per run — never keep fruit stacked above the red dashed line!",
       "closeBtn": "Close",
-      "moreGamesTitle": "More Free No-Ads Browser Games",
+      "moreGamesTitle": "More Free Online Browser Games",
       "linkBlockPuzzle": "Play Block Puzzle 8×8 & 10×10",
       "linkBrainGames": "Play Brain Games Online",
       "linkWordle": "Play Wordle Unlimited",
       "aboutText": "Watermelon Merge Game Online brings viral Suika-style fruit drop physics directly to desktop, Chromebook, tablet, and smartphone browsers—no app download required, no forced video ads between runs, and instant 60fps local play.",
       "feature1": "Smooth 60fps 2D physics with rolling fruit spin, pop reactions, and chain-merge combo scoring.",
       "feature2": "Three distinct modes: Classic Suika Drop, fast Combo Blitz, and kid-friendly Relax Mode with smaller fruit sizes.",
-      "feature3": "Free tactical boosters included in every game: 1 Free Jar Shake and 1 Free Next-Fruit Swap with zero ad walls.",
+      "feature3": "Free tactical boosters included in every game: 1 Free Jar Shake and 1 Free Next-Fruit Swap with zero paywalls.",
       "feature4": "Works straight in browser without downloading any APK or app, saving personal bests privately on your device.",
       "step1Title": "Aim & Drop Fruits",
       "step1Body": "Move your cursor or finger across the jar top and click or lift to drop cherries, strawberries, grapes, clementines, or oranges.",
@@ -5460,7 +5464,7 @@
     },
     "drawPerfectCircleGame": {
       "title": "Draw a Perfect Circle & Square Online",
-      "subtitle": "Draw around the glowing center dot in one continuous stroke to chase 99%+ perfection across Circle, Square, and Triangle modes — free in browser with no ads.",
+      "subtitle": "Draw around the glowing center dot in one continuous stroke to chase 99%+ perfection across Circle, Square, and Triangle modes — free in browser in your browser.",
       "modeCircle": "Perfect Circle",
       "modeSquare": "Perfect Square",
       "modeTriangle": "Perfect Triangle",
@@ -5503,7 +5507,7 @@
       "linkBlockPuzzle": "Play Block Puzzle 8×8 & 10×10",
       "linkWatermelon": "Play Watermelon Merge Game",
       "linkReaction": "Test Your Reaction Time",
-      "aboutText": "Draw a Perfect Circle & Square Online turns pure geometry into an ultra-addictive browser challenge. Built for desktop mice, Chromebooks, iPads/tablets, and smartphones, it grades circularity, edge straightness, center symmetry, and loop closure in real time with zero ads.",
+      "aboutText": "Draw a Perfect Circle & Square Online turns pure geometry into an ultra-addictive browser challenge. Built for desktop mice, Chromebooks, iPads/tablets, and smartphones, it grades circularity, edge straightness, center symmetry, and loop closure in real time in your browser.",
       "feature1": "Three skill modes in one: Draw a Perfect Circle, Draw a Perfect Square, and Draw a Perfect Triangle.",
       "feature2": "Live color-coded precision trail (emerald = spot-on, amber = slight drift, red = off-track) plus dashed ideal shape comparison.",
       "feature3": "Detailed breakdown showing Shape Precision %, Center Symmetry %, and Loop Closure % after every attempt.",
@@ -5525,7 +5529,7 @@
     },
     "minesweeperOnline": {
       "title": "Infinite Minesweeper Online (Classic & 1000×1000)",
-      "subtitle": "Play free classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a 1,000,000-cell 1000×1000 Infinite Minesweeper world in your browser — zero downloads and zero ads.",
+      "subtitle": "Play free classic 9×9, 16×16, 30×16 Expert, Endless Stage Rush, and a 1,000,000-cell 1000×1000 Infinite Minesweeper world in your browser — zero downloads and instant play.",
       "modeBeginner": "Beginner 9×9",
       "modeIntermediate": "Medium 16×16",
       "modeExpert": "Expert 30×16",
@@ -5582,7 +5586,7 @@
       "linkBlockPuzzle": "Play Block Puzzle 8×8 & 10×10",
       "linkWatermelon": "Play Watermelon Merge Game",
       "linkCircle": "Draw a Perfect Circle & Square",
-      "aboutText": "Infinite Minesweeper Online brings classic Google/Windows Minesweeper logic together with modern Endless Stage Progression and a 1,000×1,000 (1,000,000-cell) sparse pan-and-sweep world—no APK download, no login, and zero video ads.",
+      "aboutText": "Infinite Minesweeper Online brings classic Google/Windows Minesweeper logic together with modern Endless Stage Progression and a 1,000×1,000 (1,000,000-cell) sparse pan-and-sweep world—no APK download, no login, and zero sign-up required.",
       "feature1": "Five modes in one: Classic 9×9, 16×16, 30×16 Expert, progressive Endless Stages, and 1000×1000 Infinite Minesweeper.",
       "feature2": "Guaranteed Safe First-Click clearing plus 1 Free Safe Hint per classic or endless board.",
       "feature3": "Built for both desktop (Right-Click + Number Chording) and mobile phones (1-Tap Dig/Flag toggle button).",
@@ -5594,7 +5598,7 @@
       "step3Title": "Set Speed Records",
       "step3Body": "Clear every safe cell in record time or push your score across infinite sectors without hitting a mine.",
       "faq1Q": "Do I need to download Minesweeper Unlimited APK or software?",
-      "faq1A": "No download required! Play directly in your browser on Windows, Mac, Chromebook, iPhone, or Android free with zero ads.",
+      "faq1A": "No download required! Play directly in your browser on Windows, Mac, Chromebook, iPhone, or Android free in your browser.",
       "faq2Q": "How does the 1000×1000 Infinite Minesweeper mode work?",
       "faq2A": "The 1000×1000 world generates 1,000,000 deterministic cells around starting coordinate (500,500). Use the arrow controls or WASD/Arrow keys to pan your camera anywhere and score points for every revealed area.",
       "faq3Q": "Is the first click guaranteed safe?",
@@ -5604,7 +5608,7 @@
     },
     "connectionsUnlimitedGame": {
       "title": "Connections Unlimited (16-Word Puzzle)",
-      "subtitle": "Group 16 words into 4 hidden categories! Play Today’s Daily Puzzle, Unlimited Random boards, Relaxed No-Limit mode, or build Custom Challenge links free with zero ads.",
+      "subtitle": "Group 16 words into 4 hidden categories! Play Today’s Daily Puzzle, Unlimited Random boards, Relaxed No-Limit mode, or build Custom Challenge links free in your browser.",
       "modeDaily": "Daily Puzzle",
       "modeUnlimited": "Unlimited",
       "modeRelaxed": "Relaxed (No Limit)",
@@ -9152,5 +9156,23 @@
       "faq10Q": "Does this calculator send my project data anywhere?",
       "faq10A": "No. Everything runs locally in your browser memory without accounts or uploads."
     }
+  },
+  "DisclaimerPage": {
+    "metaTitle": "Disclaimer - VelnoxLabs",
+    "metaDescription": "Important disclaimer for VelnoxLabs health, fitness, finance, tax, and business calculators. Results are informational estimates only.",
+    "title": "Disclaimer",
+    "lastUpdated": "Last updated: January 2027",
+    "intro": "All tools and calculators on VelnoxLabs are provided strictly for general informational, educational, and convenience purposes.",
+    "section1Title": "1. Health & Fitness Calculators",
+    "section1Text": "Health calculators—including BMI, TDEE/BMR, Protein & Macro, Waist-to-Height Ratio, and Water Intake—use standard population formulas to provide general estimates. They are not medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before making changes to your diet, exercise, or medical care.",
+    "section2Title": "2. Finance, Tax & Business Calculators",
+    "section2Text": "Financial, payroll, tax, and business tools—including Overtime Pay & Tax, US State Sales Tax, Salary to Hourly, Loan EMI, Compound Interest, Monthly Budget, Profit Margin, Break-Even, Cash Flow, and ROAS calculators—provide illustrative estimates only. They do not constitute certified financial, accounting, legal, or tax advice. Consult a qualified CPA, tax advisor, or attorney for decisions affecting your finances or compliance.",
+    "section3Title": "3. Accuracy, Updates & External Links",
+    "section3Text": "Tax rates, payroll rules, and health guidelines change frequently across jurisdictions. While we strive to keep reference formulas and preset values practical and up to date, VelnoxLabs makes no warranty of 100% accuracy or completeness. External links are provided for convenience and we do not control third-party site content or policies.",
+    "section4Title": "4. Contact",
+    "section4Text": "If you spot a formula error or outdated rate, please let us know at",
+    "linkPrivacy": "Privacy Policy",
+    "linkTerms": "Terms of Service",
+    "linkContact": "Contact Us"
   }
 }

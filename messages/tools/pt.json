@@ -4669,7 +4669,7 @@
       "lockInBtn": "Confirmar Palpite",
       "viewSummaryBtn": "Ver Pontuação Final",
       "nextRoundBtn": "Próxima Rodada",
-      "aboutText": "Desafie sua intuição em velocidades extremas da natureza, ciência e tecnologia.",
+      "aboutText": "O Speed & Time Guessr é um jogo de estimativa física direto no navegador. Estime tempos reais de viagem usando velocidade e distância (caminhada, carro, avião e foguete) e confira o cálculo exato (Tempo = Distância ÷ Velocidade). Com Desafio Diário, modo Ilimitado e unidades métricas/imperiais.",
       "feature1": "Desafio Diário de 5 rodadas + Ilimitado + Arquivo.",
       "feature2": "Controle logarítmico de 0,02 a 150.000 km/h.",
       "feature3": "Alternância entre km/h e mph.",
@@ -4687,9 +4687,9 @@
       "faq3Q": "Como funciona a nota?",
       "faq3A": "Até 5% de erro vale 100/100.",
       "faq4Q": "Tem arquivo?",
-      "faq4A": "Sim, 14 dias.",
+      "faq4A": "Use o Desafio Diário para competir no puzzle UTC ou treine livremente no modo Ilimitado.",
       "faq5Q": "Minha sequência fica salva?",
-      "faq5A": "Sim, no navegador."
+      "faq5A": "Use referências simples: caminhar ~5 km/h, estrada ~100 km/h e avião comercial ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Adivinhe o Ano",
@@ -4714,7 +4714,7 @@
       "lockInBtn": "Confirmar Ano",
       "viewSummaryBtn": "Ver Pontuação Final",
       "nextRoundBtn": "Próximo Evento",
-      "aboutText": "Teste sua cronologia histórica com grandes invenções, ciência e fatos mundiais.",
+      "aboutText": "O History Timeline Guessr é um jogo interativo de linha do tempo direto no navegador. Em cada rodada você organiza 3 grandes eventos históricos da Antiguidade à era moderna, somando até 1.000 pontos. Jogue o Desafio Diário global, o Arquivo e o modo Ilimitado sem cadastro.",
       "feature1": "Desafio Diário de 5 eventos + Ilimitado + Arquivo.",
       "feature2": "Controle de ano e digitação direta (1400–2026).",
       "feature3": "Pontuação 0–100 com curiosidade histórica.",
@@ -4732,9 +4732,9 @@
       "faq3Q": "Tem arquivo?",
       "faq3A": "Sim, últimos 14 dias.",
       "faq4Q": "Tem modo ilimitado?",
-      "faq4A": "Sim, no topo.",
+      "faq4A": "Sim. No modo Ilimitado você escolhe épocas específicas e treina quantas rodadas quiser para quizzes ou estudos.",
       "faq5Q": "Minha sequência fica salva?",
-      "faq5A": "Sim, no navegador."
+      "faq5A": "Use eventos âncora que você já conhece para posicionar datas mais difíceis em ordem de causa e efeito."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Grátis – 3, 4, 5 e 6 Letras",

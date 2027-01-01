@@ -126,7 +126,7 @@
       "freeDesc": "Les plus de 130 outils de VelnoxLabs sont accessibles gratuitement."
     },
     "storyTitle": "Pourquoi j'ai créé VelnoxLabs",
-    "storyText": "J'étais fatigué des sites d'outils lents et remplis de publicités qui téléchargent vos données sur leurs serveurs juste pour formater un simple fichier JSON ou redimensionner une image. J'ai donc créé VelnoxLabs — un endroit où vous pouvez utiliser des outils de développeur et des utilitaires quotidiens sans aucune friction. Tout fonctionne dans votre navigateur, votre confidentialité est donc toujours protégée.",
+    "storyText": "J'étais fatigué des sites d'outils lents et surchargés qui téléchargent vos données sur leurs serveurs juste pour formater un simple fichier JSON ou redimensionner une image. J'ai donc créé VelnoxLabs — un endroit où vous pouvez utiliser des outils de développeur et des utilitaires quotidiens sans aucune friction. Tout fonctionne dans votre navigateur, votre confidentialité est donc toujours protégée.",
     "contactTitle": "Entrer en Contact",
     "contactText": "Vous avez des commentaires, une suggestion d'outil, ou vous voulez simplement dire bonjour ? N'hésitez pas à nous contacter.",
     "ctaButton": "Voir les 130+ outils"
@@ -158,48 +158,51 @@
     "belief": "Nous croyons que les utilitaires essentiels doivent être accessibles à tous."
   },
   "PrivacyPage": {
-    "metaTitle": "Politique de Confidentialité - VelnoxLabs",
-    "metaDescription": "Découvrez comment VelnoxLabs protège votre confidentialité. Tous les outils fonctionnent à 100% dans votre navigateur. Aucune donnée n'est téléchargée, stockée ou partagée.",
-    "title": "Politique de Confidentialité",
-    "lastUpdated": "Dernière mise à jour : Septembre 2026",
-    "section1Title": "1. Traitement 100% dans le Navigateur",
-    "section1Text": "Tous les outils VelnoxLabs fonctionnent entièrement dans votre navigateur. Vos données (JSON, texte, images, etc.) ne quittent jamais votre appareil. Nous ne téléchargeons, ne stockons ni ne partageons vos données avec aucun serveur.",
-    "section2Title": "2. Aucune Inscription Requise",
-    "section2Text": "Nous ne vous demandons pas de créer un compte ou de fournir des informations personnelles pour utiliser nos outils. Vous pouvez ouvrir n'importe quel outil et l'utiliser instantanément.",
-    "section3Title": "3. Cookies et Suivi",
-    "section3Text": "Nous n'utilisons pas de cookies pour vous suivre, et nous ne vendons pas vos données à des tiers. Toute analyse que nous utilisons est anonymisée et nous aide uniquement à comprendre quels outils sont les plus utiles.",
-    "section4Title": "4. Contactez-nous",
-    "section4Text": "Si vous avez des questions sur cette Politique de Confidentialité, veuillez nous contacter à"
+    "metaTitle": "Politique de confidentialité - VelnoxLabs",
+    "metaDescription": "Découvrez comment VelnoxLabs traite vos fichiers localement dans le navigateur, ainsi que les informations sur les cookies, Google AdSense, RGPD et CCPA.",
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : janvier 2027",
+    "section1Title": "1. Traitement local dans le navigateur et sans inscription",
+    "section1Text": "Tous les outils VelnoxLabs traitent vos fichiers, textes et calculs localement dans votre navigateur. Aucun fichier n’est téléversé sur nos serveurs et aucun compte n’est requis.",
+    "section2Title": "2. Google AdSense et cookies publicitaires tiers",
+    "section2Text": "Afin de rester gratuits, nos services peuvent afficher des annonces via Google AdSense et des partenaires tiers. Des fournisseurs tiers, dont Google, utilisent des cookies (notamment les cookies publicitaires / DoubleClick DART) pour diffuser des annonces en fonction de vos visites précédentes. Vos fichiers restent strictement locaux dans votre navigateur.",
+    "section3Title": "3. Désactivation et statistiques",
+    "section3Text": "Nous utilisons des statistiques anonymisées pour améliorer nos outils. Vous pouvez désactiver la publicité personnalisée Google ou gérer les cookies tiers ici :",
+    "section4Title": "4. Droits RGPD (EEE/Royaume-Uni) et CCPA/CPRA",
+    "section4Text": "Les visiteurs de l’EEE et du Royaume-Uni disposent d’un droit d’accès, de rectification, de suppression et de retrait du consentement aux cookies. Les résidents de Californie et d’États américains éligibles peuvent refuser le partage de données pour la publicité ciblée au titre du CCPA/CPRA.",
+    "section5Title": "5. Contact",
+    "section5Text": "Pour toute question relative à cette politique de confidentialité, contactez-nous à"
   },
   "TermsPage": {
     "metaTitle": "Conditions d'Utilisation - VelnoxLabs",
     "metaDescription": "Conditions d'utilisation de VelnoxLabs. Lisez nos directives d'utilisation et limitations.",
     "title": "Conditions d'Utilisation",
-    "lastUpdated": "Dernière mise à jour : Septembre 2026",
+    "lastUpdated": "Dernière mise à jour : janvier 2027",
     "section1Title": "1. Acceptation des Conditions",
     "section1Text": "En utilisant VelnoxLabs, vous acceptez ces Conditions d'Utilisation. Si vous n'êtes pas d'accord, veuillez ne pas utiliser le site ou ses outils.",
     "section2Title": "2. Utilisation des Outils",
-    "section2Text": "Nos outils sont fournis \"tels quels\" pour un usage personnel et commercial. Vous êtes responsable de la façon dont vous utilisez les résultats de ces outils. Nous ne sommes pas responsables des décisions prises sur la base des résultats.",
+    "section2Text": "Nos outils sont fournis « en l’état ». Les résultats des calculateurs de santé, finance, fiscalité et entreprise sont des estimations purement informatives et ne constituent pas un avis médical, juridique, financier ou fiscal.",
     "section3Title": "3. Propriété Intellectuelle",
     "section3Text": "Le nom, le logo, le design du site et le code sous-jacent de VelnoxLabs sont notre propriété. Vous ne pouvez pas les copier, les reproduire ou les redistribuer sans autorisation.",
     "section4Title": "4. Limitation de Responsabilité",
     "section4Text": "VelnoxLabs n'est pas responsable des dommages, pertes de données ou problèmes découlant de l'utilisation de nos outils. Utilisez-les à vos propres risques.",
     "section5Title": "5. Contact",
-    "section5Text": "Pour toute question concernant ces Conditions, contactez-nous à"
+    "section5Text": "Pour toute question concernant ces Conditions, contactez-nous à",
+    "disclaimerLink": "Lire l’avertissement complet →"
   },
   "CookiePage": {
-    "metaTitle": "Politique de Cookies - VelnoxLabs",
-    "metaDescription": "Politique de cookies de VelnoxLabs. Nous n'utilisons pas de cookies de suivi.",
-    "title": "Politique de Cookies",
-    "lastUpdated": "Dernière mise à jour : Septembre 2026",
-    "section1Title": "1. Aucun Cookie de Suivi",
-    "section1Text": "VelnoxLabs n'utilise pas de cookies pour vous suivre, votre activité ou vos données. Tous les outils fonctionnent entièrement dans votre navigateur.",
-    "section2Title": "2. Cookies Essentiels",
-    "section2Text": "Nous pouvons utiliser des cookies minimaux et essentiels strictement pour la fonctionnalité du site (comme se souvenir de votre préférence de thème). Ceux-ci ne sont jamais utilisés pour le suivi.",
-    "section3Title": "3. Services Tiers",
-    "section3Text": "Nous ne partageons pas vos données avec des services de publicité ou de suivi tiers.",
+    "metaTitle": "Politique relative aux cookies - VelnoxLabs",
+    "metaDescription": "Utilisation du stockage essentiel, des statistiques anonymisées et des cookies publicitaires Google AdSense sur VelnoxLabs.",
+    "title": "Politique relative aux cookies",
+    "lastUpdated": "Dernière mise à jour : janvier 2027",
+    "section1Title": "1. Préférences essentielles et stockage local",
+    "section1Text": "Nous utilisons un stockage local minimal pour des fonctions essentielles comme le thème clair/sombre ou vos meilleurs scores locaux. Vos fichiers restent traités localement dans le navigateur.",
+    "section2Title": "2. Cookies d’analyse et de publicité (Google AdSense)",
+    "section2Text": "VelnoxLabs peut utiliser des statistiques anonymisées et des services publicitaires tiers, dont Google AdSense. Google et ses partenaires peuvent déposer des cookies (dont DoubleClick DART) pour afficher des annonces selon vos visites antérieures.",
+    "section3Title": "3. Gérer les cookies et désactiver le ciblage",
+    "section3Text": "Vous pouvez bloquer ou supprimer les cookies depuis votre navigateur et désactiver la publicité personnalisée ici :",
     "section4Title": "4. Contact",
-    "section4Text": "Pour toute question concernant cette Politique de Cookies, contactez-nous à"
+    "section4Text": "Pour toute question sur cette politique de cookies, contactez-nous à"
   },
   "Footer": {
     "tagline": "Plateforme d'outils en ligne gratuits. Conçue pour la vitesse, la confidentialité et la simplicité.",
@@ -214,7 +217,8 @@
     "privacy": "Politique de Confidentialité",
     "terms": "Conditions d'Utilisation",
     "cookies": "Politique de Cookies",
-    "copyright": "© {year} VelnoxLabs. Tous droits réservés."
+    "copyright": "© {year} VelnoxLabs. Tous droits réservés.",
+    "disclaimer": "Avertissement"
   },
   "ToolCommon": {
     "feedbackTitle": "Des Commentaires ou des Demandes de Fonctionnalités ?",
@@ -667,15 +671,15 @@
     },
     "block-puzzle-unlimited": {
       "name": "Block Puzzle 8×8 & 10×10 Unlimited – Jeu Gratuit en Ligne",
-      "description": "Jouez gratuitement à Block Puzzle 8×8 & 10×10 sans publicité vidéo imposée ! Classique 10×10, Block Blast 8×8 rapide, Défi Quotidien, 1 Annuler gratuit et séries combo."
+      "description": "Jouez gratuitement à Block Puzzle 8×8 & 10×10 dans le navigateur vidéo imposée ! Classique 10×10, Block Blast 8×8 rapide, Défi Quotidien, 1 Annuler gratuit et séries combo."
     },
     "watermelon-merge-game": {
-      "name": "Jeu de la Pastèque en Ligne (Suika Merge) – Gratuit sans Pub",
+      "name": "Jeu de la Pastèque en Ligne (Suika Merge) – Gratuit dans le Navigateur",
       "description": "Jouez gratuitement au Jeu de la Pastèque (Watermelon Merge / Suika) en ligne sans téléchargement ni vidéo publicitaire ! Physique 60fps, modes Classique, Blitz et Enfants."
     },
     "draw-perfect-circle-game": {
       "name": "Dessiner un Cercle et Carré Parfait – Défi Précision 100% Gratuit",
-      "description": "Testez votre habileté à Dessiner un Cercle, Carré et Triangle Parfait en ligne ! Score en direct, tracé couleur de précision, record et guide d’entraînement sans pub."
+      "description": "Testez votre habileté à Dessiner un Cercle, Carré et Triangle Parfait en ligne ! Score en direct, tracé couleur de précision, record et guide d’entraînement dans le navigateur."
     },
     "minesweeper-online": {
       "name": "Démineur Infini en Ligne – Gratuit 9×9, 16×16, Expert & 1000×1000",
@@ -4066,7 +4070,7 @@
       "lockInBtn": "Valider",
       "viewSummaryBtn": "Score final",
       "nextRoundBtn": "Manche suivante",
-      "aboutText": "Testez votre intuition sur les vitesses extrêmes de la nature et de la technologie.",
+      "aboutText": "Speed & Time Guessr est un jeu d’estimation physique dans votre navigateur. Calculez mentalement des temps de trajet réels à partir de la distance et de la vitesse (marche, voiture, avion, son, espace) avec la formule Temps = Distance ÷ Vitesse.",
       "feature1": "Défi quotidien 5 manches + Illimité + Archives.",
       "feature2": "Curseur logarithmique de 0,02 à 150 000 km/h.",
       "feature3": "Bascule instantanée km/h et mph.",
@@ -4084,9 +4088,9 @@
       "faq3Q": "Comment marche le score ?",
       "faq3A": "Moins de 5 % d'écart donne 100/100.",
       "faq4Q": "Y a-t-il des archives ?",
-      "faq4A": "Oui, 14 jours.",
+      "faq4A": "Jouez au Défi quotidien mondial ou entraînez-vous sans limite en mode Illimité.",
       "faq5Q": "Ma série est-elle sauvée ?",
-      "faq5A": "Oui, dans votre navigateur."
+      "faq5A": "Repères utiles : marche ~5 km/h, autoroute ~100 km/h, avion de ligne ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Devine l'Année",
@@ -4111,7 +4115,7 @@
       "lockInBtn": "Valider l'année",
       "viewSummaryBtn": "Score final",
       "nextRoundBtn": "Date suivante",
-      "aboutText": "Testez votre chronologie historique sur les grandes inventions et dates mondiales.",
+      "aboutText": "History Timeline Guessr est un quiz de chronologie historique interactif dans votre navigateur. Classez 3 événements majeurs de l’Antiquité à l’époque moderne pour obtenir jusqu’à 1 000 points, en mode Défi quotidien, Archive ou Illimité par période.",
       "feature1": "Défi quotidien 5 dates + Illimité + Archives.",
       "feature2": "Curseur et saisie directe (1400–2026).",
       "feature3": "Score 0–100 avec explication historique.",
@@ -4129,9 +4133,9 @@
       "faq3Q": "Y a-t-il des archives ?",
       "faq3A": "Oui, 14 jours.",
       "faq4Q": "Y a-t-il un mode illimité ?",
-      "faq4A": "Oui, en haut.",
+      "faq4A": "Oui. Le mode Illimité permet d’enchaîner les manches par époque historique pour réviser ou jouer entre amis.",
       "faq5Q": "Ma série est-elle sauvée ?",
-      "faq5A": "Oui, dans votre navigateur."
+      "faq5A": "Repérez d’abord les événements pivots et raisonnez par cause à effet pour départager deux dates proches."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratuit – 3, 4, 5 & 6 Lettres",
@@ -5488,7 +5492,7 @@
     },
     "drawPerfectCircleGame": {
       "title": "Dessiner un Cercle et Carré Parfait",
-      "subtitle": "Tracez d’un seul trait autour du point lumineux et visez 99%+ de perfection en Cercle, Carré et Triangle — gratuit dans le navigateur sans publicité.",
+      "subtitle": "Tracez d’un seul trait autour du point lumineux et visez 99%+ de perfection en Cercle, Carré et Triangle — gratuit dans le navigateur dans le navigateur.",
       "modeCircle": "Cercle Parfait",
       "modeSquare": "Carré Parfait",
       "modeTriangle": "Triangle Parfait",
@@ -9180,5 +9184,23 @@
       "faq10Q": "Mes données sont-elles transmises ?",
       "faq10A": "Non, tout reste dans votre navigateur."
     }
+  },
+  "DisclaimerPage": {
+    "metaTitle": "Avertissement - VelnoxLabs",
+    "metaDescription": "Avertissement important concernant les calculateurs santé, finance, fiscalité et entreprise de VelnoxLabs.",
+    "title": "Avertissement",
+    "lastUpdated": "Dernière mise à jour : janvier 2027",
+    "intro": "Tous les outils VelnoxLabs sont fournis exclusivement à titre informatif et éducatif.",
+    "section1Title": "1. Calculateurs santé et forme",
+    "section1Text": "Les outils IMC, TDEE/métabolisme basal, protéines, rapport taille/hauteur et hydratation fournissent des estimations générales et ne constituent pas un avis médical ni un diagnostic.",
+    "section2Title": "2. Calculateurs finance, fiscalité et entreprise",
+    "section2Text": "Les calculs d’heures supplémentaires, taxes de vente américaines, salaire, prêt, intérêts composés, budget et marges commerciales sont indicatifs et ne remplacent pas un conseil financier, juridique ou fiscal certifié.",
+    "section3Title": "3. Exactitude et liens externes",
+    "section3Text": "Les taux fiscaux et recommandations de santé évoluent régulièrement. Nous ne garantissons pas une exactitude réglementaire à 100 % ni le contenu de sites tiers.",
+    "section4Title": "4. Contact",
+    "section4Text": "Pour signaler une erreur ou un taux obsolète, contactez-nous à",
+    "linkPrivacy": "Confidentialité",
+    "linkTerms": "Conditions",
+    "linkContact": "Contact"
   }
 }

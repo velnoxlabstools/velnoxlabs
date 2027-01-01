@@ -64,12 +64,9 @@ export const navigationConfig: NavigationConfig = {
     { id: 'privacy', label: 'Privacy Policy', href: '/privacy-policy' },
     { id: 'terms', label: 'Terms of Service', href: '/terms-of-service' },
     { id: 'cookies', label: 'Cookie Policy', href: '/cookie-policy' },
+    { id: 'disclaimer', label: 'Disclaimer', href: '/disclaimer' },
   ],
-  social: [
-    { id: 'twitter', label: 'X (Twitter)', href: 'https://x.com', icon: 'twitter' },
-    { id: 'github', label: 'GitHub', href: 'https://github.com', icon: 'github' },
-    { id: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com', icon: 'linkedin' },
-  ],
+  social: [],
   cta: {
     id: 'cta-get-started',
     label: 'Get Started',

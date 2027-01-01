@@ -126,7 +126,7 @@
       "freeDesc": "Tutti gli oltre 130 strumenti su VelnoxLabs sono gratuiti."
     },
     "storyTitle": "Perché Ho Creato VelnoxLabs",
-    "storyText": "Ero stanco di siti di strumenti lenti e pieni di pubblicità che caricano i tuoi dati sui loro server solo per formattare un semplice file JSON o ridimensionare un'immagine. Così ho creato VelnoxLabs — un posto dove puoi usare strumenti quotidiani per sviluppatori e utilità senza alcun attrito. Tutto funziona nel tuo browser, quindi la tua privacy è sempre protetta.",
+    "storyText": "Ero stanco di siti di strumenti lenti e caotici e lenti che caricano i tuoi dati sui loro server solo per formattare un semplice file JSON o ridimensionare un'immagine. Così ho creato VelnoxLabs — un posto dove puoi usare strumenti quotidiani per sviluppatori e utilità senza alcun attrito. Tutto funziona nel tuo browser, quindi la tua privacy è sempre protetta.",
     "contactTitle": "Mettiti in Contatto",
     "contactText": "Hai feedback, un suggerimento per uno strumento, o vuoi semplicemente salutare? Sentiti libero di contattarci.",
     "ctaButton": "Esplora oltre 130 strumenti"
@@ -159,47 +159,50 @@
   },
   "PrivacyPage": {
     "metaTitle": "Informativa sulla Privacy - VelnoxLabs",
-    "metaDescription": "Scopri come VelnoxLabs protegge la tua privacy. Tutti gli strumenti funzionano al 100% nel tuo browser. Nessun dato viene caricato, memorizzato o condiviso.",
+    "metaDescription": "Scopri come VelnoxLabs elabora i file in locale nel browser e come gestiamo cookie, Google AdSense, GDPR e diritti CCPA.",
     "title": "Informativa sulla Privacy",
-    "lastUpdated": "Ultimo aggiornamento: Settembre 2026",
-    "section1Title": "1. Elaborazione 100% nel Browser",
-    "section1Text": "Tutti gli strumenti VelnoxLabs funzionano completamente nel tuo browser. I tuoi dati (JSON, testo, immagini, ecc.) non lasciano mai il tuo dispositivo. Non carichiamo, memorizziamo o condividiamo i tuoi dati con alcun server.",
-    "section2Title": "2. Nessuna Registrazione Richiesta",
-    "section2Text": "Non ti chiediamo di creare un account o fornire informazioni personali per usare i nostri strumenti. Puoi aprire qualsiasi strumento e usarlo istantaneamente.",
-    "section3Title": "3. Cookie e Tracciamento",
-    "section3Text": "Non usiamo cookie per tracciarti, e non vendiamo i tuoi dati a terzi. Qualsiasi analisi che utilizziamo è anonimizzata e ci aiuta solo a capire quali strumenti sono più utili.",
-    "section4Title": "4. Contattaci",
-    "section4Text": "Se hai domande su questa Informativa sulla Privacy, contattaci a"
+    "lastUpdated": "Ultimo aggiornamento: gennaio 2027",
+    "section1Title": "1. Elaborazione locale nel browser e nessuna registrazione",
+    "section1Text": "Tutti gli strumenti VelnoxLabs elaborano file, testi e calcoli localmente nel browser. Non carichiamo i tuoi file sui nostri server e non richiediamo alcun account.",
+    "section2Title": "2. Google AdSense e cookie pubblicitari di terze parti",
+    "section2Text": "Per mantenere gratuiti i nostri servizi, VelnoxLabs può mostrare annunci tramite Google AdSense e partner pubblicitari. I fornitori terzi, incluso Google, utilizzano cookie (inclusi cookie pubblicitari / DoubleClick DART) per pubblicare annunci in base alle visite precedenti a questo o altri siti. I tuoi file restano sempre locali nel browser.",
+    "section3Title": "3. Disattivazione annunci personalizzati e statistiche",
+    "section3Text": "Utilizziamo analisi anonime per migliorare il sito. Puoi disattivare la pubblicità personalizzata di Google o gestire i cookie pubblicitari di terze parti su:",
+    "section4Title": "4. Diritti GDPR (SEE/Regno Unito) e CCPA/CPRA",
+    "section4Text": "Gli utenti dello SEE e del Regno Unito hanno diritto di accesso, rettifica, cancellazione e revoca del consenso ai cookie. I residenti in California e negli Stati USA idonei possono opporsi alla condivisione di dati per pubblicità comportamentale ai sensi di CCPA/CPRA.",
+    "section5Title": "5. Contatti",
+    "section5Text": "Per domande su questa Informativa sulla Privacy scrivici a"
   },
   "TermsPage": {
     "metaTitle": "Termini di Servizio - VelnoxLabs",
     "metaDescription": "Termini di servizio di VelnoxLabs. Leggi le nostre linee guida e limitazioni d'uso.",
     "title": "Termini di Servizio",
-    "lastUpdated": "Ultimo aggiornamento: Settembre 2026",
+    "lastUpdated": "Ultimo aggiornamento: gennaio 2027",
     "section1Title": "1. Accettazione dei Termini",
     "section1Text": "Usando VelnoxLabs, accetti questi Termini di Servizio. Se non sei d'accordo, ti preghiamo di non usare il sito o i suoi strumenti.",
     "section2Title": "2. Uso degli Strumenti",
-    "section2Text": "I nostri strumenti sono forniti \"così come sono\" per uso personale e commerciale. Sei responsabile di come usi i risultati di questi strumenti. Non siamo responsabili delle decisioni prese in base ai risultati.",
+    "section2Text": "I nostri strumenti sono forniti \"così come sono\". I risultati dei calcolatori di salute, finanza, tasse e business sono stime puramente informative ed educative e non costituiscono consulenza medica, legale, finanziaria o fiscale.",
     "section3Title": "3. Proprietà Intellettuale",
     "section3Text": "Il nome, il logo, il design del sito e il codice sottostante di VelnoxLabs sono di nostra proprietà. Non puoi copiarli, riprodurli o ridistribuirli senza autorizzazione.",
     "section4Title": "4. Limitazione di Responsabilità",
     "section4Text": "VelnoxLabs non è responsabile per danni, perdita di dati o problemi derivanti dall'uso dei nostri strumenti. Usali a tuo rischio.",
     "section5Title": "5. Contatto",
-    "section5Text": "Per qualsiasi domanda su questi Termini, contattaci a"
+    "section5Text": "Per qualsiasi domanda su questi Termini, contattaci a",
+    "disclaimerLink": "Leggi il Disclaimer completo →"
   },
   "CookiePage": {
-    "metaTitle": "Informativa sui Cookie - VelnoxLabs",
-    "metaDescription": "Informativa sui cookie di VelnoxLabs. Non usiamo cookie di tracciamento.",
-    "title": "Informativa sui Cookie",
-    "lastUpdated": "Ultimo aggiornamento: Settembre 2026",
-    "section1Title": "1. Nessun Cookie di Tracciamento",
-    "section1Text": "VelnoxLabs non usa cookie per tracciarti, la tua attività o i tuoi dati. Tutti gli strumenti funzionano completamente nel tuo browser.",
-    "section2Title": "2. Cookie Essenziali",
-    "section2Text": "Potremmo usare cookie minimi ed essenziali strettamente per la funzionalità del sito (come ricordare la tua preferenza di tema). Non vengono mai usati per il tracciamento.",
-    "section3Title": "3. Servizi di Terze Parti",
-    "section3Text": "Non condividiamo i tuoi dati con servizi pubblicitari o di tracciamento di terze parti.",
-    "section4Title": "4. Contatto",
-    "section4Text": "Per domande su questa Informativa sui Cookie, contattaci a"
+    "metaTitle": "Cookie Policy - VelnoxLabs",
+    "metaDescription": "Come VelnoxLabs utilizza archiviazione essenziale, analisi anonime e cookie pubblicitari di Google AdSense.",
+    "title": "Cookie Policy",
+    "lastUpdated": "Ultimo aggiornamento: gennaio 2027",
+    "section1Title": "1. Preferenze essenziali e archiviazione locale",
+    "section1Text": "Usiamo archiviazione locale minima per funzioni essenziali come il tema chiaro/scuro e i record locali dei giochi. I tuoi file restano sempre elaborati in locale nel browser.",
+    "section2Title": "2. Cookie di analisi e pubblicità (Google AdSense)",
+    "section2Text": "VelnoxLabs può utilizzare statistiche anonime e servizi pubblicitari di terze parti, incluso Google AdSense. Google e i suoi partner possono usare cookie (inclusi cookie DoubleClick DART) per mostrare annunci in base alle visite precedenti.",
+    "section3Title": "3. Gestione dei cookie e disattivazione",
+    "section3Text": "Puoi bloccare o eliminare i cookie dal browser e disattivare la pubblicità personalizzata su:",
+    "section4Title": "4. Contatti",
+    "section4Text": "Per domande su questa Cookie Policy, scrivici a"
   },
   "Footer": {
     "tagline": "Piattaforma di strumenti online gratuiti. Progettata per velocità, privacy e semplicità.",
@@ -214,7 +217,8 @@
     "privacy": "Informativa sulla Privacy",
     "terms": "Termini di Servizio",
     "cookies": "Informativa sui Cookie",
-    "copyright": "© {year} VelnoxLabs. Tutti i diritti riservati."
+    "copyright": "© {year} VelnoxLabs. Tutti i diritti riservati.",
+    "disclaimer": "Disclaimer"
   },
   "ToolCommon": {
     "feedbackTitle": "Feedback o Richieste di Funzionalità?",
@@ -667,7 +671,7 @@
     },
     "block-puzzle-unlimited": {
       "name": "Block Puzzle 8×8 e 10×10 Gratis – Gioco Online Libero",
-      "description": "Gioca gratis a Block Puzzle 8×8 e 10×10 senza pubblicità video forzate. Modalità classica e rapida, sfida giornaliera, annulla e combo."
+      "description": "Gioca gratis a Block Puzzle 8×8 e 10×10 diretto nel browser!. Modalità classica e rapida, sfida giornaliera, annulla e combo."
     },
     "watermelon-merge-game": {
       "name": "Gioco dell’Anguria Online Gratis – Puzzle Suika Merge",
@@ -4064,7 +4068,7 @@
       "lockInBtn": "Conferma",
       "viewSummaryBtn": "Punteggio finale",
       "nextRoundBtn": "Prossimo round",
-      "aboutText": "Metti alla prova il tuo intuito sulle velocità estreme della natura e dello spazio.",
+      "aboutText": "Speed & Time Guessr è un gioco di stima fisica nel browser. Stima tempi reali di percorrenza combinando distanza e velocità (a piedi, auto, treno, aereo, spazio) e verifica la formula Tempo = Distanza ÷ Velocità con Sfida Giornaliera e modalità Illimitata.",
       "feature1": "Sfida giornaliera 5 round + Illimitata + Archivio.",
       "feature2": "Cursore logaritmico da 0,02 a 150.000 km/h.",
       "feature3": "Cambio istantaneo km/h e mph.",
@@ -4082,9 +4086,9 @@
       "faq3Q": "Come si calcola il punteggio?",
       "faq3A": "Entro il 5% ottieni 100/100.",
       "faq4Q": "C'è l'archivio?",
-      "faq4A": "Sì, 14 giorni.",
+      "faq4A": "Usa la Sfida Giornaliera UTC o la modalità Illimitata per allenare il calcolo mentale su distanze e velocità.",
       "faq5Q": "La serie viene salvata?",
-      "faq5A": "Sì, nel browser."
+      "faq5A": "Riferimenti rapidi: camminata ~5 km/h, autostrada ~100 km/h, aereo di linea ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Indovina l'Anno",
@@ -4109,7 +4113,7 @@
       "lockInBtn": "Conferma anno",
       "viewSummaryBtn": "Punteggio finale",
       "nextRoundBtn": "Prossimo evento",
-      "aboutText": "Metti alla prova la tua cronologia storica tra invenzioni, scienza ed eventi mondiali.",
+      "aboutText": "History Timeline Guessr è un quiz interattivo di cronologia storica nel browser. Ordina 3 eventi mondiali dall’antichità all’età moderna per ottenere fino a 1.000 punti tra Sfida Giornaliera, Archivio e modalità Illimitata per epoca.",
       "feature1": "Sfida giornaliera 5 eventi + Illimitata + Archivio.",
       "feature2": "Cursore fluido e inserimento diretto (1400–2026).",
       "feature3": "Punteggio 0–100 con fatti storici.",
@@ -4127,9 +4131,9 @@
       "faq3Q": "C'è l'archivio?",
       "faq3A": "Sì, 14 giorni.",
       "faq4Q": "C'è la modalità illimitata?",
-      "faq4A": "Sì, selezionabile in alto.",
+      "faq4A": "Sì. Nella modalità Illimitata puoi scegliere l’epoca storica e allenarti con round infiniti senza registrazione.",
       "faq5Q": "La serie viene salvata?",
-      "faq5A": "Sì, nel browser."
+      "faq5A": "Usa gli eventi più noti come punti di riferimento e collega cause ed effetti per indovinare l’ordine corretto."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratis – 3, 4, 5 e 6 Lettere",
@@ -5400,7 +5404,7 @@
       "step2Body": "Trascina i pezzi sul tabellone o clicca prima la figura e poi la casella di destinazione.",
       "step3Title": "Crea serie combo",
       "step3Body": "Cancella più righe o colonne insieme oppure in turni successivi per battere il record.",
-      "faq1Q": "Block Puzzle 8×8 & 10×10 è gratuito e senza pubblicità invasive?",
+      "faq1Q": "Block Puzzle 8×8 & 10×10 è gratuito e nel browser invasive?",
       "faq1A": "Sì! Si carica all’istante nel browser e puoi ricominciare partite infinite senza attendere spot video.",
       "faq2Q": "Qual è la differenza tra 8×8 e 10×10?",
       "faq2A": "La griglia 8×8 è più veloce e incentrata sulle combo, mentre la 10×10 Classica offre maggiore spazio per strategie lunghe.",
@@ -5486,7 +5490,7 @@
     },
     "drawPerfectCircleGame": {
       "title": "Disegna un Cerchio e Quadrato Perfetto",
-      "subtitle": "Traccia una figura attorno al punto luminoso in un solo gesto per raggiungere il 99%+ di precisione in Cerchio, Quadrato e Triangolo — gratis senza pubblicità.",
+      "subtitle": "Traccia una figura attorno al punto luminoso in un solo gesto per raggiungere il 99%+ di precisione in Cerchio, Quadrato e Triangolo — gratis nel browser.",
       "modeCircle": "Cerchio Perfetto",
       "modeSquare": "Quadrato Perfetto",
       "modeTriangle": "Triangolo Perfetto",
@@ -5529,7 +5533,7 @@
       "linkBlockPuzzle": "Gioca a Block Puzzle 8×8 & 10×10",
       "linkWatermelon": "Gioco dell’Anguria online",
       "linkReaction": "Test tempi di reazione",
-      "aboutText": "Disegna un Cerchio e Quadrato Perfetto trasforma la geometria in una sfida virale immediata su mouse, touchscreen e pennino direttamente nel browser senza pubblicità.",
+      "aboutText": "Disegna un Cerchio e Quadrato Perfetto trasforma la geometria in una sfida virale immediata su mouse, touchscreen e pennino direttamente nel browser nel browser.",
       "feature1": "Tre modalità incluse: Cerchio Perfetto, Quadrato Perfetto e Triangolo Perfetto.",
       "feature2": "Scia cromatica in tempo reale e sovrapposizione con la figura ideale tratteggiata.",
       "feature3": "Dettaglio punteggi per Precisione forma %, Simmetria centrale % e Chiusura %.",
@@ -5620,7 +5624,7 @@
       "step3Title": "Batti il tuo miglior tempo",
       "step3Body": "Scopri tutte le caselle sicure nel minor tempo possibile o scala la modalità infinita.",
       "faq1Q": "Devo scaricare app o file per giocare a Campo Minato illimitato?",
-      "faq1A": "No! Si apre all’istante nel browser su desktop, Chromebook e smartphone senza pubblicità.",
+      "faq1A": "No! Si apre all’istante nel browser su desktop, Chromebook e smartphone nel browser.",
       "faq2Q": "Come funziona la modalità Campo Minato 1000×1000?",
       "faq2A": "Crea un mondo da 1.000.000 di celle attorno al centro (500,500) navigabile con le frecce o WASD.",
       "faq3Q": "Il primo clic è sempre sicuro?",
@@ -9178,5 +9182,23 @@
       "faq10Q": "I dati vengono inviati a server?",
       "faq10A": "No, tutto viene elaborato localmente."
     }
+  },
+  "DisclaimerPage": {
+    "metaTitle": "Disclaimer - VelnoxLabs",
+    "metaDescription": "Disclaimer importante per i calcolatori di salute, finanza, tasse e business su VelnoxLabs.",
+    "title": "Disclaimer",
+    "lastUpdated": "Ultimo aggiornamento: gennaio 2027",
+    "intro": "Tutti gli strumenti su VelnoxLabs sono forniti esclusivamente a scopo informativo ed educativo.",
+    "section1Title": "1. Calcolatori di salute e fitness",
+    "section1Text": "Strumenti come BMI, TDEE/BMR, proteine, rapporto vita-altezza e fabbisogno idrico offrono stime generali e non costituiscono consulenza né diagnosi medica.",
+    "section2Title": "2. Calcolatori di finanza, tasse e business",
+    "section2Text": "I calcolatori di straordinari, imposte USA sulle vendite, stipendio, prestiti, interesse composto, budget e margini aziendali offrono stime indicative e non rappresentano consulenza finanziaria, legale o fiscale.",
+    "section3Title": "3. Accuratezza e link esterni",
+    "section3Text": "Aliquote fiscali e linee guida sanitarie possono cambiare nel tempo. Non garantiamo accuratezza normativa al 100% né controlliamo i siti esterni collegati.",
+    "section4Title": "4. Contatti",
+    "section4Text": "Se trovi un errore o un dato non aggiornato, scrivici a",
+    "linkPrivacy": "Privacy Policy",
+    "linkTerms": "Termini di Servizio",
+    "linkContact": "Contatti"
   }
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -7,11 +8,13 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'PrivacyPage' });
-  return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
-  };
+  return buildLocalePageMetadata(
+    '/privacy-policy',
+    'PrivacyPage',
+    'metaTitle',
+    'metaDescription',
+    locale
+  );
 }
 
 export default async function PrivacyPolicy({ params }: PageProps) {
@@ -48,15 +51,41 @@ export default async function PrivacyPolicy({ params }: PageProps) {
             <h2 className="text-xl font-semibold text-[var(--text-main)] mb-3">
               {t('section3Title')}
             </h2>
-            <p>{t('section3Text')}</p>
+            <p>
+              {t('section3Text')}{' '}
+              <a
+                href="https://adssettings.google.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-500 hover:text-cyan-400"
+              >
+                adssettings.google.com
+              </a>
+              {' · '}
+              <a
+                href="https://www.aboutads.info"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-500 hover:text-cyan-400"
+              >
+                www.aboutads.info
+              </a>
+            </p>
           </div>
 
           <div>
             <h2 className="text-xl font-semibold text-[var(--text-main)] mb-3">
               {t('section4Title')}
             </h2>
+            <p>{t('section4Text')}</p>
+          </div>
+
+          <div>
+            <h2 className="text-xl font-semibold text-[var(--text-main)] mb-3">
+              {t('section5Title')}
+            </h2>
             <p>
-              {t('section4Text')}{' '}
+              {t('section5Text')}{' '}
               <a href="mailto:velnoxlabss@gmail.com" className="text-cyan-500 hover:text-cyan-400">
                 velnoxlabss@gmail.com
               </a>

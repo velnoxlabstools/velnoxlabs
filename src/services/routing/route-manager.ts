@@ -5,15 +5,43 @@ import { findCategoryById } from '@/services/categories';
 const STATIC_ROUTES: AppRoute[] = [
   { path: '/', type: 'static', title: 'Home', changeFrequency: 'daily', priority: 1 },
   { path: '/tools', type: 'static', title: 'Tools', changeFrequency: 'daily', priority: 0.9 },
-  { path: '/categories', type: 'static', title: 'Categories', changeFrequency: 'weekly', priority: 0.8 },
+  {
+    path: '/categories',
+    type: 'static',
+    title: 'Categories',
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  },
   { path: '/about', type: 'static', title: 'About', changeFrequency: 'monthly', priority: 0.4 },
-  { path: '/guides', type: 'static', title: 'Guides', changeFrequency: 'weekly', priority: 0.6 },
-  { path: '/docs', type: 'static', title: 'Docs', changeFrequency: 'monthly', priority: 0.5 },
-  { path: '/blog', type: 'static', title: 'Blog', changeFrequency: 'weekly', priority: 0.6 },
   { path: '/contact', type: 'static', title: 'Contact', changeFrequency: 'yearly', priority: 0.3 },
-  { path: '/privacy-policy', type: 'static', title: 'Privacy Policy', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/terms-of-service', type: 'static', title: 'Terms of Service', changeFrequency: 'yearly', priority: 0.2 },
-  { path: '/cookie-policy', type: 'static', title: 'Cookie Policy', changeFrequency: 'yearly', priority: 0.2 },
+  {
+    path: '/privacy-policy',
+    type: 'static',
+    title: 'Privacy Policy',
+    changeFrequency: 'yearly',
+    priority: 0.2,
+  },
+  {
+    path: '/terms-of-service',
+    type: 'static',
+    title: 'Terms of Service',
+    changeFrequency: 'yearly',
+    priority: 0.2,
+  },
+  {
+    path: '/cookie-policy',
+    type: 'static',
+    title: 'Cookie Policy',
+    changeFrequency: 'yearly',
+    priority: 0.2,
+  },
+  {
+    path: '/disclaimer',
+    type: 'static',
+    title: 'Disclaimer',
+    changeFrequency: 'yearly',
+    priority: 0.2,
+  },
 ];
 
 export function getAllRoutes(): AppRoute[] {

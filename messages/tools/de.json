@@ -4669,7 +4669,7 @@
       "lockInBtn": "Einloggen",
       "viewSummaryBtn": "Endergebnis",
       "nextRoundBtn": "Nächste Runde",
-      "aboutText": "Teste dein Gefühl für extreme Geschwindigkeiten von Schnecken bis zu Planeten.",
+      "aboutText": "Speed & Time Guessr ist ein Physik-Schätzspiel im Browser. Schätze echte Reisezeiten aus Entfernung und Geschwindigkeit (zu Fuß, Fahrrad, Auto, Flugzeug oder Raumschiff) und prüfe die genaue Formel Zeit = Strecke ÷ Geschwindigkeit. Mit Tages-Challenge, Archiv und km/h- oder mph-Modus.",
       "feature1": "5-Runden-Tageschallenge + Endlosmodus + Archiv.",
       "feature2": "Logarithmischer Regler von 0,02 bis 150.000 km/h.",
       "feature3": "Wechsel zwischen km/h und mph.",
@@ -4687,9 +4687,9 @@
       "faq3Q": "Wie wird bewertet?",
       "faq3A": "Bis 5 % Abweichung gibt es 100 Punkte.",
       "faq4Q": "Gibt es ein Archiv?",
-      "faq4A": "Ja, 14 Tage.",
+      "faq4A": "Spiele die tägliche UTC-Challenge oder übe im unbegrenzten Modus beliebig viele Verkehrs- und Raumfahrtszenarien.",
       "faq5Q": "Wird die Serie gespeichert?",
-      "faq5A": "Ja, lokal im Browser."
+      "faq5A": "Praktische Richtwerte: Gehen ~5 km/h, Autobahn ~100 km/h, Verkehrsflugzeug ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Jahr-Schätzspiel",
@@ -4714,7 +4714,7 @@
       "lockInBtn": "Jahr einloggen",
       "viewSummaryBtn": "Endergebnis",
       "nextRoundBtn": "Nächstes Ereignis",
-      "aboutText": "Teste dein Geschichtswissen über Erfindungen, Raumfahrt und Weltgeschichte.",
+      "aboutText": "History Timeline Guessr ist ein interaktives Geschichtsquiz direkt im Browser. In jeder Runde ordnest du 3 historische Ereignisse von der Antike bis zur Gegenwart richtig an und sammelst bis zu 1.000 Punkte. Mit globaler Tages-Challenge, Archiv und unbegrenztem Modus nach Epoche.",
       "feature1": "5-Ereignisse-Tageschallenge + Endlosmodus + Archiv.",
       "feature2": "Jahresregler und Direkteingabe (1400–2026).",
       "feature3": "0–100 Punkte mit historischem Fakt.",
@@ -4732,9 +4732,9 @@
       "faq3Q": "Gibt es ein Archiv?",
       "faq3A": "Ja, 14 Tage.",
       "faq4Q": "Gibt es einen Endlosmodus?",
-      "faq4A": "Ja, oben wählbar.",
+      "faq4A": "Ja. Im unbegrenzten Modus kannst du nach Epochen filtern und beliebig viele Runden für Quiz-Training oder Unterricht spielen.",
       "faq5Q": "Wird die Serie gespeichert?",
-      "faq5A": "Ja, lokal im Browser."
+      "faq5A": "Nutze bekannte Schlüsselereignisse als Anker und achte auf Ursache-Wirkungs-Ketten zwischen Erfindungen und Epochen."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Kostenlos – 3, 4, 5 & 6 Buchstaben",

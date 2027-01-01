@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Link } from '@/i18n/navigation';
+import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -7,11 +9,13 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'TermsPage' });
-  return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
-  };
+  return buildLocalePageMetadata(
+    '/terms-of-service',
+    'TermsPage',
+    'metaTitle',
+    'metaDescription',
+    locale
+  );
 }
 
 export default async function TermsOfService({ params }: PageProps) {
@@ -68,6 +72,15 @@ export default async function TermsOfService({ params }: PageProps) {
                 velnoxlabss@gmail.com
               </a>
               .
+            </p>
+            <p className="mt-4 text-sm">
+              <Link
+                href="/disclaimer"
+                prefetch={false}
+                className="text-cyan-500 hover:text-cyan-400"
+              >
+                {t('disclaimerLink')}
+              </Link>
             </p>
           </div>
         </div>

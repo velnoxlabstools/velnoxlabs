@@ -23,6 +23,7 @@ export async function Footer() {
     privacy: 'privacy',
     terms: 'terms',
     cookies: 'cookies',
+    disclaimer: 'disclaimer',
   };
 
   return (
@@ -58,38 +59,40 @@ export async function Footer() {
             >
               {t('tagline')}
             </p>
-            <div
-              aria-label={tCommon('socialLinks')}
-              style={{
-                display: 'flex',
-                gap: 'var(--space-3)',
-                marginTop: 'var(--space-4)',
-              }}
-            >
-              {navigationConfig.social.map((s) => (
-                <a
-                  key={s.id}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={s.label}
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    width: 'var(--icon-lg)',
-                    height: 'var(--icon-lg)',
-                    borderRadius: 'var(--radius-md)',
-                    border: '1px solid var(--border-color)',
-                    color: 'var(--text-main)',
-                    textDecoration: 'none',
-                    fontSize: 'var(--font-size-xs)',
-                  }}
-                >
-                  {s.icon.slice(0, 2).toUpperCase()}
-                </a>
-              ))}
-            </div>
+            {navigationConfig.social.length > 0 && (
+              <div
+                aria-label={tCommon('socialLinks')}
+                style={{
+                  display: 'flex',
+                  gap: 'var(--space-3)',
+                  marginTop: 'var(--space-4)',
+                }}
+              >
+                {navigationConfig.social.map((s) => (
+                  <a
+                    key={s.id}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.label}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      width: 'var(--icon-lg)',
+                      height: 'var(--icon-lg)',
+                      borderRadius: 'var(--radius-md)',
+                      border: '1px solid var(--border-color)',
+                      color: 'var(--text-main)',
+                      textDecoration: 'none',
+                      fontSize: 'var(--font-size-xs)',
+                    }}
+                  >
+                    {s.icon.slice(0, 2).toUpperCase()}
+                  </a>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Product & Company columns */}

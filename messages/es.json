@@ -126,7 +126,7 @@
       "freeDesc": "Todas las más de 130 herramientas de VelnoxLabs se pueden abrir y usar gratis."
     },
     "storyTitle": "Por Qué Creé VelnoxLabs",
-    "storyText": "Estaba cansado de sitios web lentos y llenos de anuncios que suben tus datos a sus servidores solo para formatear un simple archivo JSON o redimensionar una imagen. Así que creé VelnoxLabs — un lugar donde puedes usar herramientas cotidianas para desarrolladores y utilidades sin ninguna fricción. Todo se ejecuta en tu navegador, así que tu privacidad siempre está protegida.",
+    "storyText": "Estaba cansado de sitios web lentos y saturados y lentos que suben tus datos a sus servidores solo para formatear un simple archivo JSON o redimensionar una imagen. Así que creé VelnoxLabs — un lugar donde puedes usar herramientas cotidianas para desarrolladores y utilidades sin ninguna fricción. Todo se ejecuta en tu navegador, así que tu privacidad siempre está protegida.",
     "contactTitle": "Ponte en Contacto",
     "contactText": "¿Tienes comentarios, una sugerencia de herramienta, o simplemente quieres saludar? No dudes en escribirnos.",
     "ctaButton": "Ver las 130+ herramientas"
@@ -159,47 +159,50 @@
   },
   "PrivacyPage": {
     "metaTitle": "Política de Privacidad - VelnoxLabs",
-    "metaDescription": "Descubre cómo VelnoxLabs protege tu privacidad. Todas las herramientas funcionan 100% en tu navegador. Ningún dato se sube, almacena ni comparte.",
+    "metaDescription": "Cómo protege VelnoxLabs tus archivos con procesamiento local en el navegador, además de información sobre cookies, Google AdSense, RGPD y CCPA.",
     "title": "Política de Privacidad",
-    "lastUpdated": "Última actualización: Septiembre 2026",
-    "section1Title": "1. Procesamiento 100% en el Navegador",
-    "section1Text": "Todas las herramientas de VelnoxLabs se ejecutan completamente en tu navegador. Tus datos (JSON, texto, imágenes, etc.) nunca salen de tu dispositivo. No subimos, almacenamos ni compartimos tus datos con ningún servidor.",
-    "section2Title": "2. Sin Registro Requerido",
-    "section2Text": "No te pedimos que crees una cuenta ni que proporciones información personal para usar nuestras herramientas. Puedes abrir cualquier herramienta y usarla al instante.",
-    "section3Title": "3. Cookies y Rastreo",
-    "section3Text": "No usamos cookies para rastrearte, y no vendemos tus datos a terceros. Cualquier análisis que usemos es anónimo y solo nos ayuda a entender qué herramientas son más útiles.",
-    "section4Title": "4. Contáctanos",
-    "section4Text": "Si tienes alguna pregunta sobre esta Política de Privacidad, por favor contáctanos en"
+    "lastUpdated": "Última actualización: enero de 2027",
+    "section1Title": "1. Procesamiento local en el navegador y sin registro",
+    "section1Text": "Todas las herramientas de VelnoxLabs procesan tus archivos, textos y datos localmente en tu navegador. No subimos tus archivos a nuestros servidores ni exigimos crear una cuenta.",
+    "section2Title": "2. Google AdSense y cookies publicitarias de terceros",
+    "section2Text": "Para mantener nuestras herramientas gratuitas, VelnoxLabs puede mostrar anuncios de Google AdSense y socios publicitarios. Proveedores externos, incluido Google, utilizan cookies (incluidas cookies publicitarias / DoubleClick DART) para mostrar anuncios según tus visitas previas a este u otros sitios web. Aunque tus archivos nunca salen de tu navegador, los servicios de publicidad y análisis pueden recopilar datos técnicos estándar.",
+    "section3Title": "3. Opciones de exclusión y análisis",
+    "section3Text": "Usamos análisis anonimizados para mejorar el sitio. Puedes desactivar la publicidad personalizada de Google en cualquier momento desde la Configuración de anuncios de Google o gestionar cookies de terceros aquí:",
+    "section4Title": "4. Derechos RGPD (EEE/Reino Unido) y CCPA/CPRA",
+    "section4Text": "Los usuarios del EEE y Reino Unido pueden acceder, rectificar o eliminar datos personales y retirar el consentimiento de cookies. Los residentes de California y estados elegibles de EE. UU. pueden oponerse a la venta o compartición de datos para publicidad conductual conforme a la CCPA/CPRA.",
+    "section5Title": "5. Contacto",
+    "section5Text": "Si tienes preguntas sobre esta Política de Privacidad, escríbenos a"
   },
   "TermsPage": {
     "metaTitle": "Términos de Servicio - VelnoxLabs",
     "metaDescription": "Términos de servicio de VelnoxLabs. Lee nuestras pautas de uso y limitaciones.",
     "title": "Términos de Servicio",
-    "lastUpdated": "Última actualización: Septiembre 2026",
+    "lastUpdated": "Última actualización: enero de 2027",
     "section1Title": "1. Aceptación de los Términos",
     "section1Text": "Al usar VelnoxLabs, aceptas estos Términos de Servicio. Si no estás de acuerdo, por favor no uses el sitio web ni sus herramientas.",
     "section2Title": "2. Uso de las Herramientas",
-    "section2Text": "Nuestras herramientas se proporcionan \"tal cual\" para uso personal y comercial. Eres responsable de cómo usas el resultado de estas herramientas. No somos responsables de las decisiones tomadas en base a los resultados.",
+    "section2Text": "Nuestras herramientas se ofrecen \"tal cual\". Los resultados de calculadoras de salud y de finanzas, impuestos o negocios son estimaciones meramente informativas y educativas; no constituyen asesoramiento médico, financiero, legal ni fiscal.",
     "section3Title": "3. Propiedad Intelectual",
     "section3Text": "El nombre, el logotipo, el diseño del sitio web y el código subyacente de VelnoxLabs son de nuestra propiedad. No puedes copiarlos, reproducirlos ni redistribuirlos sin permiso.",
     "section4Title": "4. Limitación de Responsabilidad",
     "section4Text": "VelnoxLabs no es responsable de ningún daño, pérdida de datos o problema derivado del uso de nuestras herramientas. Úsalas bajo tu propio riesgo.",
     "section5Title": "5. Contacto",
-    "section5Text": "Para cualquier pregunta sobre estos Términos, contáctanos en"
+    "section5Text": "Para cualquier pregunta sobre estos Términos, contáctanos en",
+    "disclaimerLink": "Leer el Aviso legal completo →"
   },
   "CookiePage": {
     "metaTitle": "Política de Cookies - VelnoxLabs",
-    "metaDescription": "Política de Cookies de VelnoxLabs. No usamos cookies de rastreo.",
+    "metaDescription": "Cómo utiliza VelnoxLabs almacenamiento esencial, análisis anónimo y cookies publicitarias de Google AdSense.",
     "title": "Política de Cookies",
-    "lastUpdated": "Última actualización: Septiembre 2026",
-    "section1Title": "1. Sin Cookies de Rastreo",
-    "section1Text": "VelnoxLabs no usa cookies para rastrearte, tu actividad o tus datos. Todas las herramientas se ejecutan completamente en tu navegador.",
-    "section2Title": "2. Cookies Esenciales",
-    "section2Text": "Podemos usar cookies mínimas y esenciales estrictamente para la funcionalidad del sitio web (como recordar tu preferencia de tema). Nunca se usan para rastreo.",
-    "section3Title": "3. Servicios de Terceros",
-    "section3Text": "No compartimos tus datos con servicios de publicidad o rastreo de terceros.",
+    "lastUpdated": "Última actualización: enero de 2027",
+    "section1Title": "1. Preferencias esenciales y almacenamiento local",
+    "section1Text": "Usamos almacenamiento local mínimo para funciones esenciales como recordar tu tema claro/oscuro o récords locales de juegos. Tus archivos se procesan localmente en tu navegador.",
+    "section2Title": "2. Cookies de análisis y publicidad (Google AdSense)",
+    "section2Text": "VelnoxLabs puede utilizar análisis anonimizado y publicidad de terceros, incluido Google AdSense. Google y sus socios pueden usar cookies (incluidas cookies DoubleClick DART) para medir el rendimiento y mostrar anuncios según visitas previas.",
+    "section3Title": "3. Cómo gestionar cookies y desactivar anuncios",
+    "section3Text": "Puedes bloquear o eliminar cookies en tu navegador o desactivar la publicidad personalizada en:",
     "section4Title": "4. Contacto",
-    "section4Text": "Para preguntas sobre esta Política de Cookies, contáctanos en"
+    "section4Text": "Para consultas sobre esta Política de Cookies, escríbenos a"
   },
   "Footer": {
     "tagline": "Plataforma de herramientas online gratuitas. Diseñada para velocidad, privacidad y simplicidad.",
@@ -214,7 +217,8 @@
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio",
     "cookies": "Política de Cookies",
-    "copyright": "© {year} VelnoxLabs. Todos los derechos reservados."
+    "copyright": "© {year} VelnoxLabs. Todos los derechos reservados.",
+    "disclaimer": "Aviso legal"
   },
   "ToolCommon": {
     "feedbackTitle": "¿Tienes Comentarios o Solicitudes de Funciones?",
@@ -667,10 +671,10 @@
     },
     "block-puzzle-unlimited": {
       "name": "Block Puzzle 8×8 y 10×10 Unlimited – Juego Gratis Online",
-      "description": "¡Juega Block Puzzle 8×8 y 10×10 gratis online sin anuncios forzados! Incluye modo Clásico 10×10, Block Blast 8×8, Reto Diario, Deshacer gratis y rachas combo."
+      "description": "¡Juega Block Puzzle 8×8 y 10×10 gratis online al instante! Incluye modo Clásico 10×10, Block Blast 8×8, Reto Diario, Deshacer gratis y rachas combo."
     },
     "watermelon-merge-game": {
-      "name": "Juego de la Sandía Online (Suika Merge) – Gratis sin Anuncios",
+      "name": "Juego de la Sandía Online (Suika Merge) – Gratis en el Navegador",
       "description": "¡Juega gratis al Juego de la Sandía (Watermelon Merge / Suika) online en tu navegador sin descargar nada ni videos forzados! Física 60fps, modos Clásico, Blitz y Niños."
     },
     "draw-perfect-circle-game": {
@@ -4064,7 +4068,7 @@
       "lockInBtn": "Fijar respuesta",
       "viewSummaryBtn": "Ver resultado final",
       "nextRoundBtn": "Siguiente ronda",
-      "aboutText": "Desafía tu intuición con velocidades extremas desde caracoles hasta órbitas planetarias.",
+      "aboutText": "Speed & Time Guessr es un juego de estimación física en el navegador. Calcula tiempos de viaje reales usando velocidad y distancia (desde caminar o conducir hasta aviones y naves espaciales) con la fórmula Tiempo = Distancia ÷ Velocidad. Incluye Reto Diario, unidades métricas/imperiales y modo Ilimitado.",
       "feature1": "Desafío diario de 5 rondas + Ilimitado + Archivo.",
       "feature2": "Deslizador logarítmico de 0,02 a 150.000 km/h.",
       "feature3": "Cambio instantáneo entre km/h y mph.",
@@ -4082,9 +4086,9 @@
       "faq3Q": "¿Cómo se puntúa?",
       "faq3A": "Dentro del 5% da 100/100.",
       "faq4Q": "¿Hay archivo?",
-      "faq4A": "Sí, últimos 14 días.",
+      "faq4A": "Usa el Reto Diario para el desafío global UTC o el modo Ilimitado para entrenar cálculo mental con distintos transportes.",
       "faq5Q": "¿Se guarda mi racha?",
-      "faq5A": "Sí, en el navegador."
+      "faq5A": "Memoriza referencias rápidas: caminar ~5 km/h, carretera ~100 km/h y avión comercial ~900 km/h."
     },
     "historyTimelineGuessr": {
       "title": "History Timeline Guessr – Adivina el Año",
@@ -4109,7 +4113,7 @@
       "lockInBtn": "Fijar año",
       "viewSummaryBtn": "Ver resultado final",
       "nextRoundBtn": "Siguiente evento",
-      "aboutText": "Pon a prueba tu cronología histórica con inventos, ciencia y eventos mundiales.",
+      "aboutText": "History Timeline Guessr es un juego interactivo de cronología histórica en tu navegador. En cada ronda ordenas 3 acontecimientos mundiales desde la Antigüedad hasta la era moderna para ganar hasta 1.000 puntos. Incluye Reto Diario mundial, Archivo de fechas pasadas y rondas ilimitadas por época sin necesidad de cuenta.",
       "feature1": "Desafío diario de 5 eventos + Ilimitado + Archivo.",
       "feature2": "Deslizador y entrada directa de año (1400–2026).",
       "feature3": "Puntuación de 0 a 100 y resumen histórico.",
@@ -4127,9 +4131,9 @@
       "faq3Q": "¿Hay archivo?",
       "faq3A": "Sí, últimos 14 días.",
       "faq4Q": "¿Hay modo ilimitado?",
-      "faq4A": "Sí, disponible arriba.",
+      "faq4A": "Sí. En el modo Ilimitado puedes practicar rondas infinitas filtrando por época histórica para mejorar tu intuición cronológica o repasar en clase.",
       "faq5Q": "¿Se guarda mi racha?",
-      "faq5A": "Sí, en el navegador."
+      "faq5A": "Piensa en relaciones de causa y efecto: la imprenta llega antes que la revolución industrial y la radio antes que la televisión por satélite."
     },
     "wordleUnlimitedGame": {
       "title": "Wordle Unlimited Gratis – 3, 4, 5 y 6 Letras",
@@ -5400,7 +5404,7 @@
       "step2Body": "Arrastra cada bloque sobre el tablero o selecciónalo y pulsa la casilla donde encaje.",
       "step3Title": "Encadena combos",
       "step3Body": "Borra filas y columnas a la vez o en turnos consecutivos para disparar tu puntuación.",
-      "faq1Q": "¿Es gratis jugar Block Puzzle sin anuncios molestos?",
+      "faq1Q": "¿Es gratis jugar Block Puzzle y sin descargar nada?",
       "faq1A": "Sí. Carga al instante en tu navegador y puedes reiniciar partidas ilimitadas sin interrupciones de video.",
       "faq2Q": "¿En qué se diferencian 8×8 y 10×10?",
       "faq2A": "El tablero 8×8 ofrece un ritmo rápido de combos continuos, mientras que el 10×10 Clásico da más espacio para planificar jugadas largas.",
@@ -5486,7 +5490,7 @@
     },
     "drawPerfectCircleGame": {
       "title": "Dibujar un Círculo y Cuadrado Perfecto",
-      "subtitle": "Traza de un solo movimiento alrededor del punto central para alcanzar el 99%+ de perfección en Círculo, Cuadrado y Triángulo — gratis sin anuncios.",
+      "subtitle": "Traza de un solo movimiento alrededor del punto central para alcanzar el 99%+ de perfección en Círculo, Cuadrado y Triángulo — gratis en tu navegador.",
       "modeCircle": "Círculo Perfecto",
       "modeSquare": "Cuadrado Perfecto",
       "modeTriangle": "Triángulo Perfecto",
@@ -5529,7 +5533,7 @@
       "linkBlockPuzzle": "Jugar Block Puzzle 8×8 y 10×10",
       "linkWatermelon": "Juego de la Sandía online",
       "linkReaction": "Test de tiempo de reacción",
-      "aboutText": "Dibujar un Círculo y Cuadrado Perfecto convierte la geometría en un reto viral rápido para ratón, táctil o lápiz óptico directamente en el navegador sin anuncios.",
+      "aboutText": "Dibujar un Círculo y Cuadrado Perfecto convierte la geometría en un reto viral rápido para ratón, táctil o lápiz óptico directamente en el navegador en tu navegador.",
       "feature1": "Tres modos incluidos: Círculo Perfecto, Cuadrado Perfecto y Triángulo Perfecto.",
       "feature2": "Rastro de color en vivo según precisión y comparación final con el contorno ideal.",
       "feature3": "Desglose exacto de Precisión de forma %, Simetría central % y Cierre de trazo %.",
@@ -5551,7 +5555,7 @@
     },
     "minesweeperOnline": {
       "title": "Buscaminas Infinito Online (Clásico y 1000×1000)",
-      "subtitle": "Juega gratis al clásico Buscaminas 9×9, 16×16, 30×16 Experto, Niveles Infinitos y al enorme mapa de 1000×1000 casillas directo en tu navegador sin anuncios.",
+      "subtitle": "Juega gratis al clásico Buscaminas 9×9, 16×16, 30×16 Experto, Niveles Infinitos y al enorme mapa de 1000×1000 casillas directo en tu navegador en tu navegador.",
       "modeBeginner": "Fácil 9×9",
       "modeIntermediate": "Medio 16×16",
       "modeExpert": "Experto 30×16",
@@ -9178,5 +9182,23 @@
       "faq10Q": "¿Se envían mis datos a algún servidor?",
       "faq10A": "No, todo se calcula localmente en tu navegador."
     }
+  },
+  "DisclaimerPage": {
+    "metaTitle": "Aviso legal - VelnoxLabs",
+    "metaDescription": "Aviso importante sobre calculadoras de salud, finanzas, impuestos y negocios en VelnoxLabs.",
+    "title": "Aviso legal",
+    "lastUpdated": "Última actualización: enero de 2027",
+    "intro": "Todas las herramientas de VelnoxLabs se ofrecen únicamente con fines informativos y educativos.",
+    "section1Title": "1. Calculadoras de salud y fitness",
+    "section1Text": "Las calculadoras de IMC, TDEE/TMB, proteínas, relación cintura-estatura e ingesta de agua ofrecen estimaciones generales y no constituyen consejo ni diagnóstico médico. Consulta a un profesional de la salud.",
+    "section2Title": "2. Calculadoras de finanzas, impuestos y negocios",
+    "section2Text": "Las herramientas de horas extra, impuestos sobre ventas en EE. UU., salario, préstamos, interés compuesto, presupuesto y margen empresarial son estimaciones orientativas y no constituyen asesoramiento financiero, legal ni fiscal.",
+    "section3Title": "3. Precisión y enlaces externos",
+    "section3Text": "Las normativas fiscales y pautas de salud cambian con frecuencia. No garantizamos exactitud regulatoria del 100% ni controlamos el contenido de sitios externos enlazados.",
+    "section4Title": "4. Contacto",
+    "section4Text": "Si detectas un error o dato desactualizado, escríbenos a",
+    "linkPrivacy": "Política de Privacidad",
+    "linkTerms": "Términos de Servicio",
+    "linkContact": "Contacto"
   }
 }
