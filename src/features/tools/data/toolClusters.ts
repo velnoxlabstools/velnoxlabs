@@ -245,9 +245,15 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
 
   // Finance cluster
   'credit-card-payoff-calculator': [
+    'us-mortgage-calculator',
     'loan-emi-calculator',
     'monthly-budget-planner',
     'compound-interest-calculator',
-    'overtime-pay-tax-calculator',
+  ],
+  'us-mortgage-calculator': [
+    'loan-emi-calculator',
+    'credit-card-payoff-calculator',
+    'monthly-budget-planner',
+    'compound-interest-calculator',
   ],
 };

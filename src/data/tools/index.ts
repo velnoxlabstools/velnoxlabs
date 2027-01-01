@@ -4092,6 +4092,33 @@ export const tools: Tool[] = [
     createdAt: '2027-01-01T00:00:00.000Z',
     updatedAt: '2027-01-01T00:00:00.000Z',
   },
+  {
+    id: 'tool-us-mortgage-calculator',
+    slug: 'us-mortgage-calculator',
+    name: 'US Mortgage & Home Loan Calculator – PITI, PMI, FHA, VA & Extra Payments',
+    description:
+      'Free US Mortgage & Home Loan Calculator with full PITI breakdown (property tax, insurance, PMI auto-drop at 78% LTV, HOA), Conventional/FHA/VA presets, extra payments, affordability calculator (28/36 DTI), 15 vs. 30-year comparison & Excel CSV export.',
+    categoryId: 'cat-finance',
+    tags: [
+      'us mortgage calculator',
+      'home loan calculator',
+      'piti mortgage calculator',
+      'fha loan calculator',
+      'va loan calculator',
+      'how much house can i afford',
+      'mortgage calculator with extra payments',
+      'mortgage amortization schedule excel',
+      'pmi calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 0,
+    createdAt: '2027-01-01T00:00:00.000Z',
+    updatedAt: '2027-01-01T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

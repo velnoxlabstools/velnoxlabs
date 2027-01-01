@@ -147,6 +147,7 @@ const TOOL_UI_KEYS: Readonly<Record<string, string>> = {
   'unlock-pdf-with-password': 'unlockPdfWithPassword',
   'url-encoder-decoder': 'urlEncoderDecoder',
   'url-parser-and-query-string-extractor': 'urlParser',
+  'us-mortgage-calculator': 'usMortgageCalculator',
   'us-state-sales-tax-calculator': 'usSalesTax',
   'user-agent-parser': 'userAgentParser',
   'uuid-generator': 'uuidGenerator',
