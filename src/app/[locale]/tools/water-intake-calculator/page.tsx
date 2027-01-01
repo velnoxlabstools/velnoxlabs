@@ -800,6 +800,7 @@ export default function WaterIntakeCalculatorPage() {
         <div style={{ marginTop: '28px' }}>
           <NextStepTools currentSlug="water-intake-calculator" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="water-intake-calculator"
             toolName={t('title')}
             description={t('subtitle')}

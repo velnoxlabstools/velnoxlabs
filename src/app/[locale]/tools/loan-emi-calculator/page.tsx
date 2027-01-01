@@ -1541,6 +1541,7 @@ ${
 
         {/* STRUCTURED SEO & FAQ CONTENT */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="loan-emi-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

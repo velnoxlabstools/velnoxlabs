@@ -681,6 +681,7 @@ export default function UuidGeneratorPage() {
         )}
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="uuid-generator"
           toolName={tTools('uuid-generator.name')}
           description={tTools('uuid-generator.description')}

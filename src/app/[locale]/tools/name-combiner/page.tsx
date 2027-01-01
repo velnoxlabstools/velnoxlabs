@@ -1743,6 +1743,7 @@ export default function NameCombinerPage() {
 
         {/* TECHNICAL SEO SECTION */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="name-combiner"
           toolName={t('title')}
           description={t('subtitle')}

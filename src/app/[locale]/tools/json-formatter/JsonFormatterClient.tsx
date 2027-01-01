@@ -1487,6 +1487,7 @@ export default function JsonFormatterClient() {
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-formatter"
             toolName={tUI('title')}
             description={tUI('subtitle')}

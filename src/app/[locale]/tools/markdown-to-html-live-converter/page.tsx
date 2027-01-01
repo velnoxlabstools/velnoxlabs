@@ -1150,6 +1150,7 @@ Writing **semantic HTML** improves accessibility and search engine visibility.
 
         {/* STRUCTURED SEO & FAQ CONTENT */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="markdown-to-html-live-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

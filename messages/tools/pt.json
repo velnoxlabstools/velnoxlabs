@@ -4095,7 +4095,8 @@
       "faq5Q": "O que são combos de emojis?",
       "faq5A": "São conjuntos de emojis com temas estéticos para bios do Instagram e TikTok.",
       "faq6Q": "Por que as bandeiras aparecem coloridas no Windows?",
-      "faq6A": "Nós usamos ícones vetoriais modernos para contornar limitações de fontes antigas do sistema."
+      "faq6A": "Nós usamos ícones vetoriais modernos para contornar limitações de fontes antigas do sistema.",
+      "showMoreBtn": "Mostrar mais ({count} restantes)"
     },
     "barcodeGenerator": {
       "title": "Gerador de Código de Barras Grátis – Code 128, EAN-13 e Etiquetas",

@@ -1199,6 +1199,7 @@ export default function ImageFormatConverterPage() {
 
         {/* Centralized SEO, About, How-to, & FAQs Component */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="image-format-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

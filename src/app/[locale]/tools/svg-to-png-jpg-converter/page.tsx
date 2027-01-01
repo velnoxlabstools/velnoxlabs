@@ -1056,6 +1056,7 @@ export default function SvgToPngJpgConverterPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="svg-to-png-jpg-converter"
             toolName={t('title')}
             description={t('subtitle')}

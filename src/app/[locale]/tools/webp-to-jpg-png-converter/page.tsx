@@ -533,6 +533,7 @@ export default function WebpToJpgPngConverterPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="webp-to-jpg-png-converter"
             toolName={t('title')}
             description={t('subtitle')}

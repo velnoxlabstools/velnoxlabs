@@ -1682,6 +1682,7 @@ func main() {
 
           {/* Centralized SEO & Structured Schema - Zero Duplicate Inline JSON-LD */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="regex-tester"
             toolName={tUI('title')}
             description={tUI('subtitle')}

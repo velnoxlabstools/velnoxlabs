@@ -2080,6 +2080,7 @@ export default function PdfFillSignPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="pdf-editor-sign-fill" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-editor-sign-fill"
             toolName={t('title')}
             description={t('subtitle')}

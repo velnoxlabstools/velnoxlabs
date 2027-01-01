@@ -4095,7 +4095,8 @@
       "faq5Q": "Was sind ästhetische Emoji-Kombos?",
       "faq5A": "Vorgefertigte Emoji-Sets (Coquette, Dark Grunge, Herbst), die perfekt in Social-Media-Biografien passen.",
       "faq6Q": "Warum werden Flaggen unter Windows in Farbe angezeigt?",
-      "faq6A": "Windows zeigt Flaggen oft nur als Buchstaben an. Unsere Anwendung rendert hochwertige Vektorgrafiken für perfekte Vorschau."
+      "faq6A": "Windows zeigt Flaggen oft nur als Buchstaben an. Unsere Anwendung rendert hochwertige Vektorgrafiken für perfekte Vorschau.",
+      "showMoreBtn": "Mehr anzeigen ({count} übrig)"
     },
     "barcodeGenerator": {
       "title": "Barcode Generator Kostenlos – Code 128, EAN-13 & Etiketten-Ersteller",

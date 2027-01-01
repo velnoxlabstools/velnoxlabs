@@ -1914,6 +1914,7 @@ export default function MimeTypeLookupPage() {
 
         {/* STRUCTURED SEO & FAQ CONTENT */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="mime-type-lookup-and-extension-finder"
           toolName={tUI('title')}
           description={tUI('subtitle')}

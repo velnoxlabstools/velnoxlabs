@@ -1592,6 +1592,7 @@ export default function JwtDecoderPage() {
 
           {/* Tool SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="jwt-decoder-&-inspector"
             toolName={tUI('title')}
             description={tUI('subtitle')}

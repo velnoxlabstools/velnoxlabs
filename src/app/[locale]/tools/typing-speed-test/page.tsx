@@ -718,6 +718,7 @@ export default function TypingSpeedTestPage() {
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="typing-speed-test"
             toolName={t('title')}
             description={t('subtitle')}

@@ -1404,6 +1404,7 @@ export default function ComparePdfOnlinePage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="compare-pdf-online"
             toolName={t('title')}
             description={t('subtitle')}

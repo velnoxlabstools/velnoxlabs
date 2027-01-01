@@ -2053,6 +2053,7 @@ export default function GramsToCupsConverterPage() {
 
         {/* SEO Structured Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="grams-to-cups-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

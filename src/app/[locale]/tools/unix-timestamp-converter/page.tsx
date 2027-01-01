@@ -658,6 +658,7 @@ export default function UnixTimestampConverterPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="unix-timestamp-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

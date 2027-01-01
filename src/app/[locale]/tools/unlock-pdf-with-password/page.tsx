@@ -504,6 +504,7 @@ export default function UnlockPdfWithPasswordPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="unlock-pdf-with-password" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="unlock-pdf-with-password"
             toolName={t('title')}
             description={t('subtitle')}

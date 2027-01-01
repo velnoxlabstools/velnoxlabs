@@ -479,6 +479,7 @@ export default function OcrPdfToSearchablePdfPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="ocr-pdf-to-searchable-pdf" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="ocr-pdf-to-searchable-pdf"
             toolName={t('title')}
             description={t('subtitle')}

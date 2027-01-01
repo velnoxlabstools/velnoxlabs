@@ -1275,6 +1275,7 @@ export default function SecurePasswordGeneratorPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="secure-password-generator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

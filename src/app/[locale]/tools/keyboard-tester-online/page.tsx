@@ -927,6 +927,7 @@ export default function KeyboardTesterPage() {
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="keyboard-tester-online"
             toolName={t('title')}
             description={t('subtitle')}

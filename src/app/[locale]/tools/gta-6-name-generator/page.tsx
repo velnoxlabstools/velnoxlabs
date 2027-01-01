@@ -677,6 +677,7 @@ export default function Gta6NameGeneratorPage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="gta-6-name-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

@@ -1853,6 +1853,7 @@ ${applyLtcgTax ? `Post-Tax Wealth (In-Hand): ${formatMoney(results.postTaxBalanc
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="compound-interest-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

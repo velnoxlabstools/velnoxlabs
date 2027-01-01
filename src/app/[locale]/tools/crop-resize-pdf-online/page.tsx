@@ -1426,6 +1426,7 @@ export default function CropResizePdfPage() {
         {/* Human-Written SEO Content & FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="crop-resize-pdf-online"
             toolName={t('title')}
             description={t('subtitle')}

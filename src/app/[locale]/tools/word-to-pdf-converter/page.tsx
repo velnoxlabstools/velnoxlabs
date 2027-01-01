@@ -1068,6 +1068,7 @@ export default function WordToPdfConverterPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="word-to-pdf-converter" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="word-to-pdf-converter"
             toolName={t('title')}
             description={t('subtitle')}

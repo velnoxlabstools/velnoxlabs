@@ -1299,6 +1299,7 @@ final croppedFile = await ImageCropper().cropImage(
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="image-cropper"
           toolName={tUI('title')}
           description={tUI('subtitle')}

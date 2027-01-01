@@ -1238,6 +1238,7 @@ export default function BrainGamesOnlinePage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="brain-games-online"
             toolName={tUI('title')}
             description={tUI('subtitle')}

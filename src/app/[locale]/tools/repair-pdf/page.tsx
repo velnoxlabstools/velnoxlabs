@@ -367,6 +367,7 @@ export default function RepairPdfPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="repair-pdf"
             toolName={t('title')}
             description={t('subtitle')}

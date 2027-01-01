@@ -1254,6 +1254,7 @@ export default function GifFrameExtractorPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="gif-frame-extractor"
             toolName={t('title')}
             description={t('subtitle')}

@@ -2667,6 +2667,7 @@ export default function PdfWatermarkPageNumbersPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="pdf-watermark-page-numbers" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-watermark-page-numbers"
             toolName={t('title')}
             description={t('subtitle')}

@@ -669,6 +669,7 @@ export default function CaseConverterPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="case-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

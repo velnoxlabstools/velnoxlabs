@@ -522,6 +522,7 @@ export default function CompressPdfOnlinePage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="compress-pdf-online" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="compress-pdf-online"
             toolName={tUI('title')}
             description={tUI('subtitle')}

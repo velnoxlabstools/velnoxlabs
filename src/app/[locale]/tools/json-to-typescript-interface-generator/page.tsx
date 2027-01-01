@@ -1090,6 +1090,7 @@ export default function JsonToTsPage() {
 
           {/* Tool SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-to-typescript-interface-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

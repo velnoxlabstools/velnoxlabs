@@ -4095,7 +4095,8 @@
       "faq5Q": "Que sont les combos d'emojis ?",
       "faq5A": "Ce sont des assemblages prêts à l'emploi pour vos bios Instagram, TikTok ou vos salons Discord.",
       "faq6Q": "Pourquoi les drapeaux sont-ils colorés sous Windows ?",
-      "faq6A": "Nous intégrons un moteur de rendu vectoriel pour afficher les drapeaux en haute définition sur tous les écrans."
+      "faq6A": "Nous intégrons un moteur de rendu vectoriel pour afficher les drapeaux en haute définition sur tous les écrans.",
+      "showMoreBtn": "Afficher plus ({count} restants)"
     },
     "barcodeGenerator": {
       "title": "Générateur de Codes-Barres Gratuit – Code 128, EAN-13 & Étiquettes",

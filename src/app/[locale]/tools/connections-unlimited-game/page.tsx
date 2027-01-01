@@ -1403,6 +1403,7 @@ export default function ConnectionsUnlimitedGamePage() {
         {/* SEO Article + FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="connections-unlimited-game"
             toolName={t('title')}
             description={t('subtitle')}

@@ -734,6 +734,7 @@ export default function GtaHeistPayoutCalculatorPage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="gta-heist-payout-calculator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

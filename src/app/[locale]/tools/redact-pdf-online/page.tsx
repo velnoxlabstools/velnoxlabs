@@ -1399,6 +1399,7 @@ export default function RedactPdfPage() {
         {/* Human-Written SEO Content & FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="redact-pdf-online"
             toolName={t('title')}
             description={t('subtitle')}

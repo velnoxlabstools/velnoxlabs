@@ -1438,6 +1438,7 @@ export default function SlugGeneratorPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="slug-generator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

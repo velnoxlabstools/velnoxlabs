@@ -1904,6 +1904,7 @@ ${tUI('youSave')}: ${formatMoney(stackCalc.savings)}`;
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="discount-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

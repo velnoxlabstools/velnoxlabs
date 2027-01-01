@@ -771,6 +771,7 @@ export default function HigherOrLowerWorldGamePage() {
 
         {/* SEO Structured Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="higher-or-lower-world-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

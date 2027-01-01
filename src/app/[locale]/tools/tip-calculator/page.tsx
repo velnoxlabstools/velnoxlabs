@@ -1190,6 +1190,7 @@ export default function TipCalculatorPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="tip-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

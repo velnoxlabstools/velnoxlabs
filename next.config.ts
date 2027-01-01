@@ -34,6 +34,16 @@ const nextConfig: NextConfig = {
         destination: '/:locale/tools/http-header-inspector-parser',
         permanent: true,
       },
+      {
+        source: '/tools/user-agent',
+        destination: '/tools/user-agent-parser',
+        permanent: true,
+      },
+      {
+        source: '/:locale/tools/user-agent',
+        destination: '/:locale/tools/user-agent-parser',
+        permanent: true,
+      },
     ];
   },
   async headers() {

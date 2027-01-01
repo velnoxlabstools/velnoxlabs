@@ -1682,6 +1682,7 @@ export default function CurlToPythonPage() {
           </div>
 
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="curl-to-python-requests-converter"
             toolName={tUI('title')}
             description={tUI('subtitle')}

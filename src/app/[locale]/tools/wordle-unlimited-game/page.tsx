@@ -898,6 +898,7 @@ export default function WordleUnlimitedGamePage() {
 
         {/* SEO Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="wordle-unlimited-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

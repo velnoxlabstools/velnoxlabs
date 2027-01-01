@@ -1002,6 +1002,7 @@ export default function ProteinMacroCalculatorPage() {
         <div style={{ marginTop: '28px' }}>
           <NextStepTools currentSlug="protein-macro-calculator" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="protein-macro-calculator"
             toolName={t('title')}
             description={t('subtitle')}

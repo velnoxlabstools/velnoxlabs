@@ -1013,6 +1013,7 @@ export default function WaistToHeightBodyFatPage() {
         <div style={{ marginTop: '28px' }}>
           <NextStepTools currentSlug="waist-to-height-ratio-calculator" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="waist-to-height-ratio-calculator"
             toolName={t('title')}
             description={t('subtitle')}

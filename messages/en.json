@@ -3027,7 +3027,8 @@
       "faq3Q": "Does the keyboard include cute and aesthetic emoji categories?",
       "faq3A": "Yes! Our Cute emoji copy & keyboard offers dedicated collections of Emoji copy & keyboard aesthetic symbols, sparkling stars, pastel hearts, cute animal faces, cozy food icons, and decorative text symbols. You can search for terms like 'sparkles', 'heart', 'cute', or 'star' in the instant search bar to find matching aesthetic emojis for your social media bios, aesthetic usernames, captions, and Discord server channels.",
       "faq4Q": "Are there really over 10000 emojis available to copy and paste?",
-      "faq4A": "While the official Unicode standard specifies around 3,700 base emojis, our tool enables 10000 emojis copy and paste possibilities when counting composite sequences, skin tone modifiers, multi-person combinations, and custom combos assembled in your Clipboard Deck. You can stack and arrange unlimited Emoji symbols in the deck and copy hundreds of paired emojis in a single click."
+      "faq4A": "While the official Unicode standard specifies around 3,700 base emojis, our tool enables 10000 emojis copy and paste possibilities when counting composite sequences, skin tone modifiers, multi-person combinations, and custom combos assembled in your Clipboard Deck. You can stack and arrange unlimited Emoji symbols in the deck and copy hundreds of paired emojis in a single click.",
+      "showMoreBtn": "Show more ({count} remaining)"
     },
     "cronExpressionGenerator": {
       "presetEveryMinute": "⏰ Every Minute",

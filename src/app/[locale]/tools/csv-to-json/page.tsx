@@ -1066,6 +1066,7 @@ export default function CsvJsonConverterPage() {
 
         {/* STRUCTURED SEO & FAQ CONTENT */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="csv-to-json"
           toolName={tUI('title')}
           description={tUI('subtitle')}

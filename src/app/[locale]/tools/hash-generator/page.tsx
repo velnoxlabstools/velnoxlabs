@@ -1621,6 +1621,7 @@ func main() {
 
           {/* TECHNICAL SEO SECTION */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="hash-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

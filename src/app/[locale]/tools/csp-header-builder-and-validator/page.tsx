@@ -683,6 +683,7 @@ export default function CspHeaderBuilderPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="csp-header-builder-and-validator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

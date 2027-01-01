@@ -1069,6 +1069,7 @@ export default function UlidGeneratorParserPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="ulid-generator-and-parser"
           toolName={tUI('title')}
           description={tUI('subtitle')}

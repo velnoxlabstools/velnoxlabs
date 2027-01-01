@@ -420,6 +420,7 @@ export default function RemovePdfMetadataPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="remove-pdf-metadata" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="remove-pdf-metadata"
             toolName={t('title')}
             description={t('subtitle')}

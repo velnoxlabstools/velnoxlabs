@@ -961,6 +961,7 @@ export default function DailyEstimationQuizPage() {
 
         {/* SEO Structured Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="daily-estimation-quiz"
           toolName={tUI('title')}
           description={tUI('subtitle')}

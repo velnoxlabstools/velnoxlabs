@@ -1075,6 +1075,7 @@ export default function TextDiffCheckerPage() {
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="text-diff-checker"
           toolName={tUI('title')}
           description={tUI('subtitle')}

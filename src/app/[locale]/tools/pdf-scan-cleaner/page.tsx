@@ -475,6 +475,7 @@ export default function PdfScanCleanerPage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-scan-cleaner"
             toolName={tUI('title')}
             description={tUI('subtitle')}

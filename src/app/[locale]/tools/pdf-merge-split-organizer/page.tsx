@@ -838,6 +838,7 @@ export default function PdfMergeSplitOrganizerPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="pdf-merge-split-organizer" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-merge-split-organizer"
             toolName={tUI('title')}
             description={tUI('subtitle')}

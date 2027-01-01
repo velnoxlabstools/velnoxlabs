@@ -627,6 +627,7 @@ export default function ProtectPdfWithPasswordPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="protect-pdf-with-password" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="protect-pdf-with-password"
             toolName={t('title')}
             description={t('subtitle')}

@@ -1908,6 +1908,7 @@ export default function QrCodeGeneratorPage() {
 
           {/* Centralized Technical SEO & JSON-LD Graph */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="qr-code-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

@@ -468,6 +468,7 @@ export default function UrlEncoderDecoderPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="url-encoder-decoder"
           toolName={tTools('url-encoder-decoder.name')}
           description={tTools('url-encoder-decoder.description')}

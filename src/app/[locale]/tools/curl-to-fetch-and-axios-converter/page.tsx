@@ -825,6 +825,7 @@ export default function CurlConverterPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="curl-to-fetch-and-axios-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

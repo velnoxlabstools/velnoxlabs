@@ -1303,6 +1303,7 @@ export default function JsonToPydanticPage() {
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-to-pydantic-&-python-dataclass-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

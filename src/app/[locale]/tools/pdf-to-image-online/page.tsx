@@ -1139,6 +1139,7 @@ export default function PdfToImagePage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="pdf-to-image-online" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-to-image-online"
             toolName={t('title')}
             description={t('subtitle')}

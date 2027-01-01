@@ -1905,6 +1905,7 @@ export default function Page() {
 
           {/* Tool SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-to-zod-schema-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

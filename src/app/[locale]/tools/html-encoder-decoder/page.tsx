@@ -1689,6 +1689,7 @@ export default function HtmlEncoderDecoderPage() {
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="html-encoder-decoder"
             toolName={tUI('title')}
             description={tUI('subtitle')}

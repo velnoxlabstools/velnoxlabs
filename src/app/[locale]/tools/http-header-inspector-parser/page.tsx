@@ -1781,6 +1781,7 @@ x-ratelimit-remaining: 4982`);
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="http-header-inspector-parser"
             toolName={tUI('title')}
             description={tUI('subtitle')}

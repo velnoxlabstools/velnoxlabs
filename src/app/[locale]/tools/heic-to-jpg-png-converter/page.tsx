@@ -534,6 +534,7 @@ export default function HeicToJpgPngConverterPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="heic-to-jpg-png-converter"
             toolName={t('title')}
             description={t('subtitle')}

@@ -699,6 +699,7 @@ export default function WebcamTestOnlinePage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="webcam-test-online"
             toolName={tUI('title')}
             description={tUI('subtitle')}

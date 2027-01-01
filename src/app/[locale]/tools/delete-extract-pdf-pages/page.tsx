@@ -549,6 +549,7 @@ export default function DeleteExtractPdfPagesPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="delete-extract-pdf-pages"
             toolName={t('title')}
             description={t('subtitle')}

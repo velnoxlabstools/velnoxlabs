@@ -4095,7 +4095,8 @@
       "faq5Q": "¿Qué son los combos de emojis estéticos?",
       "faq5A": "Son conjuntos predefinidos de emojis con estilos populares (Coquette, Dark Grunge, Café Otoñal) ideales para biografías de Instagram, estados de Discord y vídeos de TikTok.",
       "faq6Q": "¿Por qué se ven las banderas en color en Windows?",
-      "faq6A": "Las fuentes nativas de Windows a veces muestran texto en lugar de banderas de colores. Nuestro visor utiliza gráficos vectoriales para que veas la bandera real antes de copiarla."
+      "faq6A": "Las fuentes nativas de Windows a veces muestran texto en lugar de banderas de colores. Nuestro visor utiliza gráficos vectoriales para que veas la bandera real antes de copiarla.",
+      "showMoreBtn": "Mostrar más ({count} restantes)"
     },
     "barcodeGenerator": {
       "title": "Generador de Códigos de Barras Gratis – Code 128, EAN-13 y Etiquetas",

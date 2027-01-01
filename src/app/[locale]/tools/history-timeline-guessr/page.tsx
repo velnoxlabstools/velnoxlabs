@@ -701,6 +701,7 @@ export default function HistoryTimelineGuessrPage() {
 
         {/* SEO Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="history-timeline-guessr"
           toolName={tUI('title')}
           description={tUI('subtitle')}

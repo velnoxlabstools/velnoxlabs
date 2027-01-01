@@ -3068,7 +3068,8 @@
       "faq3Q": "A ferramenta reúne seleções de estilo fofo e estético?",
       "faq3A": "Com certeza. O teclado oferece coleções de estrelas cintilantes, corações suaves, animais dóceis e elementos visuais encantadores. Digite palavras como 'coração', 'brilho' ou 'estrela' na caixa de pesquisa para encontrar as melhores composições para perfis e legendas.",
       "faq4Q": "Realmente é possível obter mais de 10000 emojis para colar?",
-      "faq4A": "Embora a base oficial do consórcio Unicode defina cerca de 3.700 elementos principais, a junção de tonalidades de pele, uniões de personagens e criações personalizadas na bandeja acumuladora possibilita mais de 10.000 arranjos visuais exclusivos."
+      "faq4A": "Embora a base oficial do consórcio Unicode defina cerca de 3.700 elementos principais, a junção de tonalidades de pele, uniões de personagens e criações personalizadas na bandeja acumuladora possibilita mais de 10.000 arranjos visuais exclusivos.",
+      "showMoreBtn": "Mostrar mais ({count} restantes)"
     },
     "cronExpressionGenerator": {
       "presetEveryMinute": "⏰ A Cada Minuto",

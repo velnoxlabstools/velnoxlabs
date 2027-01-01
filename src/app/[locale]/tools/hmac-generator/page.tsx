@@ -1861,6 +1861,7 @@ export default function HmacGeneratorPage() {
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="hmac-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

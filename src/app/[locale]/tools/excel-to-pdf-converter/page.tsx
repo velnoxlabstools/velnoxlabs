@@ -796,6 +796,7 @@ export default function ExcelToPdfConverterPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="excel-to-pdf-converter"
             toolName={t('title')}
             description={t('subtitle')}

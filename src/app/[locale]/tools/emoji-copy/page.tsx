@@ -5,12 +5,14 @@ import { useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { SectionHeading } from '@/components/ui';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
-import { Search, Copy, Check, Heart, Clock, Trash2, X, Smile, Zap, Type } from 'lucide-react';
+import { Search, Copy, Check, Clock, Trash2, X, Smile, Zap, Type } from 'lucide-react';
 import { EMOJIS, EMOJI_CATEGORIES, EmojiItem } from '@/data/emojis';
 
 const RECENT_STORAGE_KEY = 'velnox_emoji_recent_v1';
 const FAVORITES_STORAGE_KEY = 'velnox_emoji_favorites_v1';
 const COUNTRY_FLAG_REGEX = /[\u{1F1E6}-\u{1F1FF}]{2}/u;
+const INITIAL_VISIBLE_COUNT = 72;
+const LOAD_MORE_STEP = 120;
 
 function getTwemojiUrl(emoji: string): string {
   const code = Array.from(emoji)
@@ -98,6 +100,7 @@ export default function EmojiCopyPage() {
 
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [visibleCount, setVisibleCount] = useState<number>(INITIAL_VISIBLE_COUNT);
   const [deck, setDeck] = useState<string>('');
   const [recent, setRecent] = useState<string[]>([]);
   const [favorites, setFavorites] = useState<string[]>([]);
@@ -327,6 +330,11 @@ export default function EmojiCopyPage() {
   }, []);
 
   const isWideCategory = selectedCategory === 'kaomoji' || selectedCategory === 'combos';
+  const displayedEmojis = useMemo(
+    () => filteredEmojis.slice(0, visibleCount),
+    [filteredEmojis, visibleCount]
+  );
+  const remainingCount = Math.max(0, filteredEmojis.length - displayedEmojis.length);
 
   return (
     <GlobalContainer maxWidth="2xl">
@@ -617,6 +625,7 @@ export default function EmojiCopyPage() {
                   onClick={() => {
                     setSelectedCategory(cat.id);
                     setSearchQuery('');
+                    setVisibleCount(INITIAL_VISIBLE_COUNT);
                   }}
                   style={{
                     display: 'flex',
@@ -1137,7 +1146,9 @@ export default function EmojiCopyPage() {
                           color: isFav ? '#ef4444' : 'var(--text-muted)',
                         }}
                       >
-                        <Heart size={12} fill={isFav ? '#ef4444' : 'none'} />
+                        <span aria-hidden="true" style={{ fontSize: '12px', lineHeight: 1 }}>
+                          {isFav ? '♥' : '♡'}
+                        </span>
                       </button>
                     </div>
                   );
@@ -1183,7 +1194,7 @@ export default function EmojiCopyPage() {
                 gap: '10px',
               }}
             >
-              {filteredEmojis.map((item) => {
+              {displayedEmojis.map((item) => {
                 const isFav = favorites.includes(item.emoji);
                 const isJustCopied = copiedEmoji === item.emoji;
 
@@ -1269,7 +1280,9 @@ export default function EmojiCopyPage() {
                         e.currentTarget.style.opacity = '1';
                       }}
                     >
-                      <Heart size={12} fill={isFav ? '#ef4444' : 'none'} />
+                      <span aria-hidden="true" style={{ fontSize: '12px', lineHeight: 1 }}>
+                        {isFav ? '♥' : '♡'}
+                      </span>
                     </button>
 
                     {/* Copied Flash Badge */}
@@ -1290,6 +1303,27 @@ export default function EmojiCopyPage() {
                   </div>
                 );
               })}
+            </div>
+          )}
+
+          {remainingCount > 0 && (
+            <div style={{ display: 'flex', justifyContent: 'center', marginTop: '20px' }}>
+              <button
+                type="button"
+                onClick={() => setVisibleCount((prev) => prev + LOAD_MORE_STEP)}
+                style={{
+                  padding: '10px 22px',
+                  borderRadius: '12px',
+                  border: '1px solid var(--border-color)',
+                  backgroundColor: 'var(--bg-card)',
+                  color: 'var(--text-main)',
+                  fontSize: '0.88rem',
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                }}
+              >
+                {t('showMoreBtn', { count: remainingCount })}
+              </button>
             </div>
           )}
         </div>

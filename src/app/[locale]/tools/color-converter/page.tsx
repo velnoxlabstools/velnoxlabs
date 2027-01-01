@@ -779,6 +779,7 @@ export default function ColorConverterPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="color-converter"
           toolName={tUI('title')}
           description={tUI('subtitle')}

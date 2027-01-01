@@ -1361,6 +1361,7 @@ ${t('tdeeLabel')}: ${metrics.tdee} kcal/day`;
 
         <NextStepTools currentSlug="bmi-calculator" />
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="bmi-calculator"
           toolName={t('title')}
           description={t('subtitle')}

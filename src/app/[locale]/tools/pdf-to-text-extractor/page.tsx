@@ -614,6 +614,7 @@ export default function PdfToTextExtractorPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-to-text-extractor"
             toolName={t('title')}
             description={t('subtitle')}

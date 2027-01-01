@@ -1096,6 +1096,7 @@ export default function DrawPerfectCircleGamePage() {
         {/* SEO Article + FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="draw-perfect-circle-game"
             toolName={t('title')}
             description={t('subtitle')}

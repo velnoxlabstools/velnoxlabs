@@ -754,6 +754,7 @@ export default function SpeedTimeGuessrPage() {
 
         {/* SEO Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="speed-time-guessr"
           toolName={tUI('title')}
           description={tUI('subtitle')}

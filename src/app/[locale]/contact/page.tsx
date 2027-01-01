@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { buildLocalePageMetadata } from '@/seo/tool-metadata';
 
 interface PageProps {
   params: Promise<{ locale: string }>;
@@ -7,11 +8,7 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'ContactPage' });
-  return {
-    title: t('metaTitle'),
-    description: t('metaDescription'),
-  };
+  return buildLocalePageMetadata('/contact', 'ContactPage', 'metaTitle', 'metaDescription', locale);
 }
 
 export default async function ContactPage({ params }: PageProps) {

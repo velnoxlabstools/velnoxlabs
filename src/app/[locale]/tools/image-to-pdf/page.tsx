@@ -804,6 +804,7 @@ export default function ImageToPdfPage() {
 
         <NextStepTools currentSlug="image-to-pdf" />
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="image-to-pdf"
           toolName={tUI('title')}
           description={tUI('subtitle')}

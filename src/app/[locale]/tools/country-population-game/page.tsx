@@ -786,6 +786,7 @@ export default function CountryPopulationGamePage() {
 
         {/* SEO Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="country-population-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

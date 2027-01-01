@@ -1228,6 +1228,7 @@ export default function ImageResizerPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolId="image-resizer"
           name={tUI('title')}
           description={tUI('subtitle')}

@@ -1615,6 +1615,7 @@ echo $id;`,
 
           {/* Centralized SEO & Structured Schema - Zero Duplicate Inline JSON-LD */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="nanoid-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

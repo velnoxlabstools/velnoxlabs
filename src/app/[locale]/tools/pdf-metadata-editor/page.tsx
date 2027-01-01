@@ -568,6 +568,7 @@ export default function PdfMetadataEditorPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-metadata-editor"
             toolName={t('title')}
             description={t('subtitle')}

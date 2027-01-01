@@ -568,6 +568,7 @@ export default function GtaPhotoMakerPage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="gta-photo-maker"
             toolName={tUI('title')}
             description={tUI('subtitle')}

@@ -959,6 +959,7 @@ export default function PdfToWordConverterPage() {
         <div style={{ marginTop: 'var(--space-10)' }}>
           <NextStepTools currentSlug="pdf-to-word-converter" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="pdf-to-word-converter"
             toolName={t('title')}
             description={t('subtitle')}

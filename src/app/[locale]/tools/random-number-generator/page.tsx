@@ -4060,6 +4060,7 @@ export default function RandomNumberGeneratorPage() {
 
           {/* Centralized SEO & Structured Schema - Zero Duplicate Inline JSON-LD */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="random-number-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

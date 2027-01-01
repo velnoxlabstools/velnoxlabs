@@ -1020,6 +1020,7 @@ export default function UserAgentParserPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug={activeSlug}
           toolName={tTools(`${activeSlug}.name`)}
           description={tTools(`${activeSlug}.description`)}

@@ -1502,6 +1502,7 @@ export default function FlattenPdfOnlinePage() {
         {/* Human-Written SEO Content & FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="flatten-pdf-online"
             toolName={t('title')}
             description={t('subtitle')}

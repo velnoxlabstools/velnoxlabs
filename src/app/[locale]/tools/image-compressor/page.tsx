@@ -1289,6 +1289,7 @@ export default function ImageCompressorPage() {
 
         {/* SEO, About, How-to, & FAQs Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolId="image-compressor"
           name={tUI('title')}
           description={tUI('subtitle')}

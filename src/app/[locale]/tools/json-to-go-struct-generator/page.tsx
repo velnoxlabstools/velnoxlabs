@@ -1714,6 +1714,7 @@ export default function JsonToGoPage() {
 
           {/* SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-to-go-struct-generator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

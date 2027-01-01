@@ -1464,6 +1464,7 @@ export default function MinesweeperOnlinePage() {
         {/* SEO Article + FAQs */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="minesweeper-online"
             toolName={t('title')}
             description={t('subtitle')}

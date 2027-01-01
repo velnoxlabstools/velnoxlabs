@@ -4095,7 +4095,8 @@
       "faq5Q": "What are Emoji Combos and how do I use them?",
       "faq5A": "Emoji Combos are curated aesthetic emoji sequences designed for Instagram bios, TikTok captions, and Discord statuses. Categories include Coquette (🌷🩰🌸🤍), Dark Grunge (🎧🖤🕷️⛓️), Cozy Coffee (🧸🤎☕️🍂), and Y2K Cyber (🦋💜🔮👾). Click any combo to copy the entire aesthetic set.",
       "faq6Q": "Why do flags render as colorful icons on Windows?",
-      "faq6A": "Windows desktop fonts natively lack color vector support for national country flags. Our tool integrates high-performance vector Twemoji rendering, allowing users on Windows, macOS, Linux, and mobile to preview authentic flags in full color before copying real Unicode codepoints."
+      "faq6A": "Windows desktop fonts natively lack color vector support for national country flags. Our tool integrates high-performance vector Twemoji rendering, allowing users on Windows, macOS, Linux, and mobile to preview authentic flags in full color before copying real Unicode codepoints.",
+      "showMoreBtn": "Show more ({count} remaining)"
     },
     "barcodeGenerator": {
       "title": "Barcode Generator Free Online – Code 128, EAN-13 & Bulk Sticker Maker",

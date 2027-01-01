@@ -596,6 +596,7 @@ export default function PowerPointToPdfConverterPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="powerpoint-to-pdf-converter"
             toolName={t('title')}
             description={t('subtitle')}

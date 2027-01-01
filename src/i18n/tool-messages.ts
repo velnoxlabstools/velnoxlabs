@@ -146,7 +146,6 @@ const TOOL_UI_KEYS: Readonly<Record<string, string>> = {
   'url-encoder-decoder': 'urlEncoderDecoder',
   'url-parser-and-query-string-extractor': 'urlParser',
   'us-state-sales-tax-calculator': 'usSalesTax',
-  'user-agent': 'userAgentParser',
   'user-agent-parser': 'userAgentParser',
   'uuid-generator': 'uuidGenerator',
   'waist-to-height-ratio-calculator': 'waistToHeightCalculator',
@@ -171,7 +170,6 @@ const EXTRA_TOOLS_KEYS: Readonly<Record<string, readonly string[]>> = {
     'discount-calculator',
     'loan-emi-calculator',
   ],
-  'user-agent': ['user-agent-parser'],
 };
 
 function isMessageObject(value: unknown): value is MessageObject {

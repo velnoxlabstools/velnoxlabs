@@ -1356,6 +1356,7 @@ export default function CronExpressionGeneratorPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="cron-expression-generator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

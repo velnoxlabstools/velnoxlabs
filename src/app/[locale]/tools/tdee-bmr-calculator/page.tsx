@@ -1130,6 +1130,7 @@ export default function TdeeBmrCalculatorPage() {
         <div style={{ marginTop: '28px' }}>
           <NextStepTools currentSlug="tdee-bmr-calculator" />
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="tdee-bmr-calculator"
             toolName={t('title')}
             description={t('subtitle')}

@@ -1300,6 +1300,7 @@ export default function JsonYamlPage() {
 
           {/* Tool SEO Content Section */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="json-yaml-converter"
             toolName={tUI('title')}
             description={tUI('subtitle')}

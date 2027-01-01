@@ -1247,6 +1247,7 @@ export default function Base64EncoderPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="base64-encoder"
           toolName={t('title')}
           description={t('subtitle')}

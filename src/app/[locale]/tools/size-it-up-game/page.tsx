@@ -1473,6 +1473,7 @@ export default function SizeItUpGamePage() {
 
         {/* SEO Structured Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="size-it-up-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

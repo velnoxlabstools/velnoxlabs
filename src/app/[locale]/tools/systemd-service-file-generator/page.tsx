@@ -1362,6 +1362,7 @@ WantedBy=multi-user.target`;
 
         {/* ================= CENTRALIZED SEO & FAQ CONTENT ================= */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="systemd-service-file-generator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

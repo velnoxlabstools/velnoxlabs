@@ -1133,6 +1133,7 @@ export default function LoremIpsumPage() {
 
         {/* STRUCTURED SEO & FAQ CONTENT */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="lorem-ipsum"
           toolName={tUI('title')}
           description={tUI('subtitle')}

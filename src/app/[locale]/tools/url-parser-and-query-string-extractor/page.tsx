@@ -945,6 +945,7 @@ export default function UrlParserPage() {
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="url-parser-and-query-string-extractor"
           toolName={tTools('url-parser-and-query-string-extractor.name')}
           description={tTools('url-parser-and-query-string-extractor.description')}

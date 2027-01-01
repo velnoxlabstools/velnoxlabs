@@ -4100,7 +4100,8 @@
       "faq5Q": "Cosa sono le combinazioni estetiche?",
       "faq5A": "Sono set già pronti per abbellire le biografie di Instagram e gli stati di Discord.",
       "faq6Q": "Perché le bandiere si vedono a colori su Windows?",
-      "faq6A": "Utilizziamo icone vettoriali per garantire la visualizzazione corretta dei colori su qualsiasi monitor."
+      "faq6A": "Utilizziamo icone vettoriali per garantire la visualizzazione corretta dei colori su qualsiasi monitor.",
+      "showMoreBtn": "Mostra altri ({count} rimanenti)"
     },
     "barcodeGenerator": {
       "title": "Generatore di Codici a Barre Gratis – Code 128, EAN-13 ed Etichette",

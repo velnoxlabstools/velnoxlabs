@@ -2273,6 +2273,7 @@ ${tUI('basedOnCalculation', {
           </div>
 
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="salary-to-hourly-calculator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

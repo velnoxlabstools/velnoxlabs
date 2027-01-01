@@ -959,6 +959,7 @@ export default function MicTestOnlinePage() {
 
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="mic-test-online"
             toolName={tUI('title')}
             description={tUI('subtitle')}

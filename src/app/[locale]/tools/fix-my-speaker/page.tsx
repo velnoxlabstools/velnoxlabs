@@ -1171,6 +1171,7 @@ export default function FixMySpeakerPage() {
 
           {/* SEO Content Component */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="fix-my-speaker"
             toolName={tUI('title')}
             customAbout={tUI('aboutText')}

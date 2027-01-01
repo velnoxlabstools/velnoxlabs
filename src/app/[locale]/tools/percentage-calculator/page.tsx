@@ -2358,6 +2358,7 @@ export default function PercentageCalculatorPage() {
 
           {/* Centralized SEO & JSON-LD Graph */}
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="percentage-calculator"
             toolName={tUI('title')}
             description={tUI('subtitle')}

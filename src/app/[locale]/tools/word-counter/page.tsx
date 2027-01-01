@@ -921,6 +921,7 @@ ${tUI('gradeLevel')}: Grade ${stats.readability.grade}`;
         </div>
 
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="word-counter"
           toolName={tTools('word-counter.name')}
           description={tTools('word-counter.description')}

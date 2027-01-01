@@ -1269,6 +1269,7 @@ export default function AgeCalculatorPage() {
 
         {/* SEO Content Section */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="age-calculator"
           toolName={tUI('title')}
           description={tUI('subtitle')}

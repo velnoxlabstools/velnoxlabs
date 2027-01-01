@@ -751,6 +751,7 @@ export default function GeoDistanceGamePage() {
 
         {/* SEO Content */}
         <ToolSeoContent
+          includeBreadcrumb
           toolSlug="geo-distance-game"
           toolName={tUI('title')}
           description={tUI('subtitle')}

@@ -687,6 +687,7 @@ export default function DeadPixelTestPage() {
         {/* SEO Content & FAQs */}
         <div style={{ marginTop: '28px' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="dead-pixel-test"
             toolName={t('title')}
             description={t('subtitle')}

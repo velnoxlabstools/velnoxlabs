@@ -775,6 +775,7 @@ export default function ImageMetadataViewerExifRemoverPage() {
         {/* SEO Content */}
         <div style={{ marginTop: 'var(--space-10)' }}>
           <ToolSeoContent
+            includeBreadcrumb
             toolSlug="image-metadata-viewer-exif-remover"
             toolName={t('title')}
             description={t('subtitle')}
