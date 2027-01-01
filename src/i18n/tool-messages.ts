@@ -42,6 +42,7 @@ const TOOL_UI_KEYS: Readonly<Record<string, string>> = {
   'connections-unlimited-game': 'connectionsUnlimitedGame',
   'country-population-game': 'countryPopulationGame',
   'cps-test-online': 'cpsTestOnline',
+  'credit-card-payoff-calculator': 'creditCardPayoff',
   'cron-expression-generator': 'cronExpressionGenerator',
   'crop-resize-pdf-online': 'cropResizePdfOnline',
   'csp-header-builder-and-validator': 'cspHeaderBuilder',

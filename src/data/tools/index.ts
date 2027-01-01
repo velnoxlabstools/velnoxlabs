@@ -4038,6 +4038,33 @@ export const tools: Tool[] = [
     createdAt: '2026-12-28T00:00:00.000Z',
     updatedAt: '2026-12-28T00:00:00.000Z',
   },
+  {
+    id: 'tool-credit-card-payoff-calculator',
+    slug: 'credit-card-payoff-calculator',
+    name: 'Credit Card Payoff Calculator – Extra Payments, Avalanche & Snowball',
+    description:
+      'Free Credit Card Payoff Calculator with extra monthly payments, lump sum payoff, target date solver, multiple-card Avalanche vs. Snowball comparison, minimum payment trap simulator, month-by-month amortization schedule & Excel CSV export.',
+    categoryId: 'cat-finance',
+    tags: [
+      'credit card payoff calculator',
+      'credit card payoff calculator with extra payments',
+      'credit card payoff calculator excel',
+      'multiple credit card payoff calculator',
+      'debt avalanche calculator',
+      'debt snowball calculator',
+      'credit card amortization schedule',
+      'minimum payment calculator',
+      'credit card interest calculator',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 0,
+    createdAt: '2027-01-01T00:00:00.000Z',
+    updatedAt: '2027-01-01T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

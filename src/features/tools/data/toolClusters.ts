@@ -236,4 +236,12 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
     'protect-pdf-with-password',
     'compress-pdf-online',
   ],
+
+  // Finance cluster
+  'credit-card-payoff-calculator': [
+    'loan-emi-calculator',
+    'monthly-budget-planner',
+    'compound-interest-calculator',
+    'overtime-pay-tax-calculator',
+  ],
 };
