@@ -254,6 +254,12 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
     'loan-emi-calculator',
     'credit-card-payoff-calculator',
     'monthly-budget-planner',
+    '401k-retirement-calculator',
+  ],
+  '401k-retirement-calculator': [
     'compound-interest-calculator',
+    'us-mortgage-calculator',
+    'credit-card-payoff-calculator',
+    'monthly-budget-planner',
   ],
 };

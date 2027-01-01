@@ -4119,6 +4119,32 @@ export const tools: Tool[] = [
     createdAt: '2027-01-01T00:00:00.000Z',
     updatedAt: '2027-01-01T00:00:00.000Z',
   },
+  {
+    id: 'tool-401k-retirement-calculator',
+    slug: '401k-retirement-calculator',
+    name: '401(k) & Retirement Savings Calculator – Employer Match, Inflation & Longevity',
+    description:
+      'Free 401(k) & Retirement Savings Calculator with 2027 IRS limits ($25,500 / $34,000 / $37,250 catch-up), employer match, inflation-adjusted balance, Social Security/pension longevity simulator (how long will it last?), Traditional vs. Roth comparison & Excel CSV export.',
+    categoryId: 'cat-finance',
+    tags: [
+      '401k calculator',
+      'retirement savings calculator',
+      'how long will my retirement savings last calculator',
+      'retirement calculator with inflation',
+      'retirement calculator with social security',
+      'traditional vs roth 401k calculator',
+      '401k employer match calculator',
+      '2027 401k contribution limits',
+    ],
+    status: 'published',
+    featured: true,
+    trending: true,
+    popular: true,
+    isNew: true,
+    usageCount: 0,
+    createdAt: '2027-01-01T00:00:00.000Z',
+    updatedAt: '2027-01-01T00:00:00.000Z',
+  },
 ];
 
 export const collections: ToolCollection[] = [

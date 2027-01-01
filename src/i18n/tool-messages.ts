@@ -23,6 +23,7 @@ const TOOL_COMMON_NAMESPACES = [
  * (~5-18 KB instead of ~1.1 MB for the entire catalog).
  */
 const TOOL_UI_KEYS: Readonly<Record<string, string>> = {
+  '401k-retirement-calculator': 'retirement401kCalculator',
   'age-calculator': 'ageCalculator',
   'attendance-calculator': 'attendanceCalculator',
   'barcode-generator': 'barcodeGenerator',
