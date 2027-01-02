@@ -127,28 +127,43 @@ export function summarizeTodayStats(logs: readonly StudySessionLog[], todayKey: 
   return { totalMinutes, focusSessions, streakDays, todayFocusLogs };
 }
 
-export function buildExamplePomodoroState(todayKey: string): PersistedPomodoroState {
+const EXAMPLE_TASKS_BY_LOCALE: Readonly<Record<string, [string, string, string]>> = {
+  en: ['Organic Chemistry Ch. 4', 'Linear Algebra Problem Set', 'Flashcard Review'],
+  zh: ['有机化学 第4章', '线性代数习题集', '记忆卡片复习'],
+  ja: ['有機化学 第4章', '線形代数の演習', '単語カード復習'],
+  ko: ['유기화학 4장', '선형대수 문제풀이', '플래시카드 복습'],
+  es: ['Química orgánica cap. 4', 'Ejercicios de álgebra lineal', 'Repaso de tarjetas'],
+  de: ['Organische Chemie Kap. 4', 'Lineare Algebra Übungsblatt', 'Karteikarten wiederholen'],
+  fr: ['Chimie organique ch. 4', 'Exercices d’algèbre linéaire', 'Révision des fiches'],
+  it: ['Chimica organica cap. 4', 'Esercizi di algebra lineare', 'Ripasso schede'],
+  pt: ['Química orgânica cap. 4', 'Lista de álgebra linear', 'Revisão de cartões'],
+  ru: ['Органическая химия гл. 4', 'Задачи по линейной алгебре', 'Повторение карточек'],
+};
+
+export function buildExamplePomodoroState(todayKey: string, locale = 'en'): PersistedPomodoroState {
+  const short = locale.split('-')[0].toLowerCase();
+  const [t1, t2, t3] = EXAMPLE_TASKS_BY_LOCALE[short] ?? EXAMPLE_TASKS_BY_LOCALE.en;
   return {
     themeId: 'emerald',
     dailyGoalMinutes: 120,
     tasks: [
       {
         id: 'ex-1',
-        title: 'Organic Chemistry Ch. 4',
+        title: t1,
         targetSessions: 3,
         completedSessions: 2,
         done: false,
       },
       {
         id: 'ex-2',
-        title: 'Linear Algebra Problem Set',
+        title: t2,
         targetSessions: 2,
         completedSessions: 1,
         done: false,
       },
       {
         id: 'ex-3',
-        title: 'Flashcard Review',
+        title: t3,
         targetSessions: 1,
         completedSessions: 1,
         done: true,
@@ -161,7 +176,7 @@ export function buildExamplePomodoroState(todayKey: string): PersistedPomodoroSt
         completedAt: '09:25',
         phase: 'focus',
         minutes: 25,
-        taskTitle: 'Organic Chemistry Ch. 4',
+        taskTitle: t1,
       },
       {
         id: 'log-2',
@@ -169,7 +184,7 @@ export function buildExamplePomodoroState(todayKey: string): PersistedPomodoroSt
         completedAt: '10:00',
         phase: 'focus',
         minutes: 25,
-        taskTitle: 'Organic Chemistry Ch. 4',
+        taskTitle: t1,
       },
       {
         id: 'log-3',
@@ -177,7 +192,7 @@ export function buildExamplePomodoroState(todayKey: string): PersistedPomodoroSt
         completedAt: '11:15',
         phase: 'focus',
         minutes: 25,
-        taskTitle: 'Linear Algebra Problem Set',
+        taskTitle: t2,
       },
       {
         id: 'log-4',
@@ -185,7 +200,7 @@ export function buildExamplePomodoroState(todayKey: string): PersistedPomodoroSt
         completedAt: '11:45',
         phase: 'focus',
         minutes: 25,
-        taskTitle: 'Flashcard Review',
+        taskTitle: t3,
       },
     ],
   };

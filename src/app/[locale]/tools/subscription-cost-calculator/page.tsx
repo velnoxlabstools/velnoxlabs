@@ -124,8 +124,9 @@ export default function SubscriptionCostPage() {
 
   const [currency, setCurrency] = useState(() => getDefaultCurrencyForLocale(locale));
   const [rows, setRows] = useState<EditableSub[]>(() =>
-    getScaledExampleSubs(getDefaultCurrencyForLocale(locale)).map((s) => ({
+    getScaledExampleSubs(getDefaultCurrencyForLocale(locale)).map((s, idx) => ({
       ...s,
+      name: t(`exampleName${idx + 1}` as Parameters<typeof t>[0]),
       cost: String(s.cost),
     }))
   );

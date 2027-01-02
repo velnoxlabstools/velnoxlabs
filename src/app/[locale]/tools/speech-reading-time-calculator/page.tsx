@@ -1,19 +1,20 @@
 'use client';
 
 import React, { useEffect, useMemo, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   PACE_PRESETS,
-  SAMPLE_SPEECH_TEXT,
   analyzeTextMetrics,
   buildScriptCheckpoints,
   calculateBookPlan,
   computeTargetWordBudget,
   estimateDurationSeconds,
   formatDurationReadable,
+  getSampleSpeechText,
+  isBuiltInSampleText,
   type SpeechPacePresetId,
 } from './speechEngine';
 import {
@@ -119,9 +120,10 @@ type ModeTab = 'text' | 'budget' | 'book';
 
 export default function SpeechReadingTimeCalculatorPage() {
   const t = useTranslations('ToolUI.speechReadingTime');
+  const locale = useLocale();
 
   const [tab, setTab] = useState<ModeTab>('text');
-  const [text, setText] = useState<string>(SAMPLE_SPEECH_TEXT);
+  const [text, setText] = useState<string>(() => getSampleSpeechText(locale));
   const [wpm, setWpm] = useState<number>(130);
   const [pauseBuffer, setPauseBuffer] = useState<boolean>(true);
   const [targetMinutes, setTargetMinutes] = useState<number>(5);
@@ -159,6 +161,10 @@ export default function SpeechReadingTimeCalculatorPage() {
     setFinishDateStr(dt.toISOString().slice(0, 10));
   }, [bookPlan.daysToFinish]);
 
+  useEffect(() => {
+    setText((prev) => (isBuiltInSampleText(prev) ? getSampleSpeechText(locale) : prev));
+  }, [locale]);
+
   const paceLabel = (id: SpeechPacePresetId) => {
     switch (id) {
       case 'slow':
@@ -177,7 +183,7 @@ export default function SpeechReadingTimeCalculatorPage() {
   };
 
   const handleLoadExample = () => {
-    setText(SAMPLE_SPEECH_TEXT);
+    setText(getSampleSpeechText(locale));
     setWpm(130);
     setPauseBuffer(true);
     setTargetMinutes(10);

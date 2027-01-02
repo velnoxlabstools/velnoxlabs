@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { GlobalContainer } from '@/components/layout';
 import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { NextStepTools } from '@/features/tools/sections/NextStepTools';
@@ -150,6 +150,7 @@ const btnSecondary: React.CSSProperties = {
 
 export default function PomodoroStudyTimerPage() {
   const t = useTranslations('ToolUI.pomodoroStudyTimer');
+  const locale = useLocale();
 
   const [focusMin, setFocusMin] = useState<number>(25);
   const [shortBreakMin, setShortBreakMin] = useState<number>(5);
@@ -384,7 +385,7 @@ export default function PomodoroStudyTimerPage() {
 
   const handleLoadExample = () => {
     const key = getTodayKey();
-    const ex = buildExamplePomodoroState(key);
+    const ex = buildExamplePomodoroState(key, locale);
     setTodayKey(key);
     setTasks(ex.tasks);
     setLogs(ex.logs);
