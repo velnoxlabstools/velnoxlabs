@@ -7,7 +7,6 @@ import { ToolSeoContent } from '@/features/tools/sections/ToolSeoContent';
 import { NextStepTools } from '@/features/tools/sections/NextStepTools';
 import {
   CITY_ZONES,
-  DEFAULT_CITY_IDS,
   EXAMPLE_CITY_IDS,
   buildMeetingIcs,
   classifyWorkStatus,
@@ -17,12 +16,14 @@ import {
   formatUtcOffset,
   getCityById,
   getDayDelta,
+  getDefaultPresetForLocale,
   getLocalParts,
   getOffsetMinutes,
   getZoneAbbr,
   isDstActive,
   zonedLocalToUtc,
 } from './timeZoneEngine';
+import { getLocalizedCityName } from './cityNames';
 import {
   CalendarPlus,
   Check,
@@ -121,24 +122,30 @@ export default function TimeZoneMeetingPlannerPage() {
   const t = useTranslations('ToolUI.timeZoneMeetingPlanner');
   const locale = useLocale();
 
-  const [cityIds, setCityIds] = useState<string[]>(DEFAULT_CITY_IDS);
-  const [baseCityId, setBaseCityId] = useState<string>('new-york');
+  const initialPreset = getDefaultPresetForLocale(locale);
+  const [cityIds, setCityIds] = useState<string[]>(initialPreset.cityIds);
+  const [baseCityId, setBaseCityId] = useState<string>(initialPreset.baseCityId);
   const [dateStr, setDateStr] = useState<string>('2027-01-15');
   const [meetingMinutes, setMeetingMinutes] = useState<number>(9 * 60);
   const [durationMin, setDurationMin] = useState<number>(60);
-  const [hour12, setHour12] = useState<boolean>(true);
+  const [hour12, setHour12] = useState<boolean>(locale === 'en');
   const [cityToAdd, setCityToAdd] = useState<string>('sydney');
   const [copied, setCopied] = useState<boolean>(false);
 
-  // Sync default date to user's today after mount (prevents SSG hydration mismatch)
+  // Sync default date, base city, city list, and clock format when locale changes
   useEffect(() => {
+    const preset = getDefaultPresetForLocale(locale);
+    setCityIds(preset.cityIds);
+    setBaseCityId(preset.baseCityId);
+    setHour12(locale === 'en');
     const now = new Date();
     const y = now.getFullYear();
     const m = String(now.getMonth() + 1).padStart(2, '0');
     const d = String(now.getDate()).padStart(2, '0');
     setDateStr(`${y}-${m}-${d}`);
-    setHour12(locale === 'en');
   }, [locale]);
+
+  const cityName = (c: { id: string; city: string }) => getLocalizedCityName(c.id, c.city, locale);
 
   const selectedCities = useMemo(
     () =>
@@ -178,7 +185,7 @@ export default function TimeZoneMeetingPlannerPage() {
       const status = classifyWorkStatus(startParts.hour, startParts.minute);
       const dayDelta = getDayDelta(meetingUtc, baseCity.timeZone, city.timeZone);
       const dst = isDstActive(meetingUtc, city.timeZone);
-      const abbr = getZoneAbbr(meetingUtc, city.timeZone);
+      const abbr = getZoneAbbr(meetingUtc, city.timeZone, locale);
       const hours = Array.from({ length: 24 }, (_, h) => {
         const slotUtc = zonedLocalToUtc(dateStr, h, 0, baseCity.timeZone);
         const p = getLocalParts(slotUtc, city.timeZone);
@@ -202,7 +209,7 @@ export default function TimeZoneMeetingPlannerPage() {
         hours,
       };
     });
-  }, [selectedCities, meetingUtc, baseCity.timeZone, dateStr]);
+  }, [selectedCities, meetingUtc, baseCity.timeZone, dateStr, locale]);
 
   const availableToAdd = useMemo(
     () => CITY_ZONES.filter((c) => !cityIds.includes(c.id)),
@@ -235,8 +242,9 @@ export default function TimeZoneMeetingPlannerPage() {
   };
 
   const handleReset = () => {
-    setCityIds(DEFAULT_CITY_IDS);
-    setBaseCityId('new-york');
+    const preset = getDefaultPresetForLocale(locale);
+    setCityIds(preset.cityIds);
+    setBaseCityId(preset.baseCityId);
     setMeetingMinutes(9 * 60);
     setDurationMin(60);
     if (typeof window !== 'undefined') {
@@ -247,6 +255,14 @@ export default function TimeZoneMeetingPlannerPage() {
     }
   };
 
+  const formatOffsetMeta = (abbr: string, offsetMin: number) => {
+    const utcStr = formatUtcOffset(offsetMin);
+    if (!abbr || /^(GMT|UTC)([+-]\d+(:\d+)?)?$/i.test(abbr.trim())) {
+      return utcStr;
+    }
+    return `${abbr} · ${utcStr}`;
+  };
+
   const buildInviteText = () => {
     const lines = [
       `${t('inviteTitle')} (${durationMin} min)`,
@@ -254,7 +270,7 @@ export default function TimeZoneMeetingPlannerPage() {
         const startStr = formatTimeInZone(meetingUtc, row.city.timeZone, locale, hour12);
         const endStr = formatTimeInZone(endUtc, row.city.timeZone, locale, hour12);
         const dateLabel = formatDateShortInZone(meetingUtc, row.city.timeZone, locale);
-        return `• ${row.city.city} (${row.abbr}, ${formatUtcOffset(row.offsetMin)}): ${dateLabel}, ${startStr} – ${endStr}`;
+        return `• ${cityName(row.city)} (${formatOffsetMeta(row.abbr, row.offsetMin)}): ${dateLabel}, ${startStr} – ${endStr}`;
       }),
     ];
     return lines.join('\n');
@@ -375,10 +391,15 @@ export default function TimeZoneMeetingPlannerPage() {
                 onChange={(e) => setDurationMin(Number(e.target.value))}
                 style={inputStyle}
               >
-                <option value={30}>30 min</option>
-                <option value={45}>45 min</option>
-                <option value={60}>60 min</option>
-                <option value={90}>90 min</option>
+                {[30, 45, 60, 90].map((m) => (
+                  <option key={m} value={m}>
+                    {new Intl.NumberFormat(locale, {
+                      style: 'unit',
+                      unit: 'minute',
+                      unitDisplay: 'short',
+                    }).format(m)}
+                  </option>
+                ))}
               </select>
             </div>
             <div>
@@ -395,7 +416,7 @@ export default function TimeZoneMeetingPlannerPage() {
                 >
                   {availableToAdd.map((c) => (
                     <option key={c.id} value={c.id}>
-                      {c.city} ({c.country})
+                      {cityName(c)} ({c.country})
                     </option>
                   ))}
                 </select>
@@ -472,7 +493,7 @@ export default function TimeZoneMeetingPlannerPage() {
                 />
                 {t('baseTimeLabel')}:{' '}
                 <strong style={{ color: 'var(--text-main)' }}>
-                  {baseCity.city} —{' '}
+                  {cityName(baseCity)} —{' '}
                   {formatTimeInZone(meetingUtc, baseCity.timeZone, locale, hour12)}
                 </strong>
               </label>
@@ -534,11 +555,10 @@ export default function TimeZoneMeetingPlannerPage() {
                         color: 'var(--text-main)',
                       }}
                     >
-                      {row.city.city}
+                      {cityName(row.city)}
                     </div>
                     <div style={{ fontSize: '0.73rem', color: 'var(--text-muted)' }}>
-                      {row.abbr} · {formatUtcOffset(row.offsetMin)} ·{' '}
-                      {formatDiffBadge(row.diffHours)}
+                      {formatOffsetMeta(row.abbr, row.offsetMin)} · {formatDiffBadge(row.diffHours)}
                       {row.dst ? ` · ${t('dstActive')}` : ''}
                     </div>
                   </div>
@@ -748,7 +768,7 @@ export default function TimeZoneMeetingPlannerPage() {
                   <tr key={row.city.id}>
                     <td className="tz-grid-city">
                       <div style={{ fontWeight: 700, color: 'var(--text-main)' }}>
-                        {row.city.city}
+                        {cityName(row.city)}
                       </div>
                       <div style={{ fontSize: '0.67rem', color: 'var(--text-muted)' }}>
                         {formatUtcOffset(row.offsetMin)}

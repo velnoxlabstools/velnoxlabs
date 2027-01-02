@@ -25,9 +25,21 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
     'citation-generator',
   ],
   'study-timetable-planner': [
+    'pomodoro-study-timer',
+    'speech-reading-time-calculator',
     'grade-calculator',
     'gpa-calculator',
+  ],
+  'pomodoro-study-timer': [
+    'study-timetable-planner',
+    'speech-reading-time-calculator',
+    'grade-calculator',
     'attendance-calculator',
+  ],
+  'speech-reading-time-calculator': [
+    'word-counter',
+    'pomodoro-study-timer',
+    'study-timetable-planner',
     'citation-generator',
   ],
   'citation-generator': [

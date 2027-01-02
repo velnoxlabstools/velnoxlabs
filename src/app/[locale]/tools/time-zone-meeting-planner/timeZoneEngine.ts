@@ -37,6 +37,7 @@ export const CITY_ZONES: readonly CityZone[] = [
   { id: 'zurich', city: 'Zurich', country: 'CH', timeZone: 'Europe/Zurich' },
   { id: 'stockholm', city: 'Stockholm', country: 'SE', timeZone: 'Europe/Stockholm' },
   { id: 'warsaw', city: 'Warsaw', country: 'PL', timeZone: 'Europe/Warsaw' },
+  { id: 'moscow', city: 'Moscow', country: 'RU', timeZone: 'Europe/Moscow' },
   { id: 'istanbul', city: 'Istanbul', country: 'TR', timeZone: 'Europe/Istanbul' },
   { id: 'cairo', city: 'Cairo', country: 'EG', timeZone: 'Africa/Cairo' },
   { id: 'johannesburg', city: 'Johannesburg', country: 'ZA', timeZone: 'Africa/Johannesburg' },
@@ -60,6 +61,35 @@ export const CITY_ZONES: readonly CityZone[] = [
 
 export const DEFAULT_CITY_IDS = ['new-york', 'london', 'berlin', 'tokyo'];
 export const EXAMPLE_CITY_IDS = ['los-angeles', 'new-york', 'london', 'berlin', 'tokyo', 'sydney'];
+
+export function getDefaultPresetForLocale(locale: string): {
+  baseCityId: string;
+  cityIds: string[];
+} {
+  const short = locale.split('-')[0].toLowerCase();
+  switch (short) {
+    case 'ja':
+      return { baseCityId: 'tokyo', cityIds: ['tokyo', 'seoul', 'london', 'new-york'] };
+    case 'zh':
+      return { baseCityId: 'shanghai', cityIds: ['shanghai', 'tokyo', 'london', 'new-york'] };
+    case 'ko':
+      return { baseCityId: 'seoul', cityIds: ['seoul', 'tokyo', 'london', 'new-york'] };
+    case 'ru':
+      return { baseCityId: 'moscow', cityIds: ['moscow', 'berlin', 'london', 'new-york'] };
+    case 'de':
+      return { baseCityId: 'berlin', cityIds: ['berlin', 'london', 'new-york', 'tokyo'] };
+    case 'fr':
+      return { baseCityId: 'paris', cityIds: ['paris', 'london', 'new-york', 'tokyo'] };
+    case 'es':
+      return { baseCityId: 'madrid', cityIds: ['madrid', 'mexico-city', 'new-york', 'london'] };
+    case 'it':
+      return { baseCityId: 'rome', cityIds: ['rome', 'london', 'new-york', 'tokyo'] };
+    case 'pt':
+      return { baseCityId: 'sao-paulo', cityIds: ['sao-paulo', 'lisbon', 'new-york', 'london'] };
+    default:
+      return { baseCityId: 'new-york', cityIds: DEFAULT_CITY_IDS };
+  }
+}
 
 export interface LocalParts {
   year: number;
@@ -121,9 +151,9 @@ export function formatUtcOffset(offsetMinutes: number): string {
   return m === 0 ? `UTC${sign}${h}` : `UTC${sign}${h}:${String(m).padStart(2, '0')}`;
 }
 
-export function getZoneAbbr(date: Date, timeZone: string): string {
+export function getZoneAbbr(date: Date, timeZone: string, locale = 'en-US'): string {
   try {
-    const parts = new Intl.DateTimeFormat('en-US', {
+    const parts = new Intl.DateTimeFormat(locale, {
       timeZone,
       timeZoneName: 'short',
     }).formatToParts(date);
