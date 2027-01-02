@@ -285,9 +285,35 @@ export const TOOL_NEXT_STEPS: Readonly<Record<string, readonly string[]>> = {
 
   // Converters cluster
   'shoe-clothing-size-converter': [
+    'unit-converter',
+    'time-zone-meeting-planner',
     'grams-to-cups-converter',
     'unit-price-comparison-calculator',
-    'discount-calculator',
+  ],
+  'time-zone-meeting-planner': [
+    'unix-timestamp-converter',
+    'unit-converter',
+    'shoe-clothing-size-converter',
+    'age-calculator',
+  ],
+  'unit-converter': [
+    'grams-to-cups-converter',
+    'shoe-clothing-size-converter',
+    'time-zone-meeting-planner',
     'percentage-calculator',
+  ],
+
+  // Batch C Health additions
+  'sleep-cycle-calculator': [
+    'water-intake-calculator',
+    'running-pace-calculator',
+    'tdee-bmr-calculator',
+    'bmi-calculator',
+  ],
+  'running-pace-calculator': [
+    'tdee-bmr-calculator',
+    'water-intake-calculator',
+    'sleep-cycle-calculator',
+    'body-fat-percentage-calculator',
   ],
 };
